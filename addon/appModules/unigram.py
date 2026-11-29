@@ -3242,7 +3242,8 @@ class AppModule(appModuleHandler.AppModule):
 
 		The switch happens when Unigram handles the release of Space, so moving
 		the focus away any earlier could leave the press unreleased, and
-		Unigram would start recording 300 ms later.
+		Unigram would start recording 300 ms later. If the user has moved the
+		focus off the button in the meantime, it stays where they put it.
 		"""
 		if getattr(self, "_record_mode_switch", None) is not pending:
 			return
@@ -3260,7 +3261,10 @@ class AppModule(appModuleHandler.AppModule):
 				self._record_mode_switch = None
 				return
 		previous = pending["focus"]
-		if _is_on_screen(previous) and not self._same_uia_element(previous, button):
+		if not self._same_uia_element(api.getFocusObject(), button):
+			# The user moved the focus while Unigram was switching: leave it there, unmuted.
+			self._record_mode_switch = None
+		elif _is_on_screen(previous) and not self._same_uia_element(previous, button):
 			pending["restoring"] = True
 			try:
 				previous.setFocus()

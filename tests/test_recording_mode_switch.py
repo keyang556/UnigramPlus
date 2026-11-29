@@ -183,6 +183,38 @@ def test_the_focus_stays_on_the_button_until_unigram_has_switched():
 	assert "pressed" in app.button.states
 
 
+def test_moving_the_focus_while_waiting_keeps_it_where_the_user_put_it():
+	"""A Tab during the wait must not be undone, nor its announcement muted."""
+	app = Unigram(switch_after_polls=3)
+	emoji = Element(app, "Emoji", "ButtonStickers")
+	app.elements.append(emoji)
+
+	app.script_switchRecordingMode(None)
+	app.run_pending()
+	emoji.setFocus()
+	app.run_all()
+
+	assert app.focus is emoji
+	assert app.log[-1] == ("focus", "Emoji")
+	assert app._record_mode_switch is None
+	assert app._mute_record_mode_switch(emoji, "gainFocus") is False
+	assert app._mute_record_mode_switch(app.field, "gainFocus") is False
+	assert "pressed" in app.button.states
+
+
+def test_moving_the_focus_off_a_restricted_button_keeps_it_there():
+	app = Unigram(switches=False)
+
+	app.script_switchRecordingMode(None)
+	app.run_pending()
+	app.field.setFocus()
+	app.run_all()
+
+	assert app.focus is app.field
+	assert app.log.count(("focus", "Message field")) == 1
+	assert app._record_mode_switch is None
+
+
 def test_a_restricted_button_gives_the_focus_back_after_the_poll_limit():
 	# Unigram explains the restriction in a toast and keeps waiting for a press.
 	app = Unigram(switches=False)
