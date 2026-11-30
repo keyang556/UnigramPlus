@@ -933,9 +933,10 @@ def _put_transfer_progress_first(name, progress, total=None, after=""):
 	"""Say a file's transfer progress before the rest of a message.
 
 	The sender's name the add-on can put first (``after``) stays first, as
-	before. Unigram's name for the message also gives the total ("50.0 MB, "),
-	which the progress already says, so that copy goes. Calling it again on the
-	result changes nothing.
+	before. Unigram's name for the message also gives the total as a field of
+	its own ("report.pdf, 50.0 MB, "), which the progress already says, so that
+	field goes. The same text inside a file name or a song title stays.
+	Calling it again on the result changes nothing.
 	"""
 	if not name or not progress:
 		return name
@@ -944,7 +945,7 @@ def _put_transfer_progress_first(name, progress, total=None, after=""):
 	if rest.startswith(progress):
 		return name
 	if total:
-		match = re.search(r"(?<![\w.:])" + re.escape(total) + r"(?![\w:])", rest)
+		match = re.search(r"(?:^|(?<=, ))" + re.escape(total) + r"(?=, |$)", rest)
 		if match:
 			begin, end = match.span()
 			if rest.startswith(", ", end): end += 2
@@ -1230,11 +1231,13 @@ class File_transfer_progress_tracking:
 		return max(1, min(100, step))
 
 	@classmethod
-	def handle_progress(cls, obj, speak_first=False):
+	def handle_progress(cls, obj, speak_first=False, known_transfer_button=False):
 		if conf.get("voicingPerformanceIndicators") == "none": return False
 		if not cls._is_unigram_object(obj): return False
 		if not cls._is_in_foreground(obj): return False
-		if not cls._is_transfer_button(obj): return False
+		# A watched button was checked once in watch(): the check walks UIA
+		# parents on every call, which a recurring poll must not repeat.
+		if not known_transfer_button and not cls._is_transfer_button(obj): return False
 		val = cls._read_fresh_value(obj)
 		percentage = cls._parse_percentage(val)
 		if percentage is None: return False
@@ -1316,6 +1319,9 @@ class File_transfer_progress_tracking:
 			return
 		if conf.get("voicingPerformanceIndicators") == "none":
 			return
+		# Checked here once, so that the poll only reads the button's value.
+		if not cls._is_transfer_button(button):
+			return
 		cls._watched = (button, message)
 		cls.start()
 
@@ -1330,7 +1336,7 @@ class File_transfer_progress_tracking:
 			cls._watched = None
 			return
 		# The first reading is kept quiet: the message already said its progress.
-		cls.handle_progress(button)
+		cls.handle_progress(button, known_transfer_button=True)
 
 	@classmethod
 	def _scheduled_tick(cls, generation):

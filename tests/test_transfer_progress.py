@@ -178,6 +178,15 @@ def test_progress_goes_first_and_unigrams_copy_of_the_total_goes():
 	)
 	assert put_first("Photo, Sent at 13:45", "37 percent") == "37 percent, Photo, Sent at 13:45"
 	assert put_first("report.pdf, 150.0 MB", "5.0 / 50.0 MB", "50.0 MB") == "5.0 / 50.0 MB, report.pdf, 150.0 MB"
+	# Only Unigram's own size or duration field goes, never the same text in a
+	# file name or a song title.
+	assert put_first("report 50.0 MB.zip, 50.0 MB, Received at 13:45", "5.0 / 50.0 MB", "50.0 MB") == (
+		"5.0 / 50.0 MB, report 50.0 MB.zip, Received at 13:45"
+	)
+	assert put_first("Music, Live 3:45, 3:45, Sent at 13:45", "1:23 / 3:45", "3:45") == (
+		"1:23 / 3:45, Music, Live 3:45, Sent at 13:45"
+	)
+	assert put_first("report 50.0 MB.zip", "5.0 / 50.0 MB", "50.0 MB") == "5.0 / 50.0 MB, report 50.0 MB.zip"
 
 
 def test_message_focus_says_a_unigram_13_downloads_progress_first():
@@ -316,6 +325,33 @@ def test_tracker_stops_watching_once_the_focus_moves_and_never_says_0_percent():
 	button.value = "60%"
 	tracker.tick()
 	assert spoken == []
+
+
+def test_tracker_checks_a_watched_buttons_ancestry_once_not_on_every_tick():
+	"""_is_transfer_button walks UIA parents each call; the poll must not repeat it."""
+	settings = {"voicingPerformanceIndicators": "upload_download", "fileTransferProgressInterval": 10}
+	spoken = []
+	message = SimpleNamespace(key="message", transfer=False)
+	focus = {"object": message}
+	button = SimpleNamespace(key="button", transfer=True, value="20%")
+	tracker = _load_tracker(settings, spoken, focus)
+	checked = []
+	tracker._is_transfer_button = classmethod(lambda cls, obj: checked.append(obj) or getattr(obj, "transfer", False))
+
+	tracker.watch(button, message)
+	assert checked == [button]
+	for value in ("25%", "30%", "45%"):
+		button.value = value
+		tracker.tick()
+	# The focus (the message) is checked by the tick as before; the button never again.
+	assert checked.count(button) == 1
+	# 25% is the quiet first reading, 30% is less than a step past it.
+	assert spoken == ["45 percent"]
+
+	# Something that is not a transfer button inside the messages is not watched.
+	tracker.stop()
+	tracker.watch(SimpleNamespace(key="other", transfer=False), message)
+	assert tracker._watched is None
 
 
 def test_tracker_does_not_watch_when_progress_announcements_are_off():
