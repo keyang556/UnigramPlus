@@ -30,6 +30,7 @@ HELPERS = [
 	"_subtitle_progress",
 	"_transfer_percentage",
 	"_file_button_progress",
+	"_drop_transfer_total",
 	"_put_transfer_progress_first",
 ]
 CONSTANTS = [
@@ -99,7 +100,8 @@ def _message(name, *children):
 		children=list(children),
 		childCount=len(children),
 		firstChild=children[0] if children else None,
-		index_last_part_in_message=0,
+		# Message_list_item.initOverlayClass: where "Sent at"/"Received at" begins.
+		index_last_part_in_message=max(name.find(", Received at "), 0),
 		states=set(),
 	)
 	for index, child in enumerate(children):
@@ -108,7 +110,8 @@ def _message(name, *children):
 
 
 def _focus_message(obj, settings=None):
-	settings = settings or {}
+	# The add-on says when a message was sent unless that is turned off.
+	settings = {"announce_endthe_message": True, **(settings or {})}
 	namespace = _helpers({
 		"State": SimpleNamespace(SELECTED="selected"),
 		"conf": SimpleNamespace(get=lambda key: settings.get(key, False)),
@@ -160,33 +163,71 @@ def test_subtitle_progress_ignores_what_a_finished_or_untouched_file_shows():
 		assert subtitle_progress(text) is None, text
 
 
-def test_progress_goes_first_and_unigrams_copy_of_the_total_goes():
+def test_progress_goes_first_after_the_senders_name():
 	put_first = _helpers()["_put_transfer_progress_first"]
 
-	name = "report.pdf, 50.0 MB, Received at 13:45"
-	assert put_first(name, "5.0 / 50.0 MB", "50.0 MB") == "5.0 / 50.0 MB, report.pdf, Received at 13:45"
+	name = "report.pdf, Received at 13:45"
+	once = put_first(name, "5.0 / 50.0 MB")
+	assert once == "5.0 / 50.0 MB, report.pdf, Received at 13:45"
 	# Calling it again changes nothing.
-	once = put_first(name, "5.0 / 50.0 MB", "50.0 MB")
-	assert put_first(once, "5.0 / 50.0 MB", "50.0 MB") == once
+	assert put_first(once, "5.0 / 50.0 MB") == once
 	# The sender the add-on adds stays first, as before 13.0.
-	assert put_first("Ann.\n" + name, "5.0 / 50.0 MB", "50.0 MB", "Ann.\n") == (
-		"Ann.\n5.0 / 50.0 MB, report.pdf, Received at 13:45"
-	)
-	# A total is only removed where it stands alone: 13:45 is not 3:45.
-	assert put_first("Music, Song, 3:45, Sent at 13:45", "1:23 / 3:45", "3:45") == (
-		"1:23 / 3:45, Music, Song, Sent at 13:45"
+	sender = "Ann." + chr(10)
+	assert put_first(sender + name, "5.0 / 50.0 MB", sender) == (
+		sender + "5.0 / 50.0 MB, report.pdf, Received at 13:45"
 	)
 	assert put_first("Photo, Sent at 13:45", "37 percent") == "37 percent, Photo, Sent at 13:45"
-	assert put_first("report.pdf, 150.0 MB", "5.0 / 50.0 MB", "50.0 MB") == "5.0 / 50.0 MB, report.pdf, 150.0 MB"
-	# Only Unigram's own size or duration field goes, never the same text in a
-	# file name or a song title.
-	assert put_first("report 50.0 MB.zip, 50.0 MB, Received at 13:45", "5.0 / 50.0 MB", "50.0 MB") == (
-		"5.0 / 50.0 MB, report 50.0 MB.zip, Received at 13:45"
+
+
+def _drop(name, total, marker=", Received at "):
+	"""Drop the total as action_message_focus does, with the index it finds."""
+	end = max(name.find(marker), 0)
+	dropped, removed = _helpers()["_drop_transfer_total"](name, total, end)
+	if end:
+		# The time it was sent starts where it did, less what went.
+		assert dropped[end - removed:].startswith(marker), dropped
+	return dropped
+
+
+def test_only_unigrams_own_total_field_goes():
+	assert _drop("report.pdf, 50.0 MB, Received at 13:45", "50.0 MB") == "report.pdf, Received at 13:45"
+	# A total that is not its own field stays: 150.0 MB, 13:45 are not 50.0 MB, 3:45.
+	assert _drop("report.pdf, 150.0 MB, Received at 13:45", "50.0 MB") == "report.pdf, 150.0 MB, Received at 13:45"
+	assert _drop("Music, Song, 3:45, Sent at 13:45", "3:45", ", Sent at ") == "Music, Song, Sent at 13:45"
+	# The same text in a file name, a title or a caption stays: Unigram puts its
+	# size after them, as the last field before the time it was sent.
+	assert _drop("report 50.0 MB.zip, 50.0 MB, Received at 13:45", "50.0 MB") == (
+		"report 50.0 MB.zip, Received at 13:45"
 	)
-	assert put_first("Music, Live 3:45, 3:45, Sent at 13:45", "1:23 / 3:45", "3:45") == (
-		"1:23 / 3:45, Music, Live 3:45, Sent at 13:45"
+	assert _drop("Q3, 50.0 MB, final.zip, 50.0 MB, Received at 13:45", "50.0 MB") == (
+		"Q3, 50.0 MB, final.zip, Received at 13:45"
 	)
-	assert put_first("report 50.0 MB.zip", "5.0 / 50.0 MB", "50.0 MB") == "5.0 / 50.0 MB, report 50.0 MB.zip"
+	assert _drop("report.pdf, under 50.0 MB, 50.0 MB, Received at 13:45", "50.0 MB") == (
+		"report.pdf, under 50.0 MB, Received at 13:45"
+	)
+	assert _drop("Music, Live, 3:45, 3:45, 50.0 MB, Sent at 13:45", "3:45", ", Sent at ") == (
+		"Music, Live, 3:45, 50.0 MB, Sent at 13:45"
+	)
+	# Nothing after the time it was sent is touched.
+	assert _drop("report.pdf, Received at 13:45, 50.0 MB", "50.0 MB") == "report.pdf, Received at 13:45, 50.0 MB"
+	# Without a time, the last field in the whole name goes.
+	assert _drop("report 50.0 MB.zip, 50.0 MB", "50.0 MB", ", Sent at ") == "report 50.0 MB.zip"
+	assert _drop("report 50.0 MB.zip", "50.0 MB", ", Sent at ") == "report 50.0 MB.zip"
+
+
+def test_message_focus_drops_the_size_field_not_the_file_name():
+	button = _document("5.0 / 50.0 MB", "10%")
+	obj = _message("Q3, 50.0 MB, final.zip, 50.0 MB, Received at 13:45", button)
+
+	assert _focus_message(obj) == "5.0 / 50.0 MB, Q3, 50.0 MB, final.zip, Received at 13:45"
+
+
+def test_message_focus_keeps_the_sent_time_cut_where_it_was():
+	"""With the time a message was sent turned off, the cut moves with the name."""
+	button = _document("5.0 / 50.0 MB", "10%")
+	obj = _message("report.pdf, 50.0 MB, Received at 13:45", button)
+
+	assert _focus_message(obj, {"announce_endthe_message": False}) == "5.0 / 50.0 MB, report.pdf"
 
 
 def test_message_focus_says_a_unigram_13_downloads_progress_first():

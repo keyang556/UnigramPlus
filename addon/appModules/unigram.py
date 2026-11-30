@@ -929,29 +929,40 @@ def _file_button_progress(buttons):
 	return progress[0], progress[1], None
 
 
-def _put_transfer_progress_first(name, progress, total=None, after=""):
+def _drop_transfer_total(name, total, end=0):
+	"""Remove Unigram's own copy of a transfer's total from a message's name.
+
+	Unigram names a file, song or video message "file name, caption, size, "
+	(Automation.GetSummary), a song's duration coming before its size, and then
+	adds when it was sent. The total is the last field of its own before that
+	(``end``, where the add-on found "Sent at" or "Received at"), so the same
+	text in a file name, a title or a caption stays. Returns the name and how
+	many characters went, to move ``end`` by.
+	"""
+	if not name or not total:
+		return name, 0
+	limit = end if 0 < end <= len(name) else len(name)
+	matches = list(re.finditer(r"(?:^|(?<=, ))" + re.escape(total) + r"(?=, |$)", name[:limit]))
+	if not matches:
+		return name, 0
+	begin, stop = matches[-1].span()
+	if name.startswith(", ", stop): stop += 2
+	elif name[:begin].endswith(", "): begin -= 2
+	return name[:begin] + name[stop:], stop - begin
+
+
+def _put_transfer_progress_first(name, progress, after=""):
 	"""Say a file's transfer progress before the rest of a message.
 
 	The sender's name the add-on can put first (``after``) stays first, as
-	before. Unigram's name for the message also gives the total as a field of
-	its own ("report.pdf, 50.0 MB, "), which the progress already says, so that
-	field goes. The same text inside a file name or a song title stays.
-	Calling it again on the result changes nothing.
+	before. Calling it again on the result changes nothing.
 	"""
 	if not name or not progress:
 		return name
 	start = len(after) if after and name.startswith(after) else 0
-	head, rest = name[:start], name[start:]
-	if rest.startswith(progress):
+	if name.startswith(progress, start):
 		return name
-	if total:
-		match = re.search(r"(?:^|(?<=, ))" + re.escape(total) + r"(?=, |$)", rest)
-		if match:
-			begin, end = match.span()
-			if rest.startswith(", ", end): end += 2
-			elif rest[:begin].endswith(", "): begin -= 2
-			rest = rest[:begin] + rest[end:]
-	return head + progress + ", " + rest
+	return name[:start] + progress + ", " + name[start:]
 
 
 def _is_message_selection_bar_shown(messages):
@@ -3647,6 +3658,12 @@ class AppModule(appModuleHandler.AppModule):
 		if file_buttons:
 			progress, total, obj.transfer_button = _file_button_progress(file_buttons)
 			if not transfer and progress: transfer = (progress, total)
+		if transfer and transfer[0] not in (obj.name or ""):
+			# The progress says the total, so Unigram's own copy goes. Done before
+			# anything else changes the name, while the index of the time it was
+			# sent still marks where the content ends.
+			obj.name, removed = _drop_transfer_total(obj.name, transfer[1], obj.index_last_part_in_message)
+			if obj.index_last_part_in_message: obj.index_last_part_in_message -= removed
 
 
 		# Checking Whether to Add a Message Sender Name
@@ -3699,7 +3716,7 @@ class AppModule(appModuleHandler.AppModule):
 		if transfer:
 			# How far a download or upload is goes in front, after the header has
 			# moved, so that the progress does not move along with it.
-			obj.name = _put_transfer_progress_first(obj.name, transfer[0], transfer[1], sender)
+			obj.name = _put_transfer_progress_first(obj.name, transfer[0], sender)
 		# Check if a message is selected
 		selected_prefix = _("Selected")+". "
 		if State.SELECTED in obj.states and not obj.name.startswith(selected_prefix): obj.name = selected_prefix+obj.name
