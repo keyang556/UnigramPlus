@@ -500,11 +500,53 @@ def test_a_canceled_recording_is_left_to_unigram():
 
 	assert announcements == []
 	assert sounds == []
-	source = (ROOT / "addon" / "appModules" / "unigram.py").read_text(encoding="utf-8")
-	assert "Recording canceled\")" not in source
-	# The author's 6.0.0 Ctrl+D still plays its cancel sound, with the sound
-	# notification only, before passing the key on to Unigram.
-	assert (ROOT / "addon" / "appModules" / "media" / "cancel_voice_message_recording.wav").exists()
+	assert not (ROOT / "addon" / "appModules" / "media" / "cancel_voice_message_recording.wav").exists()
+
+
+def test_ctrl_d_leaves_recording_cancellation_and_focus_to_unigram():
+	for indicator in ("none", "text", "audio"):
+		for elements in ([], [SimpleNamespace(UIAAutomationId="ElapsedLabel")]):
+			sent = []
+			# No speech, sound, or focus APIs are available in this native path.
+			cancel = _load_method("script_cancelVoiceMessageRecording", {
+				"conf": SimpleNamespace(get=lambda key: indicator),
+				"scriptHandler": SimpleNamespace(getLastScriptRepeatCount=lambda: 0),
+			})
+			cancel(SimpleNamespace(getElements=lambda: elements), SimpleNamespace(send=lambda: sent.append(True)))
+			assert sent == [True]
+
+
+def test_ctrl_d_preserves_composer_cancellation_and_the_notification_toggle():
+	for glyph, announcement in (("\uea4a", "Reply canceled"), ("", "Edit canceled")):
+		events = []
+		settings = {"voiceMessageRecordingIndicator": "text"}
+		repeat = 0
+		focus = SimpleNamespace(setFocus=lambda: events.append("focus"))
+		header = SimpleNamespace(
+			UIAAutomationId="ComposerHeaderCancel",
+			role="button",
+			previous=SimpleNamespace(name=glyph),
+			doAction=lambda: events.append("doAction"),
+		)
+		cancel = _load_method("script_cancelVoiceMessageRecording", {
+			"conf": SimpleNamespace(get=settings.get, set=settings.__setitem__),
+			"scriptHandler": SimpleNamespace(getLastScriptRepeatCount=lambda: repeat),
+			"api": SimpleNamespace(getFocusObject=lambda: focus),
+			"Role": SimpleNamespace(BUTTON="button"),
+			"message": events.append,
+			"_": lambda text: text,
+		})
+		instance = SimpleNamespace(getElements=lambda: [header])
+		gesture = SimpleNamespace(send=lambda: events.append("send"))
+
+		cancel(instance, gesture)
+		assert events == ["doAction", "focus", announcement, "send", "focus"]
+
+		events.clear()
+		repeat = 1
+		cancel(instance, gesture)
+		assert settings["voiceMessageRecordingIndicator"] == "audio"
+		assert events == ["Voice recording notifications set to sounds"]
 
 
 def _record_button(location_width=40):

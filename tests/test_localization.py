@@ -65,8 +65,7 @@ PREVIOUS_RELEASE_CHANGELOG = (
 - Updated the Polish and Vietnamese translations."""
 )
 # 6.0.0 brought back the older label; 5.8.2 had renamed it, as its notes still quote.
-RECORDING_NOTIFICATION_LABEL = "Set voice message recording notification method as:"
-RECORDING_NOTIFICATION_LABEL_582 = "Notification when a voice message recording starts or is sent:"
+RECORDING_NOTIFICATION_LABEL = "Notification when a voice message recording starts or is sent:"
 CHAT_LIST_LABEL = "Announce on chat list:"
 CHINESE_TRADITIONAL = "Chinese (Traditional)"
 
@@ -411,7 +410,7 @@ def test_the_english_manual_carries_the_current_release():
 		assert "Since version 5.5.6" in section_582, manual
 		assert "Telegram Desktop add-on" in section_582, manual
 		assert "Unigram 13.0" in section_582, manual
-		assert RECORDING_NOTIFICATION_LABEL_582.rstrip(":") in section_582, manual
+		assert RECORDING_NOTIFICATION_LABEL.rstrip(":") in section_582, manual
 		assert "Polish and Vietnamese" in section_582, manual
 		version_581 = text.index("5.8.1")
 		version_580 = text.index("5.8.0", version_581)
