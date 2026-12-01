@@ -1,7 +1,7 @@
 name: "build Add-on"
 on:
   push:
-    branches: [ main , master ]
+    branches: [main, master, '6.0.1']
   pull_request:
     branches: [ main, master ]
   release:
@@ -33,6 +33,7 @@ jobs:
           path: |
             ./*.nvda-addon
           archive: false
+          if-no-files-found: error
           retention-days: 1
       - name: Upload Translation
         if: github.event_name == 'release' || github.event_name == 'push'
