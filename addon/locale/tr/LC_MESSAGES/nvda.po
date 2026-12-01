@@ -1,401 +1,425 @@
+#
 msgid ""
 msgstr ""
-"Project-Id-Version: UnigramPlus\n"
+"Project-Id-Version: UnigramPlus 6.0.1beta1\n"
 "Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
-"POT-Creation-Date: 2025-04-06 01:50+0300\n"
-"PO-Revision-Date: 2025-04-06 01:56+0300\n"
+"POT-Creation-Date: 2023-12-14 22:48+0200\n"
+"PO-Revision-Date: 2023-12-15 00:48+0300\n"
 "Last-Translator: \n"
 "Language-Team: Neyman Agayev\n"
 "Language: tr_TR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
-"%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Poedit 1.8.8\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Poedit 3.2.2\n"
 "X-Poedit-Basepath: ../../..\n"
-"X-Poedit-SourceCharset: UTF-8\n"
 "X-Poedit-SearchPath-0: appModules\n"
 "X-Poedit-SearchPath-1: GlobalPlugins\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+
+msgid ""
+"- Space plays, opens and downloads the media of a message again in Unigram 13.0 and later, including voice messages.\n"
+"- Space no longer opens stickers or link previews in Unigram 13.0.1 and later.\n"
+"- Right and Left Arrow on a message with several attachments announce each photo, video, file or song again in Unigram 13.0 and later.\n"
+"- Ctrl+Space now also selects chats in the chat list: the first press starts selection mode from the chat's context menu, and each press after that selects or unselects the focused chat.\n"
+"- Alt+Shift+M is a new shortcut that opens Unigram's settings in Unigram 13.1 and later and moves the focus to the top of the settings."
+msgstr ""
+"- Boşluk tuşu, Unigram 13.0 ve sonraki sürümlerde sesli mesajlar dahil bir mesajın medyasını yeniden oynatıyor, açıyor ve indiriyor.\n"
+"- Boşluk tuşu, Unigram 13.0.1 ve sonraki sürümlerde artık çıkartmaları veya bağlantı önizlemelerini açmıyor.\n"
+"- Birden çok eki olan bir mesajda Sağ ve Sol Ok, Unigram 13.0 ve sonraki sürümlerde her fotoğrafı, videoyu, dosyayı veya şarkıyı yeniden bildiriyor.\n"
+"- Ctrl+Space artık sohbet listesinde sohbetleri de seçiyor: ilk basış seçim modunu sohbetin bağlam menüsünden başlatır, ardından her basış odaktaki sohbeti seçer veya seçimini kaldırır.\n"
+"- Yeni Alt+Shift+M kısayolu, Unigram 13.1 ve sonraki sürümlerde Unigram ayarlarını açar ve odağı ayarların başına taşır."
+
+msgid ""
+"- Alt+M opens the navigation menu again in Unigram 13.1 and later, where the menu button opens a menu instead of the side pane.\n"
+"- Ctrl+Space selects and unselects messages again in Unigram's selection mode, the way Space does in Unigram 13.1.1. In selection mode, Space and Enter on a message also select or unselect it instead of playing its media or replying to it.\n"
+"- Updated compatibility for NVDA 2026.3.\n"
+"- Updated the Polish and Vietnamese translations."
+msgstr ""
+"- Alt+M, menü düğmesinin yan bölme yerine bir menü açtığı Unigram 13.1 ve sonraki sürümlerde gezinti menüsünü yeniden açıyor.\n"
+"- Ctrl+Space, Unigram'ın seçim modunda mesajları yeniden seçiyor ve seçimlerini kaldırıyor; Unigram 13.1.1'de Boşluk tuşunun yaptığı gibi. Seçim modunda bir mesajın üzerindeyken Boşluk ve Enter da mesajın medyasını oynatmak veya mesajı yanıtlamak yerine onu seçiyor ya da seçimini kaldırıyor.\n"
+"- NVDA 2026.3 uyumluluğu güncellendi.\n"
+"- Lehçe ve Vietnamca çeviriler güncellendi."
+
+msgid ""
+"- When \"Automatically move focus to the chat list when Unigram starts\" is on, the focus now stays in a popup that Unigram shows as it starts, such as a request to join a group, instead of moving to the chat list behind it.\n"
+"- Updated the Vietnamese translation."
+msgstr ""
+"- \"Unigram başladığında odağı otomatik olarak sohbet listesine taşı\" seçeneği açıkken, odak artık Unigram'ın başlarken gösterdiği açılır pencerede (örneğin bir gruba katılma isteğinde) kalıyor ve arkasındaki sohbet listesine taşınmıyor.\n"
+"- Vietnamca çeviri güncellendi."
+
+msgid ""
+"- Removed UnigramPlus's own Enter and Space handling in the list of Unigram settings categories: in Unigram 13.0 and later, the categories are buttons that open with these keys themselves. Enter and Space are also no longer intercepted on other tabs, such as the Emoji, GIFs and Stickers tabs.\n"
+"- In Unigram settings, Alt+1 now moves the focus to the open settings category.\n"
+"- Removed code that could no longer run: name replacements for list items from Unigram versions before 9.5, and the quiz explanation window disabled since version 5.2.0.\n"
+"- Updated the Polish and Vietnamese translations."
+msgstr ""
+"- UnigramPlus'ın Unigram ayar kategorileri listesinde Enter ve Boşluk tuşları için yaptığı özel işlem kaldırıldı: Unigram 13.0 ve sonrasında kategoriler, bu tuşlarla kendiliğinden açılan düğmelerdir. Enter ve Boşluk tuşları artık Emoji, GIF'ler ve Çıkartmalar sekmeleri gibi diğer sekmelerde de engellenmiyor.\n"
+"- Unigram ayarlarında Alt+1 artık odağı açık olan ayar kategorisine taşıyor.\n"
+"- Artık çalışamayan kod kaldırıldı: 9.5 öncesi Unigram sürümleri için liste öğesi adı değiştirmeleri ve 5.2.0 sürümünden beri devre dışı olan test açıklaması penceresi.\n"
+"- Lehçe ve Vietnamca çeviriler güncellendi."
+
+msgid ""
+"- Fixed NVDA errors with the Unigram WinUI 3 beta each time you switched back to Unigram or typed with an input method (IME).\n"
+"- UnigramPlus no longer interferes with focus announcements in Telegram Desktop when the Telegram Desktop add-on is not installed.\n"
+"- Removed the notification when a voice or video message recording is canceled: Unigram 13.0 and later announce it themselves, so it is no longer heard twice.\n"
+"- Updated the Polish and Vietnamese translations."
+msgstr ""
+"- Unigram'ın WinUI 3 beta sürümünde, Unigram'a her geri dönüşte veya giriş yöntemi düzenleyicisiyle (IME) her yazışta oluşan NVDA hataları giderildi.\n"
+"- Telegram Desktop eklentisi yüklü değilken UnigramPlus artık Telegram Desktop'taki odak duyurularına müdahale etmiyor.\n"
+"- Sesli veya görüntülü mesaj kaydı iptal edildiğinde verilen bildirim kaldırıldı: Unigram 13.0 ve sonrası bunu kendisi duyurduğundan bildirim artık iki kez duyulmuyor.\n"
+"- Lehçe ve Vietnamca çeviriler güncellendi."
+
+msgid ""
+"- Removed the call duration workaround: Unigram 12.10 and later announce a call message's duration themselves, so it is no longer announced twice.\n"
+"- Fixed the add-on failing to start on older NVDA versions that do not provide the utils.security module.\n"
+"- Updated the Vietnamese translation."
+msgstr ""
+"- Çağrı süresi için kullanılan geçici çözüm kaldırıldı: Unigram 12.10 ve sonrası çağrı mesajının süresini kendisi duyurduğundan süre artık iki kez duyurulmuyor.\n"
+"- Eklentinin, utils.security modülünü içermeyen eski NVDA sürümlerinde başlatılamaması sorunu giderildi.\n"
+"- Vietnamca çeviri güncellendi."
+
+msgid "- NVDA+Alt+V displays the UnigramPlus version on a new line."
+msgstr "- NVDA+Alt+V artık UnigramPlus sürümünü yeni bir satırda gösteriyor."
 
 #: addon\appModules\cnf.py:12
 msgid "Arabic"
 msgstr "Arapça"
 
 #: addon\appModules\cnf.py:13
-msgid "Belarus"
-msgstr "Belarus"
-
-#: addon\appModules\cnf.py:14
 msgid "Czech"
 msgstr "Çekçe"
 
-#: addon\appModules\cnf.py:15
+#: addon\appModules\cnf.py:14
 msgid "English"
 msgstr "İngilizce"
 
-#: addon\appModules\cnf.py:16
+#: addon\appModules\cnf.py:15
 msgid "French"
 msgstr "Fransızca"
 
-#: addon\appModules\cnf.py:17
+#: addon\appModules\cnf.py:16
 msgid "Finnish"
 msgstr "Fince"
 
-#: addon\appModules\cnf.py:18
+#: addon\appModules\cnf.py:17
 msgid "Slovak"
 msgstr "Slovakça"
 
-#: addon\appModules\cnf.py:19
+#: addon\appModules\cnf.py:18
 msgid "Norwegian"
 msgstr "Norveççe"
 
-#: addon\appModules\cnf.py:20
+#: addon\appModules\cnf.py:19
 msgid "German"
 msgstr "Almanca"
 
-#: addon\appModules\cnf.py:21
+#: addon\appModules\cnf.py:20
 msgid "Italian"
 msgstr "İtalyanca"
 
-#: addon\appModules\cnf.py:22
+#: addon\appModules\cnf.py:21
 msgid "Persian"
 msgstr "Farsça"
 
-#: addon\appModules\cnf.py:23
+#: addon\appModules\cnf.py:22
 msgid "Polish"
 msgstr "Polonyaca"
 
-#: addon\appModules\cnf.py:24
+#: addon\appModules\cnf.py:23
 msgid "Portuguese"
 msgstr "Portekizce"
 
-#: addon\appModules\cnf.py:25
+#: addon\appModules\cnf.py:24
 msgid "Russian"
 msgstr "Rusça"
 
-#: addon\appModules\cnf.py:26
+#: addon\appModules\cnf.py:25
 msgid "Spanish"
 msgstr "İspanyolca"
 
-#: addon\appModules\cnf.py:27
+#: addon\appModules\cnf.py:26
 msgid "Turkish"
 msgstr "Türkçe"
 
-#: addon\appModules\cnf.py:28
+#: addon\appModules\cnf.py:27
 msgid "Ukrainian"
 msgstr "Ukraynaca"
 
-#: addon\appModules\cnf.py:29
+#: addon\appModules\cnf.py:28
 msgid "Croatian"
 msgstr "Hırvatça"
 
-#: addon\appModules\cnf.py:30
+#: addon\appModules\cnf.py:29
 msgid "Serbian"
 msgstr "Sırpça"
 
-#: addon\appModules\cnf.py:31
+#: addon\appModules\cnf.py:30
 msgid "Chinese (Traditional)"
 msgstr "Çince (Geleneksel)"
 
-#: addon\appModules\cnf.py:32
-msgid "Romanian"
-msgstr "Rumence"
-
-#: addon\appModules\data.py:46
+#: addon\appModules\data.py:44
 msgid "Back"
 msgstr "Geri"
 
-#: addon\appModules\data.py:47
+#: addon\appModules\data.py:45
 msgid "Menu"
 msgstr "Menü"
 
-#: addon\appModules\data.py:48
+#: addon\appModules\data.py:46
 msgid "Attach"
 msgstr "Ekle"
 
-#: addon\appModules\data.py:49
+#: addon\appModules\data.py:47
 msgid "Edit"
 msgstr "Düzenle"
 
-#: addon\appModules\data.py:50 addon\appModules\unigram.py:115
+#: addon\appModules\data.py:48
 msgid "Photo"
 msgstr "Fotoğraf"
 
-#: addon\appModules\data.py:51 addon\appModules\unigram.py:1101
+#: addon\appModules\data.py:49 addon\appModules\unigram.py:1100
 msgid "Image"
 msgstr "Görüntü"
 
-#: addon\appModules\data.py:52
+#: addon\appModules\data.py:50
 msgid "Invite link"
 msgstr "Davet bağlantısı"
 
-#: addon\appModules\data.py:53
+#: addon\appModules\data.py:51
 msgid "Choose time"
 msgstr "Zamanı ayarla"
 
-#: addon\appModules\data.py:54
+#: addon\appModules\data.py:52
 msgid "Title field"
 msgstr "Başlık"
 
-#: addon\appModules\data.py:58
+#: addon\appModules\data.py:56
 msgid "Go to next reaction"
 msgstr "Sonraki tepkiye git"
 
-#: addon\appModules\data.py:59
+#: addon\appModules\data.py:57
 msgid "Insert emojis"
 msgstr "Emoji ekle"
 
-#: addon\appModules\data.py:60
+#: addon\appModules\data.py:58
 msgid "Done"
 msgstr "Bitti"
 
-#: addon\appModules\data.py:61
+#: addon\appModules\data.py:59
 msgid "Next"
 msgstr "Ileri"
 
-#: addon\appModules\data.py:62
+#: addon\appModules\data.py:60
 msgid "Merge files"
 msgstr "Dosyaları birleştir"
 
-#: addon\appModules\data.py:63
+#: addon\appModules\data.py:61
 msgid "Search"
 msgstr "Ara"
 
-#: addon\appModules\data.py:64
+#: addon\appModules\data.py:62
 msgid "Delete"
 msgstr "Sil"
 
-#: addon\appModules\data.py:65
+#: addon\appModules\data.py:63
 msgid "Close"
 msgstr "Kapat"
 
-#: addon\appModules\unigram.py:40 addon\appModules\unigram.py:725
+#: addon\appModules\unigram.py:39 addon\appModules\unigram.py:695
 msgid "Camera on"
 msgstr "Kamera açık"
 
-#: addon\appModules\unigram.py:40 addon\appModules\unigram.py:726
+#: addon\appModules\unigram.py:39 addon\appModules\unigram.py:696
 msgid "Camera off"
 msgstr "Kamera kapalı"
 
-#: addon\appModules\unigram.py:58
+#: addon\appModules\unigram.py:55
 msgid "Announce the original message, the message that was replied to"
 msgstr "Yanıtlanan mesajı  oku"
 
-#: addon\appModules\unigram.py:69
+#: addon\appModules\unigram.py:63
 msgid "Show message text in popup window"
 msgstr "Açılır pencerede mesaj metnini göster"
 
-#: addon\appModules\unigram.py:74 addon\appModules\unigram.py:749
-#: addon\appModules\unigram.py:763
-msgid "This message does not contain text"
-msgstr "Bu  mesaj metin içermiyor"
-
-#: addon\appModules\unigram.py:82 addon\appModules\unigram.py:762
+#: addon\appModules\unigram.py:67 addon\appModules\unigram.py:732
 msgid "message text"
 msgstr "mesaj metnin"
 
-#: addon\appModules\unigram.py:84
+#: addon\appModules\unigram.py:68 addon\appModules\unigram.py:719
+#: addon\appModules\unigram.py:733
+msgid "This message does not contain text"
+msgstr "Bu  mesaj metin içermiyor"
+
+#: addon\appModules\unigram.py:70
 msgid "Open comments"
 msgstr "Yorumları aç"
 
-#: addon\appModules\unigram.py:90
+#: addon\appModules\unigram.py:76
 msgid "Button to open comments not found"
 msgstr "Yorum açma düğmesi bulunamadı"
 
-#: addon\appModules\unigram.py:92
+#: addon\appModules\unigram.py:78
 msgid "Edit message"
 msgstr "Mesajı düzenle"
 
-#: addon\appModules\unigram.py:96
+#: addon\appModules\unigram.py:82
 msgid "Reply to message"
 msgstr "Mesajı yanıtla"
 
-#: addon\appModules\unigram.py:116 addon\appModules\unigram.py:868
-msgid "Video"
-msgstr "Görüntülü mesaj"
-
-#: addon\appModules\unigram.py:122
-msgid ""
-"Announces the time a message was sent or received, as well as a list of "
-"reactions. Double-clicking toggles the announcement mode for this "
-"information."
-msgstr ""
-"Bir mesajın gönderildiğini veya alındığını ve tepkilerin  sayısını    "
-"seslendirir . Çift tıklamak bu bilginin  seslendirme modunu değiştirir."
-
-#: addon\appModules\unigram.py:128
-msgid ""
-"The display of message sending or receiving time and the list of installed "
-"emojis is enabled."
-msgstr ""
-"Mesajların gönderilme veya alınma zamanının ve   tepkilerin  sayısının  "
-"seslendirilmesi etkinleştirildi."
-
-#: addon\appModules\unigram.py:129
-msgid ""
-"The display of message sending or receiving time and the list of installed "
-"emojis is  disabled."
-msgstr ""
-"Mesajların gönderilme veya alınma zamanının ve   tepkilerin  sayısının  "
-"seslendirilmesi devre dışı bırakıldı."
-
 #. message(obj.name)
-#: addon\appModules\unigram.py:176
+#: addon\appModules\unigram.py:163
 msgid "Explanation"
 msgstr "Açıklama"
 
 #. The function of changing the playback speed of a voice message
-#: addon\appModules\unigram.py:420
+#: addon\appModules\unigram.py:388
 msgid "Increase/decrease the playback speed of voice messages"
 msgstr "Sesli mesaj çalma hızını hızlandırın/yavaşlatın"
 
-#: addon\appModules\unigram.py:426 addon\appModules\unigram.py:438
-#: addon\appModules\unigram.py:448 addon\appModules\unigram.py:1338
-#: addon\appModules\unigram.py:1354
+#: addon\appModules\unigram.py:397 addon\appModules\unigram.py:409
+#: addon\appModules\unigram.py:419 addon\appModules\unigram.py:1328
+#: addon\appModules\unigram.py:1341
 msgid "Nothing is playing right now"
 msgstr "Şu anda hiçbir şey oynatılmıyor"
 
 #. Audio player close function
-#: addon\appModules\unigram.py:429
+#: addon\appModules\unigram.py:400
 msgid "Close audio player"
 msgstr "Ses oynatıcıyı kapat"
 
-#: addon\appModules\unigram.py:437
+#: addon\appModules\unigram.py:408
 msgid "The audio player has been closed"
 msgstr "Ses oynatıcı kapatıldı"
 
 #. Voice message pause function
-#: addon\appModules\unigram.py:441
+#: addon\appModules\unigram.py:412
 msgid "Play/pause the voice message currently playing"
 msgstr "Şu anda çalınan sesli mesajı Oynat / Duraklat"
 
 #. Go to chat list
-#: addon\appModules\unigram.py:484
+#: addon\appModules\unigram.py:447
 msgid "Move focus to chat list"
 msgstr "Odağı sohbet listesine taşı"
 
-#. contacts_list = self.get_contacts_list()
-#. if contacts_list:
-#. contacts_list.setFocus()
-#. return True
-#: addon\appModules\unigram.py:503
+#: addon\appModules\unigram.py:471
 msgid "Chat list not found"
 msgstr "Sohbet listesi bulunamadı"
 
-#: addon\appModules\unigram.py:511
+#: addon\appModules\unigram.py:479
 msgid "Chat list is empty"
 msgstr "Sohbet listesi boş"
 
 #. Go to the last message in the chat
-#: addon\appModules\unigram.py:514
+#: addon\appModules\unigram.py:482
 msgid "Move focus to the last message in an open chat"
 msgstr "Odağı sohbetteki son mesaja taşı"
 
-#: addon\appModules\unigram.py:527 addon\appModules\unigram.py:628
-#: addon\appModules\unigram.py:1034 addon\appModules\unigram.py:1047
+#: addon\appModules\unigram.py:495 addon\appModules\unigram.py:598
+#: addon\appModules\unigram.py:1013 addon\appModules\unigram.py:1026
 msgid "This chat is empty"
 msgstr "Bu sohbet boş"
 
-#: addon\appModules\unigram.py:541 addon\appModules\unigram.py:619
-#: addon\appModules\unigram.py:627 addon\appModules\unigram.py:830
-#: addon\appModules\unigram.py:1030
+#: addon\appModules\unigram.py:509 addon\appModules\unigram.py:589
+#: addon\appModules\unigram.py:597 addon\appModules\unigram.py:801
+#: addon\appModules\unigram.py:1009
 msgid "No open chat"
 msgstr "Açık sohbet yok"
 
 #. Move focus to the list of chat folders
-#: addon\appModules\unigram.py:544
+#: addon\appModules\unigram.py:512
 msgid "Move focus to list of chat folders"
 msgstr "Odağı klasör listesine taşı"
 
-#: addon\appModules\unigram.py:550 addon\appModules\unigram.py:558
-#: addon\appModules\unigram.py:559
+#: addon\appModules\unigram.py:518 addon\appModules\unigram.py:526
+#: addon\appModules\unigram.py:527
 msgid "Chat folder list not found"
 msgstr "Klasör listesi bulunamadı"
 
-#: addon\appModules\unigram.py:567
+#: addon\appModules\unigram.py:537
 msgid "Move focus to the list of group threads"
 msgstr "Odağı grup konuları listesine taşı"
 
-#: addon\appModules\unigram.py:571
+#: addon\appModules\unigram.py:541
 msgid "No list with threads was found"
 msgstr "Konuların bulunduğu liste bulunamadı"
 
 #. Move focus to open profile
-#: addon\appModules\unigram.py:592
+#: addon\appModules\unigram.py:562
 msgid "Move focus to open profile"
 msgstr "Odağı  açık profile taşı"
 
-#: addon\appModules\unigram.py:596
+#: addon\appModules\unigram.py:566
 msgid "There is no open profile"
 msgstr "Açık profil yok"
 
 #. Announces the profile name and status in an open chat
-#: addon\appModules\unigram.py:599
+#: addon\appModules\unigram.py:569
 msgid "Announce the name and status of an open chat"
 msgstr "Açık bir sohbetin adını ve durumunu duyur"
 
-#: addon\appModules\unigram.py:602
+#: addon\appModules\unigram.py:572
 msgid "Chat activity tracking is enabled"
 msgstr "Sohbet etkinliği izleme etkinleştirildi"
 
-#: addon\appModules\unigram.py:603
+#: addon\appModules\unigram.py:573
 msgid "Chat activity tracking is disabled"
 msgstr "Sohbet etkinliği izleme devre dışı bırakıldı"
 
 #. Go to "unread messages" label
-#: addon\appModules\unigram.py:622
+#: addon\appModules\unigram.py:592
 msgid "Move focus to 'unread messages' label"
 msgstr "Odağı \"okunmamış mesajlar\" etiketine taşı\""
 
-#: addon\appModules\unigram.py:637
+#: addon\appModules\unigram.py:607
 msgid "There are no unread messages in this chat"
 msgstr "Bu sohbette okunmamış mesaj yok"
 
 #. Call if it's a contact, or enter a voice chat if it's a group
-#: addon\appModules\unigram.py:640
+#: addon\appModules\unigram.py:610
 msgid "Call if it's a contact, or enter a voice chat if it's a group"
 msgstr ""
 "Özel bir sohbet ise  arayın veya bir grup ise sesli sohbete giriş yapın"
 
-#: addon\appModules\unigram.py:645
+#: addon\appModules\unigram.py:615
 msgid "Call unavailable"
 msgstr "Arama düğmesi bulunamadı"
 
 #. Make a video call if it's a contact
-#: addon\appModules\unigram.py:648
+#: addon\appModules\unigram.py:618
 msgid "Press the video call button"
 msgstr "Görüntülü arama düğmesine tıklayın"
 
-#: addon\appModules\unigram.py:652
+#: addon\appModules\unigram.py:622
 msgid "Video call not available"
 msgstr "Görüntülü arama düymesi bulunamadı"
 
 #. Function to open instant view
-#: addon\appModules\unigram.py:655
+#: addon\appModules\unigram.py:625
 msgid "Press \"Instant view\" button, if it is included in the current message"
 msgstr "Mevcut  mesajda \"Anlık görünüm\" düğmesi varsa, tıklayın"
 
-#: addon\appModules\unigram.py:666 addon\appModules\unigram.py:790
-#: addon\appModules\unigram.py:797 addon\appModules\unigram.py:805
-#: addon\appModules\unigram.py:1430 addon\appModules\unigram.py:1459
-#: addon\appModules\unigram.py:1468 addon\appModules\unigram.py:1477
-#: addon\appModules\unigram.py:1486
+#: addon\appModules\unigram.py:636 addon\appModules\unigram.py:760
+#: addon\appModules\unigram.py:767 addon\appModules\unigram.py:775
+#: addon\appModules\unigram.py:1417 addon\appModules\unigram.py:1446
+#: addon\appModules\unigram.py:1455 addon\appModules\unigram.py:1464
+#: addon\appModules\unigram.py:1473
 msgid "Button not found"
 msgstr "Düğme bulunamadı"
 
 #. Mute/unmute the microphone
-#: addon\appModules\unigram.py:681
+#: addon\appModules\unigram.py:651
 msgid "Press \"Mute/unmute microphone\" button"
 msgstr "Mikrofonu\" \"Aç/kapat düğmesine tıklayın"
 
 #. Turn off/on the camera
-#: addon\appModules\unigram.py:707
+#: addon\appModules\unigram.py:677
 msgid "Press \"Enable/disable camera\" button"
 msgstr "\"Kamerayı etkinleştir / devre dışı bırak\" düğmesine basın"
 
 #. Copy current message to clipboard
-#: addon\appModules\unigram.py:735
+#: addon\appModules\unigram.py:705
 msgid ""
 "Copy the message if it contains text. If the focus is on a link, the link "
 "will be copied"
@@ -403,277 +427,291 @@ msgstr ""
 "Metin içeriyorsa, iletiyi kopyalayın. Odak bir bağlantı üzerindeyse, "
 "bağlantı kopyalanır"
 
-#: addon\appModules\unigram.py:744
+#: addon\appModules\unigram.py:714
 msgid "Link copied"
 msgstr "Bağlantı kopyalandı"
 
-#. Move the focus to the message input field. If the focus is already in this field, then move it to the last element that had focus before this field
-#: addon\appModules\unigram.py:766
+#. Move the focus to the message input field. If the focus is already in this
+#. field, then move it to the last element that had focus before this field
+#: addon\appModules\unigram.py:736
 msgid ""
-"Move the focus to the edit field. If the focus is already in the edit field, "
-"then after pressing the hotkey, it will move to where it was before"
+"Move the focus to the edit field. If the focus is already in the edit field,"
+" then after pressing the hotkey, it will move to where it was before"
 msgstr ""
 "Odağı  metin alanına taşıyın. Odak zaten  metin alanındaysa, kısayol "
 "tuşlarına bastıktan sonra daha önce olduğu yere taşınır"
 
-#: addon\appModules\unigram.py:783
+#: addon\appModules\unigram.py:753
 msgid "Message input field not found"
 msgstr "Mesaj giriş alanı bulunamadı"
 
 #. Press the "Attach media" button
-#: addon\appModules\unigram.py:786
+#: addon\appModules\unigram.py:756
 msgid "Press \"Attach file\" button"
 msgstr "\"Dosya ekle\" düğmesine basın"
 
 #. Press the "New Conversation" button
-#: addon\appModules\unigram.py:793
+#: addon\appModules\unigram.py:763
 msgid "Press \"New conversation\" button"
 msgstr "\"Yeni sohbet\" düğmesine basın"
 
 #. Open navigation menu
-#: addon\appModules\unigram.py:808
+#: addon\appModules\unigram.py:778
 msgid "Open navigation menu"
 msgstr "Gezinti menüsünü aç"
 
-#: addon\appModules\unigram.py:814
+#: addon\appModules\unigram.py:784
 msgid "Navigation menu not available"
 msgstr "Gezinti menüsü mevcut değil"
 
+#. Open Unigram settings
+#: addon\appModules\unigram.py:3146
+msgid "Open Unigram settings"
+msgstr "Unigram ayarlarını aç"
+
+#: addon\appModules\unigram.py:3161
+msgid "Settings not available"
+msgstr "Ayarlar mevcut değil"
+
 #. Function to open the profile of the current chat
-#: addon\appModules\unigram.py:817
+#: addon\appModules\unigram.py:787
 msgid "Open current chat profile"
 msgstr "Mevcut sohbetin profilini aç"
 
-#: addon\appModules\unigram.py:848
+#: addon\appModules\unigram.py:817
 #, fuzzy
+#| msgid ""
+#| "It will not be possible to record a voice message until the edit field is "
+#| "empty"
 msgid ""
-"Recording a voice message will not be available until the edit field is empty"
+"Recording a voice message will not be available until the edit field is "
+"empty"
 msgstr "Metin alanı boşalana kadar sesli mesaj kayıt edilmeyecektir"
 
-#: addon\appModules\unigram.py:857
+#: addon\appModules\unigram.py:824
 msgid "Record sent"
 msgstr "Sesli mesaj gönderildi"
 
-#: addon\appModules\unigram.py:871
+#: addon\appModules\unigram.py:829
+msgid "Video"
+msgstr "Görüntülü mesaj"
+
+#: addon\appModules\unigram.py:830
 msgid "Audio"
 msgstr "Sesli mesaj"
 
-#: addon\appModules\unigram.py:890
+#: addon\appModules\unigram.py:847
 msgid "Voice recording notifications set to text"
 msgstr "Sesli mesaj kayıt bildirimleri yazılı olarak  ayarlanır"
 
-#: addon\appModules\unigram.py:893
+#: addon\appModules\unigram.py:850
 msgid "Voice recording notifications set to sounds"
 msgstr "Sesli mesaj kayıt bildirimleri sesli olarak ayarlanır"
 
-#: addon\appModules\unigram.py:896
+#: addon\appModules\unigram.py:853
 msgid "Recording voice messages has standard behavior"
 msgstr "Sesli mesaj kayıt bildirimleri  standart olarak ayarlanır"
 
-#: addon\appModules\unigram.py:906
+#: addon\appModules\unigram.py:863
 msgid "Reply canceled"
 msgstr "Yanıt iptal edildi"
 
-#: addon\appModules\unigram.py:907
+#: addon\appModules\unigram.py:864
 msgid "Edit canceled"
 msgstr "Düzenleme iptal edildi"
 
-#: addon\appModules\unigram.py:910
-msgid "Recording canceled"
-msgstr "Kayıt iptal edildi"
-
-#: addon\appModules\unigram.py:934
+#: addon\appModules\unigram.py:896
 msgid "Answer options"
 msgstr "Cevap seçenekleri"
 
-#: addon\appModules\unigram.py:964
+#: addon\appModules\unigram.py:938
 msgid "You"
 msgstr "Siz"
 
+#: addon\appModules\unigram.py:946
+msgid "Not sent"
+msgstr "Gönderilmedi"
+
+#: addon\appModules\unigram.py:969
+msgid "Reactions"
+msgstr "Tepkiler"
+
 #. Check if a message is selected
-#: addon\appModules\unigram.py:993
+#: addon\appModules\unigram.py:976
 msgid "Selected"
 msgstr "Seçili"
 
 #. Change the announce level of progress bars
-#: addon\appModules\unigram.py:1015
+#: addon\appModules\unigram.py:994
 msgid "Toggle progress bar announcements"
 msgstr "Aşama çubuğu  bildirimlerini değiştir"
 
-#: addon\appModules\unigram.py:1019
+#: addon\appModules\unigram.py:998
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:178
 msgid "Announce all progress bars"
 msgstr "Tüm Aşama çubuklarını seslendir"
 
-#: addon\appModules\unigram.py:1022
+#: addon\appModules\unigram.py:1001
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:179
 msgid "Do not announce any progress bars"
 msgstr "Herhangi bir Aşama çubuğu bildirimlerini  seslendirme"
 
-#: addon\appModules\unigram.py:1112
+#: addon\appModules\unigram.py:1114
 msgid "Editing"
 msgstr "Düzenleme"
 
-#: addon\appModules\unigram.py:1113
+#: addon\appModules\unigram.py:1115
 msgid "Reply"
 msgstr "Yanıt"
 
-#: addon\appModules\unigram.py:1122
+#: addon\appModules\unigram.py:1124
 msgid "Duration"
 msgstr "Süre"
 
-#: addon\appModules\unigram.py:1123
+#: addon\appModules\unigram.py:1125
 msgid "Size"
 msgstr "Boyut"
 
-#: addon\appModules\unigram.py:1135
+#: addon\appModules\unigram.py:1137
 msgid "Enable video"
 msgstr "Videoyu etkinleştir"
 
-#: addon\appModules\unigram.py:1136
+#: addon\appModules\unigram.py:1138
 msgid "Disable video"
 msgstr "Videoyu devre dışı bırak"
 
-#: addon\appModules\unigram.py:1224
+#: addon\appModules\unigram.py:1222
 msgid "Delete a message or chat"
 msgstr "Mesajı veya sohbeti kaldır"
 
-#: addon\appModules\unigram.py:1227
+#: addon\appModules\unigram.py:1225
 msgid "Delete message or chat from both sides"
 msgstr "Her iki taraf için  mesajı veya sohbeti kaldır"
 
-#: addon\appModules\unigram.py:1230
+#: addon\appModules\unigram.py:1228
 msgid "Switch to selection mode"
 msgstr "Seçim moduna geç"
 
-#: addon\appModules\unigram.py:1233
+#: addon\appModules\unigram.py:1231
 msgid "Forward message"
 msgstr "Mesajı ilet"
 
-#: addon\appModules\unigram.py:1236
+#: addon\appModules\unigram.py:1234
 msgid "Mark a chat as read"
 msgstr "Sohbeti okundu olarak işaretle"
 
-#: addon\appModules\unigram.py:1239
+#: addon\appModules\unigram.py:1237
 msgid "Save file as..."
 msgstr "Dosyayı farklı kaydet..."
 
-#: addon\appModules\unigram.py:1242
+#: addon\appModules\unigram.py:1240
 msgid "Pin a message or chat"
 msgstr "Mesajı veya sohbeti sabitle"
 
-#: addon\appModules\unigram.py:1273
+#: addon\appModules\unigram.py:1263
 msgid "Message deleted on both sides"
 msgstr "Her iki taraf  için mesaj kaldırıldı"
 
-#: addon\appModules\unigram.py:1274
+#: addon\appModules\unigram.py:1264
 msgid "Message deleted"
 msgstr "Mesaj kaldırıldı"
 
-#: addon\appModules\unigram.py:1277
+#: addon\appModules\unigram.py:1267
 msgid "You left the group"
 msgstr "Gruptan ayrıldınız"
 
-#: addon\appModules\unigram.py:1278
+#: addon\appModules\unigram.py:1268
 msgid "You left the channel"
 msgstr "Kanaldan ayrıldınız"
 
-#: addon\appModules\unigram.py:1279
+#: addon\appModules\unigram.py:1269
 msgid "Bot removed and blocked"
 msgstr "Bot kaldırıldı ve engellendi"
 
-#: addon\appModules\unigram.py:1280
+#: addon\appModules\unigram.py:1270
 msgid "Bot removed"
 msgstr "Bot kaldırıldı"
 
-#: addon\appModules\unigram.py:1281
+#: addon\appModules\unigram.py:1271
 msgid "Chat deleted on both sides"
 msgstr "Sohbet her iki tarafta da kaldırıldı"
 
-#: addon\appModules\unigram.py:1282
+#: addon\appModules\unigram.py:1272
 msgid "Chat deleted"
 msgstr "Sohbet kaldırıldı"
 
 #. Data copy function for broadcasting
-#: addon\appModules\unigram.py:1315
+#: addon\appModules\unigram.py:1305
 msgid "Copy data for broadcasting to the clipboard"
 msgstr "Yayın yapmak için gerekli verileri panoya kopyala"
 
-#: addon\appModules\unigram.py:1319 addon\appModules\unigram.py:1323
+#: addon\appModules\unigram.py:1309 addon\appModules\unigram.py:1313
 msgid "Broadcast window not found"
 msgstr "Yayın penceresi bulunamadı"
 
-#: addon\appModules\unigram.py:1329
+#: addon\appModules\unigram.py:1319
 msgid "%url and %key copied to clipboard"
 msgstr "%url ve %key panoya kopyalandı"
 
-#: addon\appModules\unigram.py:1365
-msgid "Fast forward a voice message"
-msgstr "Sesli mesajı ileri sar"
-
-#: addon\appModules\unigram.py:1369
-msgid "Rewind voice message"
-msgstr "Sesli mesajı geri sar"
-
-#. This is necessary for this phrase to appear in the translation dictionary
-#: addon\appModules\unigram.py:1392 addon\appModules\unigram.py:1393
+#: addon\appModules\unigram.py:1379
 msgid "Right answer"
 msgstr "Doğru cevap"
 
 #. Converting voice messages to text
-#: addon\appModules\unigram.py:1415
+#: addon\appModules\unigram.py:1402
 msgid "Convert voice message to text"
 msgstr "Sesli mesajı metne dönüştür"
 
-#: addon\appModules\unigram.py:1422
+#: addon\appModules\unigram.py:1409
 msgid "This voice message is already converted to text"
 msgstr "Bu sesli mesaj zaten metne dönüştürüldü"
 
-#: addon\appModules\unigram.py:1423
+#: addon\appModules\unigram.py:1410
 msgid "Converting this voice message is already in process"
 msgstr "Bu sesli mesajı dönüştürme işlemi zaten devam ediyor"
 
-#: addon\appModules\unigram.py:1433
+#: addon\appModules\unigram.py:1420
 msgid "Enable automatic reading of new messages in the current chat"
-msgstr "Mevcut sohbette yeni mesajların otomatik olarak okunmasını etkinleştir"
+msgstr ""
+"Mevcut sohbette yeni mesajların otomatik olarak okunmasını etkinleştir"
 
-#: addon\appModules\unigram.py:1435
+#: addon\appModules\unigram.py:1422
 msgid "Automatic reading of messages is enabled"
 msgstr "Yeni mesajların otomatik okunması etkinleştirildi"
 
-#: addon\appModules\unigram.py:1436
+#: addon\appModules\unigram.py:1423
 msgid "Automatic reading of new messages is disabled"
 msgstr "Yeni mesajların otomatik okunması devre dışı bırakıldı"
 
-#: addon\appModules\unigram.py:1438
+#: addon\appModules\unigram.py:1425
 msgid "Show a list of all UnigramPlus shortcuts"
 msgstr "Tüm UnigramPlus kısayollarının listesini göster"
 
-#: addon\appModules\unigram.py:1452
+#: addon\appModules\unigram.py:1439
 msgid "List of shortcuts"
 msgstr "Kısayolların listesi"
 
-#: addon\appModules\unigram.py:1455
+#: addon\appModules\unigram.py:1442
 msgid "Go to the end"
 msgstr "Sonuna git"
 
-#: addon\appModules\unigram.py:1461
+#: addon\appModules\unigram.py:1448
 msgid "Go to the list with search results"
 msgstr "Arama sonuçlarını içeren listeye gid"
 
-#: addon\appModules\unigram.py:1470
+#: addon\appModules\unigram.py:1457
 msgid "Go to the next search result"
 msgstr "Bir sonraki arama sonucuna git"
 
-#: addon\appModules\unigram.py:1476
+#: addon\appModules\unigram.py:1463
 msgid "No next search result"
 msgstr "Sonraki arama sonucu yok"
 
-#: addon\appModules\unigram.py:1479
+#: addon\appModules\unigram.py:1466
 msgid "Go to the previous search result"
 msgstr "Bir önceki arama sonucuna git"
 
-#: addon\appModules\unigram.py:1485
+#: addon\appModules\unigram.py:1472
 msgid "No previous search result"
 msgstr "Önceki arama sonucu yok"
 
@@ -682,11 +720,11 @@ msgid "No updates available"
 msgstr "Mevcut güncelleme yok"
 
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:29
-#: addon\GlobalPlugins\UnigramPlus\__init__.py:55
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:54
 msgid "UnigramPlus update"
 msgstr "UnigramPlus güncellemesi"
 
-#: addon\GlobalPlugins\UnigramPlus\__init__.py:56
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:55
 msgid ""
 "A new version of the add-on is available. Do you want to update UnigramPlus "
 "to version %version?"
@@ -694,32 +732,32 @@ msgstr ""
 "UnigramPlus  eklentisinin  yeni bir sürümü mevcuttur. Güncellemek ister "
 "misiniz %version sürümüne?"
 
-#: addon\GlobalPlugins\UnigramPlus\__init__.py:66
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:65
 msgid "Yes, update"
 msgstr "Evet, güncelle"
 
-#: addon\GlobalPlugins\UnigramPlus\__init__.py:67
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:66
 msgid "No, not now"
 msgstr "Hayır, şimdi değil"
 
-#: addon\GlobalPlugins\UnigramPlus\__init__.py:82
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:81
 msgid "Download in progress"
 msgstr "İndirme işlemi devam ediyor"
 
-#: addon\GlobalPlugins\UnigramPlus\__init__.py:108
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:107
 msgid "Changes in this version:"
 msgstr "Bu sürümdeki değişiklikler:"
 
-#: addon\GlobalPlugins\UnigramPlus\__init__.py:109
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:108
 msgid "No update information"
 msgstr "Güncelleme bilgisi yok"
 
-#: addon\GlobalPlugins\UnigramPlus\__init__.py:134
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:133
 msgid "Open UnigramPlus settings window"
 msgstr "UnigramPlus ayarları penceresini aç"
 
 #. Call answer
-#: addon\GlobalPlugins\UnigramPlus\__init__.py:139
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:138
 msgid "Accept call"
 msgstr "Aramayı Cevapla"
 
@@ -783,14 +821,49 @@ msgstr "Gönderilen son mesajın düzenlenmesini etkinleştir"
 
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:191
 #, fuzzy
+#| msgid "Move focus to the last message in an open chat"
 msgid "Move focus to the last message in a chat"
 msgstr "Odağı sohbetteki son mesaja taşı"
 
 #. Selecting an interface language
-#. self.lang = settingsSizerHelper.addLabeledControl(_("Interface language in Unigram:"), wx.Choice, choices=[listLanguages[item] for item in listLanguages])
+#. self.lang = settingsSizerHelper.addLabeledControl(_("Interface language in
+#. Unigram:"), wx.Choice, choices=[listLanguages[item] for item in
+#. listLanguages])
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:198
 msgid "Interface language in Unigram:"
 msgstr "Unigram arayüz dili:"
+
+#: addon\appModules\cnf.py:13
+msgid "Belarusian"
+msgstr "Belarusça"
+
+#: addon\appModules\cnf.py:14
+msgid "Burmese"
+msgstr "Birmanca"
+
+#: addon\appModules\cnf.py:15
+msgid "Chinese (Simplified)"
+msgstr "Çince (Basitleştirilmiş)"
+
+#: addon\appModules\cnf.py:24
+msgid "Nepali"
+msgstr "Nepalce"
+
+#: addon\appModules\cnf.py:28
+msgid "Portuguese (Brazil)"
+msgstr "Portekizce (Brezilya)"
+
+#: addon\appModules\cnf.py:29
+msgid "Portuguese (Portugal)"
+msgstr "Portekizce (Portekiz)"
+
+#: addon\appModules\cnf.py:30
+msgid "Romanian"
+msgstr "Rumence"
+
+#: addon\appModules\cnf.py:37
+msgid "Vietnamese"
+msgstr "Vietnamca"
 
 #. Chat type announce mode
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:201
@@ -832,10 +905,11 @@ msgstr "Mesaj ve sohbetin  kaldırıldığını ses ile bildir"
 msgid "Display confirmation dialog when deleting messages and chats"
 msgstr "Mesajları ve sohbetleri silerken onay iletişim kutusunu görüntüle"
 
-#. Type of notification when recording voice messages
+#. Type of notification when a voice message recording starts or is sent.
+#. Unigram 13.0 announces a canceled recording itself.
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:228
-msgid "Set voice message recording notification method as:"
-msgstr "Sesli mesajları kaydederken bildirim türünü şu şekilde ayarlayın:"
+msgid "Notification when a voice message recording starts or is sent:"
+msgstr "Sesli mesaj kaydı başladığında veya gönderildiğinde bildirim:"
 
 #. Progress bar announce
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:231
@@ -853,10 +927,13 @@ msgid "Read full video description in YouTube URLs"
 msgstr "YouTube  bağlantılarındaki bir videonun tam açıklamasını oku"
 
 #. Report if the group has replies for you
-#. self.isAnnouncesAnswers = settingsSizerHelper.addItem(wx.CheckBox(self, label=_("Announce if there is a reply in the group")))
+#. self.isAnnouncesAnswers = settingsSizerHelper.addItem(wx.CheckBox(self,
+#. label=_("Announce if there is a reply in the group")))
 #. self.isAnnouncesAnswers.SetValue(conf.get("isAnnouncesAnswers"))
 #. Report information about premium and verified accounts
-#. self.report_premium_accounts = settingsSizerHelper.addItem(wx.CheckBox(self, label=_("Announce premium and confirmed accounts")))
+#. self.report_premium_accounts =
+#. settingsSizerHelper.addItem(wx.CheckBox(self, label=_("Announce premium and
+#. confirmed accounts")))
 #. self.report_premium_accounts.SetValue(conf.get("report premium accounts"))
 #. Report if the message contains a reaction
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:246
@@ -884,30 +961,185 @@ msgstr "Güncellemeleri kontrol et"
 
 #. Add-on summary, usually the user visible name of the addon.
 #. Translators: Summary for this add-on
-#. to be shown on installation and add-on information found in Add-ons Manager.
+#. to be shown on installation and add-on information found in Add-ons
+#. Manager.
 #: buildVars.py:23
 msgid "UnigramPlus"
 msgstr "UnigramPlus"
 
 #. Add-on description
-#. Translators: Long description to be shown for this add-on on add-on information from add-ons manager
+#. Translators: Long description to be shown for this add-on on add-on
+#. information from add-ons manager
 #: buildVars.py:26
 #, fuzzy
+#| msgid ""
+#| "This add-on adds a lot of hotkeys for quick navigation through the main "
+#| "elements of the window, easy interaction with Chat messages, and also adds "
+#| "many minor improvements that make working in Unigram much easier"
 msgid ""
 "This add-on adds a lot of hotkeys for quick navigation through the main "
 "elements of the Unigram application, convenient interaction with Chat "
-"messages, and also adds many small improvements that make working in Unigram "
-"much easier"
+"messages, and also adds many small improvements that make working in Unigram"
+" much easier"
 msgstr ""
-"Bu eklenti, pencerenin ana öğelerinde hızlı bir şekilde gezinmek için birçok "
-"kısayol tuşu ekler, sohbet mesajlarıyla kolay etkileşim sağlar ve Unigram'da "
-"çalışmayı çok daha kolay hale getiren birçok küçük iyileştirme ekler"
+"Bu eklenti, pencerenin ana öğelerinde hızlı bir şekilde gezinmek için birçok"
+" kısayol tuşu ekler, sohbet mesajlarıyla kolay etkileşim sağlar ve "
+"Unigram'da çalışmayı çok daha kolay hale getiren birçok küçük iyileştirme "
+"ekler"
 
-#~ msgid "Not sent"
-#~ msgstr "Gönderilmedi"
+#: addon/GlobalPlugins/UnigramPlus/__init__.py:252
+msgid "Play a sound while the other side is typing in the open chat"
+msgstr "Karşı taraf açık sohbette yazarken bir ses çal"
 
-#~ msgid "Reactions"
-#~ msgstr "Tepkiler"
+#: addon\appModules\unigram.py:1188
+msgid "Announce progress bars only during upload and download"
+msgstr "İlerleme çubuklarını yalnızca yükleme ve indirme sırasında duyur"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:180
+msgid "Only announce progress bars during file uploads and downloads"
+msgstr ""
+"İlerleme çubuklarını yalnızca dosya yükleme ve indirme sırasında duyur"
+
+#: addon\appModules\unigram.py:62
+msgid "%d percent"
+msgstr "yüzde %d"
+
+#: addon/GlobalPlugins/UnigramPlus/__init__.py:250
+msgid "File transfer progress announcement interval (percent):"
+msgstr "Dosya aktarımı ilerleme duyurusu aralığı (yüzde):"
+
+#. Translators: the name of the message edit field. %s is the open chat's name, or the topic's name in a forum topic.
+#: addon\appModules\unigram.py:1057
+#, python-format
+msgid "Message to %s"
+msgstr "%s için mesaj"
+
+#. Translators: the name of the message edit field while replying to a message. %s is the open chat's name, or the topic's name in a forum topic.
+#: addon\appModules\unigram.py:1053
+#, python-format
+msgid "Reply to %s"
+msgstr "%s için yanıt"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:395
+msgid "Announce the chat or topic a message will be sent to in the message edit field. When unchecked, version 5.4 behavior is used and the field is announced without it"
+msgstr "Mesaj düzenleme alanında mesajın gönderileceği sohbeti veya konuyu duyur. İşaretlenmediğinde sürüm 5.4 davranışı kullanılır ve alan bu bilgi olmadan duyurulur"
+
+#: addon\appModules\cnf.py:13
+msgid "Belarus"
+msgstr "Belarus"
+
+#: addon\appModules\unigram.py:122
+msgid "Announces the time a message was sent or received, as well as a list of reactions. Double-clicking toggles the announcement mode for this information."
+msgstr "Bir mesajın gönderildiğini veya alındığını ve tepkilerin  sayısını    seslendirir . Çift tıklamak bu bilginin  seslendirme modunu değiştirir."
+
+#: addon\appModules\unigram.py:1365
+msgid "Fast forward a voice message"
+msgstr "Sesli mesajı ileri sar"
+
+#: addon\appModules\unigram.py:1369
+msgid "Rewind voice message"
+msgstr "Sesli mesajı geri sar"
+
+#. Type of notification when recording voice messages
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:228
+msgid "Set voice message recording notification method as:"
+msgstr "Sesli mesajları kaydederken bildirim türünü şu şekilde ayarlayın:"
+
+msgid "Announce on chat list:"
+msgstr "Sohbet listesinde duyur:"
+
+msgid "Announce the roles such as \"Administrator\" and \"Owner\" on messages in communities"
+msgstr "Gruplardaki mesajlarda \"Yönetici\" ve \"Sahip\" ifadelerini  oku"
+
+msgid "Announcement of message time and reactions is disabled."
+msgstr "Mesaj zamanı ve tepkilerin duyurulması kapatıldı."
+
+msgid "Announcement of message time and reactions is enabled."
+msgstr "Mesaj zamanı ve tepkilerin duyurulması açıldı."
+
+msgid "Fast forwards voice message"
+msgstr "Sesli mesajı ileri sar"
+
+msgid "Media"
+msgstr "Medya"
+
+msgid "Muted"
+msgstr "Sessiz"
+
+msgid "Muted chat"
+msgstr "Sessize alınmış sohbet"
+
+msgid "Navigate to next chat in the list"
+msgstr "Listedeki sonraki sohbete git"
+
+msgid "Navigate to previous chat in the list"
+msgstr "Listedeki önceki sohbete git"
+
+msgid "Online status"
+msgstr "Çevrimiçi durumu"
+
+msgid "Pinned"
+msgstr "Sabitlenmiş"
+
+msgid "Pinned chat"
+msgstr "Sabitlenmiş sohbet"
+
+msgid "Premium account"
+msgstr "Premium hesap"
+
+msgid "Press \"Decline call\" button if there is an incoming call, \"End call\" button if a call is in progress or leave voice chat if it is active."
+msgstr "Gelen bir çağrı geldiğinde \"aramayı Reddet\" düğmesine tıklayın arama  devam ederse\" aramayı Sonlandır \" düğmesine tıklayın veya sesli sohbet etkinse Sesli sohbetten ayrılın."
+
+msgid "Repeat"
+msgstr "Tekrarla"
+
+msgid "Rewinds voice message"
+msgstr "Sesli mesajı geri sar"
+
+msgid "Saves file"
+msgstr "Dosyayı kaydeder"
+
+msgid "Verified account"
+msgstr "Doğrulanmış hesap"
+
+msgid "online"
+msgstr "çevrimiçi"
+
+msgid "The new version of UnigramPlus is not compatible with this version of NVDA. Please update NVDA first."
+msgstr "UnigramPlus'ın yeni sürümü bu NVDA sürümüyle uyumlu değil. Lütfen önce NVDA'yı güncelleyin."
+
+msgid "Press \"More Options\" button in an open chat, voice chat, or call window"
+msgstr "Açık bir sohbette, sesli sohbette veya arama penceresinde \"Diğer seçenekler\" düğmesine basar"
+
+msgid "Copy messages with formatting preserved"
+msgstr "Mesajları biçimlendirmesini koruyarak kopyala"
+
+msgid "Message copied"
+msgstr "Mesaj kopyalandı"
+
+msgid "Move focus to the list of messages"
+msgstr "Odağı mesaj listesine taşı"
+
+msgid "Move focus to the message edit field"
+msgstr "Odağı mesaj düzenleme alanına taşı"
+
+#: changelog.py:5
+msgid ""
+"- Based on Kostya Gladkiy's UnigramPlus 6.0.0. The features this fork added in versions 5.5 to 5.8.7 and their settings are kept; where both fixed the same problem, the code of 6.0.0 is used.\n"
+"- New from 6.0.0: \"Announce on chat list\" in the UnigramPlus settings, which chooses whether muted and pinned chats, Premium and verified accounts and the online status are announced in the chat list; Alt+Up and Alt+Down Arrow announce the chat they switch to; the focus returns to a channel message after its comments are closed; Space opens or downloads a file in lists of files; and the Bosnian translation.\n"
+"- Alt+P (play or pause the audio player), Alt+E (close it) and Alt+End (go to the end of the chat) work again, Alt+O presses the More options button, Ctrl+S saves the file of a message and Ctrl+Shift+C copies a message with its formatting. Ctrl+D also cancels a reply or an edit, and pressed twice it switches the voice message recording notification.\n"
+"- Fixed in the code of 6.0.0: its Ctrl+R started no recording in Unigram 13.3 and is left to Unigram again; Ctrl+Shift+C finds Copy, which Unigram 11.13.2 and later show with a new icon; buttons that show only an icon are named again; and messages are recognized again with \"Chinese (Traditional)\" as the interface language. A chat whose name contains a word that is also a status, such as \"Pinned\", keeps it, and Cancel in the UnigramPlus settings now also undoes changes in \"Announce on chat list\".\n"
+"- In Telegram Desktop the Telegram Desktop add-on is used when it is installed; otherwise Alt+1, Alt+2 and Alt+D move to the chats, the messages and the message field.\n"
+"- The unread count of a chat folder is always announced and the call buttons announce their own state, so the two settings for them are gone. Alt+2 no longer presses Unigram's Go to bottom button first, and in Unigram 13.0 to 13.2 Space no longer plays voice messages, which Unigram 13.3 plays itself.\n"
+"- Updated translations."
+msgstr ""
+"- Kostya Gladkiy'nin UnigramPlus 6.0.0 sürümüne dayanır. Bu çatalın 5.5 ile 5.8.7 arasındaki sürümlerde eklediği özellikler ve ayarları korunur; iki sürümün aynı sorunu düzelttiği yerlerde 6.0.0'ın kodu kullanılır.\n"
+"- 6.0.0'dan yeni: UnigramPlus ayarlarındaki \"Sohbet listesinde duyur\", sohbet listesinde sessize alınmış ve sabitlenmiş sohbetlerin, Premium ve doğrulanmış hesapların ve çevrimiçi durumunun duyurulup duyurulmayacağını seçer; Alt+Yukarı Ok ve Alt+Aşağı Ok geçtikleri sohbeti duyurur; bir kanal mesajının yorumları kapatıldıktan sonra odak o mesaja döner; Boşluk, dosya listelerinde bir dosyayı açar veya indirir; ve Boşnakça çeviri.\n"
+"- Alt+P (ses oynatıcıyı oynat veya duraklat), Alt+E (kapat) ve Alt+End (sohbetin sonuna git) yeniden çalışıyor, Alt+O Diğer seçenekler düğmesine basar, Ctrl+S bir mesajın dosyasını kaydeder ve Ctrl+Shift+C bir mesajı biçimlendirmesiyle kopyalar. Ctrl+D bir yanıtı veya düzenlemeyi de iptal eder; iki kez basıldığında sesli mesaj kaydı bildirimini değiştirir.\n"
+"- 6.0.0'ın kodunda düzeltildi: Ctrl+R'si Unigram 13.3'te kayıt başlatmıyordu ve yeniden Unigram'a bırakıldı; Ctrl+Shift+C, Unigram 11.13.2 ve sonrasının yeni bir simgeyle gösterdiği Kopyala komutunu bulur; yalnızca simge gösteren düğmeler yeniden ad alır; ve arayüz dili \"Çince (Geleneksel)\" olduğunda mesajlar yeniden tanınır. Adında bir durum da olan bir sözcük, örneğin \"Sabitlenmiş\" geçen sohbet bu sözcüğü korur ve UnigramPlus ayarlarındaki İptal artık \"Sohbet listesinde duyur\" değişikliklerini de geri alır.\n"
+"- Telegram Desktop'ta, kuruluysa Telegram Desktop eklentisi kullanılır; değilse Alt+1, Alt+2 ve Alt+D sohbetlere, mesajlara ve mesaj alanına götürür.\n"
+"- Bir sohbet klasörünün okunmamış sayısı her zaman duyurulur ve arama düğmeleri kendi durumlarını duyurur, bu yüzden bunlar için olan iki ayar kaldırıldı. Alt+2 artık önce Unigram'ın En alta git düğmesine basmıyor ve Unigram 13.0 ile 13.2 arasında Boşluk artık sesli mesajları oynatmıyor; Unigram 13.3 bunları kendisi oynatır.\n"
+"- Çeviriler güncellendi."
 
 #~ msgid "Message copied"
 #~ msgstr "Mesaj kopyalandı"
@@ -939,42 +1171,29 @@ msgstr ""
 #~ msgid "Announce some progress bars"
 #~ msgstr "Bazı  Aşama çubuklarını seslendir"
 
-#, fuzzy
-#~| msgid "Croatian"
 #~ msgid "Croata"
 #~ msgstr "Hırvatça"
 
-#, fuzzy
-#~| msgid "Italian"
 #~ msgid "Italiano"
 #~ msgstr "İtalyanca"
 
-#, fuzzy
-#~| msgid "Portuguese"
 #~ msgid "Portugués"
 #~ msgstr "Portekizce"
 
-#, fuzzy
-#~| msgid "Ukrainian"
 #~ msgid "Ucraniano"
 #~ msgstr "Ukraynaca"
 
-#, fuzzy
-#~| msgid "Accept call"
 #~ msgid "&Aceptar"
 #~ msgstr "Aramayı Cevapla"
 
-#~ msgid ""
-#~ "Press \"More Options\" button in an open chat, voice chat, or call window"
+#~ msgid "Press \"More Options\" button in an open chat, voice chat, or call window"
 #~ msgstr ""
-#~ "Açık sohbette, sesli sohbette veya çağrı penceresinde \"daha fazla "
-#~ "seçenek \" düğmesine tıklayın"
+#~ "Açık sohbette, sesli sohbette veya çağrı penceresinde \"daha fazla seçenek "
+#~ "\" düğmesine tıklayın"
 
-#~ msgid ""
-#~ "Announce all progress bars except voice message playback progress bar"
+#~ msgid "Announce all progress bars except voice message playback progress bar"
 #~ msgstr ""
-#~ "Sesli mesaj oynatma  Aşama çubuğu dışındaki tüm Aşama çubuklarını "
-#~ "seslendir"
+#~ "Sesli mesaj oynatma  Aşama çubuğu dışındaki tüm Aşama çubuklarını seslendir"
 
 #~ msgid "The broadcast window is not found"
 #~ msgstr "Yayın penceresi bulunamadı"
@@ -995,14 +1214,14 @@ msgstr ""
 #~ msgstr "Enter tuşuna basarak mesajları yanıtla"
 
 #~ msgid ""
-#~ "Read profile name and status in a public chat. Press twice to switch "
-#~ "between \"Turn on tracking chat activity until closing of the app\", "
-#~ "\"Turn tracking chat activity on\" and \"Turn tracking chat activity off\""
+#~ "Read profile name and status in a public chat. Press twice to switch between"
+#~ " \"Turn on tracking chat activity until closing of the app\", \"Turn "
+#~ "tracking chat activity on\" and \"Turn tracking chat activity off\""
 #~ msgstr ""
-#~ "Mevcut sohbetin adını ve durumunu seslendirin. Çift tıklandığında,  "
-#~ "Uygulama kapanana kadar sohbet etkinliği izlemeyi etkinleştirir, sohbet "
-#~ "etkinliği izlemeyi etkinleştir ve sohbet etkinliği izlemeyi devre dışı "
-#~ "bırak gibi değerler arasında geçiş yapar."
+#~ "Mevcut sohbetin adını ve durumunu seslendirin. Çift tıklandığında,  Uygulama"
+#~ " kapanana kadar sohbet etkinliği izlemeyi etkinleştirir, sohbet etkinliği "
+#~ "izlemeyi etkinleştir ve sohbet etkinliği izlemeyi devre dışı bırak gibi "
+#~ "değerler arasında geçiş yapar."
 
 #~ msgid "Chat activity tracking is on until closing of the app"
 #~ msgstr ""
@@ -1011,3 +1230,184 @@ msgstr ""
 
 #~ msgid "This message is not playing"
 #~ msgstr "Bu mesaj oynatılmıyor"
+
+#: addon\appModules\unigram.py:1767
+msgid "Recording a voice message, elapsed time"
+msgstr "Sesli mesaj kaydediliyor, geçen süre"
+
+#: addon\appModules\unigram.py:1767
+msgid "Recording a video message, elapsed time"
+msgstr "Görüntülü mesaj kaydediliyor, geçen süre"
+
+#: addon\appModules\unigram.py:1770
+msgid "Record a voice message"
+msgstr "Sesli mesaj kaydet"
+
+#: addon\appModules\unigram.py:1770
+msgid "Record a video message"
+msgstr "Görüntülü mesaj kaydet"
+
+#: addon\appModules\unigram.py:3181
+msgid "Switch between recording voice and video messages"
+msgstr "Sesli mesaj ve görüntülü mesaj kaydı arasında geçiş yap"
+
+#: addon\appModules\unigram.py:3200
+msgid "Recording a voice message"
+msgstr "Sesli mesaj kaydediliyor"
+
+#: addon\appModules\unigram.py:3200
+msgid "Recording a video message"
+msgstr "Görüntülü mesaj kaydediliyor"
+
+msgid "When recording a voice or video message, NVDA now announces \"Recording a voice message\" or \"Recording a video message\" along with the elapsed time, instead of \"Tn voice message\"."
+msgstr "Sesli veya görüntülü mesaj kaydederken NVDA artık \"Tn voice message\" yerine geçen süreyle birlikte \"Sesli mesaj kaydediliyor\" veya \"Görüntülü mesaj kaydediliyor\" anonsunu yapıyor."
+
+
+msgid "Microphone on"
+msgstr "Mikrofon açık"
+
+msgid "Microphone muted"
+msgstr "Mikrofon sessiz"
+
+msgid "Microphone button not found"
+msgstr "Mikrofon düğmesi bulunamadı"
+
+msgid "Camera button not found"
+msgstr "Kamera düğmesi bulunamadı"
+
+msgid "This release restores compatibility with Unigram 12.7, where several shortcuts and announcements had stopped working."
+msgstr "Bu sürüm, birkaç kısayolun ve duyurunun çalışmayı bıraktığı Unigram 12.7 ile uyumluluğu geri getiriyor."
+
+msgid "Poll messages again announce the question and answer options, and the forum topic list again announces the message preview."
+msgstr "Anket iletileri soruyu ve yanıt seçeneklerini yeniden duyuruyor ve forum konuları listesi iletinin önizlemesini yeniden duyuruyor."
+
+msgid "During a one-to-one call, the mute microphone (ALT+A), enable or disable camera (ALT+V) and end call (ALT+N) shortcuts work again, and ALT+End again moves to the latest message."
+msgstr "Bire bir çağrı sırasında mikrofonu sessize alma (ALT+A), kamerayı açma veya kapatma (ALT+V) ve çağrıyı sonlandırma (ALT+N) kısayolları yeniden çalışıyor ve ALT+End en son iletiye geri dönüyor."
+
+msgid "Rich message"
+msgstr "Zengin ileti"
+
+msgid "Added support for rich messages. Rich messages are now announced when focused and can be opened with Alt+C in a browseable window."
+msgstr "Zengin ileti desteği eklendi. Zengin iletiler artık odaklandığında duyurulur ve Alt+C ile göz atılabilir bir pencerede açılabilir."
+
+msgid "Links and mixed content in rich messages are preserved, and links can be activated from the browseable window."
+msgstr "Zengin iletilerdeki bağlantılar ve karma içerik korunur; bağlantılar göz atılabilir pencereden etkinleştirilebilir."
+
+msgid "Automatically move focus to the chat list when Unigram starts"
+msgstr "Unigram başladığında odağı otomatik olarak sohbet listesine taşı"
+
+msgid ""
+"- Fixed file-transfer progress tracking so it stops at 100% and no longer creates a new thread on every polling cycle.\n"
+"- When Unigram opens, focus now moves automatically to the chat list.\n"
+"- Added Ctrl+Alt+Up/Down to move through chats with unread mentions."
+msgstr ""
+"- Dosya aktarım ilerlemesi takibi %100’de duracak ve her yoklama döngüsünde yeni bir iş parçacığı oluşturmayacak şekilde düzeltildi.\n"
+"- Unigram açıldığında odak artık otomatik olarak sohbet listesine taşınıyor.\n"
+"- Okunmamış bahsetmeleri olan sohbetler arasında dolaşmak için Ctrl+Alt+Up/Down eklendi."
+
+msgid "Move to the next or previous chat with unread mentions"
+msgstr "Okunmamış bahsetmeleri olan sonraki veya önceki sohbete git"
+
+msgid "No more chats with unread mentions in this direction"
+msgstr "Bu yönde okunmamış bahsetmeleri olan başka sohbet yok"
+
+msgid "- Fixed file-transfer progress tracking so it stops at 100% and no longer creates a new thread on every polling cycle."
+msgstr "- Dosya aktarım ilerlemesi takibi %100’de duracak ve her yoklama döngüsünde yeni bir iş parçacığı oluşturmayacak şekilde düzeltildi."
+
+msgid "- When Unigram opens, focus now moves automatically to the chat list."
+msgstr "- Unigram açıldığında odak artık otomatik olarak sohbet listesine taşınıyor."
+
+msgid "- Added Ctrl+Alt+Up/Down to move through chats with unread mentions."
+msgstr "- Okunmamış bahsetmeleri olan sohbetler arasında dolaşmak için Ctrl+Alt+Up/Down eklendi."
+
+msgid "Fixed automatic updates: releases are now retrieved securely from GitHub and the downloaded add-on is validated before installation."
+msgstr "Otomatik güncellemeler düzeltildi: sürümler artık GitHub'dan güvenli bir şekilde alınıyor ve indirilen eklenti kurulumdan önce doğrulanıyor."
+
+msgid "Toggle whether message headers are announced before or after the message content"
+msgstr "Mesaj başlıklarının mesaj içeriğinden önce mi sonra mı seslendirileceğini değiştir"
+
+msgid "Message headers will be announced after the message content"
+msgstr "Mesaj başlıkları mesaj içeriğinden sonra seslendirilecek"
+
+msgid "Message headers will be announced before the message content"
+msgstr "Mesaj başlıkları mesaj içeriğinden önce seslendirilecek"
+
+msgid "No search results"
+msgstr "Arama sonucu yok"
+
+msgid ""
+"- Fixed Ctrl+Alt+Left/Right so they seek the current voice message playback again.\n"
+"- Fixed Alt+I so it moves to Unigram's inline chat search results list.\n"
+"- Added Alt+[ to announce message headers after the content, so file names can be announced before sender names in profile media sections."
+msgstr ""
+"- Ctrl+Alt+Sol/Sağ, oynatılmakta olan sesli mesajda yeniden ileri veya geri saracak şekilde düzeltildi.\n"
+"- Alt+I, odağı Unigram'ın sohbet içi arama sonuçları listesine taşıyacak şekilde düzeltildi.\n"
+"- Mesaj başlıklarını içerikten sonra seslendirmek için Alt+[ eklendi; böylece profil medya bölümlerinde dosya adları gönderen adlarından önce seslendirilebilir."
+
+msgid "Announce message headers after the message content"
+msgstr "Mesaj başlıklarını mesaj içeriğinden sonra seslendir"
+
+msgid "Play a sound when reaching the end of a chat"
+msgstr "Sohbetin sonuna ulaşıldığında ses çal"
+
+msgid ""
+"- Fixed Enter for replying to messages and Alt+Shift+R for marking chats as read in current Unigram versions.\n"
+"- Removed the web view mode and its setting; Alt+C now always opens message text in the original wx popup window.\n"
+"- Updated all translations and manuals for version 5.6.5."
+msgstr ""
+"- Güncel Unigram sürümlerinde iletileri yanıtlamak için Enter ve sohbetleri okundu olarak işaretlemek için Alt+Shift+R düzeltildi.\n"
+"- Web görünümü modu ve ayarı kaldırıldı; Alt+C artık ileti metnini her zaman özgün wx açılır penceresinde açar.\n"
+"- Sürüm 5.6.5 için tüm çeviriler ve kılavuzlar güncellendi."
+
+msgid "Open Unigram and UnigramPlus version information in a read-only window"
+msgstr "Unigram ve UnigramPlus sürüm bilgilerini salt okunur bir pencerede aç"
+
+msgid "Unigram version: {unigramVersion}.\nUnigramPlus version: {addonVersion}."
+msgstr "Unigram sürümü: {unigramVersion}.\nUnigramPlus sürümü: {addonVersion}."
+
+msgid ""
+"- Added NVDA+Shift+V to announce the installed Unigram and UnigramPlus versions.\n"
+"- Removed the temporary Unigram 12.9 inline-button workaround after Unigram 12.9.1 fixed button labels; this avoids UIA stalls in bot lists, message navigation, reactions, and the chat list.\n"
+"- Updated all translations and manuals for version 5.6.6."
+msgstr ""
+"- Yüklü Unigram ve UnigramPlus sürümlerini duyurmak için NVDA+Shift+V eklendi.\n"
+"- Unigram 12.9.1 düğme etiketlerini düzelttikten sonra Unigram 12.9 için geçici satır içi düğme çözümü kaldırıldı; böylece bot listelerinde, ileti ve tepki gezintisinde ve sohbet listesinde UIA takılmaları önlenir.\n"
+"- Tüm çeviriler ve kılavuzlar 5.6.6 sürümü için güncellendi."
+
+msgid ""
+"- Fixed an intermittent issue where NVDA announced \"list\" before a message while navigating with the Up and Down Arrow keys.\n"
+"- Added a setting for the Alt+[ behavior that announces message headers after their content; it is disabled by default.\n"
+"- Added an optional sound notification when reaching the end of a chat."
+msgstr ""
+"- Yukarı ve aşağı ok tuşlarıyla iletiler arasında gezinirken NVDA'nın iletiden önce ara sıra “liste” demesi sorunu düzeltildi.\n"
+"- İleti başlıklarını içerikten sonra seslendiren Alt+[ davranışı için bir ayar eklendi; varsayılan olarak devre dışıdır.\n"
+"- Sohbetin sonuna ulaşıldığında isteğe bağlı bir sesli bildirim eklendi."
+
+msgid "- Restored folder-switch announcements with a nonzero unread count while retaining the file-transfer progress tracker safeguards."
+msgstr "Sıfır olmayan okunmamış ileti sayısıyla klasör değiştirirken yapılan duyurular, dosya aktarımı ilerleme izleyicisinin korumaları korunarak geri yüklendi."
+
+msgid "- Updated the shortcut lists from the current Unigram source and identified built-in shortcuts not yet listed in Unigram's official Shortcuts.md."
+msgstr "Kısayol listeleri mevcut Unigram kaynak koduna göre güncellendi ve Unigramın resmi Shortcuts.md dosyasında henüz yer almayan yerleşik kısayollar belirtildi."
+
+#~ msgid ""
+#~ "- Ctrl+Shift+R is a new shortcut that moves the focus to the record button and switches it between voice and video messages.\n"
+#~ "- Removed Alt+P and Alt+E: use Unigram's own Ctrl+Shift+Space to play or pause the audio player in Unigram 13.0 and later, and Ctrl+Shift+W to close it in Unigram 11.14.1 and later.\n"
+#~ "- The \"Attach file\" shortcut is now Alt+Shift+A, because Unigram 13.0 and later use Ctrl+Shift+A to play the previous voice message or song in the audio player.\n"
+#~ "- The \"Interface language in Unigram\" list now has Portuguese (Brazil), Portuguese (Portugal) and Nepali, and a Portuguese choice saved before carries over.\n"
+#~ "- In Unigram 13.0 and later, a message whose file is downloading or uploading again starts with how far it is, such as \"5.0 / 50.0 MB\", or with a percentage for photos and streamed videos.\n"
+#~ "- The progress of a download started with Space is announced while the focus stays on the message, and the file transfer progress interval now counts from the last percentage announced.\n"
+#~ "- In Unigram 13.3 and later, Space on a message goes to Unigram, which plays or opens its media itself and opens the link of a link preview; UnigramPlus still handles Space on albums and round video messages.\n"
+#~ "- The message edit field is now announced with the chat or forum topic the message will be sent to, such as \"Message to Alice\"; this can be turned off in the UnigramPlus settings.\n"
+#~ "- Alt+M (navigation menu), Alt+Shift+M (Unigram settings), Alt+1 in the settings and other shortcuts that look for Unigram's buttons, such as Ctrl+Shift+R and Alt+Shift+A, now also work in Unigram 13.3 and later.\n"
+#~ "- Updated the Polish and Vietnamese translations."
+#~ msgstr ""
+#~ "- Ctrl+Shift+R, odağı kayıt düğmesine taşıyan ve düğmeyi sesli mesaj ile görüntülü mesaj arasında değiştiren yeni bir kısayoldur.\n"
+#~ "- Alt+P ve Alt+E kaldırıldı: Unigram 13.0 ve sonrasında ses oynatıcıyı oynatmak veya duraklatmak için Unigram'ın kendi Ctrl+Shift+Space kısayolunu, Unigram 11.14.1 ve sonrasında kapatmak için Ctrl+Shift+W kısayolunu kullanın.\n"
+#~ "- \"Dosya ekle\" kısayolu artık Alt+Shift+A, çünkü Unigram 13.0 ve sonrası ses oynatıcıda önceki sesli mesajı veya şarkıyı çalmak için Ctrl+Shift+A kullanıyor.\n"
+#~ "- \"Unigram arayüz dili\" listesinde artık Portekizce (Brezilya), Portekizce (Portekiz) ve Nepalce var ve daha önce kaydedilmiş Portekizce seçimi korunur.\n"
+#~ "- Unigram 13.0 ve sonraki sürümlerde, dosyası indirilen veya yüklenen bir mesaj yeniden \"5.0 / 50.0 MB\" gibi ilerlemesiyle başlıyor; fotoğraflarda ve akışla oynatılan videolarda ise yüzdeyle.\n"
+#~ "- Boşluk tuşuyla başlatılan bir indirmenin ilerlemesi, odak mesajda kaldığı sürece duyuruluyor ve dosya aktarımı ilerleme duyurusu aralığı artık son duyurulan yüzdeden itibaren sayılıyor.\n"
+#~ "- Unigram 13.3 ve sonraki sürümlerde bir mesajdaki Boşluk tuşu Unigram'a bırakılıyor; Unigram medyayı kendisi oynatıyor veya açıyor ve bağlantı önizlemesinin bağlantısını açıyor. UnigramPlus albümlerde ve yuvarlak video mesajlarda Boşluk tuşunu işlemeye devam ediyor.\n"
+#~ "- Mesaj düzenleme alanı artık mesajın gönderileceği sohbet veya forum konusuyla birlikte duyuruluyor, örneğin \"Alice için mesaj\"; bu, UnigramPlus ayarlarından kapatılabilir.\n"
+#~ "- Alt+M (gezinti menüsü), Alt+Shift+M (Unigram ayarları), ayarlardaki Alt+1 ve Ctrl+Shift+R ile Alt+Shift+A gibi Unigram'ın düğmelerini arayan diğer kısayollar artık Unigram 13.3 ve sonrasında da çalışıyor.\n"
+#~ "- Lehçe ve Vietnamca çeviriler güncellendi."

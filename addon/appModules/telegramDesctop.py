@@ -1,5 +1,8 @@
 # -*- coding:utf-8 -*-
 import appModuleHandler
+import addonHandler
+# Without it _() is NVDA's own gettext and the add-on's catalogs are never used
+addonHandler.initTranslation()
 import api
 from controlTypes import Role, State
 import speech
@@ -26,7 +29,8 @@ class AppModule(appModuleHandler.AppModule):
 		self.message_input = None
 		print("Initializing Telegram Desktop AppModule")
 		
-	@script(description=_("Перейти до чатів"), gesture="kb:ALT+1")
+	# English msgids, so that the catalogs can translate them (6.0.1beta1)
+	@script(description=_("Move focus to chat list"), gesture="kb:ALT+1")
 	def script_go_to_list_chats(self, gesture):
 		if self.chat_list and self.chat_list.location:
 			self.chat_list.setFocus()
@@ -40,7 +44,7 @@ class AppModule(appModuleHandler.AppModule):
 				return
 			el = el.simpleNext
 	
-	@script(description=_("Перейти до повідомлень"), gesture="kb:ALT+2")
+	@script(description=_("Move focus to the list of messages"), gesture="kb:ALT+2")
 	def script_go_to_list_messages(self, gesture):
 		if self.list_messages and self.list_messages.location:
 			self.list_messages.setFocus()
@@ -55,7 +59,7 @@ class AppModule(appModuleHandler.AppModule):
 				return
 			el = el.simpleNext
 	
-	@script(description=_("Перейти до поля вводу повідомлень"), gesture="kb:ALT+d")
+	@script(description=_("Move focus to the message edit field"), gesture="kb:ALT+d")
 	def script_go_to_message_input(self, gesture):
 		if self.message_input and self.message_input.location:
 			self.message_input.setFocus()
