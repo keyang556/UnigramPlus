@@ -194,7 +194,7 @@ class _ConfigObj(dict):
 		self.written = True
 
 
-def _load_settings(saved):
+def _load_settings(saved, default_lang="en"):
 	module = _module(CNF)
 	body = [
 		node for node in module.body
@@ -205,7 +205,7 @@ def _load_settings(saved):
 	namespace = {
 		"_": lambda text: text,
 		"lang": "en",
-		"getDefaultLang": lambda: "en",
+		"getDefaultLang": lambda: default_lang,
 		"os": SimpleNamespace(path=SimpleNamespace(join=lambda *parts: "UnigramPlus.ini")),
 		"globalVars": SimpleNamespace(appArgs=SimpleNamespace(configPath="")),
 		"Validator": lambda: None,
@@ -215,17 +215,19 @@ def _load_settings(saved):
 	return namespace["cnf"]()
 
 
-def test_settings_from_the_authors_versions_get_this_forks_defaults():
-	# 6.0.0 saved "none" as its default and has no transfer interval setting.
+def test_settings_saved_by_the_authors_6_0_0_carry_over():
+	# A saved "none" may have been chosen, so it stays; the new default is for a fresh ini.
 	settings = _load_settings({"voicingPerformanceIndicators": "none", "lang": "zh"})
-	assert settings.get("voicingPerformanceIndicators") == "upload_download"
-	assert settings.get("lang") == "zh_TW"
-	assert settings.get("missing setting", "fallback") == "fallback"
-
-
-def test_a_choice_made_in_this_fork_is_kept():
-	settings = _load_settings({"voicingPerformanceIndicators": "none", "fileTransferProgressInterval": "5"})
 	assert settings.get("voicingPerformanceIndicators") == "none"
+	assert settings.get("missing setting", "fallback") == "fallback"
+	assert _load_settings({}).get("voicingPerformanceIndicators") == "upload_download"
+
+
+def test_a_saved_chinese_is_always_traditional():
+	"""6.0.0's "zh" was "Chinese (Traditional)" with Traditional phrases, whatever NVDA's language."""
+	for nvda_language in ("en", "zh_CN", "zh_TW"):
+		assert _load_settings({"lang": "zh"}, nvda_language).get("lang") == "zh_TW", nvda_language
+	assert _load_settings({"lang": "zh_CN"}, "zh_TW").get("lang") == "zh_CN"
 
 
 def test_telegram_desktop_gets_its_own_add_on_before_the_basic_module():
@@ -269,3 +271,40 @@ def test_cancel_undoes_the_chat_list_announcement_choices():
 	assert "conf.set" not in methods["onChatListAnnouncementsChange"]
 	assert "for index, key in enumerate(self.chatListAnnouncementKeys)" in methods["onSave"]
 	assert "conf.set(key, self.chatListAnnouncementsList.IsChecked(index))" in methods["onSave"]
+
+
+def test_every_method_the_add_on_calls_on_itself_exists():
+	"""Tests build stub app modules, which can hide a call to a method nobody defines.
+
+	event_show called 5.8.7's _remember_messages_button, which was not ported, and
+	raised on every show event. NVDA, Periodic_check and the overlays' NVDA bases
+	provide the few methods allowed below.
+	"""
+	inherited = {"bindGesture", "start_ticking", "stop_ticking", "makeTextInfo"}
+	module = _module(UNIGRAM)
+	classes = {node.name: node for node in module.body if isinstance(node, ast.ClassDef)}
+
+	def defined(cls):
+		names = {node.name for node in cls.body if isinstance(node, ast.FunctionDef)}
+		names |= {
+			target.id for node in cls.body if isinstance(node, ast.Assign)
+			for target in node.targets if isinstance(target, ast.Name)
+		}
+		names |= {
+			node.attr for node in ast.walk(cls)
+			if isinstance(node, ast.Attribute) and isinstance(node.ctx, ast.Store)
+			and isinstance(node.value, ast.Name) and node.value.id == "self"
+		}
+		return names
+
+	app = defined(classes["AppModule"])
+	for name, cls in classes.items():
+		known = defined(cls) | inherited
+		for node in ast.walk(cls):
+			if not (isinstance(node, ast.Call) and isinstance(node.func, ast.Attribute)):
+				continue
+			owner = node.func.value
+			if isinstance(owner, ast.Name) and owner.id in ("self", "cls"):
+				assert node.func.attr in known, (name, node.func.attr)
+			elif isinstance(owner, ast.Attribute) and owner.attr == "appModule":
+				assert node.func.attr in app, (name, "appModule." + node.func.attr)

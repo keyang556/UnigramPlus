@@ -71,8 +71,8 @@ def migrateLanguage(saved, default):
         return saved
     if saved == "pt":
         return default if default in ("pt_BR", "pt_PT") else "pt_BR"
-    if saved == "zh" and default in ("zh_CN", "zh_TW"):
-        return default
+    # A saved "zh" was "Chinese (Traditional)" with Traditional phrases, whatever
+    # NVDA's own language is, so it is always zh_TW.
     renamed = _RENAMED_LANGUAGES.get(saved)
     if renamed in listLanguages:
         return renamed
@@ -135,14 +135,10 @@ class cnf:
     def __init__(self):
         self.path = os.path.join(globalVars.appArgs.configPath, "UnigramPlus.ini")
         self.conf = ConfigObj(self.path, configspec=spec)
-        # UnigramPlus 6.0.0 and versions before 5.5.3 wrote "none" here as their
-        # default. Anyone who used a newer version of this fork has this setting
-        # saved as well, so where it is missing "none" was not a choice.
-        from_older_default = "fileTransferProgressInterval" not in self.conf
         validator = Validator()
+        # A saved progress level is kept, "none" from UnigramPlus 6.0.0 too: it may have
+        # been chosen. The default "upload_download" only applies where none was saved.
         self.conf.validate(validator, copy=True)
-        if from_older_default and self.conf.get("voicingPerformanceIndicators") == "none":
-            self.conf["voicingPerformanceIndicators"] = "upload_download"
         self.conf["lang"] = migrateLanguage(self.conf.get("lang"), getDefaultLang())
         self.conf.write()
 

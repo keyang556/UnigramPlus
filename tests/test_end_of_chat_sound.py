@@ -332,6 +332,32 @@ def test_confirmation_is_tied_to_the_original_row():
 	assert moves == [None]
 
 
+def test_a_result_is_dropped_once_the_focus_has_moved_on():
+	"""Down at the last message, then on to the chat list: the focus is not pulled back."""
+	messages, row, focus = _endpoint_nodes()
+	settings = {
+		"play_end_of_chat_sound": True,
+		"action_when_pressing_up_arrow_in_text_field": "to_messages",
+	}
+	app, api_state, _settings, sounds, moves = _make_endpoint_app(messages, focus, None, settings)
+	scheduled = app._scheduled_probes
+
+	assert app._schedule_end_of_chat_confirmation(focus, move_focus_to_text=True)
+	api_state["focus"] = _Node(("chat-list", "row"), automation_id="ChatsList")
+	_, callback, args = scheduled[0]
+	callback(*args)
+	assert sounds == []
+	assert moves == []
+
+	# A newer Down replaced the check as well.
+	api_state["focus"] = focus
+	assert app._schedule_end_of_chat_confirmation(focus, move_focus_to_text=True)
+	assert app._schedule_end_of_chat_confirmation(focus, move_focus_to_text=True)
+	_, stale, stale_args = scheduled[1]
+	stale(*stale_args)
+	assert sounds == []
+
+
 def test_confirmation_matches_russian_mod_when_auxiliary_states_are_unavailable():
 	messages, _row, focus = _endpoint_nodes()
 	app, _api_state, _settings, sounds, _moves = _make_endpoint_app(

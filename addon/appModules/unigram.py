@@ -2124,9 +2124,18 @@ class AppModule(appModuleHandler.AppModule):
             queueHandler.eventQueue,
             self._apply_end_of_chat_result,
             move_focus_to_text,
+            generation,
+            source,
         )
 
-    def _apply_end_of_chat_result(self, move_focus_to_text=False):
+    def _apply_end_of_chat_result(self, move_focus_to_text=False, generation=None, source=None):
+        # By the time this runs on the main thread the user may have moved on, to
+        # another message or to the chat list: then nothing is played and the focus
+        # is not pulled back to the message field.
+        if generation is not None and generation != getattr(self, "_endOfChatProbeGeneration", 0):
+            return
+        if source is not None and not self._same_uia_element(api.getFocusObject(), source):
+            return
         if conf.get("play_end_of_chat_sound"):
             play_end_of_chat_sound()
         if (
@@ -3382,7 +3391,8 @@ class AppModule(appModuleHandler.AppModule):
     def event_show(self, obj, nextHandler):
         try:
             if getattr(self, "isUnigramWindow", False):
-                self._remember_messages_button(obj)
+                # 5.8.7 also cached Unigram's Go to bottom button here for its Alt+2;
+                # 6.0.0's Alt+2 does without it.
                 if is_recording_button(obj):
                     self._voiceRecordingButton = obj
                     self._voiceRecordingDiscoveryFocus = None

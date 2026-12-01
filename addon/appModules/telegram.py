@@ -13,9 +13,10 @@ def _load_telegram_desktop_addon_class():
     both Unigram and Telegram Desktop, and only one add-on's telegram.py is used.
     When this one is, Telegram Desktop still gets the add-on made for it.
 
-    Security note: this executes telegram.py from the user's own NVDA-managed
-    add-on directories (same trust level as any installed add-on). Candidate
-    paths must never be extended to network shares or world-writable locations.
+    Security note: this executes telegram.py of an add-on NVDA is running, from
+    its own NVDA-managed directory (same trust level as any running add-on).
+    Candidate paths must never be extended to disabled add-ons, network shares
+    or world-writable locations.
     """
     global _telegramDesktopAddonClass, _telegramDesktopAddonLoadAttempted
     if _telegramDesktopAddonLoadAttempted:
@@ -37,11 +38,7 @@ def _load_telegram_desktop_addon_class():
                     candidates.append(os.path.join(addon_path, "appModules", "telegram.py"))
     except Exception:
         pass
-    try:
-        import globalVars
-        candidates.append(os.path.join(globalVars.appArgs.configPath, "addons", "telegramDesktop", "appModules", "telegram.py"))
-    except Exception:
-        pass
+    # Only a running add-on: a disabled one's files stay installed, and its code must not run.
     for candidate in candidates:
         try:
             candidate = os.path.abspath(candidate)
