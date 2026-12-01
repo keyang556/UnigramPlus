@@ -1059,12 +1059,6 @@ msgstr ""
 "- Кількість непрочитаних у папці чатів тепер озвучується завжди, а кнопки дзвінка самі озвучують свій стан, тому два налаштування для них прибрано. Alt+2 більше не натискає спершу кнопку Unigram «Донизу», а в Unigram від 13.0 до 13.2 пробіл більше не відтворює голосові повідомлення, які Unigram 13.3 відтворює сам.\n"
 "- Оновлено переклади."
 
-#~ msgid "Message copied"
-#~ msgstr "Повідомлення скопійовано"
-
-#~ msgid "Copy messages with formatting preserved"
-#~ msgstr "Скопіювати повідомлення зі збереженням форматування"
-
 #~ msgid "Inline results not found"
 #~ msgstr "Інлайн результатів не виявлено"
 
@@ -1103,11 +1097,6 @@ msgstr ""
 
 #~ msgid "&Aceptar"
 #~ msgstr "Відповісти на дзвінок"
-
-#~ msgid "Press \"More Options\" button in an open chat, voice chat, or call window"
-#~ msgstr ""
-#~ "Натиснути кнопку \"Більше опцій\" у відкритому чаті, голосовому чаті, або у "
-#~ "вікні дзвінка"
 
 #~ msgid "Announce all progress bars except voice message playback progress bar"
 #~ msgstr ""

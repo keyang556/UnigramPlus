@@ -1035,11 +1035,6 @@ msgstr ""
 #~ msgid "Announce some progress bars"
 #~ msgstr "گفته شدن بعضی از نوارهای پیشرفت."
 
-#~ msgid "Press \"More Options\" button in an open chat, voice chat, or call window"
-#~ msgstr ""
-#~ "فشار دادن گزینه‌های بیشتر در گفت و گوی باز شده, گفت و گوی صوتی, یا پنجره ی "
-#~ "تماس."
-
 #~ msgid "Announce all progress bars except voice message playback progress bar"
 #~ msgstr ""
 #~ "همه نوارهای پیشرفت به غیر از نوار پیشرفت در هنگام پخش پیام صوتی گفته شود."

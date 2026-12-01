@@ -1338,9 +1338,6 @@ msgstr ""
 #~ msgid "Recording canceled"
 #~ msgstr "Nagrywanie anulowane"
 
-#~ msgid "Set voice message recording notification method as:"
-#~ msgstr "Sposób powiadamiania o nagrywaniu wiadomości głosowych:"
-
 #~ msgid ""
 #~ "- Removed the call duration workaround: Unigram 12.10 and later announce "
 #~ "a call message's duration themselves, so it is no longer announced "
@@ -1427,19 +1424,10 @@ msgstr ""
 #~ msgid "Copy message if it contains text"
 #~ msgstr "Skopiuj wiadomość, jeśli zawiera tekst"
 
-#~ msgid "Message copied"
-#~ msgstr "Wiadomość skopiowana"
-
 #, fuzzy
 #~| msgid "Copy message if it contains text"
 #~ msgid "Copy messages while maintaining formatting"
 #~ msgstr "Skopiuj wiadomość, jeśli zawiera tekst"
-
-#~ msgid ""
-#~ "Press \"More Options\" button in an open chat, voice chat, or call window"
-#~ msgstr ""
-#~ "naciska przycisk \"Więcej opcji\" w otwartym czacie, czacie głosowym lub "
-#~ "oknie połączenia"
 
 #~ msgid ""
 #~ "Recording a voice message will not be possible until the edit field "

@@ -1130,12 +1130,6 @@ msgstr ""
 "- يُعلن دائماً عن عدد غير المقروء في مجلد الدردشات، وتُعلن أزرار المكالمة عن حالتها بنفسها، لذا أُزيل الإعدادان الخاصان بهما. ولم يعد Alt+2 يضغط أولاً على زر الانتقال إلى الأسفل في Unigram، وفي Unigram من 13.0 إلى 13.2 لم يعد Space يشغّل الرسائل الصوتية، إذ يشغّلها Unigram 13.3 بنفسه.\n"
 "- تم تحديث الترجمات."
 
-#~ msgid "Message copied"
-#~ msgstr "تم نَسْخُ الرسالة"
-
-#~ msgid "Copy messages with formatting preserved"
-#~ msgstr "نسخ الرسائل مع الحفاظ على التنسيق"
-
 #~ msgid "Inline results not found"
 #~ msgstr "النتائج المضمنة غير موجودة"
 
@@ -1167,11 +1161,6 @@ msgstr ""
 
 #~ msgid "Announce some progress bars"
 #~ msgstr "الإعلان  عن بعض أشرطة التقدم"
-
-#~ msgid "Press \"More Options\" button in an open chat, voice chat, or call window"
-#~ msgstr ""
-#~ "اضغط على زر \"المزيد من الخيارات\" في نافذة الدردشة المفتوحة أو الدردشة "
-#~ "الصوتية أو المكالمة"
 
 #~ msgid "Contains reaction"
 #~ msgstr "يحتوي على رد فعل"

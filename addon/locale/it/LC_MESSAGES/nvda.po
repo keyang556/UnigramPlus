@@ -1130,12 +1130,6 @@ msgstr ""
 "- Il numero di non letti di una cartella di chat viene sempre annunciato e i pulsanti della chiamata annunciano il proprio stato, quindi le due impostazioni relative non ci sono più. Alt+2 non preme più prima il pulsante Vai in fondo di Unigram, e in Unigram dalla 13.0 alla 13.2 Spazio non riproduce più i messaggi vocali, che Unigram 13.3 riproduce da solo.\n"
 "- Traduzioni aggiornate."
 
-#~ msgid "Message copied"
-#~ msgstr "Messaggio copiato"
-
-#~ msgid "Copy messages with formatting preserved"
-#~ msgstr "Copia i messaggi preservando la traduzione"
-
 #~ msgid "Inline results not found"
 #~ msgstr "Risultati in linea non trovati"
 
@@ -1238,11 +1232,6 @@ msgstr ""
 
 #~ msgid "&Aceptar"
 #~ msgstr "Відповісти на дзвінок"
-
-#~ msgid "Press \"More Options\" button in an open chat, voice chat, or call window"
-#~ msgstr ""
-#~ "Натиснути кнопку \"Більше опцій\" у відкритому чаті, голосовому чаті, або у "
-#~ "вікні дзвінка"
 
 #~ msgid "Announce all progress bars except voice message playback progress bar"
 #~ msgstr ""

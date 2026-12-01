@@ -915,11 +915,6 @@ msgstr ""
 #~ msgid "Selected"
 #~ msgstr "Vybráno"
 
-#~ msgid "Press \"More Options\" button in an open chat, voice chat, or call window"
-#~ msgstr ""
-#~ "Stisknout tlačítko \"Více možností\" v otevřeném chatu, videohovoru nebo "
-#~ "okně volání"
-
 #~ msgid "Announce all progress bars except voice message playback progress bar"
 #~ msgstr ""
 #~ "Oznamovat všechny indikátory průběhu kromě indikátoru průběhu přehrávané "

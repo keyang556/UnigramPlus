@@ -1127,12 +1127,6 @@ msgstr ""
 "- Broj nepročitanih u mapi razgovora uvijek se najavljuje, a gumbi poziva najavljuju vlastito stanje, pa su dvije postavke za njih uklonjene. Alt+2 više ne pritišće najprije Unigramov gumb Idi na dno, a u Unigramu od 13.0 do 13.2 razmaknica više ne reproducira glasovne poruke, koje Unigram 13.3 reproducira sam.\n"
 "- Ažurirani prijevodi."
 
-#~ msgid "Message copied"
-#~ msgstr "Poruka je kopirana"
-
-#~ msgid "Copy messages with formatting preserved"
-#~ msgstr "Kopira poruku sa očuvanim oblikovanjem"
-
 #~ msgid "Inline results not found"
 #~ msgstr "Inline rezultati nisu pronađeni"
 

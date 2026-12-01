@@ -1135,12 +1135,6 @@ msgstr ""
 "- Broj nepročitanih u fascikli ćaskanja uvek se najavljuje, a dugmad poziva najavljuju sopstveno stanje, pa su dva podešavanja za njih uklonjena. Alt+2 više ne pritiska prvo Unigramovo dugme Idi na dno, a u Unigramu od 13.0 do 13.2 razmaknica više ne reprodukuje glasovne poruke, koje Unigram 13.3 reprodukuje sam.\n"
 "- Ažurirani prevodi."
 
-#~ msgid "Message copied"
-#~ msgstr "Poruka kopirana"
-
-#~ msgid "Copy messages with formatting preserved"
-#~ msgstr "Kopiraj poruke uz održavanje formatiranja"
-
 #~ msgid "Inline results not found"
 #~ msgstr "Inline rezultati nisu pronađeni"
 
@@ -1164,11 +1158,6 @@ msgstr ""
 
 #~ msgid "Announce some progress bars"
 #~ msgstr "Najavljivanje nekih traka napredovanja"
-
-#~ msgid "Press \"More Options\" button in an open chat, voice chat, or call window"
-#~ msgstr ""
-#~ "Pritisnite dugme više opcija u otvorenom prozoru za ćaskanje, glasovno "
-#~ "ćaskanje ili pozivu"
 
 #~ msgid "Announce all progress bars except voice message playback progress bar"
 #~ msgstr ""
