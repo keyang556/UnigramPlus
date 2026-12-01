@@ -995,10 +995,10 @@ msgstr "Obavijesti o brisanju poruke i razgovora zvukom"
 msgid "Display confirmation dialog when deleting messages and chats"
 msgstr "Prikaži dijalog potvrde prilikom brisanja poruka i razgovora"
 
-#. TRANSLATORS: Label for voice message recording notification combo box
+#. TRANSLATORS: Unigram announces recording cancellation itself.
 #: GlobalPlugins\UnigramPlus\__init__.py:273
-msgid "Set voice message recording notification method as:"
-msgstr "Način snimanja glasovne poruke:"
+msgid "Notification when a voice message recording starts or is sent:"
+msgstr "Obavijest kada snimanje glasovne poruke počne ili kada se poruka pošalje:"
 
 #. TRANSLATORS: Label for progress bar announcement combo box
 #: GlobalPlugins\UnigramPlus\__init__.py:276

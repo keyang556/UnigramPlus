@@ -391,8 +391,12 @@ class UnigramPlusSettings(SettingsPanel):
         # TRANSLATORS: Checkbox for confirmation dialog when deleting
         self.confirmation_at_deletion = settingsSizerHelper.addItem(wx.CheckBox(self, label=_("Display confirmation dialog when deleting messages and chats")))
         self.confirmation_at_deletion.SetValue(conf.get("confirmation_at_deletion"))
-        # TRANSLATORS: Label for voice message recording notification combo box
-        self.voiceMessageRecordingIndicator = settingsSizerHelper.addLabeledControl(_("Set voice message recording notification method as:"), wx.Choice, choices=[self.listVoiceMessageRecordingIndicator[item] for item in self.listVoiceMessageRecordingIndicator])
+        # TRANSLATORS: Unigram announces recording cancellation itself.
+        self.voiceMessageRecordingIndicator = settingsSizerHelper.addLabeledControl(
+            _("Notification when a voice message recording starts or is sent:"),
+            wx.Choice,
+            choices=[self.listVoiceMessageRecordingIndicator[item] for item in self.listVoiceMessageRecordingIndicator],
+        )
         self.voiceMessageRecordingIndicator.SetStringSelection(self.listVoiceMessageRecordingIndicator[conf.get("voiceMessageRecordingIndicator")])
         # TRANSLATORS: Label for progress bar announcement combo box
         self.voicingPerformanceIndicators = settingsSizerHelper.addLabeledControl(_("Select the progress bar notification level:"), wx.Choice, choices=[self.listVoicingPerformanceIndicators[item] for item in self.listVoicingPerformanceIndicators])

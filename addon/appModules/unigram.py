@@ -3483,7 +3483,7 @@ class AppModule(appModuleHandler.AppModule):
             return False
 
 
-    # Voice message discard function
+    # Keep the 6.0.0 composer shortcuts and pass recording cancellation to Unigram.
     @script(gesture="kb:control+D")
     def script_cancelVoiceMessageRecording(self, gesture):
         if scriptHandler.getLastScriptRepeatCount() == 1:
@@ -3503,22 +3503,29 @@ class AppModule(appModuleHandler.AppModule):
         if conf.get("voiceMessageRecordingIndicator") == "none":
             gesture.send()
             return
-        obj = next((item for item in reversed(self.getElements()) if (item.UIAAutomationId == "ElapsedLabel") or (item.role == Role.BUTTON and item.UIAAutomationId == "ComposerHeaderCancel")), False)
+        obj = next(
+            (
+                item for item in reversed(self.getElements())
+                if item.UIAAutomationId == "ElapsedLabel"
+                or (item.role == Role.BUTTON and item.UIAAutomationId == "ComposerHeaderCancel")
+            ),
+            None,
+        )
+        if obj is None or obj.UIAAutomationId == "ElapsedLabel":
+            # Unigram's ChatRecordButton.Cancel raises the recording cancellation notification.
+            gesture.send()
+            return
+
         lastFocus = api.getFocusObject()
-        if obj and obj.UIAAutomationId == "ComposerHeaderCancel":
-            obj.doAction()
-            lastFocus.setFocus()
-            if obj.previous.name == "\uea4a": 
-                # TRANSLATORS: Message spoken when reply is canceled
-                message(_("Reply canceled"))
-            else: 
-                # TRANSLATORS: Message spoken when edit is canceled
-                message(_("Edit canceled"))
-        elif obj and obj.UIAAutomationId == "ElapsedLabel":
-            # Unigram 13.0+ announces "Recording canceled" itself, so only the optional sound stays (from PR #18)
-            if conf.get("voiceMessageRecordingIndicator") == "audio": winsound.PlaySound(baseDir+"cancel_voice_message_recording.wav", winsound.SND_ASYNC | winsound.SND_NOSTOP)
-        gesture.send()
+        obj.doAction()
         lastFocus.setFocus()
+        if obj.previous.name == "\uea4a":
+            # TRANSLATORS: Message spoken when reply is canceled
+            message(_("Reply canceled"))
+        else:
+            # TRANSLATORS: Message spoken when edit is canceled
+            message(_("Edit canceled"))
+        gesture.send()
         lastFocus.setFocus()
 
     @staticmethod
