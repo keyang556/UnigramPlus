@@ -61,8 +61,12 @@ def _namespace():
 	return {
 		"UIA": UIA,
 		"is_recording_button": is_recording_button,
-		"Role": SimpleNamespace(EDITABLETEXT="editableText", LISTITEM="listItem", PANE="pane"),
+		"Role": SimpleNamespace(
+			EDITABLETEXT="editableText", LISTITEM="listItem", PANE="pane", LIST="list", SLIDER="slider",
+		),
 		"conf": SimpleNamespace(get=lambda key: True),
+		"_WINDOW_SURFACE_AUTOMATION_IDS": frozenset(("ChatsList", "Messages", "TextField", "Navigation", "ActiveButtons", "BottomRoot")),
+		"log": SimpleNamespace(debug=lambda *args, **kwargs: None),
 	}
 
 
@@ -112,9 +116,11 @@ NOT_UIA_FOCUS = (
 
 def test_focus_on_objects_that_are_not_uia_is_left_to_nvda():
 	for role, name in NOT_UIA_FOCUS:
-		calls, restarted, _jobs = _focus_without_uia(NotUIA(role, name), None)
+		calls, restarted, jobs = _focus_without_uia(NotUIA(role, name), None)
 		assert calls == [True], role
-		assert restarted == [], role
+		# The author's 6.0.0 resumes new-message and chat-activity tracking on any
+		# focus in Unigram; the typing sound only resumes in the main window.
+		assert restarted == jobs[:2], role
 
 
 def test_returning_to_the_main_window_without_uia_focus_restarts_paused_jobs():
@@ -136,13 +142,8 @@ def test_uia_focus_still_reaches_unigramplus():
 	assert seen == [focused]
 
 
-def test_telegram_desktop_without_its_add_on_skips_unigrams_focus_handling():
-	gain_focus = _load_app_method("event_gainFocus", _namespace())
-	calls, next_handler = _calls()
-
-	gain_focus(StrictApp(isUnigramWindow=False, _fallbackAppModule=None), UIA(), next_handler)
-
-	assert calls == [True]
+# 6.0.1beta1: Telegram Desktop never reaches this class. telegram.py hands it to the
+# Telegram Desktop add-on when that is installed, else to the author's telegramDesctop.py.
 
 
 def test_show_name_and_hide_events_tolerate_objects_that_are_not_uia():

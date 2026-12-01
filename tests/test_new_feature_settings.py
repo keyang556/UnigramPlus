@@ -21,8 +21,6 @@ NEW_FEATURE_SETTINGS = {
 	"labelProfileIdentityButton": "True",
 	"announceComposerState": "True",
 	"suppressMessagesListAnnouncement": "True",
-	"announceCallControlState": "True",
-	"announceFolderUnreadCount": "True",
 	"announceMessageFieldChat": "True",
 }
 
@@ -43,7 +41,8 @@ def test_every_new_setting_has_a_default_that_keeps_todays_behavior():
 	for name, default in NEW_FEATURE_SETTINGS.items():
 		match = re.search(r"%s = \w+\(default=([^),]+)" % re.escape(name), spec)
 		assert match, "%s is missing from the config spec" % name
-		assert match.group(1) == default, name
+		# The author's 6.0.0 quotes string defaults
+		assert match.group(1).strip("'") == default, name
 
 
 def test_every_new_setting_actually_gates_its_feature():

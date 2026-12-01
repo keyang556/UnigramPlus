@@ -208,71 +208,9 @@ def test_file_transfer_tracker_keeps_unigram_and_messages_scope_restrictions():
 	assert "_is_transfer_button" in ast.unparse(tick)
 
 
-def test_chat_folder_unread_count_parses_only_a_trailing_badge():
-	get_unread_count = _load_module_function("_get_chat_folder_unread_count", {"re": re})
-	get_folder_name = _load_app_method("_get_chat_folder_name", {"re": re})
-	instance = SimpleNamespace()
-
-	assert get_unread_count("All, 538") == "538"
-	assert get_unread_count("All 538") is None
-	assert get_unread_count("(All, 538)") == "538"
-	assert get_unread_count("Personal, 1") == "1"
-	assert get_unread_count("Unread, 0") is None
-	assert get_unread_count("Personal") is None
-	assert get_unread_count("Project 2024") is None
-	assert get_unread_count("Folder 12 notes") is None
-	assert get_folder_name(instance, "All, 538") == "All"
-	assert get_folder_name(instance, "All 538") == "All 538"
-	assert get_folder_name(instance, "(All, 538)") == "All"
-	assert get_folder_name(instance, "Personal, 1") == "Personal"
-	assert get_folder_name(instance, "Unread, 0") == "Unread"
-	assert get_folder_name(instance, "Personal") == "Personal"
-	assert get_folder_name(instance, "Project 2024") == "Project 2024"
-
-
-def test_change_chats_folder_announces_nonzero_unread_count_once():
-	announcements = []
-	saved = {"last selected folder": "All"}
-	instance = SimpleNamespace(
-		saved_items=SimpleNamespace(
-			get=lambda key: saved.get(key),
-			save=lambda key, value: saved.__setitem__(key, value),
-		),
-	)
-	get_name = _load_app_method("_get_chat_folder_name", {"re": re})
-	instance._get_chat_folder_name = lambda name: get_name(instance, name)
-	change_folder = _load_app_method(
-		"change_chats_folder",
-		{
-			"_get_chat_folder_unread_count": _load_module_function(
-				"_get_chat_folder_unread_count", {"re": re}
-			),
-			"message": lambda text: announcements.append(text),
-			"conf": SimpleNamespace(get=lambda key: True),
-			"queueHandler": SimpleNamespace(
-				eventQueue=object(),
-				queueFunction=lambda queue, callback, text: callback(text),
-			),
-		},
-	)
-
-	change_folder(instance, SimpleNamespace(name="Unread, 538"), None)
-	assert saved["last selected folder"] == "Unread"
-	assert announcements == ["Unread, 538"]
-
-	saved["last selected folder"] = "All"
-	change_folder(instance, SimpleNamespace(name="Unread, 0"), None)
-	change_folder(instance, SimpleNamespace(name="Personal"), None)
-	assert saved["last selected folder"] == "Personal"
-	assert announcements == ["Unread, 538", "Unread", "Personal"]
-
-	change_folder(instance, SimpleNamespace(name="Personal, 12"), None)
-	assert announcements == ["Unread, 538", "Unread", "Personal"]
-
-	saved["last selected folder"] = "All"
-	change_folder(instance, SimpleNamespace(name="Project 2024"), None)
-	assert saved["last selected folder"] == "Project 2024"
-	assert announcements == ["Unread, 538", "Unread", "Personal", "Project 2024"]
+# 6.0.1beta1: folder switches and the call controls use the author's 6.0.0 code, which
+# announces a nonzero unread count and Unigram's own button name and state, so the
+# 5.7.0 folder count parser and the 5.5.8 call-state labels are gone, with their tests.
 
 
 def test_all_recurring_uia_pollers_sample_off_the_nvda_main_loop():
@@ -280,10 +218,11 @@ def test_all_recurring_uia_pollers_sample_off_the_nvda_main_loop():
 	# loop stalls speech and keyboard handling for as long as Unigram takes to
 	# answer, so they belong on the shared background poller - which, unlike the
 	# original threading.Timer approach, does not create a thread per sample.
+	# Since 6.0.0 they derive from the author's Periodic_check (from PR #18).
 	for class_name in ("Title_change_tracking", "Typing_sound_tracking", "Chat_update"):
 		class_node = _class_ast(class_name)
 		assert any(
-			isinstance(base, ast.Name) and base.id == "_BackgroundStatePoller"
+			isinstance(base, ast.Name) and base.id == "Periodic_check"
 			for base in class_node.bases
 		)
 		assert "Timer" not in {
@@ -292,7 +231,7 @@ def test_all_recurring_uia_pollers_sample_off_the_nvda_main_loop():
 			if isinstance(node, ast.Name)
 		}
 
-	poller_source = ast.unparse(_class_ast("_BackgroundStatePoller"))
+	poller_source = ast.unparse(_class_ast("Periodic_check"))
 	assert "_BackgroundPoller.schedule" in poller_source
 	assert "core.callLater" not in poller_source
 
@@ -777,23 +716,6 @@ def test_call_control_detection_never_enumerates_siblings():
 	assert find_ancestor(control, ("ActiveButtons",), max_depth=4) is container
 
 
-def test_call_state_announcements_use_the_nvda_main_loop(monkeypatch):
-	scheduled = []
-	monkeypatch.setitem(
-		sys.modules,
-		"core",
-		SimpleNamespace(callLater=lambda delay, callback, *args: scheduled.append((delay, callback, args))),
-	)
-	announcements = []
-	message = lambda text: announcements.append(text)
-	method = _load_module_function("_announce_call_state_later", {"message": message})
-
-	method("Microphone muted", 100)
-
-	assert scheduled == [(100, message, ("Microphone muted",))]
-	assert announcements == []
-
-
 def test_auto_focus_stops_retrying_at_the_limit():
 	retries = []
 	instance = SimpleNamespace(
@@ -848,36 +770,6 @@ def test_chat_list_items_receive_the_mention_navigation_overlay():
 	)
 	source = ast.unparse(chooser)
 
-	assert "_is_chat_list_item(obj)" in source
+	assert "parent.UIAAutomationId == 'ChatsList'" in source
 	assert "clsList.insert(0, ChatListItem)" in source
 
-
-def test_the_folder_unread_count_can_be_turned_off():
-	announcements = []
-	saved = {"last selected folder": "All"}
-	instance = SimpleNamespace(
-		saved_items=SimpleNamespace(
-			get=lambda key: saved.get(key),
-			save=lambda key, value: saved.__setitem__(key, value),
-		),
-	)
-	get_name = _load_app_method("_get_chat_folder_name", {"re": re})
-	instance._get_chat_folder_name = lambda name: get_name(instance, name)
-	change_folder = _load_app_method(
-		"change_chats_folder",
-		{
-			"_get_chat_folder_unread_count": _load_module_function(
-				"_get_chat_folder_unread_count", {"re": re}
-			),
-			"message": lambda text: announcements.append(text),
-			"conf": SimpleNamespace(get=lambda key: False),
-			"queueHandler": SimpleNamespace(
-				eventQueue=object(),
-				queueFunction=lambda queue, callback, text: callback(text),
-			),
-		},
-	)
-
-	change_folder(instance, SimpleNamespace(name="Unread, 538"), None)
-
-	assert announcements == ["Unread"]

@@ -45,21 +45,24 @@ def _load_method(name, namespace):
 
 
 def test_native_recording_shortcuts_are_not_bound_or_intercepted_by_unigramplus():
+	"""Ctrl+R is Unigram's own (ChatView: btnVoiceMessage.ToggleRecording).
+
+	The author's 6.0.0 bound it to press the record button, which has no Toggle
+	or Invoke pattern in Unigram 13.3, so NVDA's doAction raised and nothing was
+	recorded. His Ctrl+D stays: it cancels a reply or an edit and otherwise
+	passes the key on to Unigram, which cancels a recording.
+	"""
 	app_module = _app_module_ast()
-	legacy_scripts = {
-		"script_recordingVoiceMessage",
-		"script_cancelVoiceMessageRecording",
-	}
-	recording_scripts = {
-		node.name
-		for node in app_module.body
-		if isinstance(node, ast.FunctionDef) and node.name in legacy_scripts
-	}
+	names = {node.name for node in app_module.body if isinstance(node, ast.FunctionDef)}
 	serialized = ast.dump(app_module).casefold()
 
-	assert recording_scripts == set()
-	assert "control+r" not in serialized
-	assert "control+d" not in serialized
+	assert "script_recordingVoiceMessage" not in names
+	assert "control+r'" not in serialized
+	cancel = next(
+		node for node in app_module.body
+		if isinstance(node, ast.FunctionDef) and node.name == "script_cancelVoiceMessageRecording"
+	)
+	assert "gesture.send()" in ast.unparse(cancel)
 
 
 def test_native_recording_ui_events_produce_one_start_and_one_stop():
@@ -499,8 +502,9 @@ def test_a_canceled_recording_is_left_to_unigram():
 	assert sounds == []
 	source = (ROOT / "addon" / "appModules" / "unigram.py").read_text(encoding="utf-8")
 	assert "Recording canceled\")" not in source
-	assert "cancel_voice_message_recording" not in source
-	assert not (ROOT / "addon" / "appModules" / "media" / "cancel_voice_message_recording.wav").exists()
+	# The author's 6.0.0 Ctrl+D still plays its cancel sound, with the sound
+	# notification only, before passing the key on to Unigram.
+	assert (ROOT / "addon" / "appModules" / "media" / "cancel_voice_message_recording.wav").exists()
 
 
 def _record_button(location_width=40):

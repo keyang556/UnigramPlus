@@ -103,14 +103,27 @@ def _chat(title="Alice", field_name="", description="Message", extra=()):
 	return container, header, field
 
 
+def _find_descendant_by_automation_id(root, automation_id, **kwargs):
+	"""Stands in for the author's UIA FindFirst over root's subtree (6.0.0)."""
+	pending = [root]
+	while pending:
+		node = pending.pop(0)
+		if node.UIAAutomationId == automation_id:
+			return node
+		pending.extend(node.children)
+	return None
+
+
 def _app(saved=None):
-	namespace = _helpers({"Role": SimpleNamespace(BUTTON="button")})
-	_exec(_app_methods(["_get_message_field_chat", "_find_descendant"]), namespace)
+	namespace = _helpers({
+		"Role": SimpleNamespace(BUTTON="button"),
+		"find_descendant_by_automation_id": _find_descendant_by_automation_id,
+	})
+	_exec(_app_methods(["_get_message_field_chat"]), namespace)
 	saved = {} if saved is None else saved
 	app = SimpleNamespace(
 		saved_items=SimpleNamespace(get=lambda key: saved.get(key, False), save=saved.__setitem__),
 	)
-	app._find_descendant = lambda *args, **kwargs: namespace["_find_descendant"](app, *args, **kwargs)
 	return app, namespace["_get_message_field_chat"], saved
 
 
@@ -195,13 +208,17 @@ def _focus(field, settings, chat="Alice"):
 		"UIA": _UIA,
 		"Role": SimpleNamespace(
 			LISTITEM="listItem", EDITABLETEXT="editableText", LINK="link", BUTTON="button",
-			TOGGLEBUTTON="toggleButton",
+			TOGGLEBUTTON="toggleButton", LIST="list", SLIDER="slider",
 		),
 		"conf": SimpleNamespace(get=lambda key: settings.get(key, False)),
 		"is_recording_button": lambda obj: False,
 		"File_transfer_progress_tracking": SimpleNamespace(active=True),
 		"labels_in_buttons": {},
 		"labels_for_buttons": {},
+		# The author's 6.0.0 focus handler also restores these trackers
+		"Chat_update": SimpleNamespace(pouse=False),
+		"Title_change_tracking": SimpleNamespace(pouse=False),
+		"Typing_sound_tracking": SimpleNamespace(pouse=False),
 	})
 	_exec(_app_methods(["event_gainFocus"]), namespace)
 	looked_up = []
@@ -217,6 +234,11 @@ def _focus(field, settings, chat="Alice"):
 		isRecord=False,
 		isDelete=False,
 		_get_message_field_chat=lambda obj: looked_up.append(obj) or chat,
+		comments_closed=False,
+		last_message_before_comments=None,
+		comments_message_index=None,
+		skip_slider_announcement=False,
+		last_chat_title=None,
 	)
 	handled = []
 	namespace["event_gainFocus"](app, field, lambda: handled.append(True))

@@ -51,19 +51,8 @@ def test_other_list_ancestors_keep_their_standard_nvda_announcements():
 	assert forwarded == [chat_list]
 
 
-def test_non_unigram_windows_continue_to_delegate_focus_entered_events_to_the_fallback():
-	delegated = []
-	method = _load_app_method("event_focusEntered", _focus_namespace())
-	fallback = SimpleNamespace(
-		event_focusEntered=lambda obj, next_handler: delegated.append((obj, next_handler))
-	)
-	instance = SimpleNamespace(isUnigramWindow=False, _fallbackAppModule=fallback)
-	obj = SimpleNamespace(role="list", UIAAutomationId="Messages")
-	next_handler = lambda: None
-
-	method(instance, obj, next_handler)
-
-	assert delegated == [(obj, next_handler)]
+# 6.0.1beta1: telegram.py chooses the app module for Telegram Desktop, so this
+# class has no fallback app module to hand events to any more.
 
 
 def test_the_messages_list_announcement_can_be_restored_from_settings():

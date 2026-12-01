@@ -9,6 +9,11 @@ is the main page's element (UIA Custom, no name, no automation id), and the
 open chat is another such element inside it, between the menu button and the
 chat list. Alt+M, Alt+Shift+M and Alt+1 in the settings, among others, found
 nothing.
+
+Since 6.0.0 these tests run against the author's getElements, which goes down
+through single-child containers and adds the controls of such "wrappers" after
+them (_get_elements_container, _flatten_wrappers). 5.8.7's own version, which
+did the same, is gone; Alt+Shift+M is this fork's, ported onto it.
 """
 
 import ast
@@ -30,7 +35,15 @@ ROLE = SimpleNamespace(
 	EDITABLETEXT="editableText",
 	STATICTEXT="staticText",
 )
-MODULE_FUNCTIONS = ("_relative", "_is_page_element", "_expand_page_elements")
+MODULE_FUNCTIONS = (
+	"_relative",
+	"_is_on_screen",
+	"_version_tuple",
+	"_get_ui_root",
+	"_get_elements_container",
+	"_is_wrapper",
+	"_flatten_wrappers",
+)
 METHODS = (
 	"getElements",
 	"getMessagesElement",
@@ -68,6 +81,10 @@ class Element:
 	@property
 	def children(self):
 		return list(self._children)
+
+	@property
+	def childCount(self):
+		return len(self._children)
 
 	@property
 	def firstChild(self):
@@ -129,7 +146,6 @@ class Unigram:
 			and isinstance(node.targets[0], ast.Name)
 			and (
 				node.targets[0].id.startswith("_SETTINGS_FOCUS_POLL_")
-				or node.targets[0].id == "_PAGE_ELEMENT_DEPTH_LIMIT"
 			)
 		]
 		app_module = next(
@@ -149,7 +165,8 @@ class Unigram:
 			"message": self.messages.append,
 			"log": SimpleNamespace(debug=lambda *args, **kwargs: None),
 			"_": lambda text: text,
-			"is_version_greater": lambda version, other: True,
+			"re": __import__("re"),
+			"find_descendant_by_automation_id": lambda root, automation_id, **kwargs: None,
 			"core": SimpleNamespace(callLater=lambda delay, function, *args: self.pending.append((function, args))),
 		}
 		body = [*constants, *functions, *methods]
@@ -250,6 +267,8 @@ def test_get_elements_opens_up_the_main_page_and_the_open_chat():
 		"TitleBarLogo",
 		"TitleText",
 		"Photo",
+		# The open chat's page element stays, followed by its controls.
+		"",
 		"BackButton",
 		"Profile",
 		"Messages",
@@ -287,23 +306,14 @@ def test_get_elements_drops_a_page_that_is_released_while_it_is_read():
 	log = []
 	app = Unigram([_page(Element(automation_id="Photo", role=ROLE.BUTTON), Released())])
 
-	assert _ids(app.getElements()) == ["Photo"]
+	# Reading it does not raise; the released page has nothing to add.
+	assert _ids(app.getElements()) == ["Photo", ""]
 
 	app.foreground = Element(role=ROLE.WINDOW)
 	assert app.getElements() == []
 
 
-def test_get_elements_stops_at_the_page_depth_limit():
-	limit = Unigram([]).namespace["_PAGE_ELEMENT_DEPTH_LIMIT"]
-	inner = Element(automation_id="Messages", role=ROLE.LIST)
-	nested = inner
-	for _ in range(limit):
-		nested = _page(nested)
-	app = Unigram([nested])
-	assert _ids(app.getElements()) == ["Messages"]
-
-	app = Unigram([_page(nested)])
-	assert _ids(app.getElements()) == [""]
+# 6.0.1beta1: the depth of pages getElements opens is the author's (_flatten_wrappers).
 
 
 def test_alt_m_opens_the_menu_in_unigram_13_3():

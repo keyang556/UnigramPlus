@@ -1,0 +1,236 @@
+"""What 6.0.1beta1 changed in the author's 6.0.0 code while bringing this fork's features back.
+
+The author's UnigramPlus 6.0.0 (upstream/master, e894bc78e) is the base. Where
+both had a fix, his stays; these tests cover the places where his code was
+changed so that this fork's features work on it, and the fixes found on the way.
+"""
+
+import ast
+from pathlib import Path
+from types import SimpleNamespace
+
+
+ROOT = Path(__file__).resolve().parents[1]
+UNIGRAM = ROOT / "addon" / "appModules" / "unigram.py"
+CNF = ROOT / "addon" / "appModules" / "cnf.py"
+DATA = ROOT / "addon" / "appModules" / "data.py"
+TELEGRAM = ROOT / "addon" / "appModules" / "telegram.py"
+GLOBAL_PLUGIN = ROOT / "addon" / "GlobalPlugins" / "UnigramPlus" / "__init__.py"
+
+
+def _module(path):
+	return ast.parse(path.read_text(encoding="utf-8-sig"))
+
+
+def _app_method(name, namespace):
+	app = next(node for node in _module(UNIGRAM).body if isinstance(node, ast.ClassDef) and node.name == "AppModule")
+	method = next(node for node in app.body if isinstance(node, ast.FunctionDef) and node.name == name)
+	method.decorator_list = []
+	exec(compile(ast.Module(body=[method], type_ignores=[]), str(UNIGRAM), "exec"), namespace)
+	return namespace[name]
+
+
+def _app_methods(names, namespace):
+	return {name: _app_method(name, namespace) for name in names}
+
+
+class Element:
+	def __init__(self, automation_id="", role="button", value="", width=40, children=()):
+		self.UIAAutomationId = automation_id
+		self.role = role
+		self.value = value
+		self.location = SimpleNamespace(width=width)
+		self.children = list(children)
+		self.log = []
+
+	def doAction(self):
+		self.log.append("press")
+
+	def setFocus(self):
+		self.log.append("focus")
+
+
+def _space(message):
+	"""Run the author's 13.3 Space on a message, with the download follow-up added in 6.0.1beta1."""
+	watched = []
+	sent = []
+	tracking = SimpleNamespace(
+		watch=lambda button, obj: watched.append((button, obj)),
+		_read_fresh_value=lambda button: button.value,
+		_parse_percentage=lambda value: int(value.rstrip("%")) if value else None,
+	)
+	namespace = {"Role": SimpleNamespace(BUTTON="button", LINK="link"), "File_transfer_progress_tracking": tracking}
+	methods = _app_methods(["_space_on_message", "_media_button_opens_viewer", "_is_not_downloaded"], namespace)
+	app = SimpleNamespace(
+		is_exit_from_media=False,
+		_MEDIA_BUTTON_IDS=("Button", "Download"),
+		_TEXT_BESIDE_CONTENT_BUTTON_IDS=("Subtitle", "TitleLabel", "DateLabel"),
+		_media_button_opens_viewer=methods["_media_button_opens_viewer"],
+		_is_not_downloaded=methods["_is_not_downloaded"],
+	)
+	methods["_space_on_message"](app, message, SimpleNamespace(send=lambda: sent.append(True)))
+	return watched, sent, app
+
+
+def test_space_follows_the_download_of_a_file_it_starts():
+	"""Unigram 13.3 presses the file itself; the focus stays and its progress is read (5.8.7)."""
+	button = Element("Button", value="0%", children=[Element("Title", role="staticText")])
+	message = Element("", role="listItem", children=[button])
+	message.media = None
+
+	watched, sent, app = _space(message)
+
+	assert sent == [True]
+	assert watched == [(button, message)]
+	assert not app.is_exit_from_media
+
+
+def test_space_follows_nothing_for_a_file_that_is_there_or_a_photo():
+	downloaded = Element("Button", value="100%", children=[Element("Title", role="staticText")])
+	message = Element("", role="listItem", children=[downloaded])
+	message.media = None
+	assert _space(message)[0] == []
+
+	photo = Element("Button", value="0%", width=300)
+	message = Element("", role="listItem", children=[photo])
+	message.media = None
+	watched, sent, app = _space(message)
+	assert watched == []
+	assert sent == [True]
+	# The author's Escape brings the focus back from the viewer.
+	assert app.is_exit_from_media
+
+
+def test_space_follows_a_round_video_message_it_downloads():
+	button = Element("Button", value="0%")
+	message = Element("", role="listItem", children=[button, Element("Subtitle", role="staticText")])
+	message.media = None
+
+	watched, sent, _app = _space(message)
+
+	assert sent == []
+	assert button.log == ["press"]
+	assert watched == [(button, message)]
+
+
+def test_ctrl_shift_c_finds_copy_by_unigrams_current_icon():
+	"""Unigram 11.13.2 (0fdd2e130) shows Copy with Icons.Copy, not Icons.DocumentCopy."""
+	data = {"_": lambda text: text}
+	exec(compile(DATA.read_text(encoding="utf-8-sig"), str(DATA), "exec"), data)
+	icons = data["icons_from_context_menu"]
+	assert icons["copy"] == ""
+	assert icons["copy_before_11_13_2"] == ""
+
+	requested = []
+	copy = _app_method("script_copy", {"icons_from_context_menu": icons})
+	copy(SimpleNamespace(activate_option_for_menu=lambda icons, list_name: requested.append((icons, list_name))), None)
+	assert requested == [(("", ""), "Messages")]
+
+
+def test_ctrl_r_is_left_to_unigram():
+	"""The record button has no Toggle or Invoke pattern in Unigram 13.3, so pressing it raised."""
+	names = {
+		node.name
+		for node in ast.walk(_module(UNIGRAM))
+		if isinstance(node, ast.FunctionDef)
+	}
+	assert "script_recordingVoiceMessage" not in names
+	assert "control+R" not in UNIGRAM.read_text(encoding="utf-8")
+
+
+def test_unlabeled_icon_buttons_are_named_again():
+	"""The base version named icon-only buttons from data.py; the author's 6.0.0 lost that."""
+	app = next(node for node in _module(UNIGRAM).body if isinstance(node, ast.ClassDef) and node.name == "AppModule")
+	focus = ast.unparse(next(node for node in app.body if isinstance(node, ast.FunctionDef) and node.name == "event_gainFocus"))
+	assert "labels_in_buttons[obj.firstChild.name]" in focus
+	assert "labels_for_buttons[obj.UIAAutomationId]" in focus
+
+
+def _parse_version():
+	module = _module(GLOBAL_PLUGIN)
+	body = [
+		node for node in module.body
+		if (isinstance(node, ast.FunctionDef) and node.name == "_parse_version")
+		or (isinstance(node, ast.Assign) and getattr(node.targets[0], "id", "") in ("_PRERELEASE_RANKS", "_RELEASE_RANK"))
+	]
+	namespace = {"re": __import__("re")}
+	exec(compile(ast.Module(body=body, type_ignores=[]), str(GLOBAL_PLUGIN), "exec"), namespace)
+	return namespace["_parse_version"]
+
+
+def test_a_beta_comes_between_the_releases_around_it():
+	parse = _parse_version()
+
+	assert parse("6.0.0") < parse("6.0.1beta1") < parse("6.0.1beta2") < parse("6.0.1rc1") < parse("6.0.1")
+	assert parse("v6.0.1") == parse("6.0.1") == parse("6.0.1.0")
+	assert parse("5.4.10") > parse("5.4.9")
+	assert parse("5.4.10-rc1") < parse("5.4.10")
+	assert parse("6.0") == parse("6.0.0")
+
+
+def test_this_fork_updates_from_its_own_releases():
+	source = GLOBAL_PLUGIN.read_text(encoding="utf-8-sig")
+	assert 'UPDATE_REPO = "keyang556/UnigramPlus"' in source
+	# NVDA before 2023.1 has no utils.security (5.8.1).
+	assert "from utils.security import" not in source
+	assert 'getattr(gui.mainFrame, "popupSettingsDialog", None) or gui.mainFrame._popupSettingsDialog' in source
+
+
+class _ConfigObj(dict):
+	"""A saved UnigramPlus.ini, without configobj."""
+
+	def __init__(self, saved, spec):
+		super().__init__(saved)
+		self.spec = spec
+		self.written = False
+
+	def validate(self, validator, copy=False):
+		for line in self.spec:
+			key, rule = (part.strip() for part in line.split("=", 1))
+			default = rule.split("default=", 1)[1].split(")")[0].split(",")[0].strip("'")
+			self.setdefault(key, {"True": True, "False": False}.get(default, default))
+
+	def write(self):
+		self.written = True
+
+
+def _load_settings(saved):
+	module = _module(CNF)
+	body = [
+		node for node in module.body
+		if (isinstance(node, ast.Assign) and getattr(node.targets[0], "id", "") in ("listLanguages", "_RENAMED_LANGUAGES", "spec"))
+		or (isinstance(node, ast.FunctionDef) and node.name == "migrateLanguage")
+		or (isinstance(node, ast.ClassDef) and node.name == "cnf")
+	]
+	namespace = {
+		"_": lambda text: text,
+		"lang": "en",
+		"getDefaultLang": lambda: "en",
+		"os": SimpleNamespace(path=SimpleNamespace(join=lambda *parts: "UnigramPlus.ini")),
+		"globalVars": SimpleNamespace(appArgs=SimpleNamespace(configPath="")),
+		"Validator": lambda: None,
+	}
+	namespace["ConfigObj"] = lambda path, configspec: _ConfigObj(saved, configspec)
+	exec(compile(ast.Module(body=body, type_ignores=[]), str(CNF), "exec"), namespace)
+	return namespace["cnf"]()
+
+
+def test_settings_from_the_authors_versions_get_this_forks_defaults():
+	# 6.0.0 saved "none" as its default and has no transfer interval setting.
+	settings = _load_settings({"voicingPerformanceIndicators": "none", "lang": "zh"})
+	assert settings.get("voicingPerformanceIndicators") == "upload_download"
+	assert settings.get("lang") == "zh_TW"
+	assert settings.get("missing setting", "fallback") == "fallback"
+
+
+def test_a_choice_made_in_this_fork_is_kept():
+	settings = _load_settings({"voicingPerformanceIndicators": "none", "fileTransferProgressInterval": "5"})
+	assert settings.get("voicingPerformanceIndicators") == "none"
+
+
+def test_telegram_desktop_gets_its_own_add_on_before_the_basic_module():
+	source = TELEGRAM.read_text(encoding="utf-8")
+	addon = source.index("telegram_desktop_addon = _load_telegram_desktop_addon_class()")
+	basic = source.index("from .telegramDesctop import AppModule as TelegramDesktopAppModule")
+	assert addon < basic
+	assert 'if "Unigram" in product_name:' in source

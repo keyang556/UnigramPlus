@@ -27,6 +27,9 @@ def _load_search_script(messages, queued):
 		if isinstance(node, ast.FunctionDef) and node.name == "script_go_to_list_search_results"
 	)
 	method.decorator_list = []
+	relative = next(
+		node for node in module.body if isinstance(node, ast.FunctionDef) and node.name == "_relative"
+	)
 	namespace = {
 		"Role": SimpleNamespace(
 			EDITABLETEXT="editableText",
@@ -44,7 +47,7 @@ def _load_search_script(messages, queued):
 	}
 	exec(
 		compile(
-			ast.Module(body=[parse_counter, method], type_ignores=[]),
+			ast.Module(body=[relative, parse_counter, method], type_ignores=[]),
 			str(SOURCE_PATH),
 			"exec",
 		),

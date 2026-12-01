@@ -350,6 +350,8 @@ def test_alt_c_always_uses_the_classic_wx_window():
 			"find_rich_message_root": lambda obj, result=rich_root: result,
 			"extract_rich_message_text": lambda root, position: "Distinct rich text" if root else "",
 			"extract_message_text": extract_message_text,
+			# The author's 6.0.0 reads the text parts itself; it joins them as extract_message_text does.
+			"_message_text": extract_message_text,
 			"merge_message_text_and_rich_text": merge_message_text_and_rich_text,
 			"textInfos": SimpleNamespace(POSITION_ALL="all"),
 			"TextWindow": lambda *args, **kwargs: opened.append(("classic", args, kwargs)),

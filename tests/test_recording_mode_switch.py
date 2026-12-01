@@ -95,6 +95,8 @@ class Unigram:
 			"api": SimpleNamespace(getFocusObject=lambda: self.focus),
 			"time": SimpleNamespace(monotonic=lambda: self.clock),
 			"eventHandler": SimpleNamespace(queueEvent=self._queue_event),
+			# 6.0.0 has the author's module-level helper instead of the 5.8.7 method.
+			"send_key_without_held_modifiers": self._send_key_without_held_modifiers,
 		}
 		exec(compile(VOICE_RECORDING_PATH.read_text(encoding="utf-8"), str(VOICE_RECORDING_PATH), "exec"), namespace)
 		body = [*constants, *functions, *methods]
@@ -319,9 +321,16 @@ def test_the_mute_ends_on_its_own():
 
 
 def _send_key_against(held, press_back):
-	"""Run _send_key_without_held_modifiers with the given modifiers physically held."""
+	"""Run send_key_without_held_modifiers with the given modifiers physically held.
+
+	Since 6.0.0 it is the author's module-level function (from PR #20 and #18).
+	"""
 	module, app_module = _app_class()
-	(method,) = [node for node in app_module.body if isinstance(node, ast.FunctionDef) and node.name == "_send_key_without_held_modifiers"]
+	(method,) = [node for node in module.body if isinstance(node, ast.FunctionDef) and node.name == "send_key_without_held_modifiers"]
+	constant = next(
+		node for node in module.body
+		if isinstance(node, ast.Assign) and isinstance(node.targets[0], ast.Name) and node.targets[0].id == "_MODIFIER_KEYS"
+	)
 	codes = {"VK_CONTROL": 17, "VK_MENU": 18, "VK_SHIFT": 16, "VK_LWIN": 91, "VK_RWIN": 92}
 	state = {codes[name]: True for name in held}
 	events = []
@@ -343,9 +352,8 @@ def _send_key_against(held, press_back):
 		"_KEYEVENTF_KEYUP": 2,
 		"KeyboardInputGesture": SimpleNamespace(fromName=lambda name: Gesture()),
 	}
-	exec(compile(ast.Module(body=[method], type_ignores=[]), str(SOURCE_PATH), "exec"), namespace)
-	instance = SimpleNamespace(_MODIFIER_KEYS=tuple(codes))
-	namespace["_send_key_without_held_modifiers"](instance, "space", press_back=press_back)
+	exec(compile(ast.Module(body=[constant, method], type_ignores=[]), str(SOURCE_PATH), "exec"), namespace)
+	namespace["send_key_without_held_modifiers"]("space", press_back=press_back)
 	return events, state
 
 
@@ -373,9 +381,10 @@ def test_seeking_still_presses_the_modifiers_back():
 def test_ctrl_shift_r_and_alt_shift_a_are_bound_and_documented():
 	source = SOURCE_PATH.read_text(encoding="utf-8")
 	assert '@script(description=_("Switch between recording voice and video messages"), gesture="kb:control+shift+R")' in source
-	assert 'self._send_key_without_held_modifiers("space", press_back=False)' in source
+	assert 'send_key_without_held_modifiers("space", press_back=False)' in source
 	# Unigram 13.0 plays the previous track with Ctrl+Shift+A.
-	assert '@script(description=_("Press \\"Attach file\\" button"), gesture="kb:alt+shift+A")' in source
+	# The author's 6.0.0 writes each @script argument on a line of its own.
+	assert 'description=_("Press \\"Attach file\\" button"),\n        gesture="kb:alt+shift+A"' in source
 	assert 'gesture="kb:control+shift+A"' not in source
 	for manual in (ROOT / "readme.md", ROOT / "addon" / "doc" / "en" / "readme.md"):
 		text = manual.read_text(encoding="utf-8")

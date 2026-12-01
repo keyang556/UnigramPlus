@@ -84,6 +84,9 @@ class _RawElement:
 		assert scope == "children"
 		return next((child for child in self.children if condition(child)), None)
 
+	# The author's 6.0.0 calls UIA's own spelling
+	FindFirst = findFirst
+
 
 def _fake_uia_handler(monkeypatch):
 	client = SimpleNamespace(
@@ -94,7 +97,10 @@ def _fake_uia_handler(monkeypatch):
 	)
 	handler = SimpleNamespace(
 		clientObject=client,
-		baseTreeWalker=SimpleNamespace(getParentElement=lambda element: element.parent),
+		baseTreeWalker=SimpleNamespace(
+			getParentElement=lambda element: element.parent,
+			GetParentElement=lambda element: element.parent,
+		),
 	)
 	monkeypatch.setitem(
 		sys.modules,
@@ -108,7 +114,12 @@ def _fake_uia_handler(monkeypatch):
 
 
 def _bar_lookup():
-	namespace = {"_MESSAGE_SELECTION_BAR_AUTOMATION_IDS": ("ButtonForward", "ButtonReport")}
+	namespace = {
+		"_MESSAGE_SELECTION_BAR_AUTOMATION_IDS": ("ButtonForward", "ButtonReport"),
+		"UIAHandler": sys.modules["UIAHandler"],
+		"_UIA_AutomationIdPropertyId": "automationId",
+		"_TreeScope_Children": "children",
+	}
 	return _load_functions(["_is_message_selection_bar_shown"], namespace)["_is_message_selection_bar_shown"]
 
 
@@ -153,7 +164,7 @@ def _selection_mode(bar_shown, queries):
 	)
 	(method,) = _load_app_methods(["_is_message_selection_mode"], namespace)
 	messages = SimpleNamespace(UIAAutomationId="Messages")
-	instance = SimpleNamespace(_get_current_message_row_and_list=lambda obj: (obj, messages))
+	instance = SimpleNamespace(_messages_list_of=lambda obj: messages)
 	return lambda obj: method(instance, obj), messages
 
 

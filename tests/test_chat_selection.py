@@ -291,6 +291,9 @@ class _UIA:
 class _FocusedChat(_UIA):
 	role = "listItem"
 	UIAAutomationId = ""
+	# The author's 6.0.0 recognizes a chat row by its list
+	parent = SimpleNamespace(UIAAutomationId="ChatsList")
+	childCount = 0
 
 	def __init__(self, name, selected):
 		self.name = name
@@ -302,9 +305,17 @@ def _focus_chat(chat, selection_mode):
 	queries = []
 	namespace = {
 		"UIA": _UIA,
-		"Role": SimpleNamespace(LISTITEM="listItem", EDITABLETEXT="editableText"),
-		"State": SimpleNamespace(SELECTED=SELECTED),
+		"Role": SimpleNamespace(
+			LISTITEM="listItem", EDITABLETEXT="editableText", LIST="list", SLIDER="slider",
+			BUTTON="button", LINK="link", TOGGLEBUTTON="toggleButton",
+		),
+		"State": SimpleNamespace(SELECTED=SELECTED, SELECTABLE="selectable"),
 		"conf": SimpleNamespace(get=lambda key: False),
+		"Chat_update": SimpleNamespace(pouse=False),
+		"Title_change_tracking": SimpleNamespace(pouse=False),
+		"Typing_sound_tracking": SimpleNamespace(pouse=False),
+		"labels_in_buttons": {},
+		"labels_for_buttons": {},
 		"is_recording_button": lambda obj: False,
 		"File_transfer_progress_tracking": SimpleNamespace(active=True),
 		"speech": SimpleNamespace(cancelSpeech=lambda: None),
@@ -329,6 +340,12 @@ def _focus_chat(chat, selection_mode):
 		is_message_object=lambda obj: False,
 		saved_items=SimpleNamespace(save=saved.__setitem__),
 		actionChatElementInFocus=lambda obj: obj.name,
+		is_date_button=lambda obj: False,
+		comments_closed=False,
+		last_message_before_comments=None,
+		comments_message_index=None,
+		skip_slider_announcement=False,
+		last_chat_title=None,
 	)
 	handled = []
 	namespace["event_gainFocus"](app, chat, lambda: handled.append(True))

@@ -163,10 +163,8 @@ def _make_endpoint_app(messages, focus, button, settings=None):
 	}
 	scheduled = _install_fake_poller(namespace)
 	method_names = (
-		"is_message_object",
 		"_same_uia_element",
 		"_get_current_message_row_and_list",
-		"_messages_button_visibility",
 		"_get_end_of_chat_candidate",
 		"_get_end_of_chat_state",
 		"_is_last_message_in_chat",
@@ -175,6 +173,8 @@ def _make_endpoint_app(messages, focus, button, settings=None):
 		"_apply_end_of_chat_result",
 	)
 	app = _bind_methods(SimpleNamespace(), _load_app_methods(method_names, namespace))
+	# The author's is_message_object reads the overlay's marker; these stubs are messages.
+	app.is_message_object = lambda obj: True
 	app._endOfChatProbeGeneration = 0
 	app.getMessagesElement = lambda: messages
 	app._messagesButton = button
@@ -429,29 +429,14 @@ def test_down_arrow_reads_settings_at_use_time_and_preserves_native_navigation()
 	assert 'self.bindGesture("kb:downArrow", "next_message")' in source
 
 
-def test_alt_2_prioritizes_the_cached_go_to_bottom_button():
-	actions = []
-	method = _load_app_methods(
-		("script_toLastMessage",),
-		{"api": SimpleNamespace(getFocusObject=lambda: (_ for _ in ()).throw(AssertionError("fallback")))},
-	)["script_toLastMessage"]
-	button = SimpleNamespace(doAction=lambda: actions.append(True))
-	instance = SimpleNamespace(
-		_messagesButton=button,
-		_messages_button_visibility=lambda: True,
-		_find_descendant=lambda *args: (_ for _ in ()).throw(AssertionError("tree walk")),
-	)
-
-	assert method(instance, None) is True
-	assert actions == [True]
-
-
-def test_alt_2_at_a_confirmed_last_message_plays_the_sound():
+def test_alt_2_at_the_last_message_plays_the_sound():
+	"""The author's 6.0.0 Alt+2 sends End unless the message's row is the last one;
+	there it says the message again, now after the end-of-chat sound (5.6.3)."""
 	sounds = []
 	announcements = []
 	sent = []
-	probes = []
-	focus = SimpleNamespace(name="Last message")
+	row = SimpleNamespace(next=None)
+	focus = SimpleNamespace(name="Last message", parent=row)
 	method = _load_app_methods(
 		("script_toLastMessage",),
 		{
@@ -464,31 +449,17 @@ def test_alt_2_at_a_confirmed_last_message_plays_the_sound():
 			"_": lambda text: text,
 		},
 	)["script_toLastMessage"]
-	endpoint = {"value": True}
-	instance = SimpleNamespace(
-		is_message_object=lambda obj: obj is focus,
-		_is_last_message_in_chat=lambda obj: endpoint["value"],
-		_schedule_end_of_chat_confirmation=lambda source: probes.append(source),
-	)
+	instance = SimpleNamespace(is_message_object=lambda obj: obj is focus)
 
 	assert method(instance, None)
 	assert sounds == [True]
 	assert announcements == ["Last message"]
 	assert sent == []
 
-	endpoint["value"] = False
+	row.next = SimpleNamespace()
 	assert method(instance, None)
 	assert sounds == [True]
 	assert sent == ["end"]
-	assert probes == [focus]
-
-
-def test_blank_service_messages_receive_the_message_overlay():
-	source = SOURCE_PATH.read_text(encoding="utf-8")
-	assert "if obj.role == Role.LISTITEM and obj.isFocusable:" in source
-	assert '_is_message_list_item(obj)' in source
-	assert 'automation_id == "Message_item"' in source
-	assert '("Messages",), max_depth=8' in source
 
 
 def test_end_of_chat_sound_setting_is_enabled_by_default_and_persisted():
