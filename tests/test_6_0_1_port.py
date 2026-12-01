@@ -234,3 +234,38 @@ def test_telegram_desktop_gets_its_own_add_on_before_the_basic_module():
 	basic = source.index("from .telegramDesctop import AppModule as TelegramDesktopAppModule")
 	assert addon < basic
 	assert 'if "Unigram" in product_name:' in source
+
+
+def _without_status_field():
+	node = next(
+		node for node in _module(UNIGRAM).body
+		if isinstance(node, ast.FunctionDef) and node.name == "_without_status_field"
+	)
+	namespace = {}
+	exec(compile(ast.Module(body=[node], type_ignores=[]), str(UNIGRAM), "exec"), namespace)
+	return namespace["_without_status_field"]
+
+
+def test_a_status_is_removed_as_a_field_of_the_chat_name():
+	"""Unigram's ChatCell joins type, title, statuses and the last message with ", "."""
+	remove = _without_status_field()
+	name = "Group, Pinned notes, Pinned, 2 new messages, Muted, Alice: Pinned, see above"
+
+	assert remove(name, ("Pinned",), "Pinned notes") == "Group, Pinned notes, 2 new messages, Muted, Alice: Pinned, see above"
+	assert remove(name, ("Muted", "muted"), "Pinned notes") == "Group, Pinned notes, Pinned, 2 new messages, Alice: Pinned, see above"
+	# 6.0.0 replaced the word anywhere: an unpinned "Pinned notes" was read as "notes".
+	assert remove("Group, Pinned notes, Alice: hi", ("Pinned",), "Pinned notes") == "Group, Pinned notes, Alice: hi"
+	assert remove("Ken, online, Hello", ("online",), "Ken") == "Ken, Hello"
+	assert remove("", ("Pinned",), "") == ""
+
+
+def test_cancel_undoes_the_chat_list_announcement_choices():
+	"""6.0.0 saved each check right away, so Cancel kept it; now OK saves them with the rest."""
+	panel = next(
+		node for node in _module(GLOBAL_PLUGIN).body
+		if isinstance(node, ast.ClassDef) and node.name == "UnigramPlusSettings"
+	)
+	methods = {node.name: ast.unparse(node) for node in panel.body if isinstance(node, ast.FunctionDef)}
+	assert "conf.set" not in methods["onChatListAnnouncementsChange"]
+	assert "for index, key in enumerate(self.chatListAnnouncementKeys)" in methods["onSave"]
+	assert "conf.set(key, self.chatListAnnouncementsList.IsChecked(index))" in methods["onSave"]

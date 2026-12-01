@@ -769,6 +769,33 @@ def _chat_title_text(text):
     except Exception: text = ""
     return _PRIVATE_USE_GLYPHS_RE.sub("", str(text)).strip()
 
+def _without_status_field(name, texts, title=""):
+    """Remove a status such as "Pinned" or "Muted" from a chat row's name.
+
+    Unigram builds the name from comma-separated fields: the chat type, the
+    title, then each status (ChatCell: AccDescrPremium, AccDescrVerified,
+    Online, AccDescrChatPinned, AccDescrNotificationsMuted), then the last
+    message. So only a whole field after the title is removed, and only the
+    first one: the same word inside the title or the last message stays.
+    """
+    if not name:
+        return name
+    wanted = {str(text).strip().casefold() for text in texts if text}
+    head, tail = "", name
+    position = name.find(title) if title else -1
+    if position >= 0:
+        head, tail = name[:position + len(title)], name[position + len(title):]
+    fields = tail.split(", ")
+    for index, field in enumerate(fields):
+        if index == 0 and head:
+            # What follows the title before its first comma is not a field of its own
+            continue
+        if field.strip().casefold() in wanted:
+            del fields[index]
+            return head + ", ".join(fields)
+    return name
+
+
 def _message_field_name(chat, state=""):
     """Name the message field after where its message goes, as LINE MR does.
 
@@ -3615,6 +3642,7 @@ class AppModule(appModuleHandler.AppModule):
         
         # Handle chat type ordering based on voiceTypeAfterChatName setting
         # This part remains the same as before
+        title = ""
         item = obj.firstChild
         while item:
             if item.UIAAutomationId == "TitleLabel":
@@ -3629,43 +3657,34 @@ class AppModule(appModuleHandler.AppModule):
             item = item.next
         
         # Now process Premium, Verified, Muted, Pinned, and Online based on settings
-        # These are added at the end of the chat name
-        
+        # These are added at the end of the chat name.
+        # Unigram names a chat row "type, title, status, status, ..., last message" (ChatCell),
+        # so each status is removed as a field of its own: the same word in the title or in
+        # the last message stays (6.0.1beta1; 6.0.0 replaced it anywhere in the name).
+
         # Check for premium account - remove if disabled
         if not conf.get("announce_premium_accounts", True):
             # Remove premium text from chat name
-            premium_texts = [_("Premium account"), "Premium account"]
-            for text in premium_texts:
-                if text in obj.name:
-                    obj.name = obj.name.replace(text, "").strip(", ")
-        
+            obj.name = _without_status_field(obj.name, (_("Premium account"), "Premium account"), title)
+
         # Check for verified account - remove if disabled
         if not conf.get("announce_verified_accounts", True):
             # Remove verified text from chat name
-            verified_texts = [_("Verified account"), "Verified"]
-            for text in verified_texts:
-                if text in obj.name:
-                    obj.name = obj.name.replace(text, "").strip(", ")
-        
+            obj.name = _without_status_field(obj.name, (_("Verified account"), "Verified"), title)
+
         # Check for muted chat - remove if disabled
         if not conf.get("announce_muted_chats", True):
             # Remove muted text from chat name
-            muted_texts = [_("Muted"), "Muted"]
-            for text in muted_texts:
-                if text in obj.name:
-                    obj.name = obj.name.replace(text, "").strip(", ")
-        
+            obj.name = _without_status_field(obj.name, (_("Muted"), "Muted"), title)
+
         # Check for pinned chat - add or remove based on settings
         if conf.get("announce_pinned_chats", True):
             # Check if chat has a PinnedIcon element
             has_pinned_icon = _uia_find_first(obj, "PinnedIcon") is not None
-            
+
             # Remove pinned text first to avoid duplicates
-            pinned_texts = [_("Pinned"), "Pinned"]
-            for text in pinned_texts:
-                if text in obj.name:
-                    obj.name = obj.name.replace(text, "").strip(", ")
-            
+            obj.name = _without_status_field(obj.name, (_("Pinned"), "Pinned"), title)
+
             # Add "Pinned" if the icon is found
             if has_pinned_icon:
                 obj.name = obj.name.strip(", ")
@@ -3675,18 +3694,12 @@ class AppModule(appModuleHandler.AppModule):
                     obj.name = _("Pinned")
         else:
             # Remove pinned text if setting is disabled
-            pinned_texts = [_("Pinned"), "Pinned"]
-            for text in pinned_texts:
-                if text in obj.name:
-                    obj.name = obj.name.replace(text, "").strip(", ")
-        
+            obj.name = _without_status_field(obj.name, (_("Pinned"), "Pinned"), title)
+
         # Check for online status - remove if disabled
         if not conf.get("announce_online_status", True):
             # Remove online text from chat name
-            online_texts = [online_status_label, "Online"]
-            for text in online_texts:
-                if text in obj.name:
-                    obj.name = obj.name.replace(text, "").strip(", ")
+            obj.name = _without_status_field(obj.name, (online_status_label, "Online"), title)
         
         # Clean up any double commas or trailing commas
         while ", ," in obj.name:

@@ -476,38 +476,26 @@ class UnigramPlusSettings(SettingsPanel):
         self.checkForUpdates = settingsSizerHelper.addItem(wx.Button(self, label=_("Check for &updates")))
         self.checkForUpdates.Bind(wx.EVT_BUTTON, onCheckForUpdates)
     
+    # The settings behind the "Announce on chat list" checklist, in its order
+    chatListAnnouncementKeys = (
+        "announce_muted_chats",
+        "announce_pinned_chats",
+        "announce_premium_accounts",
+        "announce_verified_accounts",
+        "announce_online_status",
+    )
+
     def updateChatListAnnouncementsCheckStates(self):
         """Update the check states of the chat list announcements list based on configuration."""
-        check_states = [
-            conf.get("announce_muted_chats", True),
-            conf.get("announce_pinned_chats", True),
-            conf.get("announce_premium_accounts", True),
-            conf.get("announce_verified_accounts", True),
-            conf.get("announce_online_status", True)
-        ]
-        
-        for i, checked in enumerate(check_states):
-            self.chatListAnnouncementsList.Check(i, checked)
+        for i, key in enumerate(self.chatListAnnouncementKeys):
+            self.chatListAnnouncementsList.Check(i, conf.get(key, True))
     
     def onChatListAnnouncementsChange(self, event):
         """Handle changes to the chat list announcements checklist."""
         # Get the index of the changed item
         index = event.GetSelection()
-        # Toggle the check state
-        is_checked = self.chatListAnnouncementsList.IsChecked(index)
-        
-        # Update the appropriate configuration setting
-        if index == 0:  # Muted chats
-            conf.set("announce_muted_chats", is_checked)
-        elif index == 1:  # Pinned chats
-            conf.set("announce_pinned_chats", is_checked)
-        elif index == 2:  # Premium accounts
-            conf.set("announce_premium_accounts", is_checked)
-        elif index == 3:  # Verified accounts
-            conf.set("announce_verified_accounts", is_checked)
-        elif index == 4:  # Online
-            conf.set("announce_online_status", is_checked)
-        
+        # The choices are saved in onSave with the other settings, so Cancel undoes them (6.0.1beta1)
+
         # Notify NVDA of the state change
         import winUser
         winUser.NotifyWinEvent(
@@ -538,7 +526,9 @@ class UnigramPlusSettings(SettingsPanel):
         conf.set("voiceFullDescriptionOfLinkToYoutube", self.voiceFullDescriptionOfLinkToYoutube.IsChecked())
         conf.set("voice_the_presence_of_a_reaction", self.voice_the_presence_of_a_reaction.IsChecked())
         
-        # Chat list announcements are already saved in onChatListAnnouncementsChange
+        # The chat list announcements, in the order of the checklist
+        for index, key in enumerate(self.chatListAnnouncementKeys):
+            conf.set(key, self.chatListAnnouncementsList.IsChecked(index))
         
         conf.set("isFixedToggleButton", self.isFixedToggleButton.IsChecked())
         conf.set("is_automatically_check_for_updates", self.is_automatically_check_for_updates.IsChecked())
