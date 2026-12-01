@@ -1195,3 +1195,8 @@ msgstr "回覆 %s"
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:395
 msgid "Announce the chat or topic a message will be sent to in the message edit field. When unchecked, version 5.4 behavior is used and the field is announced without it"
 msgstr "在訊息輸入欄位讀出訊息將傳送到的聊天室或話題。取消勾選時使用 5.4 版的行為，讀出輸入欄位時不包含此資訊"
+
+#. Type of notification when recording voice messages
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:228
+msgid "Set voice message recording notification method as:"
+msgstr "將語音訊息錄製通知的方式設定為："

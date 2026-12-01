@@ -766,7 +766,7 @@ msgstr "Реакції"
 
 #: appModules/unigram.py:976
 msgid "Selected"
-msgstr "Позначено"
+msgstr "Виділено"
 
 #: appModules/unigram.py:994
 msgid "Toggle progress bar announcements"
@@ -967,6 +967,26 @@ msgstr "Відповідь для %s"
 msgid "Announce the chat or topic a message will be sent to in the message edit field. When unchecked, version 5.4 behavior is used and the field is announced without it"
 msgstr "Оголошувати в полі редагування повідомлення чат або тему, куди буде надіслано повідомлення. Якщо прапорець знято, використовується поведінка версії 5.4, і поле оголошується без цієї інформації"
 
+#: GlobalPlugins/UnigramPlus/__init__.py:228
+msgid "Set voice message recording notification method as:"
+msgstr "Встановити тип оповіщення при записі голосових повідомлень як:"
+
+#: appModules/cnf.py:13
+msgid "Belarus"
+msgstr "Білоруська"
+
+#: appModules/unigram.py:122
+msgid "Announces the time a message was sent or received, as well as a list of reactions. Double-clicking toggles the announcement mode for this information."
+msgstr "Оголошує час надсилання або отримання повідомлення, а також список реакцій. Подвійне клацання перемикає режим відображення цієї інформації."
+
+#: appModules/unigram.py:1365
+msgid "Fast forward a voice message"
+msgstr "Перемотати голосове повідомлення вперед"
+
+#: appModules/unigram.py:1369
+msgid "Rewind voice message"
+msgstr "Перемотати голосове повідомлення назад"
+
 #~ msgid "Message copied"
 #~ msgstr "Повідомлення скопійовано"
 
@@ -978,12 +998,6 @@ msgstr "Оголошувати в полі редагування повідом
 
 #~ msgid "Inline results not detected"
 #~ msgstr "Інлайн результатів не виявлено"
-
-#~ msgid "Fast forward a voice message"
-#~ msgstr "Перемотати голосове повідомлення вперед"
-
-#~ msgid "Rewind voice message"
-#~ msgstr "Перемотати голосове повідомлення назад"
 
 #~ msgid "Announce if there is a reply in the group"
 #~ msgstr "Повідомляти якщо в групі є відповіді для вас"

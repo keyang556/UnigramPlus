@@ -1048,6 +1048,27 @@ msgstr "%s için yanıt"
 msgid "Announce the chat or topic a message will be sent to in the message edit field. When unchecked, version 5.4 behavior is used and the field is announced without it"
 msgstr "Mesaj düzenleme alanında mesajın gönderileceği sohbeti veya konuyu duyur. İşaretlenmediğinde sürüm 5.4 davranışı kullanılır ve alan bu bilgi olmadan duyurulur"
 
+#: addon\appModules\cnf.py:13
+msgid "Belarus"
+msgstr "Belarus"
+
+#: addon\appModules\unigram.py:122
+msgid "Announces the time a message was sent or received, as well as a list of reactions. Double-clicking toggles the announcement mode for this information."
+msgstr "Bir mesajın gönderildiğini veya alındığını ve tepkilerin  sayısını    seslendirir . Çift tıklamak bu bilginin  seslendirme modunu değiştirir."
+
+#: addon\appModules\unigram.py:1365
+msgid "Fast forward a voice message"
+msgstr "Sesli mesajı ileri sar"
+
+#: addon\appModules\unigram.py:1369
+msgid "Rewind voice message"
+msgstr "Sesli mesajı geri sar"
+
+#. Type of notification when recording voice messages
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:228
+msgid "Set voice message recording notification method as:"
+msgstr "Sesli mesajları kaydederken bildirim türünü şu şekilde ayarlayın:"
+
 #~ msgid "Message copied"
 #~ msgstr "Mesaj kopyalandı"
 
@@ -1059,12 +1080,6 @@ msgstr "Mesaj düzenleme alanında mesajın gönderileceği sohbeti veya konuyu 
 
 #~ msgid "Inline results not detected"
 #~ msgstr "Satır içi sonuçlar algılanmadı"
-
-#~ msgid "Fast forward a voice message"
-#~ msgstr "Sesli mesajı ileri sar"
-
-#~ msgid "Rewind voice message"
-#~ msgstr "Sesli mesajı geri sar"
 
 #~ msgid "Announce if there is a reply in the group"
 #~ msgstr "Grupta sizin için  yanıtlar varsa, bildir"

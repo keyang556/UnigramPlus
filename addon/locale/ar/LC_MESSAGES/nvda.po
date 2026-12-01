@@ -1037,6 +1037,27 @@ msgstr "رد على %s"
 msgid "Announce the chat or topic a message will be sent to in the message edit field. When unchecked, version 5.4 behavior is used and the field is announced without it"
 msgstr "الإعلان في حقل تحرير الرسالة عن الدردشة أو الموضوع الذي ستُرسل إليه الرسالة. عند إلغاء التحديد، يُستخدم سلوك الإصدار 5.4 ويُعلَن عن الحقل بدون ذلك"
 
+#: addon\appModules\cnf.py:13
+msgid "Belarus"
+msgstr "بيلاروسيا"
+
+#: addon\appModules\unigram.py:122
+msgid "Announces the time a message was sent or received, as well as a list of reactions. Double-clicking toggles the announcement mode for this information."
+msgstr "يُعلن عن وقت إرسال أو استلام الرسالة، بالإضافة إلى قائمة التفاعلات. النقر المزدوج يُبدّل وضع الإعلان لهذه المعلومات."
+
+#: addon\appModules\unigram.py:1365
+msgid "Fast forward a voice message"
+msgstr "تقديم الرسالة الصوتية"
+
+#: addon\appModules\unigram.py:1369
+msgid "Rewind voice message"
+msgstr "إرجاع الرسائل الصوتية"
+
+#. Type of notification when recording voice messages
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:228
+msgid "Set voice message recording notification method as:"
+msgstr "طريقة إشعار تسجيل الرسائل الصوتية:"
+
 #~ msgid "Message copied"
 #~ msgstr "تم نَسْخُ الرسالة"
 
@@ -1048,12 +1069,6 @@ msgstr "الإعلان في حقل تحرير الرسالة عن الدردشة
 
 #~ msgid "Inline results not detected"
 #~ msgstr "لم يتم الكشف عن النتائج المضمنة"
-
-#~ msgid "Fast forward a voice message"
-#~ msgstr "تقديم الرسالة الصوتية"
-
-#~ msgid "Rewind voice message"
-#~ msgstr "إرجاع الرسائل الصوتية"
 
 #~ msgid "Premium"
 #~ msgstr "برينيوم"
