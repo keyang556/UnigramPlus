@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: UnigramPlus 5.8.7\n"
+"Project-Id-Version: UnigramPlus 6.0.1beta1\n"
 "POT-Creation-Date: 2022-10-07 22:33+0300\n"
 "PO-Revision-Date: 2022-10-20 12:30+0300\n"
 "Last-Translator: samrat kc <samrat.kc7@gmail.com>\n"
@@ -16,30 +16,6 @@ msgstr ""
 "X-Poedit-SearchPath-0: appModules\n"
 "X-Poedit-SearchPath-1: GlobalPlugins\n"
 "X-Poedit-SourceCharset: UTF-8\n"
-
-#: changelog.py:5
-msgid ""
-"- Ctrl+Shift+R is a new shortcut that moves the focus to the record button and switches it between voice and video messages.\n"
-"- Removed Alt+P and Alt+E: use Unigram's own Ctrl+Shift+Space to play or pause the audio player in Unigram 13.0 and later, and Ctrl+Shift+W to close it in Unigram 11.14.1 and later.\n"
-"- The \"Attach file\" shortcut is now Alt+Shift+A, because Unigram 13.0 and later use Ctrl+Shift+A to play the previous voice message or song in the audio player.\n"
-"- The \"Interface language in Unigram\" list now has Portuguese (Brazil), Portuguese (Portugal) and Nepali, and a Portuguese choice saved before carries over.\n"
-"- In Unigram 13.0 and later, a message whose file is downloading or uploading again starts with how far it is, such as \"5.0 / 50.0 MB\", or with a percentage for photos and streamed videos.\n"
-"- The progress of a download started with Space is announced while the focus stays on the message, and the file transfer progress interval now counts from the last percentage announced.\n"
-"- In Unigram 13.3 and later, Space on a message goes to Unigram, which plays or opens its media itself and opens the link of a link preview; UnigramPlus still handles Space on albums and round video messages.\n"
-"- The message edit field is now announced with the chat or forum topic the message will be sent to, such as \"Message to Alice\"; this can be turned off in the UnigramPlus settings.\n"
-"- Alt+M (navigation menu), Alt+Shift+M (Unigram settings), Alt+1 in the settings and other shortcuts that look for Unigram's buttons, such as Ctrl+Shift+R and Alt+Shift+A, now also work in Unigram 13.3 and later.\n"
-"- Updated the Polish and Vietnamese translations."
-msgstr ""
-"- Ctrl+Shift+R नयाँ सर्टकट हो, जसले फोकसलाई रेकर्ड बटनमा सार्छ र त्यसलाई आवाज सन्देश र भिडियो सन्देशबीच बदल्छ।\n"
-"- Alt+P र Alt+E हटाइयो: Unigram 13.0 र पछिका संस्करणहरूमा अडियो प्लेयर बजाउन वा रोक्न Unigram को आफ्नै Ctrl+Shift+Space, र Unigram 11.14.1 र पछिका संस्करणहरूमा यसलाई बन्द गर्न Ctrl+Shift+W प्रयोग गर्नुहोस्।\n"
-"- \"फाइल संलग्न गर्नुहोस्\" सर्टकट अब Alt+Shift+A हो, किनभने Unigram 13.0 र पछिका संस्करणहरूले अडियो प्लेयरमा अघिल्लो आवाज सन्देश वा गीत बजाउन Ctrl+Shift+A प्रयोग गर्छन्।\n"
-"- \"युनिग्राम देखिने भाषा\" सूचीमा अब पोर्चुगिज (ब्राजिल), पोर्चुगिज (पोर्चुगल) र नेपाली छन्, र पहिले सुरक्षित गरिएको पोर्चुगिज छनोट कायम रहन्छ।\n"
-"- Unigram 13.0 र त्यसपछिका संस्करणहरूमा, फाइल डाउनलोड वा अपलोड भइरहेको सन्देश फेरि त्यसको प्रगतिबाट सुरु हुन्छ, जस्तै \"5.0 / 50.0 MB\", वा फोटो र स्ट्रिम गरिएका भिडियोहरूका लागि प्रतिशतबाट।\n"
-"- Space ले सुरु गरेको डाउनलोडको प्रगति फोकस सन्देशमै रहँदासम्म घोषणा गरिन्छ, र फाइल स्थानान्तरण प्रगति घोषणा अन्तराल अब अन्तिम पटक घोषणा गरिएको प्रतिशतबाट गनिन्छ।\n"
-"- Unigram 13.3 र त्यसपछिका संस्करणहरूमा, सन्देशमा थिचिएको Space Unigram लाई छाडिन्छ, जसले आफैँ त्यसको मिडिया बजाउँछ वा खोल्छ र लिङ्क पूर्वावलोकनको लिङ्क खोल्छ; एल्बम र गोलो भिडियो सन्देशमा भने UnigramPlus ले नै Space सम्हाल्छ।\n"
-"- सन्देश सम्पादन फिल्ड अब सन्देश पठाइने च्याट वा फोरम विषयसहित घोषणा गरिन्छ, जस्तै \"Alice लाई सन्देश\"; यसलाई UnigramPlus सेटिङमा बन्द गर्न सकिन्छ।\n"
-"- Alt+M (नेभिगेसन मेनु), Alt+Shift+M (Unigram को सेटिङ), सेटिङभित्रको Alt+1 र Unigram का बटनहरू खोज्ने अन्य सर्टकटहरू, जस्तै Ctrl+Shift+R र Alt+Shift+A, अब Unigram 13.3 र पछिका संस्करणहरूमा पनि काम गर्छन्।\n"
-"- पोलिस र भियतनामी अनुवादहरू अद्यावधिक गरियो।"
 
 msgid ""
 "- Space plays, opens and downloads the media of a message again in Unigram 13.0 and later, including voice messages.\n"
@@ -933,6 +909,105 @@ msgstr "%s लाई जवाफ"
 msgid "Announce the chat or topic a message will be sent to in the message edit field. When unchecked, version 5.4 behavior is used and the field is announced without it"
 msgstr "सन्देश सम्पादन फिल्डमा सन्देश पठाइने च्याट वा विषय घोषणा गर्नुहोस्। अनचेक गर्दा संस्करण 5.4 को व्यवहार प्रयोग हुन्छ र फिल्ड त्यो जानकारीबिना घोषणा गरिन्छ"
 
+msgid "Announce on chat list:"
+msgstr "च्याट सूचीमा घोषणा गर्नुहोस्:"
+
+msgid "Announce the roles such as \"Administrator\" and \"Owner\" on messages in communities"
+msgstr "समुदायका सन्देशहरूमा \"प्रशासक\" र \"मालिक\" जस्ता भूमिकाहरू घोषणा गर्नुहोस्"
+
+msgid "Announcement of message time and reactions is disabled."
+msgstr "सन्देशको समय र प्रतिक्रियाहरूको घोषणा निष्क्रिय गरियो।"
+
+msgid "Announcement of message time and reactions is enabled."
+msgstr "सन्देशको समय र प्रतिक्रियाहरूको घोषणा सक्रिय गरियो।"
+
+msgid "Fast forwards voice message"
+msgstr "आवाज सन्देशलाइ फर्वार्ड गर्नुहोस"
+
+msgid "Media"
+msgstr "मिडिया"
+
+msgid "Muted"
+msgstr "म्युट गरिएको"
+
+msgid "Muted chat"
+msgstr "म्युट गरिएको च्याट"
+
+msgid "Navigate to next chat in the list"
+msgstr "सूचीको अर्को च्याटमा जानुहोस्"
+
+msgid "Navigate to previous chat in the list"
+msgstr "सूचीको अघिल्लो च्याटमा जानुहोस्"
+
+msgid "Online status"
+msgstr "अनलाइन स्थिति"
+
+msgid "Pinned"
+msgstr "पिन गरिएको"
+
+msgid "Pinned chat"
+msgstr "पिन गरिएको च्याट"
+
+msgid "Premium account"
+msgstr "प्रिमियम खाता"
+
+msgid "Press \"Decline call\" button if there is an incoming call, \"End call\" button if a call is in progress or leave voice chat if it is active."
+msgstr "यदि आगमन कल हो भने \"कल अस्वीकार गर्नुहोस्\" बटन थिच्नुहोस्, यदि कल चलिरहेको छ भने \"कल अन्त्य गर्नुहोस्\" बटन थिच्नुहोस् वा यदि भ्वाइस च्याट चलिरहेको छ भने, छोड्नुहोस् बटनमा थिच्नुहोस।"
+
+msgid "Repeat"
+msgstr "दोहोर्याउनुहोस्"
+
+msgid "Rewinds voice message"
+msgstr "आवाज सन्देश रिवाइन्ड गर्नुहोस्"
+
+msgid "Saves file"
+msgstr "फाइल सुरक्षित गर्छ"
+
+msgid "Verified account"
+msgstr "प्रमाणित खाता"
+
+msgid "online"
+msgstr "अनलाइन"
+
+msgid "The new version of UnigramPlus is not compatible with this version of NVDA. Please update NVDA first."
+msgstr "UnigramPlus को नयाँ संस्करण NVDA को यो संस्करणसँग मिल्दैन। कृपया पहिले NVDA अद्यावधिक गर्नुहोस्।"
+
+msgid "Press \"More Options\" button in an open chat, voice chat, or call window"
+msgstr "खुला च्याट, भ्वाइस च्याट वा कल सञ्झ्यालमा \"थप विकल्पहरू\" बटन थिच्नुहोस्"
+
+msgid "Set voice message recording notification method as:"
+msgstr "भ्वाइस सन्देश रेकर्डिङ सूचनाको विधि यसरी सेट गर्नुहोस्:"
+
+msgid "Go to the end"
+msgstr "अन्त्यमा जानुहोस्"
+
+msgid "Announces the time a message was sent or received, as well as a list of reactions. Double-clicking toggles the announcement mode for this information."
+msgstr "सन्देश पठाइएको वा प्राप्त भएको समय र प्रतिक्रियाहरूको सूची घोषणा गर्छ। दुई पटक थिच्दा यो जानकारीको घोषणा मोड परिवर्तन हुन्छ।"
+
+msgid "Move focus to the list of messages"
+msgstr "फोकस सन्देशहरूको सूचीमा सार्नुहोस्"
+
+msgid "Move focus to the message edit field"
+msgstr "फोकस सन्देश सम्पादन क्षेत्रमा सार्नुहोस्"
+
+#: changelog.py:5
+msgid ""
+"- Based on Kostya Gladkiy's UnigramPlus 6.0.0. The features this fork added in versions 5.5 to 5.8.7 and their settings are kept; where both fixed the same problem, the code of 6.0.0 is used.\n"
+"- New from 6.0.0: \"Announce on chat list\" in the UnigramPlus settings, which chooses whether muted and pinned chats, Premium and verified accounts and the online status are announced in the chat list; Alt+Up and Alt+Down Arrow announce the chat they switch to; the focus returns to a channel message after its comments are closed; Space opens or downloads a file in lists of files; and the Bosnian translation.\n"
+"- Alt+P (play or pause the audio player), Alt+E (close it) and Alt+End (go to the end of the chat) work again, Alt+O presses the More options button, Ctrl+S saves the file of a message and Ctrl+Shift+C copies a message with its formatting. Ctrl+D also cancels a reply or an edit, and pressed twice it switches the voice message recording notification.\n"
+"- Fixed in the code of 6.0.0: its Ctrl+R started no recording in Unigram 13.3 and is left to Unigram again; Ctrl+Shift+C finds Copy, which Unigram 11.13.2 and later show with a new icon; buttons that show only an icon are named again; and messages are recognized again with \"Chinese (Traditional)\" as the interface language.\n"
+"- In Telegram Desktop the Telegram Desktop add-on is used when it is installed; otherwise Alt+1, Alt+2 and Alt+D move to the chats, the messages and the message field.\n"
+"- The unread count of a chat folder is always announced and the call buttons announce their own state, so the two settings for them are gone. Alt+2 no longer presses Unigram's Go to bottom button first, and in Unigram 13.0 to 13.2 Space no longer plays voice messages, which Unigram 13.3 plays itself.\n"
+"- Updated translations."
+msgstr ""
+"- Kostya Gladkiy को UnigramPlus 6.0.0 मा आधारित। यो फोर्कले संस्करण 5.5 देखि 5.8.7 सम्म थपेका सुविधाहरू र तिनका सेटिङहरू कायम छन्; दुवैले एउटै समस्या समाधान गरेको ठाउँमा 6.0.0 को कोड प्रयोग हुन्छ।\n"
+"- 6.0.0 बाट नयाँ: UnigramPlus सेटिङहरूमा \"च्याट सूचीमा घोषणा गर्नुहोस्\", जसले च्याट सूचीमा म्युट र पिन गरिएका च्याटहरू, प्रिमियम र प्रमाणित खाताहरू तथा अनलाइन स्थिति घोषणा गर्ने वा नगर्ने छान्छ; Alt+माथिल्लो तीर र Alt+तल्लो तीरले बदलिएको च्याट घोषणा गर्छन्; च्यानलको सन्देशका टिप्पणीहरू बन्द गरेपछि फोकस त्यही सन्देशमा फर्कन्छ; फाइल सूचीहरूमा Space ले फाइल खोल्छ वा डाउनलोड गर्छ; र बोस्नियाली अनुवाद।\n"
+"- Alt+P (अडियो प्लेयर चलाउने वा रोक्ने), Alt+E (बन्द गर्ने) र Alt+End (च्याटको अन्त्यमा जाने) फेरि काम गर्छन्, Alt+O ले थप विकल्पहरू बटन थिच्छ, Ctrl+S ले सन्देशको फाइल सुरक्षित गर्छ र Ctrl+Shift+C ले सन्देशलाई ढाँचासहित प्रतिलिपि गर्छ। Ctrl+D ले जवाफ वा सम्पादन पनि रद्द गर्छ, र दुई पटक थिच्दा भ्वाइस सन्देश रेकर्डिङ सूचना बदल्छ।\n"
+"- 6.0.0 को कोडमा सुधार गरिएको: यसको Ctrl+R ले Unigram 13.3 मा कुनै रेकर्डिङ सुरु गर्दैनथ्यो, त्यसैले फेरि Unigram लाई छोडिएको छ; Unigram 11.13.2 र पछिका संस्करणले नयाँ आइकनसहित देखाउने Copy लाई Ctrl+Shift+C ले भेट्टाउँछ; आइकन मात्र देखाउने बटनहरूको फेरि नाम छ; र इन्टरफेस भाषा \"चिनियाँ (परम्परागत)\" हुँदा सन्देशहरू फेरि चिनिन्छन्।\n"
+"- Telegram Desktop मा Telegram Desktop एड-अन स्थापना गरिएको भए त्यही प्रयोग हुन्छ; नत्र Alt+1, Alt+2 र Alt+D ले च्याटहरू, सन्देशहरू र सन्देश क्षेत्रमा लैजान्छन्।\n"
+"- च्याट फोल्डरको नपढिएको सङ्ख्या सधैं घोषणा हुन्छ र कल बटनहरूले आफ्नै अवस्था घोषणा गर्छन्, त्यसैले तिनका दुई सेटिङहरू हटाइएका छन्। Alt+2 ले अब Unigram को तल जाने बटन पहिले थिच्दैन, र Unigram 13.0 देखि 13.2 मा Space ले अब भ्वाइस सन्देशहरू बजाउँदैन, जुन Unigram 13.3 आफैं बजाउँछ।\n"
+"- अनुवादहरू अद्यावधिक गरिए।"
+
 #~ msgid "Announce some progress bars"
 #~ msgstr "Озвучувати деякі індикатори виконання"
 
@@ -1133,3 +1208,26 @@ msgstr "शून्य नभएको नपढिएको सङ्ख्य
 
 msgid "- Updated the shortcut lists from the current Unigram source and identified built-in shortcuts not yet listed in Unigram's official Shortcuts.md."
 msgstr "हालको Unigram स्रोतबाट सर्टकट सूचीहरू अद्यावधिक गरिएका छन् र Unigram को आधिकारिक Shortcuts.md मा अझै समावेश नभएका अन्तर्निर्मित सर्टकटहरू पहिचान गरिएका छन्।"
+
+#~ msgid ""
+#~ "- Ctrl+Shift+R is a new shortcut that moves the focus to the record button and switches it between voice and video messages.\n"
+#~ "- Removed Alt+P and Alt+E: use Unigram's own Ctrl+Shift+Space to play or pause the audio player in Unigram 13.0 and later, and Ctrl+Shift+W to close it in Unigram 11.14.1 and later.\n"
+#~ "- The \"Attach file\" shortcut is now Alt+Shift+A, because Unigram 13.0 and later use Ctrl+Shift+A to play the previous voice message or song in the audio player.\n"
+#~ "- The \"Interface language in Unigram\" list now has Portuguese (Brazil), Portuguese (Portugal) and Nepali, and a Portuguese choice saved before carries over.\n"
+#~ "- In Unigram 13.0 and later, a message whose file is downloading or uploading again starts with how far it is, such as \"5.0 / 50.0 MB\", or with a percentage for photos and streamed videos.\n"
+#~ "- The progress of a download started with Space is announced while the focus stays on the message, and the file transfer progress interval now counts from the last percentage announced.\n"
+#~ "- In Unigram 13.3 and later, Space on a message goes to Unigram, which plays or opens its media itself and opens the link of a link preview; UnigramPlus still handles Space on albums and round video messages.\n"
+#~ "- The message edit field is now announced with the chat or forum topic the message will be sent to, such as \"Message to Alice\"; this can be turned off in the UnigramPlus settings.\n"
+#~ "- Alt+M (navigation menu), Alt+Shift+M (Unigram settings), Alt+1 in the settings and other shortcuts that look for Unigram's buttons, such as Ctrl+Shift+R and Alt+Shift+A, now also work in Unigram 13.3 and later.\n"
+#~ "- Updated the Polish and Vietnamese translations."
+#~ msgstr ""
+#~ "- Ctrl+Shift+R नयाँ सर्टकट हो, जसले फोकसलाई रेकर्ड बटनमा सार्छ र त्यसलाई आवाज सन्देश र भिडियो सन्देशबीच बदल्छ।\n"
+#~ "- Alt+P र Alt+E हटाइयो: Unigram 13.0 र पछिका संस्करणहरूमा अडियो प्लेयर बजाउन वा रोक्न Unigram को आफ्नै Ctrl+Shift+Space, र Unigram 11.14.1 र पछिका संस्करणहरूमा यसलाई बन्द गर्न Ctrl+Shift+W प्रयोग गर्नुहोस्।\n"
+#~ "- \"फाइल संलग्न गर्नुहोस्\" सर्टकट अब Alt+Shift+A हो, किनभने Unigram 13.0 र पछिका संस्करणहरूले अडियो प्लेयरमा अघिल्लो आवाज सन्देश वा गीत बजाउन Ctrl+Shift+A प्रयोग गर्छन्।\n"
+#~ "- \"युनिग्राम देखिने भाषा\" सूचीमा अब पोर्चुगिज (ब्राजिल), पोर्चुगिज (पोर्चुगल) र नेपाली छन्, र पहिले सुरक्षित गरिएको पोर्चुगिज छनोट कायम रहन्छ।\n"
+#~ "- Unigram 13.0 र त्यसपछिका संस्करणहरूमा, फाइल डाउनलोड वा अपलोड भइरहेको सन्देश फेरि त्यसको प्रगतिबाट सुरु हुन्छ, जस्तै \"5.0 / 50.0 MB\", वा फोटो र स्ट्रिम गरिएका भिडियोहरूका लागि प्रतिशतबाट।\n"
+#~ "- Space ले सुरु गरेको डाउनलोडको प्रगति फोकस सन्देशमै रहँदासम्म घोषणा गरिन्छ, र फाइल स्थानान्तरण प्रगति घोषणा अन्तराल अब अन्तिम पटक घोषणा गरिएको प्रतिशतबाट गनिन्छ।\n"
+#~ "- Unigram 13.3 र त्यसपछिका संस्करणहरूमा, सन्देशमा थिचिएको Space Unigram लाई छाडिन्छ, जसले आफैँ त्यसको मिडिया बजाउँछ वा खोल्छ र लिङ्क पूर्वावलोकनको लिङ्क खोल्छ; एल्बम र गोलो भिडियो सन्देशमा भने UnigramPlus ले नै Space सम्हाल्छ।\n"
+#~ "- सन्देश सम्पादन फिल्ड अब सन्देश पठाइने च्याट वा फोरम विषयसहित घोषणा गरिन्छ, जस्तै \"Alice लाई सन्देश\"; यसलाई UnigramPlus सेटिङमा बन्द गर्न सकिन्छ।\n"
+#~ "- Alt+M (नेभिगेसन मेनु), Alt+Shift+M (Unigram को सेटिङ), सेटिङभित्रको Alt+1 र Unigram का बटनहरू खोज्ने अन्य सर्टकटहरू, जस्तै Ctrl+Shift+R र Alt+Shift+A, अब Unigram 13.3 र पछिका संस्करणहरूमा पनि काम गर्छन्।\n"
+#~ "- पोलिस र भियतनामी अनुवादहरू अद्यावधिक गरियो।"

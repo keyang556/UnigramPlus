@@ -44,8 +44,11 @@ UnigramPlus sound files are stored in the add-on's `appModules\media` folder. Op
 | **Ctrl+Alt+Home** | Unigram (कागजातमा उल्लेख नभएको) | पहिलो च्याट |
 | **Ctrl+Alt+End** | Unigram (कागजातमा उल्लेख नभएको) | अन्तिम च्याट |
 | **Ctrl+Alt+Up/Down** | UnigramPlus | नपढिएका उल्लेख भएको अर्को वा अघिल्लो च्याटमा जानुहोस् |
+| **ALT+Down Arrow** | UnigramPlus | सूचीको अर्को च्याटमा जानुहोस् |
+| **ALT+Up Arrow** | UnigramPlus | सूचीको अघिल्लो च्याटमा जानुहोस् |
 | **ALT+1** | UnigramPlus | फोकस लाई च्याट सूचीमा लैजानुहोस |
 | **ALT+2** | UnigramPlus | हाल चलिरहेको च्याटमा फोकसलाई लैजानुहोस |
+| **ALT+End** | UnigramPlus | अन्त्यमा जानुहोस् |
 | **ALT+3** | UnigramPlus | 'नपढिएका सन्देशहरू' लेबलमा फोकस सार्नुहोस् |
 | **ALT+4** | UnigramPlus | फोकस लाई च्याट फोल्डरहरूको सूचीमा सार्नुहोस् |
 | **ALT+5** | UnigramPlus | हाल खोलिएको च्याट प्रोफाइलमा फोकस सार्नुहोस । |
@@ -108,6 +111,7 @@ UnigramPlus sound files are stored in the add-on's `appModules\media` folder. Op
 |---|---|---|
 | **Space** | UnigramPlus | Play or stop the focused voice or video message, or open media attached to the message |
 | **Ctrl+C** | UnigramPlus | यदि यदि सन्देश लिखितहो भने सन्देश प्रतिलिपि गर्नुहोस्। यदि फोकस लिङ्कमा छ भने, लिङ्क प्रतिलिपि गरिनेछ |
+| **Ctrl+Shift+C** | UnigramPlus | ढाँचा सुरक्षित गरी सन्देशहरू प्रतिलिपि गर्नुहोस् |
 | **ALT+Q** | UnigramPlus | यदि हालको सन्देशमा तत्काल हेर्ने विकल्प समावेश छभने, "तत्काल हेर्ने" बटन थिच्नुहोस् |
 | **ALT+Delete** | UnigramPlus | सन्देश वा कुराकानि मेटाउनुहोस् |
 | **Shift+Delete** | UnigramPlus | दुबै तर्फबाट सन्देश वा कुराकानि मेटाउनुहोस् |
@@ -118,7 +122,7 @@ UnigramPlus sound files are stored in the add-on's `appModules\media` folder. Op
 | **Backspace** | UnigramPlus | सन्देश सम्पादन गर्नुहोस् |
 | **ALT+Shift+R** | UnigramPlus | च्याटलाई पढिएको भनी चिन्ह लगाउनुहोस् |
 | **Ctrl+Space** | UnigramPlus | चयन मोडमा जाँनुहोस् |
-| **Unassigned** | UnigramPlus | यस रूपमा फाइल बचत गर्नुहोस्... |
+| **Ctrl+S** | UnigramPlus | फाइल सुरक्षित गर्छ |
 | **Unassigned** | UnigramPlus | सन्देश वा च्याट पिन गर्नुहोस् |
 | **Left Arrow** | UnigramPlus | कुन् शन्देशमा जबाफ प्राप्त भएकोहो, त्यो पनि पढ्नुहोस । |
 | **Right Arrow** | UnigramPlus | Move to the next media attachment in the focused message |
@@ -142,8 +146,10 @@ UnigramPlus sound files are stored in the add-on's `appModules\media` folder. Op
 | सर्टकट | श्रेणी | कार्य |
 |---|---|---|
 | **Ctrl+Shift+Space** | Unigram (कागजातमा उल्लेख नभएको) | हाल चलिरहेको आवाज सन्देश बजाउँनुहोस/रोक्नुहोस |
+| **ALT+P** | UnigramPlus | हाल चलिरहेको आवाज सन्देश बजाउँनुहोस/रोक्नुहोस |
 | **ALT+S** | UnigramPlus | आवाज शन्देशहरूको बज्ने गति बढाउनुहोस्/घटाउनुहोस् |
 | **Ctrl+Shift+W** | Unigram (कागजातमा उल्लेख नभएको) | अडियो प्लेयर बन्द गर्नुहोस् |
+| **ALT+E** | UnigramPlus | अडियो प्लेयर बन्द गर्नुहोस् |
 | **Ctrl+Shift+A** | Unigram (कागजातमा उल्लेख नभएको) | अडियो प्लेयरमा अघिल्लो आवाज सन्देश वा गीत बजाउनुहोस् |
 | **Ctrl+Shift+D** | Unigram (कागजातमा उल्लेख नभएको) | अडियो प्लेयरमा अर्को आवाज सन्देश वा गीत बजाउनुहोस् |
 | **NVDA+ALT+R** | UnigramPlus | आवाज सन्देशलाई लेख्य रुपमा रूपान्तरण गर्नुहोस् |
@@ -190,6 +196,7 @@ UnigramPlus sound files are stored in the add-on's `appModules\media` folder. Op
 | **ALT+T** | UnigramPlus | हाल खुला रहेको च्याटको नाम र स्थिति घोषणा गर्नुहोस् |
 | **NVDA+Alt+V** | UnigramPlus | Unigram र UnigramPlus का संस्करण जानकारी पढ्ने-मात्र विन्डोमा खोल्नुहोस् |
 | **ALT+M** | UnigramPlus | नेभिगेसन मेनु खोल्नुहोस् |
+| **ALT+O** | UnigramPlus | खुला च्याट, भ्वाइस च्याट वा कल सञ्झ्यालमा "थप विकल्पहरू" बटन थिच्नुहोस् |
 | **ALT+Shift+M** | UnigramPlus | Unigram को सेटिङ खोल्नुहोस् |
 | **ALT+Shift+P** | UnigramPlus | हाल च्याट गरिरहेको प्रोफाइल खोल्नुहोस् |
 | **ALT+L** | UnigramPlus | हाल चलिरहेको च्याटमा नयाँ सन्देशहरूको स्वचालित पठन सक्षम गर्नुहोस् |
@@ -421,6 +428,16 @@ UnigramPlus sound files are stored in the add-on's `appModules\media` folder. Op
 ###संस्करण १.१.७
 
 टर्की स्थानीयकरण थपियो।
+
+### Version 6.0.1beta1
+
+* Kostya Gladkiy को UnigramPlus 6.0.0 मा आधारित। यो फोर्कले संस्करण 5.5 देखि 5.8.7 सम्म थपेका सुविधाहरू र तिनका सेटिङहरू कायम छन्; दुवैले एउटै समस्या समाधान गरेको ठाउँमा 6.0.0 को कोड प्रयोग हुन्छ।
+* 6.0.0 बाट नयाँ: UnigramPlus सेटिङहरूमा "च्याट सूचीमा घोषणा गर्नुहोस्", जसले च्याट सूचीमा म्युट र पिन गरिएका च्याटहरू, प्रिमियम र प्रमाणित खाताहरू तथा अनलाइन स्थिति घोषणा गर्ने वा नगर्ने छान्छ; Alt+माथिल्लो तीर र Alt+तल्लो तीरले बदलिएको च्याट घोषणा गर्छन्; च्यानलको सन्देशका टिप्पणीहरू बन्द गरेपछि फोकस त्यही सन्देशमा फर्कन्छ; फाइल सूचीहरूमा Space ले फाइल खोल्छ वा डाउनलोड गर्छ; र बोस्नियाली अनुवाद।
+* Alt+P (अडियो प्लेयर चलाउने वा रोक्ने), Alt+E (बन्द गर्ने) र Alt+End (च्याटको अन्त्यमा जाने) फेरि काम गर्छन्, Alt+O ले थप विकल्पहरू बटन थिच्छ, Ctrl+S ले सन्देशको फाइल सुरक्षित गर्छ र Ctrl+Shift+C ले सन्देशलाई ढाँचासहित प्रतिलिपि गर्छ। Ctrl+D ले जवाफ वा सम्पादन पनि रद्द गर्छ, र दुई पटक थिच्दा भ्वाइस सन्देश रेकर्डिङ सूचना बदल्छ।
+* 6.0.0 को कोडमा सुधार गरिएको: यसको Ctrl+R ले Unigram 13.3 मा कुनै रेकर्डिङ सुरु गर्दैनथ्यो, त्यसैले फेरि Unigram लाई छोडिएको छ; Unigram 11.13.2 र पछिका संस्करणले नयाँ आइकनसहित देखाउने Copy लाई Ctrl+Shift+C ले भेट्टाउँछ; आइकन मात्र देखाउने बटनहरूको फेरि नाम छ; र इन्टरफेस भाषा "चिनियाँ (परम्परागत)" हुँदा सन्देशहरू फेरि चिनिन्छन्।
+* Telegram Desktop मा Telegram Desktop एड-अन स्थापना गरिएको भए त्यही प्रयोग हुन्छ; नत्र Alt+1, Alt+2 र Alt+D ले च्याटहरू, सन्देशहरू र सन्देश क्षेत्रमा लैजान्छन्।
+* च्याट फोल्डरको नपढिएको सङ्ख्या सधैं घोषणा हुन्छ र कल बटनहरूले आफ्नै अवस्था घोषणा गर्छन्, त्यसैले तिनका दुई सेटिङहरू हटाइएका छन्। Alt+2 ले अब Unigram को तल जाने बटन पहिले थिच्दैन, र Unigram 13.0 देखि 13.2 मा Space ले अब भ्वाइस सन्देशहरू बजाउँदैन, जुन Unigram 13.3 आफैं बजाउँछ।
+* अनुवादहरू अद्यावधिक गरिए।
 
 ### Version 5.8.7
 

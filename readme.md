@@ -46,8 +46,11 @@ And remember that everyone who read this line thought that someone will definite
 | **Ctrl+Alt+Home** | Unigram (undocumented) | First chat |
 | **Ctrl+Alt+End** | Unigram (undocumented) | Last chat |
 | **Ctrl+Alt+Up/Down** | UnigramPlus | Move to the next or previous chat with unread mentions |
+| **ALT+Down Arrow** | UnigramPlus | Navigate to next chat in the list |
+| **ALT+Up Arrow** | UnigramPlus | Navigate to previous chat in the list |
 | **ALT+1** | UnigramPlus | Move focus to chat list |
 | **ALT+2** | UnigramPlus | Move focus to the last message in an open chat |
+| **ALT+End** | UnigramPlus | Go to the end |
 | **ALT+3** | UnigramPlus | Move focus to 'unread messages' label |
 | **ALT+4** | UnigramPlus | Move focus to list of chat folders |
 | **ALT+5** | UnigramPlus | Move focus to open profile |
@@ -110,6 +113,7 @@ And remember that everyone who read this line thought that someone will definite
 |---|---|---|
 | **Space** | UnigramPlus | Play or stop the focused voice or video message, or open media attached to the message |
 | **Ctrl+C** | UnigramPlus | Copy the message if it contains text. If the focus is on a link, the link will be copied |
+| **Ctrl+Shift+C** | UnigramPlus | Copy messages with formatting preserved |
 | **ALT+Q** | UnigramPlus | Press "Instant view" button, if it is included in the current message |
 | **ALT+Delete** | UnigramPlus | Delete a message or chat |
 | **Shift+Delete** | UnigramPlus | Delete message or chat from both sides |
@@ -120,7 +124,7 @@ And remember that everyone who read this line thought that someone will definite
 | **Backspace** | UnigramPlus | Edit message |
 | **ALT+Shift+R** | UnigramPlus | Mark a chat as read |
 | **Ctrl+Space** | UnigramPlus | Switch to selection mode |
-| **Unassigned** | UnigramPlus | Save file as... |
+| **Ctrl+S** | UnigramPlus | Saves file |
 | **Unassigned** | UnigramPlus | Pin a message or chat |
 | **Left Arrow** | UnigramPlus | Announce the original message, the message that was replied to |
 | **Right Arrow** | UnigramPlus | Move to the next media attachment in the focused message |
@@ -144,8 +148,10 @@ And remember that everyone who read this line thought that someone will definite
 | Shortcut | Category | Action |
 |---|---|---|
 | **Ctrl+Shift+Space** | Unigram (undocumented) | Play/pause the voice message currently playing |
+| **ALT+P** | UnigramPlus | Play/pause the voice message currently playing |
 | **ALT+S** | UnigramPlus | Increase/decrease the playback speed of voice messages |
 | **Ctrl+Shift+W** | Unigram (undocumented) | Close audio player |
+| **ALT+E** | UnigramPlus | Close audio player |
 | **Ctrl+Shift+A** | Unigram (undocumented) | Play the previous voice message or song in the audio player |
 | **Ctrl+Shift+D** | Unigram (undocumented) | Play the next voice message or song in the audio player |
 | **NVDA+ALT+R** | UnigramPlus | Convert voice message to text |
@@ -192,6 +198,7 @@ And remember that everyone who read this line thought that someone will definite
 | **ALT+T** | UnigramPlus | Announce the name and status of an open chat |
 | **NVDA+Alt+V** | UnigramPlus | Open Unigram and UnigramPlus version information in a read-only window |
 | **ALT+M** | UnigramPlus | Open navigation menu |
+| **ALT+O** | UnigramPlus | Press "More Options" button in an open chat, voice chat, or call window |
 | **ALT+Shift+M** | UnigramPlus | Open Unigram settings |
 | **ALT+Shift+P** | UnigramPlus | Open current chat profile |
 | **ALT+L** | UnigramPlus | Enable automatic reading of new messages in the current chat |
@@ -202,6 +209,16 @@ And remember that everyone who read this line thought that someone will definite
 <!-- shortcut-table-end -->
 
 ## List of changes:
+
+### Version 6.0.1beta1
+
+* Based on Kostya Gladkiy's UnigramPlus 6.0.0. The features this fork added in versions 5.5 to 5.8.7 and their settings are kept; where both fixed the same problem, the code of 6.0.0 is used.
+* New from 6.0.0: "Announce on chat list" in the UnigramPlus settings, which chooses whether muted and pinned chats, Premium and verified accounts and the online status are announced in the chat list; Alt+Up and Alt+Down Arrow announce the chat they switch to; the focus returns to a channel message after its comments are closed; Space opens or downloads a file in lists of files; and the Bosnian translation.
+* Alt+P (play or pause the audio player), Alt+E (close it) and Alt+End (go to the end of the chat) work again, Alt+O presses the More options button, Ctrl+S saves the file of a message and Ctrl+Shift+C copies a message with its formatting. Ctrl+D also cancels a reply or an edit, and pressed twice it switches the voice message recording notification.
+* Fixed in the code of 6.0.0: its Ctrl+R started no recording in Unigram 13.3 and is left to Unigram again; Ctrl+Shift+C finds Copy, which Unigram 11.13.2 and later show with a new icon; buttons that show only an icon are named again; and messages are recognized again with "Chinese (Traditional)" as the interface language.
+* In Telegram Desktop the Telegram Desktop add-on is used when it is installed; otherwise Alt+1, Alt+2 and Alt+D move to the chats, the messages and the message field.
+* The unread count of a chat folder is always announced and the call buttons announce their own state, so the two settings for them are gone. Alt+2 no longer presses Unigram's Go to bottom button first, and in Unigram 13.0 to 13.2 Space no longer plays voice messages, which Unigram 13.3 plays itself.
+* Updated translations.
 
 ### Version 6.0.0
 

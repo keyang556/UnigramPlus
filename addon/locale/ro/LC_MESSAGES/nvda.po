@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: UnigramPlus 5.8.7\n"
+"Project-Id-Version: UnigramPlus 6.0.1beta1\n"
 "Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
 "POT-Creation-Date: 2023-05-08 21:23+0300\n"
 "PO-Revision-Date: 2023-05-08 21:25+0300\n"
@@ -17,30 +17,6 @@ msgstr ""
 "X-Poedit-SearchPath-0: appModules\n"
 "X-Poedit-SearchPath-1: GlobalPlugins\n"
 "X-Poedit-SourceCharset: UTF-8\n"
-
-#: changelog.py:5
-msgid ""
-"- Ctrl+Shift+R is a new shortcut that moves the focus to the record button and switches it between voice and video messages.\n"
-"- Removed Alt+P and Alt+E: use Unigram's own Ctrl+Shift+Space to play or pause the audio player in Unigram 13.0 and later, and Ctrl+Shift+W to close it in Unigram 11.14.1 and later.\n"
-"- The \"Attach file\" shortcut is now Alt+Shift+A, because Unigram 13.0 and later use Ctrl+Shift+A to play the previous voice message or song in the audio player.\n"
-"- The \"Interface language in Unigram\" list now has Portuguese (Brazil), Portuguese (Portugal) and Nepali, and a Portuguese choice saved before carries over.\n"
-"- In Unigram 13.0 and later, a message whose file is downloading or uploading again starts with how far it is, such as \"5.0 / 50.0 MB\", or with a percentage for photos and streamed videos.\n"
-"- The progress of a download started with Space is announced while the focus stays on the message, and the file transfer progress interval now counts from the last percentage announced.\n"
-"- In Unigram 13.3 and later, Space on a message goes to Unigram, which plays or opens its media itself and opens the link of a link preview; UnigramPlus still handles Space on albums and round video messages.\n"
-"- The message edit field is now announced with the chat or forum topic the message will be sent to, such as \"Message to Alice\"; this can be turned off in the UnigramPlus settings.\n"
-"- Alt+M (navigation menu), Alt+Shift+M (Unigram settings), Alt+1 in the settings and other shortcuts that look for Unigram's buttons, such as Ctrl+Shift+R and Alt+Shift+A, now also work in Unigram 13.3 and later.\n"
-"- Updated the Polish and Vietnamese translations."
-msgstr ""
-"- Ctrl+Shift+R este o scurtătură nouă care mută focusul pe butonul de înregistrare și îl comută între mesaje vocale și mesaje video.\n"
-"- Au fost eliminate Alt+P și Alt+E: folosiți scurtăturile proprii ale Unigram, Ctrl+Shift+Space pentru a reda sau a pune pe pauză playerul audio în Unigram 13.0 și versiunile ulterioare și Ctrl+Shift+W pentru a-l închide în Unigram 11.14.1 și versiunile ulterioare.\n"
-"- Scurtătura pentru atașarea unui fișier este acum Alt+Shift+A, deoarece Unigram 13.0 și versiunile ulterioare folosesc Ctrl+Shift+A pentru a reda mesajul vocal sau melodia anterioară din playerul audio.\n"
-"- Lista „Limba interfeței în Unigram” include acum Portugheză (Brazilia), Portugheză (Portugalia) și Nepaleză, iar o alegere a limbii portugheze salvată anterior se păstrează.\n"
-"- În Unigram 13.0 și versiunile ulterioare, un mesaj al cărui fișier se descarcă sau se încarcă începe din nou cu progresul, de exemplu „5.0 / 50.0 MB”, sau cu un procent pentru fotografii și videoclipurile redate în flux.\n"
-"- Progresul unei descărcări pornite cu tasta Spațiu este anunțat cât timp focusul rămâne pe mesaj, iar intervalul de anunțare a progresului transferului de fișiere se numără acum de la ultimul procent anunțat.\n"
-"- În Unigram 13.3 și versiunile ulterioare, tasta Spațiu pe un mesaj este lăsată în seama Unigram, care redă sau deschide singur conținutul media și deschide linkul unei previzualizări de link; UnigramPlus se ocupă în continuare de tasta Spațiu în albume și în mesajele video rotunde.\n"
-"- Câmpul de editare a mesajului este acum anunțat împreună cu conversația sau subiectul de forum către care va fi trimis mesajul, de exemplu „Mesaj către Alice”; acest lucru poate fi dezactivat în setările UnigramPlus.\n"
-"- Alt+M (meniul de navigare), Alt+Shift+M (setările Unigram), Alt+1 în setări și alte scurtături care caută butoanele Unigram, cum ar fi Ctrl+Shift+R și Alt+Shift+A, funcționează acum și în Unigram 13.3 și versiunile ulterioare.\n"
-"- Au fost actualizate traducerile în poloneză și vietnameză."
 
 msgid ""
 "- Space plays, opens and downloads the media of a message again in Unigram 13.0 and later, including voice messages.\n"
@@ -1026,6 +1002,105 @@ msgstr "Răspuns către %s"
 msgid "Announce the chat or topic a message will be sent to in the message edit field. When unchecked, version 5.4 behavior is used and the field is announced without it"
 msgstr "Anunță în câmpul de editare a mesajului conversația sau subiectul către care va fi trimis mesajul. Când este debifat, se folosește comportamentul versiunii 5.4, iar câmpul este anunțat fără această informație"
 
+msgid "Announce on chat list:"
+msgstr "Anunță în lista de conversații:"
+
+msgid "Announce the roles such as \"Administrator\" and \"Owner\" on messages in communities"
+msgstr "Citește frazele ”Admin” și ”Owner” în mesajele din grupuri"
+
+msgid "Announcement of message time and reactions is disabled."
+msgstr "Anunțarea orei mesajului și a reacțiilor este dezactivată."
+
+msgid "Announcement of message time and reactions is enabled."
+msgstr "Anunțarea orei mesajului și a reacțiilor este activată."
+
+msgid "Fast forwards voice message"
+msgstr "Avansarea rapidă a unui mesaj vocal"
+
+msgid "Media"
+msgstr "Media"
+
+msgid "Muted"
+msgstr "Fără sunet"
+
+msgid "Muted chat"
+msgstr "Conversație fără sunet"
+
+msgid "Navigate to next chat in the list"
+msgstr "Mergi la conversația următoare din listă"
+
+msgid "Navigate to previous chat in the list"
+msgstr "Mergi la conversația anterioară din listă"
+
+msgid "Online status"
+msgstr "Starea online"
+
+msgid "Pinned"
+msgstr "Fixată"
+
+msgid "Pinned chat"
+msgstr "Conversație fixată"
+
+msgid "Premium account"
+msgstr "Cont Premium"
+
+msgid "Press \"Decline call\" button if there is an incoming call, \"End call\" button if a call is in progress or leave voice chat if it is active."
+msgstr "Apasă butonul \"Decline call\" (Refuz apel) dacă există un apel primit, butonul \"End call\" (Terminare apel) dacă un apel qeste în desfășurare sau părăsește chat-ul vocal dacă acesta este activ."
+
+msgid "Repeat"
+msgstr "Repetă"
+
+msgid "Rewinds voice message"
+msgstr "Derulare înapoi a mesajului vocal"
+
+msgid "Saves file"
+msgstr "Salvează fișierul"
+
+msgid "Verified account"
+msgstr "Cont verificat"
+
+msgid "online"
+msgstr "online"
+
+msgid "The new version of UnigramPlus is not compatible with this version of NVDA. Please update NVDA first."
+msgstr "Noua versiune UnigramPlus nu este compatibilă cu această versiune de NVDA. Vă rugăm să actualizați mai întâi NVDA."
+
+msgid "Press \"More Options\" button in an open chat, voice chat, or call window"
+msgstr "Apasă butonul \"Mai multe opțiuni\" într-o conversație deschisă, un chat vocal sau o fereastră de apel"
+
+msgid "Set voice message recording notification method as:"
+msgstr "Setează modul de notificare a înregistrării mesajelor vocale:"
+
+msgid "Go to the end"
+msgstr "Mergi la sfârșit"
+
+msgid "Announces the time a message was sent or received, as well as a list of reactions. Double-clicking toggles the announcement mode for this information."
+msgstr "Anunță ora la care un mesaj a fost trimis sau primit, precum și lista reacțiilor. Apăsarea de două ori comută modul de anunțare a acestor informații."
+
+msgid "Move focus to the list of messages"
+msgstr "Mută focalizarea pe lista de mesaje"
+
+msgid "Move focus to the message edit field"
+msgstr "Mută focalizarea pe câmpul de editare a mesajului"
+
+#: changelog.py:5
+msgid ""
+"- Based on Kostya Gladkiy's UnigramPlus 6.0.0. The features this fork added in versions 5.5 to 5.8.7 and their settings are kept; where both fixed the same problem, the code of 6.0.0 is used.\n"
+"- New from 6.0.0: \"Announce on chat list\" in the UnigramPlus settings, which chooses whether muted and pinned chats, Premium and verified accounts and the online status are announced in the chat list; Alt+Up and Alt+Down Arrow announce the chat they switch to; the focus returns to a channel message after its comments are closed; Space opens or downloads a file in lists of files; and the Bosnian translation.\n"
+"- Alt+P (play or pause the audio player), Alt+E (close it) and Alt+End (go to the end of the chat) work again, Alt+O presses the More options button, Ctrl+S saves the file of a message and Ctrl+Shift+C copies a message with its formatting. Ctrl+D also cancels a reply or an edit, and pressed twice it switches the voice message recording notification.\n"
+"- Fixed in the code of 6.0.0: its Ctrl+R started no recording in Unigram 13.3 and is left to Unigram again; Ctrl+Shift+C finds Copy, which Unigram 11.13.2 and later show with a new icon; buttons that show only an icon are named again; and messages are recognized again with \"Chinese (Traditional)\" as the interface language.\n"
+"- In Telegram Desktop the Telegram Desktop add-on is used when it is installed; otherwise Alt+1, Alt+2 and Alt+D move to the chats, the messages and the message field.\n"
+"- The unread count of a chat folder is always announced and the call buttons announce their own state, so the two settings for them are gone. Alt+2 no longer presses Unigram's Go to bottom button first, and in Unigram 13.0 to 13.2 Space no longer plays voice messages, which Unigram 13.3 plays itself.\n"
+"- Updated translations."
+msgstr ""
+"- Bazată pe UnigramPlus 6.0.0 de Kostya Gladkiy. Funcțiile adăugate de această versiune derivată în versiunile 5.5 – 5.8.7 și setările lor se păstrează; acolo unde ambele au rezolvat aceeași problemă, se folosește codul versiunii 6.0.0.\n"
+"- Nou din 6.0.0: \"Anunță în lista de conversații\" în setările UnigramPlus, care alege dacă lista de conversații anunță conversațiile fără sunet și fixate, conturile Premium și verificate și starea online; Alt+săgeată sus și Alt+săgeată jos anunță conversația la care trec; focalizarea revine la mesajul unui canal după închiderea comentariilor lui; Spațiu deschide sau descarcă un fișier în listele de fișiere; și traducerea în bosniacă.\n"
+"- Alt+P (redare sau pauză în playerul audio), Alt+E (închiderea lui) și Alt+End (salt la sfârșitul conversației) funcționează din nou, Alt+O apasă butonul Mai multe opțiuni, Ctrl+S salvează fișierul unui mesaj, iar Ctrl+Shift+C copiază un mesaj cu formatarea lui. Ctrl+D anulează și un răspuns sau o editare, iar apăsat de două ori comută notificarea de înregistrare a mesajelor vocale.\n"
+"- Corectat în codul versiunii 6.0.0: Ctrl+R al ei nu pornea nicio înregistrare în Unigram 13.3 și este lăsat din nou pe seama Unigram; Ctrl+Shift+C găsește Copiază, pe care Unigram 11.13.2 și versiunile ulterioare îl afișează cu o pictogramă nouă; butoanele care afișează doar o pictogramă au din nou nume; iar mesajele sunt recunoscute din nou cu \"Chineză tradițională\" ca limbă a interfeței.\n"
+"- În Telegram Desktop se folosește suplimentul Telegram Desktop când este instalat; altfel Alt+1, Alt+2 și Alt+D duc la conversații, la mesaje și la câmpul mesajului.\n"
+"- Numărul de necitite al unui dosar de conversații este anunțat întotdeauna, iar butoanele apelului își anunță singure starea, așa că cele două setări pentru ele au dispărut. Alt+2 nu mai apasă întâi butonul Mergi jos al Unigram, iar în Unigram 13.0 – 13.2 Spațiu nu mai redă mesajele vocale, pe care Unigram 13.3 le redă singur.\n"
+"- Traduceri actualizate."
+
 #~ msgid "Premium"
 #~ msgstr "Premium"
 
@@ -1241,3 +1316,26 @@ msgstr "Au fost restaurate anunțurile la schimbarea dosarelor cu un număr nenu
 
 msgid "- Updated the shortcut lists from the current Unigram source and identified built-in shortcuts not yet listed in Unigram's official Shortcuts.md."
 msgstr "Listele de comenzi rapide au fost actualizate din sursa curentă Unigram și au fost identificate comenzile rapide integrate care nu sunt încă enumerate în fișierul Shortcuts.md oficial al Unigram."
+
+#~ msgid ""
+#~ "- Ctrl+Shift+R is a new shortcut that moves the focus to the record button and switches it between voice and video messages.\n"
+#~ "- Removed Alt+P and Alt+E: use Unigram's own Ctrl+Shift+Space to play or pause the audio player in Unigram 13.0 and later, and Ctrl+Shift+W to close it in Unigram 11.14.1 and later.\n"
+#~ "- The \"Attach file\" shortcut is now Alt+Shift+A, because Unigram 13.0 and later use Ctrl+Shift+A to play the previous voice message or song in the audio player.\n"
+#~ "- The \"Interface language in Unigram\" list now has Portuguese (Brazil), Portuguese (Portugal) and Nepali, and a Portuguese choice saved before carries over.\n"
+#~ "- In Unigram 13.0 and later, a message whose file is downloading or uploading again starts with how far it is, such as \"5.0 / 50.0 MB\", or with a percentage for photos and streamed videos.\n"
+#~ "- The progress of a download started with Space is announced while the focus stays on the message, and the file transfer progress interval now counts from the last percentage announced.\n"
+#~ "- In Unigram 13.3 and later, Space on a message goes to Unigram, which plays or opens its media itself and opens the link of a link preview; UnigramPlus still handles Space on albums and round video messages.\n"
+#~ "- The message edit field is now announced with the chat or forum topic the message will be sent to, such as \"Message to Alice\"; this can be turned off in the UnigramPlus settings.\n"
+#~ "- Alt+M (navigation menu), Alt+Shift+M (Unigram settings), Alt+1 in the settings and other shortcuts that look for Unigram's buttons, such as Ctrl+Shift+R and Alt+Shift+A, now also work in Unigram 13.3 and later.\n"
+#~ "- Updated the Polish and Vietnamese translations."
+#~ msgstr ""
+#~ "- Ctrl+Shift+R este o scurtătură nouă care mută focusul pe butonul de înregistrare și îl comută între mesaje vocale și mesaje video.\n"
+#~ "- Au fost eliminate Alt+P și Alt+E: folosiți scurtăturile proprii ale Unigram, Ctrl+Shift+Space pentru a reda sau a pune pe pauză playerul audio în Unigram 13.0 și versiunile ulterioare și Ctrl+Shift+W pentru a-l închide în Unigram 11.14.1 și versiunile ulterioare.\n"
+#~ "- Scurtătura pentru atașarea unui fișier este acum Alt+Shift+A, deoarece Unigram 13.0 și versiunile ulterioare folosesc Ctrl+Shift+A pentru a reda mesajul vocal sau melodia anterioară din playerul audio.\n"
+#~ "- Lista „Limba interfeței în Unigram” include acum Portugheză (Brazilia), Portugheză (Portugalia) și Nepaleză, iar o alegere a limbii portugheze salvată anterior se păstrează.\n"
+#~ "- În Unigram 13.0 și versiunile ulterioare, un mesaj al cărui fișier se descarcă sau se încarcă începe din nou cu progresul, de exemplu „5.0 / 50.0 MB”, sau cu un procent pentru fotografii și videoclipurile redate în flux.\n"
+#~ "- Progresul unei descărcări pornite cu tasta Spațiu este anunțat cât timp focusul rămâne pe mesaj, iar intervalul de anunțare a progresului transferului de fișiere se numără acum de la ultimul procent anunțat.\n"
+#~ "- În Unigram 13.3 și versiunile ulterioare, tasta Spațiu pe un mesaj este lăsată în seama Unigram, care redă sau deschide singur conținutul media și deschide linkul unei previzualizări de link; UnigramPlus se ocupă în continuare de tasta Spațiu în albume și în mesajele video rotunde.\n"
+#~ "- Câmpul de editare a mesajului este acum anunțat împreună cu conversația sau subiectul de forum către care va fi trimis mesajul, de exemplu „Mesaj către Alice”; acest lucru poate fi dezactivat în setările UnigramPlus.\n"
+#~ "- Alt+M (meniul de navigare), Alt+Shift+M (setările Unigram), Alt+1 în setări și alte scurtături care caută butoanele Unigram, cum ar fi Ctrl+Shift+R și Alt+Shift+A, funcționează acum și în Unigram 13.3 și versiunile ulterioare.\n"
+#~ "- Au fost actualizate traducerile în poloneză și vietnameză."

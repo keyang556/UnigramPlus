@@ -5,7 +5,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: UnigramPlus 5.8.7\n"
+"Project-Id-Version: UnigramPlus 6.0.1beta1\n"
 "Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
 "POT-Creation-Date: 2023-12-14 22:48+0200\n"
 "PO-Revision-Date: 2023-12-15 17:29+0100\n"
@@ -18,30 +18,6 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
 "X-Generator: Poedit 3.4.1\n"
 "X-Poedit-Bookmarks: -1,116,-1,-1,-1,-1,-1,-1,-1,-1\n"
-
-#: changelog.py:5
-msgid ""
-"- Ctrl+Shift+R is a new shortcut that moves the focus to the record button and switches it between voice and video messages.\n"
-"- Removed Alt+P and Alt+E: use Unigram's own Ctrl+Shift+Space to play or pause the audio player in Unigram 13.0 and later, and Ctrl+Shift+W to close it in Unigram 11.14.1 and later.\n"
-"- The \"Attach file\" shortcut is now Alt+Shift+A, because Unigram 13.0 and later use Ctrl+Shift+A to play the previous voice message or song in the audio player.\n"
-"- The \"Interface language in Unigram\" list now has Portuguese (Brazil), Portuguese (Portugal) and Nepali, and a Portuguese choice saved before carries over.\n"
-"- In Unigram 13.0 and later, a message whose file is downloading or uploading again starts with how far it is, such as \"5.0 / 50.0 MB\", or with a percentage for photos and streamed videos.\n"
-"- The progress of a download started with Space is announced while the focus stays on the message, and the file transfer progress interval now counts from the last percentage announced.\n"
-"- In Unigram 13.3 and later, Space on a message goes to Unigram, which plays or opens its media itself and opens the link of a link preview; UnigramPlus still handles Space on albums and round video messages.\n"
-"- The message edit field is now announced with the chat or forum topic the message will be sent to, such as \"Message to Alice\"; this can be turned off in the UnigramPlus settings.\n"
-"- Alt+M (navigation menu), Alt+Shift+M (Unigram settings), Alt+1 in the settings and other shortcuts that look for Unigram's buttons, such as Ctrl+Shift+R and Alt+Shift+A, now also work in Unigram 13.3 and later.\n"
-"- Updated the Polish and Vietnamese translations."
-msgstr ""
-"- Ctrl+Shift+R je novi prečac koji premješta fokus na gumb za snimanje i prebacuje ga između glasovnih poruka i videoporuka.\n"
-"- Uklonjeni su Alt+P i Alt+E: koristite Unigramove prečace, Ctrl+Shift+Space za reprodukciju ili pauziranje reproduktora zvuka u Unigramu 13.0 i novijima te Ctrl+Shift+W za njegovo zatvaranje u Unigramu 11.14.1 i novijima.\n"
-"- Prečac \"Priloži datoteku\" sada je Alt+Shift+A jer Unigram 13.0 i noviji koriste Ctrl+Shift+A za reprodukciju prethodne glasovne poruke ili pjesme u reproduktoru zvuka.\n"
-"- Popis \"Jezik sučelja u Unigramu\" sada sadrži portugalski (Brazil), portugalski (Portugal) i nepalski, a prije spremljen odabir portugalskog se zadržava.\n"
-"- U Unigramu 13.0 i novijim verzijama poruka čija se datoteka preuzima ili šalje ponovno počinje napretkom, npr. \"5.0 / 50.0 MB\", ili postotkom za fotografije i videozapise koji se strujaju.\n"
-"- Napredak preuzimanja pokrenutog razmaknicom najavljuje se dok fokus ostaje na poruci, a interval najave napretka prijenosa datoteka sada se računa od posljednjeg najavljenog postotka.\n"
-"- U Unigramu 13.3 i novijim verzijama razmaknica na poruci prepušta se Unigramu, koji sam reproducira ili otvara njezine medije i otvara poveznicu iz pregleda poveznice; UnigramPlus i dalje obrađuje razmaknicu na albumima i okruglim video porukama.\n"
-"- Polje za uređivanje poruke sada se najavljuje s razgovorom ili temom foruma kojoj će poruka biti poslana, npr. \"Poruka za Alice\"; to se može isključiti u postavkama UnigramPlusa.\n"
-"- Alt+M (navigacijski izbornik), Alt+Shift+M (postavke Unigrama), Alt+1 u postavkama i drugi prečaci koji traže Unigramove gumbe, poput Ctrl+Shift+R i Alt+Shift+A, sada rade i u Unigramu 13.3 i novijima.\n"
-"- Ažurirani su poljski i vijetnamski prijevodi."
 
 msgid ""
 "- Space plays, opens and downloads the media of a message again in Unigram 13.0 and later, including voice messages.\n"
@@ -1049,6 +1025,108 @@ msgstr "Odgovor za %s"
 msgid "Announce the chat or topic a message will be sent to in the message edit field. When unchecked, version 5.4 behavior is used and the field is announced without it"
 msgstr "U polju za uređivanje poruke najavi razgovor ili temu kojoj će poruka biti poslana. Kad nije označeno, koristi se ponašanje verzije 5.4 i polje se najavljuje bez te informacije"
 
+msgid "Announce on chat list:"
+msgstr "Najavljuj na popisu razgovora:"
+
+msgid "Announce the roles such as \"Administrator\" and \"Owner\" on messages in communities"
+msgstr "Najavi fraze \"Administrator\" i \"Vlasnik\" na porukama u zajednicama"
+
+msgid "Announcement of message time and reactions is disabled."
+msgstr "Najava vremena poruke i reakcija je isključena."
+
+msgid "Announcement of message time and reactions is enabled."
+msgstr "Najava vremena poruke i reakcija je uključena."
+
+msgid "Fast forwards voice message"
+msgstr "Premotava glasovnu poruku naprijed"
+
+msgid "Media"
+msgstr "Mediji"
+
+msgid "Muted"
+msgstr "Utišano"
+
+msgid "Muted chat"
+msgstr "Utišani razgovor"
+
+msgid "Navigate to next chat in the list"
+msgstr "Otvara sljedeći razgovor na popisu"
+
+msgid "Navigate to previous chat in the list"
+msgstr "Otvara prethodni razgovor na popisu"
+
+msgid "Online status"
+msgstr "Status na mreži"
+
+msgid "Pinned"
+msgstr "Prikvačeno"
+
+msgid "Pinned chat"
+msgstr "Prikvačeni razgovor"
+
+msgid "Premium account"
+msgstr "Premium račun"
+
+msgid "Press \"Decline call\" button if there is an incoming call, \"End call\" button if a call is in progress or leave voice chat if it is active."
+msgstr "Pritišće \"Odbij poziv\" ako postoji dolazni poziv, gumb \"Završi poziv\" ako je poziv u tijeku ili napušta glasovni razgovor ako je aktivan."
+
+msgid "Repeat"
+msgstr "Ponovi"
+
+msgid "Rewinds voice message"
+msgstr "Premotava glasovnu poruku natrag"
+
+msgid "Saves file"
+msgstr "Sprema datoteku"
+
+msgid "Verified account"
+msgstr "Potvrđeni račun"
+
+msgid "online"
+msgstr "na mreži"
+
+msgid "The new version of UnigramPlus is not compatible with this version of NVDA. Please update NVDA first."
+msgstr "Nova verzija dodatka UnigramPlus nije kompatibilna s ovom verzijom NVDA-a. Najprije ažurirajte NVDA."
+
+msgid "Press \"More Options\" button in an open chat, voice chat, or call window"
+msgstr "Pritišće gumb \"Više mogućnosti\" u otvorenom razgovoru, glasovnom razgovoru ili prozoru poziva"
+
+msgid "Set voice message recording notification method as:"
+msgstr "Postavi način obavijesti pri snimanju glasovne poruke:"
+
+msgid "Copy messages with formatting preserved"
+msgstr "Kopira poruke uz očuvano oblikovanje"
+
+msgid "Message copied"
+msgstr "Poruka kopirana"
+
+msgid "Announces the time a message was sent or received, as well as a list of reactions. Double-clicking toggles the announcement mode for this information."
+msgstr "Najavljuje vrijeme slanja ili primanja poruke te popis reakcija. Dvostruki pritisak uključuje ili isključuje najavu ovih podataka."
+
+msgid "Move focus to the list of messages"
+msgstr "Premješta fokus na popis poruka"
+
+msgid "Move focus to the message edit field"
+msgstr "Premješta fokus na polje za uređivanje poruke"
+
+#: changelog.py:5
+msgid ""
+"- Based on Kostya Gladkiy's UnigramPlus 6.0.0. The features this fork added in versions 5.5 to 5.8.7 and their settings are kept; where both fixed the same problem, the code of 6.0.0 is used.\n"
+"- New from 6.0.0: \"Announce on chat list\" in the UnigramPlus settings, which chooses whether muted and pinned chats, Premium and verified accounts and the online status are announced in the chat list; Alt+Up and Alt+Down Arrow announce the chat they switch to; the focus returns to a channel message after its comments are closed; Space opens or downloads a file in lists of files; and the Bosnian translation.\n"
+"- Alt+P (play or pause the audio player), Alt+E (close it) and Alt+End (go to the end of the chat) work again, Alt+O presses the More options button, Ctrl+S saves the file of a message and Ctrl+Shift+C copies a message with its formatting. Ctrl+D also cancels a reply or an edit, and pressed twice it switches the voice message recording notification.\n"
+"- Fixed in the code of 6.0.0: its Ctrl+R started no recording in Unigram 13.3 and is left to Unigram again; Ctrl+Shift+C finds Copy, which Unigram 11.13.2 and later show with a new icon; buttons that show only an icon are named again; and messages are recognized again with \"Chinese (Traditional)\" as the interface language.\n"
+"- In Telegram Desktop the Telegram Desktop add-on is used when it is installed; otherwise Alt+1, Alt+2 and Alt+D move to the chats, the messages and the message field.\n"
+"- The unread count of a chat folder is always announced and the call buttons announce their own state, so the two settings for them are gone. Alt+2 no longer presses Unigram's Go to bottom button first, and in Unigram 13.0 to 13.2 Space no longer plays voice messages, which Unigram 13.3 plays itself.\n"
+"- Updated translations."
+msgstr ""
+"- Temelji se na dodatku UnigramPlus 6.0.0, čiji je autor Kostya Gladkiy. Značajke koje je ovaj ogranak dodao u verzijama od 5.5 do 5.8.7 i njihove postavke zadržane su; gdje su obje verzije ispravile isti problem, koristi se kod verzije 6.0.0.\n"
+"- Novo iz verzije 6.0.0: \"Najavljuj na popisu razgovora\" u postavkama UnigramPlusa, gdje se bira hoće li se na popisu razgovora najavljivati utišani i prikvačeni razgovori, Premium i potvrđeni računi te status na mreži; Alt+strelica gore i Alt+strelica dolje najavljuju razgovor na koji prebacuju; fokus se vraća na poruku kanala nakon zatvaranja njezinih komentara; razmaknica otvara ili preuzima datoteku na popisima datoteka; te bosanski prijevod.\n"
+"- Alt+P (reprodukcija ili pauza audioreproduktora), Alt+E (zatvaranje) i Alt+End (odlazak na kraj razgovora) ponovno rade, Alt+O pritišće gumb Više mogućnosti, Ctrl+S sprema datoteku poruke, a Ctrl+Shift+C kopira poruku s oblikovanjem. Ctrl+D također poništava odgovor ili uređivanje, a dvostrukim pritiskom mijenja obavijest pri snimanju glasovne poruke.\n"
+"- Ispravljeno u kodu verzije 6.0.0: njegov Ctrl+R u Unigramu 13.3 nije pokretao snimanje i ponovno je prepušten Unigramu; Ctrl+Shift+C pronalazi naredbu Kopiraj, koju Unigram 11.13.2 i noviji prikazuju s novom ikonom; gumbi koji prikazuju samo ikonu ponovno imaju naziv; a poruke se ponovno prepoznaju uz \"kineski (tradicionalni)\" kao jezik sučelja.\n"
+"- U Telegram Desktopu koristi se dodatak Telegram Desktop kada je instaliran; inače Alt+1, Alt+2 i Alt+D premještaju na razgovore, poruke i polje za poruku.\n"
+"- Broj nepročitanih u mapi razgovora uvijek se najavljuje, a gumbi poziva najavljuju vlastito stanje, pa su dvije postavke za njih uklonjene. Alt+2 više ne pritišće najprije Unigramov gumb Idi na dno, a u Unigramu od 13.0 do 13.2 razmaknica više ne reproducira glasovne poruke, koje Unigram 13.3 reproducira sam.\n"
+"- Ažurirani prijevodi."
+
 #~ msgid "Message copied"
 #~ msgstr "Poruka je kopirana"
 
@@ -1242,3 +1320,26 @@ msgstr "Vraćene su najave pri promjeni mape s brojem nepročitanih poruka razli
 
 msgid "- Updated the shortcut lists from the current Unigram source and identified built-in shortcuts not yet listed in Unigram's official Shortcuts.md."
 msgstr "Ažurirani su popisi prečaca prema trenutačnom izvornom kodu Unigrama te su označeni ugrađeni prečaci koji još nisu navedeni u službenoj datoteci Shortcuts.md za Unigram."
+
+#~ msgid ""
+#~ "- Ctrl+Shift+R is a new shortcut that moves the focus to the record button and switches it between voice and video messages.\n"
+#~ "- Removed Alt+P and Alt+E: use Unigram's own Ctrl+Shift+Space to play or pause the audio player in Unigram 13.0 and later, and Ctrl+Shift+W to close it in Unigram 11.14.1 and later.\n"
+#~ "- The \"Attach file\" shortcut is now Alt+Shift+A, because Unigram 13.0 and later use Ctrl+Shift+A to play the previous voice message or song in the audio player.\n"
+#~ "- The \"Interface language in Unigram\" list now has Portuguese (Brazil), Portuguese (Portugal) and Nepali, and a Portuguese choice saved before carries over.\n"
+#~ "- In Unigram 13.0 and later, a message whose file is downloading or uploading again starts with how far it is, such as \"5.0 / 50.0 MB\", or with a percentage for photos and streamed videos.\n"
+#~ "- The progress of a download started with Space is announced while the focus stays on the message, and the file transfer progress interval now counts from the last percentage announced.\n"
+#~ "- In Unigram 13.3 and later, Space on a message goes to Unigram, which plays or opens its media itself and opens the link of a link preview; UnigramPlus still handles Space on albums and round video messages.\n"
+#~ "- The message edit field is now announced with the chat or forum topic the message will be sent to, such as \"Message to Alice\"; this can be turned off in the UnigramPlus settings.\n"
+#~ "- Alt+M (navigation menu), Alt+Shift+M (Unigram settings), Alt+1 in the settings and other shortcuts that look for Unigram's buttons, such as Ctrl+Shift+R and Alt+Shift+A, now also work in Unigram 13.3 and later.\n"
+#~ "- Updated the Polish and Vietnamese translations."
+#~ msgstr ""
+#~ "- Ctrl+Shift+R je novi prečac koji premješta fokus na gumb za snimanje i prebacuje ga između glasovnih poruka i videoporuka.\n"
+#~ "- Uklonjeni su Alt+P i Alt+E: koristite Unigramove prečace, Ctrl+Shift+Space za reprodukciju ili pauziranje reproduktora zvuka u Unigramu 13.0 i novijima te Ctrl+Shift+W za njegovo zatvaranje u Unigramu 11.14.1 i novijima.\n"
+#~ "- Prečac \"Priloži datoteku\" sada je Alt+Shift+A jer Unigram 13.0 i noviji koriste Ctrl+Shift+A za reprodukciju prethodne glasovne poruke ili pjesme u reproduktoru zvuka.\n"
+#~ "- Popis \"Jezik sučelja u Unigramu\" sada sadrži portugalski (Brazil), portugalski (Portugal) i nepalski, a prije spremljen odabir portugalskog se zadržava.\n"
+#~ "- U Unigramu 13.0 i novijim verzijama poruka čija se datoteka preuzima ili šalje ponovno počinje napretkom, npr. \"5.0 / 50.0 MB\", ili postotkom za fotografije i videozapise koji se strujaju.\n"
+#~ "- Napredak preuzimanja pokrenutog razmaknicom najavljuje se dok fokus ostaje na poruci, a interval najave napretka prijenosa datoteka sada se računa od posljednjeg najavljenog postotka.\n"
+#~ "- U Unigramu 13.3 i novijim verzijama razmaknica na poruci prepušta se Unigramu, koji sam reproducira ili otvara njezine medije i otvara poveznicu iz pregleda poveznice; UnigramPlus i dalje obrađuje razmaknicu na albumima i okruglim video porukama.\n"
+#~ "- Polje za uređivanje poruke sada se najavljuje s razgovorom ili temom foruma kojoj će poruka biti poslana, npr. \"Poruka za Alice\"; to se može isključiti u postavkama UnigramPlusa.\n"
+#~ "- Alt+M (navigacijski izbornik), Alt+Shift+M (postavke Unigrama), Alt+1 u postavkama i drugi prečaci koji traže Unigramove gumbe, poput Ctrl+Shift+R i Alt+Shift+A, sada rade i u Unigramu 13.3 i novijima.\n"
+#~ "- Ažurirani su poljski i vijetnamski prijevodi."

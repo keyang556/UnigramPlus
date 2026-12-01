@@ -6,7 +6,7 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: UnigramPlus 5.8.7\n"
+"Project-Id-Version: UnigramPlus 6.0.1beta1\n"
 "Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
 "POT-Creation-Date: 2026-09-03 03:10+0630\n"
 "PO-Revision-Date: 2026-09-03 03:13+0630\n"
@@ -1004,30 +1004,6 @@ msgstr ""
 "ဤ add-on သည် Unigram အပလီကေးရှင်း၏ အဓိက အစိတ်အပိုင်းများမှတစ်ဆင့် အမြန်လမ်းညွှန်မှု၊ Chat မက်ဆေ့ဂျ်များနှင့် အဆင်ပြေသော အပြန်အလှန် ဆက်သွယ်မှုများအတွက် "
 "ကီးများစွာကို ပေါင်းထည့်ကာ Unigram တွင် အလုပ်လုပ်ရန် ပိုမိုလွယ်ကူစေမည့် သေးငယ်သော တိုးတက်မှုများစွာကိုလည်း ပေါင်းထည့်ထားသည်။"
 
-#: changelog.py:5
-msgid ""
-"- Ctrl+Shift+R is a new shortcut that moves the focus to the record button and switches it between voice and video messages.\n"
-"- Removed Alt+P and Alt+E: use Unigram's own Ctrl+Shift+Space to play or pause the audio player in Unigram 13.0 and later, and Ctrl+Shift+W to close it in Unigram 11.14.1 and later.\n"
-"- The \"Attach file\" shortcut is now Alt+Shift+A, because Unigram 13.0 and later use Ctrl+Shift+A to play the previous voice message or song in the audio player.\n"
-"- The \"Interface language in Unigram\" list now has Portuguese (Brazil), Portuguese (Portugal) and Nepali, and a Portuguese choice saved before carries over.\n"
-"- In Unigram 13.0 and later, a message whose file is downloading or uploading again starts with how far it is, such as \"5.0 / 50.0 MB\", or with a percentage for photos and streamed videos.\n"
-"- The progress of a download started with Space is announced while the focus stays on the message, and the file transfer progress interval now counts from the last percentage announced.\n"
-"- In Unigram 13.3 and later, Space on a message goes to Unigram, which plays or opens its media itself and opens the link of a link preview; UnigramPlus still handles Space on albums and round video messages.\n"
-"- The message edit field is now announced with the chat or forum topic the message will be sent to, such as \"Message to Alice\"; this can be turned off in the UnigramPlus settings.\n"
-"- Alt+M (navigation menu), Alt+Shift+M (Unigram settings), Alt+1 in the settings and other shortcuts that look for Unigram's buttons, such as Ctrl+Shift+R and Alt+Shift+A, now also work in Unigram 13.3 and later.\n"
-"- Updated the Polish and Vietnamese translations."
-msgstr ""
-"- Ctrl+Shift+R သည် focus ကို မှတ်တမ်းတင်ခလုတ်သို့ ရွှေ့ပြီး ၎င်းကို အသံမက်ဆေ့ဂျ်နှင့် ဗီဒီယိုမက်ဆေ့ဂျ်ကြား ပြောင်းပေးသော shortcut အသစ်ဖြစ်သည်။\n"
-"- Alt+P နှင့် Alt+E ကို ဖယ်ရှားလိုက်သည်- Unigram 13.0 နှင့်အထက်တွင် အသံဖွင့်စက်ကို ဖွင့်ရန် သို့မဟုတ် ခေတ္တရပ်ရန် Unigram ၏ Ctrl+Shift+Space ကို၊ Unigram 11.14.1 နှင့်အထက်တွင် ၎င်းကို ပိတ်ရန် Ctrl+Shift+W ကို အသုံးပြုပါ။\n"
-"- Unigram 13.0 နှင့်အထက်သည် အသံဖွင့်စက်ရှိ ယခင်အသံမက်ဆေ့ဂျ် သို့မဟုတ် သီချင်းကို ဖွင့်ရန် Ctrl+Shift+A ကို အသုံးပြုသောကြောင့် \"ဖိုင်တွဲ\" shortcut သည် ယခု Alt+Shift+A ဖြစ်သည်။\n"
-"- \"Unigram ၏ ကြားခံ ဘာသာစကား\" စာရင်းတွင် ယခု ပေါ်တူဂီ (ဘရာဇီး)၊ ပေါ်တူဂီ (ပေါ်တူဂီ) နှင့် နီပေါ ပါဝင်ပြီး ယခင်က သိမ်းထားသော ပေါ်တူဂီ ရွေးချယ်မှုကို ဆက်ထိန်းထားသည်။\n"
-"- Unigram 13.0 နှင့်အထက်တွင် ဖိုင်ကို ဒေါင်းလုဒ် သို့မဟုတ် အပ်လုဒ် လုပ်နေသော မက်ဆေ့ဂျ်သည် \"5.0 / 50.0 MB\" ကဲ့သို့ တိုးတက်မှုဖြင့် ပြန်လည်စတင်ပြီး ဓာတ်ပုံများနှင့် stream လုပ်သော ဗီဒီယိုများအတွက် ရာခိုင်နှုန်းဖြင့် စတင်သည်။\n"
-"- Space ဖြင့် စတင်သော ဒေါင်းလုဒ်၏ တိုးတက်မှုကို focus သည် မက်ဆေ့ဂျ်ပေါ်တွင် ရှိနေသရွေ့ ကြေညာပြီး ဖိုင်လွှဲပြောင်းမှု တိုးတက်မှု ကြေညာချက်ကြားကာလကို ယခု နောက်ဆုံးကြေညာခဲ့သော ရာခိုင်နှုန်းမှ စတင်ရေတွက်သည်။\n"
-"- Unigram 13.3 နှင့်အထက်တွင် မက်ဆေ့ဂျ်ပေါ်ရှိ Space ကို Unigram သို့ လွှဲပေးပြီး Unigram ကိုယ်တိုင် မီဒီယာကို ဖွင့်ခြင်း သို့မဟုတ် ပြသခြင်း ပြုလုပ်ကာ လင့်ခ်အစမ်းကြည့်ရှုမှု၏ လင့်ခ်ကို ဖွင့်ပေးသည်။ အယ်လ်ဘမ်များနှင့် အဝိုင်းပုံ ဗီဒီယိုမက်ဆေ့ဂျ်များတွင် Space ကို UnigramPlus က ဆက်လက် ကိုင်တွယ်သည်။\n"
-"- မက်ဆေ့ဂျ် တည်းဖြတ်အကွက်ကို ယခု \"Alice သို့ မက်ဆေ့ဂျ်\" ကဲ့သို့ မက်ဆေ့ဂျ်ပို့မည့် ချတ် သို့မဟုတ် ဖိုရမ်ခေါင်းစဉ်နှင့်အတူ ကြေညာသည်။ UnigramPlus ဆက်တင်များတွင် ၎င်းကို ပိတ်နိုင်သည်။\n"
-"- Alt+M (လမ်းညွှန်မီနူး)၊ Alt+Shift+M (Unigram ဆက်တင်များ)၊ ဆက်တင်များအတွင်းရှိ Alt+1 နှင့် Ctrl+Shift+R၊ Alt+Shift+A ကဲ့သို့ Unigram ၏ ခလုတ်များကို ရှာဖွေသည့် အခြား ဖြတ်လမ်းခလုတ်များသည် ယခု Unigram 13.3 နှင့်အထက်တွင်လည်း အလုပ်လုပ်ပါသည်။\n"
-"- ပိုလန်နှင့် ဗီယက်နမ် ဘာသာပြန်များကို အပ်ဒိတ်လုပ်ထားသည်။"
-
 msgid ""
 "- Space plays, opens and downloads the media of a message again in Unigram 13.0 and later, including voice messages.\n"
 "- Space no longer opens stickers or link previews in Unigram 13.0.1 and later.\n"
@@ -1108,3 +1084,125 @@ msgstr "%s ကို အကြောင်းပြန်ရန်"
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:395
 msgid "Announce the chat or topic a message will be sent to in the message edit field. When unchecked, version 5.4 behavior is used and the field is announced without it"
 msgstr "မက်ဆေ့ဂျ် တည်းဖြတ်အကွက်တွင် မက်ဆေ့ဂျ်ပို့မည့် ချတ် သို့မဟုတ် ခေါင်းစဉ်ကို ကြေညာပါ။ အမှတ်ခြစ်ဖြုတ်ထားပါက ဗားရှင်း 5.4 ၏ အပြုအမူကို အသုံးပြုပြီး အကွက်ကို ထိုအချက်မပါဘဲ ကြေညာသည်"
+
+msgid "Announce on chat list:"
+msgstr "ချတ်စာရင်းတွင် ကြေညာရန်:"
+
+msgid "Announce the roles such as \"Administrator\" and \"Owner\" on messages in communities"
+msgstr "လူမှုအသိုင်းအဝိုင်းများရှိ မက်ဆေ့ဂျ်များတွင် \"စီမံခန့်ခွဲသူ\" နှင့် \"ပိုင်ရှင်\" ဟူသော စကားလုံးများကို ကြေငြာပါ။"
+
+msgid "Announcement of message time and reactions is disabled."
+msgstr "မက်ဆေ့ချ်ပို့ခြင်း သို့မဟုတ် လက်ခံချိန်ပြသခြင်းနှင့် ထည့်သွင်းထားသော အီမိုဂျီများစာရင်းကို ပိတ်ထားသည်။"
+
+msgid "Announcement of message time and reactions is enabled."
+msgstr "မက်ဆေ့ချ်ပို့ခြင်း သို့မဟုတ် လက်ခံချိန်ပြသခြင်းနှင့် ထည့်သွင်းထားသော အီမိုဂျီများစာရင်းကို ဖွင့်ထားသည်။"
+
+msgid "Fast forwards voice message"
+msgstr "အသံမက်ဆေ့ဂျ်ကို အမြန်ပို့ပါ။"
+
+msgid "Media"
+msgstr "မီဒီယာ"
+
+msgid "Muted"
+msgstr "အသံပိတ်ထားသည်"
+
+msgid "Muted chat"
+msgstr "အသံပိတ်ထားသော ချတ်"
+
+msgid "Navigate to next chat in the list"
+msgstr "စာရင်းရှိ နောက်ချတ်သို့ သွားရန်"
+
+msgid "Navigate to previous chat in the list"
+msgstr "စာရင်းရှိ ယခင်ချတ်သို့ သွားရန်"
+
+msgid "Online status"
+msgstr "အွန်လိုင်းအခြေအနေ"
+
+msgid "Pinned"
+msgstr "ပင်ထိုးထားသည်"
+
+msgid "Pinned chat"
+msgstr "ပင်ထိုးထားသော ချတ်"
+
+msgid "Premium account"
+msgstr "Premium အကောင့်"
+
+msgid "Press \"Decline call\" button if there is an incoming call, \"End call\" button if a call is in progress or leave voice chat if it is active."
+msgstr "အဝင်ခေါ်ဆိုမှုတစ်ခုရှိလျှင် \"ခေါ်ဆိုမှုကို ငြင်းဆိုရန်\" ခလုတ်ကို နှိပ်ပါ၊ ခေါ်ဆိုမှုတစ်ခုလုပ်ဆောင်နေပါက သို့မဟုတ် အသုံးပြုနေပါက အသံချတ်မှ ထွက်ခွာပါ။"
+
+msgid "Repeat"
+msgstr "ထပ်လုပ်ရန်"
+
+msgid "Rewinds voice message"
+msgstr "အသံမက်ဆေ့ဂျ်ကို ပြန်ရစ်ပါ။"
+
+msgid "Saves file"
+msgstr "ဖိုင်ကို သိမ်းသည်"
+
+msgid "Verified account"
+msgstr "အတည်ပြုထားသော အကောင့်"
+
+msgid "online"
+msgstr "အွန်လိုင်း"
+
+msgid "Press \"More Options\" button in an open chat, voice chat, or call window"
+msgstr "ဖွင့်ထားသော ချတ်၊ အသံချတ် သို့မဟုတ် ခေါ်ဆိုမှုဝင်းဒိုးတွင် \"နောက်ထပ်ရွေးချယ်စရာများ\" ခလုတ်ကို နှိပ်သည်"
+
+msgid "Set voice message recording notification method as:"
+msgstr "အသံမက်ဆေ့ချ် မှတ်တမ်းတင်ခြင်း အသိပေးနည်းကို သတ်မှတ်ရန်:"
+
+msgid "Copy messages with formatting preserved"
+msgstr "ပုံစံချထားမှုကို ထိန်းသိမ်း၍ မက်ဆေ့ချ်များကို ကူးယူရန်"
+
+msgid "Message copied"
+msgstr "မက်ဆေ့ချ်ကို ကူးယူပြီးပါပြီ"
+
+msgid "Go to the end"
+msgstr "အဆုံးသို့ သွားရန်"
+
+msgid "Move focus to the list of messages"
+msgstr "မက်ဆေ့ချ်စာရင်းသို့ ဖိုကပ်စ်ကို ရွှေ့ရန်"
+
+msgid "Move focus to the message edit field"
+msgstr "မက်ဆေ့ချ် တည်းဖြတ်ကွက်သို့ ဖိုကပ်စ်ကို ရွှေ့ရန်"
+
+#: changelog.py:5
+msgid ""
+"- Based on Kostya Gladkiy's UnigramPlus 6.0.0. The features this fork added in versions 5.5 to 5.8.7 and their settings are kept; where both fixed the same problem, the code of 6.0.0 is used.\n"
+"- New from 6.0.0: \"Announce on chat list\" in the UnigramPlus settings, which chooses whether muted and pinned chats, Premium and verified accounts and the online status are announced in the chat list; Alt+Up and Alt+Down Arrow announce the chat they switch to; the focus returns to a channel message after its comments are closed; Space opens or downloads a file in lists of files; and the Bosnian translation.\n"
+"- Alt+P (play or pause the audio player), Alt+E (close it) and Alt+End (go to the end of the chat) work again, Alt+O presses the More options button, Ctrl+S saves the file of a message and Ctrl+Shift+C copies a message with its formatting. Ctrl+D also cancels a reply or an edit, and pressed twice it switches the voice message recording notification.\n"
+"- Fixed in the code of 6.0.0: its Ctrl+R started no recording in Unigram 13.3 and is left to Unigram again; Ctrl+Shift+C finds Copy, which Unigram 11.13.2 and later show with a new icon; buttons that show only an icon are named again; and messages are recognized again with \"Chinese (Traditional)\" as the interface language.\n"
+"- In Telegram Desktop the Telegram Desktop add-on is used when it is installed; otherwise Alt+1, Alt+2 and Alt+D move to the chats, the messages and the message field.\n"
+"- The unread count of a chat folder is always announced and the call buttons announce their own state, so the two settings for them are gone. Alt+2 no longer presses Unigram's Go to bottom button first, and in Unigram 13.0 to 13.2 Space no longer plays voice messages, which Unigram 13.3 plays itself.\n"
+"- Updated translations."
+msgstr ""
+"- Kostya Gladkiy ၏ UnigramPlus 6.0.0 ကို အခြေခံထားသည်။ ဤ fork က ဗားရှင်း 5.5 မှ 5.8.7 အထိ ထည့်ခဲ့သော လုပ်ဆောင်ချက်များနှင့် ၎င်းတို့၏ ဆက်တင်များကို ဆက်ထားသည်။ ဗားရှင်းနှစ်ခုလုံးက ပြဿနာတစ်ခုတည်းကို ပြင်ဆင်ခဲ့သည့်နေရာတွင် 6.0.0 ၏ ကုဒ်ကို အသုံးပြုသည်။\n"
+"- 6.0.0 မှ အသစ်များ- UnigramPlus ဆက်တင်များရှိ \"ချတ်စာရင်းတွင် ကြေညာရန်\" ဖြင့် ချတ်စာရင်းတွင် အသံပိတ်ထားသော နှင့် ပင်ထိုးထားသော ချတ်များ၊ Premium နှင့် အတည်ပြုထားသော အကောင့်များ၊ အွန်လိုင်းအခြေအနေကို ကြေညာမည်လား ရွေးနိုင်သည်။ Alt+အပေါ်မြား နှင့် Alt+အောက်မြား သည် ပြောင်းသွားသော ချတ်ကို ကြေညာသည်။ ချန်နယ်မက်ဆေ့ချ်၏ မှတ်ချက်များကို ပိတ်ပြီးနောက် ဖိုကပ်စ်သည် ထိုမက်ဆေ့ချ်သို့ ပြန်လာသည်။ ဖိုင်စာရင်းများတွင် Space သည် ဖိုင်ကို ဖွင့်သည် သို့မဟုတ် ဒေါင်းလုဒ်လုပ်သည်။ ဘော့စနီးယား ဘာသာပြန်လည်း ပါဝင်သည်။\n"
+"- Alt+P (အသံဖွင့်စက်ကို ဖွင့်ရန် သို့မဟုတ် ခဏရပ်ရန်)၊ Alt+E (ပိတ်ရန်) နှင့် Alt+End (ချတ်၏ အဆုံးသို့ သွားရန်) တို့ ပြန်အလုပ်လုပ်ပြီ။ Alt+O သည် နောက်ထပ်ရွေးချယ်စရာများ ခလုတ်ကို နှိပ်သည်၊ Ctrl+S သည် မက်ဆေ့ချ်၏ ဖိုင်ကို သိမ်းသည်၊ Ctrl+Shift+C သည် မက်ဆေ့ချ်ကို ပုံစံချထားမှုနှင့်အတူ ကူးယူသည်။ Ctrl+D သည် ပြန်ကြားချက် သို့မဟုတ် တည်းဖြတ်မှုကိုလည်း ပယ်ဖျက်သည်၊ နှစ်ချက်နှိပ်ပါက အသံမက်ဆေ့ချ် မှတ်တမ်းတင်ခြင်း အသိပေးချက်ကို ပြောင်းသည်။\n"
+"- 6.0.0 ၏ ကုဒ်တွင် ပြင်ဆင်ထားသည်- ၎င်း၏ Ctrl+R သည် Unigram 13.3 တွင် မှတ်တမ်းတင်ခြင်း မစတင်ခဲ့သဖြင့် Unigram သို့ ပြန်လွှဲပေးထားသည်။ Unigram 11.13.2 နှင့် နောက်ပိုင်းက အိုင်ကွန်အသစ်ဖြင့် ပြသသော Copy ကို Ctrl+Shift+C က ရှာတွေ့သည်။ အိုင်ကွန်သာ ပြသသော ခလုတ်များကို အမည် ပြန်ပေးထားသည်။ \"တရုတ် (ရိုးရာ)\" ကို အင်တာဖေ့စ်ဘာသာစကားအဖြစ် ထားလျှင် မက်ဆေ့ချ်များကို ပြန်လည် မှတ်မိသည်။\n"
+"- Telegram Desktop တွင် Telegram Desktop add-on ကို ထည့်သွင်းထားပါက ၎င်းကို အသုံးပြုသည်။ မဟုတ်ပါက Alt+1၊ Alt+2 နှင့် Alt+D တို့သည် ချတ်များ၊ မက်ဆေ့ချ်များနှင့် မက်ဆေ့ချ်ကွက်သို့ ရွှေ့သည်။\n"
+"- ချတ်ဖိုင်တွဲ၏ မဖတ်ရသေးသော အရေအတွက်ကို အမြဲကြေညာပြီး ခေါ်ဆိုမှုခလုတ်များက ၎င်းတို့၏ အခြေအနေကို ကိုယ်တိုင် ကြေညာသောကြောင့် ၎င်းတို့အတွက် ဆက်တင်နှစ်ခုကို ဖယ်ရှားလိုက်သည်။ Alt+2 သည် Unigram ၏ အောက်ဆုံးသို့သွားရန် ခလုတ်ကို ဦးစွာ မနှိပ်တော့ပါ၊ Unigram 13.0 မှ 13.2 တွင် Space သည် အသံမက်ဆေ့ချ်များကို မဖွင့်တော့ပါ၊ Unigram 13.3 က ကိုယ်တိုင် ဖွင့်သည်။\n"
+"- ဘာသာပြန်များကို အပ်ဒိတ်လုပ်ထားသည်။"
+
+#~ msgid ""
+#~ "- Ctrl+Shift+R is a new shortcut that moves the focus to the record button and switches it between voice and video messages.\n"
+#~ "- Removed Alt+P and Alt+E: use Unigram's own Ctrl+Shift+Space to play or pause the audio player in Unigram 13.0 and later, and Ctrl+Shift+W to close it in Unigram 11.14.1 and later.\n"
+#~ "- The \"Attach file\" shortcut is now Alt+Shift+A, because Unigram 13.0 and later use Ctrl+Shift+A to play the previous voice message or song in the audio player.\n"
+#~ "- The \"Interface language in Unigram\" list now has Portuguese (Brazil), Portuguese (Portugal) and Nepali, and a Portuguese choice saved before carries over.\n"
+#~ "- In Unigram 13.0 and later, a message whose file is downloading or uploading again starts with how far it is, such as \"5.0 / 50.0 MB\", or with a percentage for photos and streamed videos.\n"
+#~ "- The progress of a download started with Space is announced while the focus stays on the message, and the file transfer progress interval now counts from the last percentage announced.\n"
+#~ "- In Unigram 13.3 and later, Space on a message goes to Unigram, which plays or opens its media itself and opens the link of a link preview; UnigramPlus still handles Space on albums and round video messages.\n"
+#~ "- The message edit field is now announced with the chat or forum topic the message will be sent to, such as \"Message to Alice\"; this can be turned off in the UnigramPlus settings.\n"
+#~ "- Alt+M (navigation menu), Alt+Shift+M (Unigram settings), Alt+1 in the settings and other shortcuts that look for Unigram's buttons, such as Ctrl+Shift+R and Alt+Shift+A, now also work in Unigram 13.3 and later.\n"
+#~ "- Updated the Polish and Vietnamese translations."
+#~ msgstr ""
+#~ "- Ctrl+Shift+R သည် focus ကို မှတ်တမ်းတင်ခလုတ်သို့ ရွှေ့ပြီး ၎င်းကို အသံမက်ဆေ့ဂျ်နှင့် ဗီဒီယိုမက်ဆေ့ဂျ်ကြား ပြောင်းပေးသော shortcut အသစ်ဖြစ်သည်။\n"
+#~ "- Alt+P နှင့် Alt+E ကို ဖယ်ရှားလိုက်သည်- Unigram 13.0 နှင့်အထက်တွင် အသံဖွင့်စက်ကို ဖွင့်ရန် သို့မဟုတ် ခေတ္တရပ်ရန် Unigram ၏ Ctrl+Shift+Space ကို၊ Unigram 11.14.1 နှင့်အထက်တွင် ၎င်းကို ပိတ်ရန် Ctrl+Shift+W ကို အသုံးပြုပါ။\n"
+#~ "- Unigram 13.0 နှင့်အထက်သည် အသံဖွင့်စက်ရှိ ယခင်အသံမက်ဆေ့ဂျ် သို့မဟုတ် သီချင်းကို ဖွင့်ရန် Ctrl+Shift+A ကို အသုံးပြုသောကြောင့် \"ဖိုင်တွဲ\" shortcut သည် ယခု Alt+Shift+A ဖြစ်သည်။\n"
+#~ "- \"Unigram ၏ ကြားခံ ဘာသာစကား\" စာရင်းတွင် ယခု ပေါ်တူဂီ (ဘရာဇီး)၊ ပေါ်တူဂီ (ပေါ်တူဂီ) နှင့် နီပေါ ပါဝင်ပြီး ယခင်က သိမ်းထားသော ပေါ်တူဂီ ရွေးချယ်မှုကို ဆက်ထိန်းထားသည်။\n"
+#~ "- Unigram 13.0 နှင့်အထက်တွင် ဖိုင်ကို ဒေါင်းလုဒ် သို့မဟုတ် အပ်လုဒ် လုပ်နေသော မက်ဆေ့ဂျ်သည် \"5.0 / 50.0 MB\" ကဲ့သို့ တိုးတက်မှုဖြင့် ပြန်လည်စတင်ပြီး ဓာတ်ပုံများနှင့် stream လုပ်သော ဗီဒီယိုများအတွက် ရာခိုင်နှုန်းဖြင့် စတင်သည်။\n"
+#~ "- Space ဖြင့် စတင်သော ဒေါင်းလုဒ်၏ တိုးတက်မှုကို focus သည် မက်ဆေ့ဂျ်ပေါ်တွင် ရှိနေသရွေ့ ကြေညာပြီး ဖိုင်လွှဲပြောင်းမှု တိုးတက်မှု ကြေညာချက်ကြားကာလကို ယခု နောက်ဆုံးကြေညာခဲ့သော ရာခိုင်နှုန်းမှ စတင်ရေတွက်သည်။\n"
+#~ "- Unigram 13.3 နှင့်အထက်တွင် မက်ဆေ့ဂျ်ပေါ်ရှိ Space ကို Unigram သို့ လွှဲပေးပြီး Unigram ကိုယ်တိုင် မီဒီယာကို ဖွင့်ခြင်း သို့မဟုတ် ပြသခြင်း ပြုလုပ်ကာ လင့်ခ်အစမ်းကြည့်ရှုမှု၏ လင့်ခ်ကို ဖွင့်ပေးသည်။ အယ်လ်ဘမ်များနှင့် အဝိုင်းပုံ ဗီဒီယိုမက်ဆေ့ဂျ်များတွင် Space ကို UnigramPlus က ဆက်လက် ကိုင်တွယ်သည်။\n"
+#~ "- မက်ဆေ့ဂျ် တည်းဖြတ်အကွက်ကို ယခု \"Alice သို့ မက်ဆေ့ဂျ်\" ကဲ့သို့ မက်ဆေ့ဂျ်ပို့မည့် ချတ် သို့မဟုတ် ဖိုရမ်ခေါင်းစဉ်နှင့်အတူ ကြေညာသည်။ UnigramPlus ဆက်တင်များတွင် ၎င်းကို ပိတ်နိုင်သည်။\n"
+#~ "- Alt+M (လမ်းညွှန်မီနူး)၊ Alt+Shift+M (Unigram ဆက်တင်များ)၊ ဆက်တင်များအတွင်းရှိ Alt+1 နှင့် Ctrl+Shift+R၊ Alt+Shift+A ကဲ့သို့ Unigram ၏ ခလုတ်များကို ရှာဖွေသည့် အခြား ဖြတ်လမ်းခလုတ်များသည် ယခု Unigram 13.3 နှင့်အထက်တွင်လည်း အလုပ်လုပ်ပါသည်။\n"
+#~ "- ပိုလန်နှင့် ဗီယက်နမ် ဘာသာပြန်များကို အပ်ဒိတ်လုပ်ထားသည်။"

@@ -22,7 +22,7 @@ wheels = [
 
 [[package]]
 name = "unigramplus"
-version = "6.0.0"
+version = "6.0.1b1"
 source = { virtual = "." }
 dependencies = [
     { name = "markdown" },

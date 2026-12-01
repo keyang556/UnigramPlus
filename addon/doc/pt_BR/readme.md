@@ -44,8 +44,11 @@ E lembre-se que todos que leram este post pensaram que alguém definitivamente a
 | **Ctrl+Alt+Home** | Unigram (não documentado) | Primeira conversa |
 | **Ctrl+Alt+End** | Unigram (não documentado) | Última conversa |
 | **Ctrl+Alt+Up/Down** | UnigramPlus | Ir para a conversa seguinte ou anterior com menções não lidas |
+| **ALT+Down Arrow** | UnigramPlus | Ir para a próxima conversa da lista |
+| **ALT+Up Arrow** | UnigramPlus | Ir para a conversa anterior da lista |
 | **ALT+1** | UnigramPlus | Mover o foco para a lista de conversação |
 | **ALT+2** | UnigramPlus | Move focus to the last message in an open chat |
+| **ALT+End** | UnigramPlus | Ir para o fim |
 | **ALT+3** | UnigramPlus | Mover o foco para o rótulo de 'mensagens não lidas |
 | **ALT+4** | UnigramPlus | Move focus to list of chat folders |
 | **ALT+5** | UnigramPlus | Move focus to open profile |
@@ -108,6 +111,7 @@ E lembre-se que todos que leram este post pensaram que alguém definitivamente a
 |---|---|---|
 | **Space** | UnigramPlus | Play or stop the focused voice or video message, or open media attached to the message |
 | **Ctrl+C** | UnigramPlus | Copy the message if it contains text. If the focus is on a link, the link will be copied |
+| **Ctrl+Shift+C** | UnigramPlus | Copiar mensagem se contiver texto |
 | **ALT+Q** | UnigramPlus | Pressione o botão "Visão instantânea", se estiver contido na mensagem actual |
 | **ALT+Delete** | UnigramPlus | Excluir uma mensagem ou conversa |
 | **Shift+Delete** | UnigramPlus | Excluir mensagem ou conversa de ambos os lados |
@@ -118,7 +122,7 @@ E lembre-se que todos que leram este post pensaram que alguém definitivamente a
 | **Backspace** | UnigramPlus | Editar mensagem |
 | **ALT+Shift+R** | UnigramPlus | Marcar conversa como lida |
 | **Ctrl+Space** | UnigramPlus | Alternar para o modo de seleção |
-| **Unassigned** | UnigramPlus | Salvar arquivo como... |
+| **Ctrl+S** | UnigramPlus | Salva o arquivo |
 | **Unassigned** | UnigramPlus | Pin a message or chat |
 | **Left Arrow** | UnigramPlus | Announce the original message, the message that was replied to |
 | **Right Arrow** | UnigramPlus | Move to the next media attachment in the focused message |
@@ -142,8 +146,10 @@ E lembre-se que todos que leram este post pensaram que alguém definitivamente a
 | Atalho | Categoria | Ação |
 |---|---|---|
 | **Ctrl+Shift+Space** | Unigram (não documentado) | Reproduzir/pausar a mensagem de voz que está actualmente a tocar |
+| **ALT+P** | UnigramPlus | Reproduzir/pausar a mensagem de voz que está actualmente a tocar |
 | **ALT+S** | UnigramPlus | Aumentar/diminuir a velocidade de reprodução de mensagens de voz |
 | **Ctrl+Shift+W** | Unigram (não documentado) | Fechar o leitor de áudio |
+| **ALT+E** | UnigramPlus | Fechar o leitor de áudio |
 | **Ctrl+Shift+A** | Unigram (não documentado) | Reproduzir a mensagem de voz ou a música anterior no player de áudio |
 | **Ctrl+Shift+D** | Unigram (não documentado) | Reproduzir a mensagem de voz ou a música seguinte no player de áudio |
 | **NVDA+ALT+R** | UnigramPlus | Convert voice message to text |
@@ -190,6 +196,7 @@ E lembre-se que todos que leram este post pensaram que alguém definitivamente a
 | **ALT+T** | UnigramPlus | Anunciar o nome e o status de uma conversa aberta |
 | **NVDA+Alt+V** | UnigramPlus | Abrir informações de versão do Unigram e do UnigramPlus em uma janela somente leitura |
 | **ALT+M** | UnigramPlus | Abrir menu de navegação |
+| **ALT+O** | UnigramPlus | Prima o botão "Mais Opções" numa conversação aberta, conversa por voz, ou janela de chamada |
 | **ALT+Shift+M** | UnigramPlus | Abrir as configurações do Unigram |
 | **ALT+Shift+P** | UnigramPlus | Abrir o perfil da conversa atual |
 | **ALT+L** | UnigramPlus | Enable automatic reading of new messages in the current chat |
@@ -200,6 +207,16 @@ E lembre-se que todos que leram este post pensaram que alguém definitivamente a
 <!-- shortcut-table-end -->
 
 ## Lista de alterações:
+
+### Versão 6.0.1beta1
+
+* Baseada no UnigramPlus 6.0.0 de Kostya Gladkiy. Os recursos que este fork adicionou nas versões 5.5 a 5.8.7 e suas configurações foram mantidos; onde as duas corrigiram o mesmo problema, é usado o código da 6.0.0.
+* Novidades da 6.0.0: "Anunciar na lista de conversas" nas configurações do UnigramPlus, que escolhe se a lista de conversas anuncia conversas silenciadas e fixadas, contas Premium e verificadas e o status online; Alt+seta para cima e Alt+seta para baixo anunciam a conversa para a qual mudam; o foco volta para a mensagem de um canal depois que seus comentários são fechados; Espaço abre ou baixa um arquivo em listas de arquivos; e a tradução para o bósnio.
+* Alt+P (reproduzir ou pausar o player de áudio), Alt+E (fechá-lo) e Alt+End (ir para o fim da conversa) voltam a funcionar, Alt+O pressiona o botão Mais opções, Ctrl+S salva o arquivo de uma mensagem e Ctrl+Shift+C copia uma mensagem com a formatação. Ctrl+D também cancela uma resposta ou edição e, pressionado duas vezes, alterna a notificação de gravação de mensagens de voz.
+* Corrigido no código da 6.0.0: o seu Ctrl+R não iniciava nenhuma gravação no Unigram 13.3 e volta a ficar a cargo do Unigram; Ctrl+Shift+C encontra Copiar, que o Unigram 11.13.2 e posteriores mostram com um ícone novo; os botões que mostram apenas um ícone voltam a ter nome; e as mensagens voltam a ser reconhecidas com "Chinês (Tradicional)" como idioma da interface.
+* No Telegram Desktop é usado o complemento Telegram Desktop quando ele está instalado; caso contrário, Alt+1, Alt+2 e Alt+D levam às conversas, às mensagens e ao campo da mensagem.
+* O número de não lidas de uma pasta de conversas é sempre anunciado e os botões de chamada anunciam o próprio estado, por isso as duas configurações para eles foram removidas. Alt+2 não pressiona mais primeiro o botão Ir para o final do Unigram, e no Unigram 13.0 a 13.2 o Espaço não reproduz mais mensagens de voz, que o Unigram 13.3 reproduz sozinho.
+* Traduções atualizadas.
 
 ### Versão 5.8.7
 

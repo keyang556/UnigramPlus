@@ -47,8 +47,11 @@ I zapamtite da su svi koji su pročitali ovaj red mislili da će netko sigurno p
 | **Ctrl+Alt+Home** | Unigram (nedokumentirano) | Prvi razgovor |
 | **Ctrl+Alt+End** | Unigram (nedokumentirano) | Posljednji razgovor |
 | **Ctrl+Alt+Up/Down** | UnigramPlus | Premješta se na sljedeći ili prethodni razgovor s nepročitanim spominjanjima |
+| **ALT+Down Arrow** | UnigramPlus | Otvara sljedeći razgovor na popisu |
+| **ALT+Up Arrow** | UnigramPlus | Otvara prethodni razgovor na popisu |
 | **ALT+1** | UnigramPlus | Premješta fokus na popis razgovora |
 | **ALT+2** | UnigramPlus | Premješta fokus na posljednju poruku u otvorenom razgovoru |
+| **ALT+End** | UnigramPlus | Idi do kraja |
 | **ALT+3** | UnigramPlus | Premješta fokus na oznaku "nepročitane poruke" |
 | **ALT+4** | UnigramPlus | Premješta fokus na popis mapa razgovora |
 | **ALT+5** | UnigramPlus | Premješta fokus na otvoreni profil |
@@ -111,6 +114,7 @@ I zapamtite da su svi koji su pročitali ovaj red mislili da će netko sigurno p
 |---|---|---|
 | **Space** | UnigramPlus | Play or stop the focused voice or video message, or open media attached to the message |
 | **Ctrl+C** | UnigramPlus | Kopira poruku ako sadrži tekst. Ako je fokus na poveznici, poveznica će se kopirati |
+| **Ctrl+Shift+C** | UnigramPlus | Kopira poruke uz očuvano oblikovanje |
 | **ALT+Q** | UnigramPlus | Pritišće gumb "Trenutni prikaz", ako je uključen u trenutnu poruku |
 | **ALT+Delete** | UnigramPlus | Briše poruku ili razgovor |
 | **Shift+Delete** | UnigramPlus | Briše poruku ili razgovor za obje strane |
@@ -121,7 +125,7 @@ I zapamtite da su svi koji su pročitali ovaj red mislili da će netko sigurno p
 | **Backspace** | UnigramPlus | Uređuje poruku |
 | **ALT+Shift+R** | UnigramPlus | Označava razgovor kao pročitan |
 | **Ctrl+Space** | UnigramPlus | Prebacuje na način odabira |
-| **Unassigned** | UnigramPlus | Spremi datoteku kao... |
+| **Ctrl+S** | UnigramPlus | Sprema datoteku |
 | **Unassigned** | UnigramPlus | Prikvačuje poruku ili razgovor |
 | **Left Arrow** | UnigramPlus | Najavljuje izvornu poruku, onu na koju je odgovoreno |
 | **Right Arrow** | UnigramPlus | Move to the next media attachment in the focused message |
@@ -145,8 +149,10 @@ I zapamtite da su svi koji su pročitali ovaj red mislili da će netko sigurno p
 | Prečac | Kategorija | Radnja |
 |---|---|---|
 | **Ctrl+Shift+Space** | Unigram (nedokumentirano) | Reproducira/pauzira glasovnu poruku koja se trenutno reproducira |
+| **ALT+P** | UnigramPlus | Reproducira/pauzira glasovnu poruku koja se trenutno reproducira |
 | **ALT+S** | UnigramPlus | Povećava/smanjuje reprodukciju glasovnih poruka |
 | **Ctrl+Shift+W** | Unigram (nedokumentirano) | Zatvara reproduktor zvuka |
+| **ALT+E** | UnigramPlus | Zatvara reproduktor zvuka |
 | **Ctrl+Shift+A** | Unigram (nedokumentirano) | Reproducira prethodnu glasovnu poruku ili pjesmu u reproduktoru zvuka |
 | **Ctrl+Shift+D** | Unigram (nedokumentirano) | Reproducira sljedeću glasovnu poruku ili pjesmu u reproduktoru zvuka |
 | **NVDA+ALT+R** | UnigramPlus | Pretvara glasovnu poruku u tekst |
@@ -193,6 +199,7 @@ I zapamtite da su svi koji su pročitali ovaj red mislili da će netko sigurno p
 | **ALT+T** | UnigramPlus | Najavljuje naziv i status otvorenog razgovora |
 | **NVDA+Alt+V** | UnigramPlus | Otvori podatke o verziji programa Unigram i dodatka UnigramPlus u prozoru samo za čitanje |
 | **ALT+M** | UnigramPlus | Otvara navigacijski izbornik |
+| **ALT+O** | UnigramPlus | Pritišće gumb "Više mogućnosti" u otvorenom razgovoru, glasovnom razgovoru ili prozoru poziva |
 | **ALT+Shift+M** | UnigramPlus | Otvara postavke Unigrama |
 | **ALT+Shift+P** | UnigramPlus | Otvara profil trenutnog razgovora |
 | **ALT+L** | UnigramPlus | Omogućava automatsko čitanje novih poruka u trenutnom razgovoru |
@@ -203,6 +210,16 @@ I zapamtite da su svi koji su pročitali ovaj red mislili da će netko sigurno p
 <!-- shortcut-table-end -->
 
 ##Popis promjena:
+
+### Verzija 6.0.1beta1
+
+* Temelji se na dodatku UnigramPlus 6.0.0, čiji je autor Kostya Gladkiy. Značajke koje je ovaj ogranak dodao u verzijama od 5.5 do 5.8.7 i njihove postavke zadržane su; gdje su obje verzije ispravile isti problem, koristi se kod verzije 6.0.0.
+* Novo iz verzije 6.0.0: "Najavljuj na popisu razgovora" u postavkama UnigramPlusa, gdje se bira hoće li se na popisu razgovora najavljivati utišani i prikvačeni razgovori, Premium i potvrđeni računi te status na mreži; Alt+strelica gore i Alt+strelica dolje najavljuju razgovor na koji prebacuju; fokus se vraća na poruku kanala nakon zatvaranja njezinih komentara; razmaknica otvara ili preuzima datoteku na popisima datoteka; te bosanski prijevod.
+* Alt+P (reprodukcija ili pauza audioreproduktora), Alt+E (zatvaranje) i Alt+End (odlazak na kraj razgovora) ponovno rade, Alt+O pritišće gumb Više mogućnosti, Ctrl+S sprema datoteku poruke, a Ctrl+Shift+C kopira poruku s oblikovanjem. Ctrl+D također poništava odgovor ili uređivanje, a dvostrukim pritiskom mijenja obavijest pri snimanju glasovne poruke.
+* Ispravljeno u kodu verzije 6.0.0: njegov Ctrl+R u Unigramu 13.3 nije pokretao snimanje i ponovno je prepušten Unigramu; Ctrl+Shift+C pronalazi naredbu Kopiraj, koju Unigram 11.13.2 i noviji prikazuju s novom ikonom; gumbi koji prikazuju samo ikonu ponovno imaju naziv; a poruke se ponovno prepoznaju uz "kineski (tradicionalni)" kao jezik sučelja.
+* U Telegram Desktopu koristi se dodatak Telegram Desktop kada je instaliran; inače Alt+1, Alt+2 i Alt+D premještaju na razgovore, poruke i polje za poruku.
+* Broj nepročitanih u mapi razgovora uvijek se najavljuje, a gumbi poziva najavljuju vlastito stanje, pa su dvije postavke za njih uklonjene. Alt+2 više ne pritišće najprije Unigramov gumb Idi na dno, a u Unigramu od 13.0 do 13.2 razmaknica više ne reproducira glasovne poruke, koje Unigram 13.3 reproducira sam.
+* Ažurirani prijevodi.
 
 ### Verzija 5.8.7
 

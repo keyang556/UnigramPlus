@@ -39,8 +39,11 @@ UnigramPlus 的音效檔案位於附加元件的 `appModules\media` 資料夾。
 | **Ctrl+Alt+Home** | Unigram（官方說明未列出） | 第一個聊天室 |
 | **Ctrl+Alt+End** | Unigram（官方說明未列出） | 最後一個聊天室 |
 | **Ctrl+Alt+Up/Down** | UnigramPlus | 移到下一個或上一個含未讀提及的聊天 |
+| **ALT+Down Arrow** | UnigramPlus | 切換到清單中的下一個聊天 |
+| **ALT+Up Arrow** | UnigramPlus | 切換到清單中的上一個聊天 |
 | **ALT+1** | UnigramPlus | 將焦點移到聊天清單 |
 | **ALT+2** | UnigramPlus | 將焦點移到已開啟聊天中的最後一則訊息 |
+| **ALT+End** | UnigramPlus | 移至結尾 |
 | **ALT+3** | UnigramPlus | 將焦點移到「未讀訊息」標籤 |
 | **ALT+4** | UnigramPlus | 將焦點移到聊天資料夾清單 |
 | **ALT+5** | UnigramPlus | 將焦點移到已開啟的個人資料 |
@@ -103,6 +106,7 @@ UnigramPlus 的音效檔案位於附加元件的 `appModules\media` 資料夾。
 |---|---|---|
 | **Space** | UnigramPlus | 播放或停止焦點所在的語音或視訊訊息，或開啟訊息附加的媒體 |
 | **Ctrl+C** | UnigramPlus | 若訊息包含文字則複製訊息；若焦點位於連結上，則複製該連結 |
+| **Ctrl+Shift+C** | UnigramPlus | 保留格式複製訊息 |
 | **ALT+Q** | UnigramPlus | 若目前訊息包含「即時檢視」按鈕，則按下它 |
 | **ALT+Delete** | UnigramPlus | 刪除訊息或聊天 |
 | **Shift+Delete** | UnigramPlus | 在雙方刪除訊息或聊天 |
@@ -113,7 +117,7 @@ UnigramPlus 的音效檔案位於附加元件的 `appModules\media` 資料夾。
 | **Backspace** | UnigramPlus | 編輯訊息 |
 | **ALT+Shift+R** | UnigramPlus | 將聊天標示為已讀 |
 | **Ctrl+Space** | UnigramPlus | 切換到選取模式 |
-| **Unassigned** | UnigramPlus | 另存檔案為... |
+| **Ctrl+S** | UnigramPlus | 儲存檔案 |
 | **Unassigned** | UnigramPlus | 置頂訊息或聊天 |
 | **Left Arrow** | UnigramPlus | 讀出原始訊息，也就是回覆所針對的訊息 |
 | **Right Arrow** | UnigramPlus | 移到焦點訊息中的下一個媒體附件 |
@@ -137,8 +141,10 @@ UnigramPlus 的音效檔案位於附加元件的 `appModules\media` 資料夾。
 | 快速鍵 | 類別 | 操作 |
 |---|---|---|
 | **Ctrl+Shift+Space** | Unigram（官方說明未列出） | 播放或暫停目前播放中的語音訊息 |
+| **ALT+P** | UnigramPlus | 播放或暫停目前播放中的語音訊息 |
 | **ALT+S** | UnigramPlus | 提高或降低語音訊息播放速度 |
 | **Ctrl+Shift+W** | Unigram（官方說明未列出） | 關閉音訊播放器 |
+| **ALT+E** | UnigramPlus | 關閉音訊播放器 |
 | **Ctrl+Shift+A** | Unigram（官方說明未列出） | 播放音訊播放器中的上一則語音訊息或歌曲 |
 | **Ctrl+Shift+D** | Unigram（官方說明未列出） | 播放音訊播放器中的下一則語音訊息或歌曲 |
 | **NVDA+ALT+R** | UnigramPlus | 將語音訊息轉換為文字 |
@@ -185,6 +191,7 @@ UnigramPlus 的音效檔案位於附加元件的 `appModules\media` 資料夾。
 | **ALT+T** | UnigramPlus | 讀出已開啟聊天的名稱與狀態 |
 | **NVDA+Alt+V** | UnigramPlus | 在唯讀視窗中開啟 Unigram 與 UnigramPlus 的版本資訊 |
 | **ALT+M** | UnigramPlus | 開啟導覽功能表 |
+| **ALT+O** | UnigramPlus | 在已開啟的聊天、語音聊天或通話視窗中按下「更多選項」按鈕 |
 | **ALT+Shift+M** | UnigramPlus | 開啟 Unigram 設定 |
 | **ALT+Shift+P** | UnigramPlus | 開啟目前聊天的個人資料 |
 | **ALT+L** | UnigramPlus | 啟用目前聊天中新訊息的自動讀出 |
@@ -195,6 +202,16 @@ UnigramPlus 的音效檔案位於附加元件的 `appModules\media` 資料夾。
 <!-- shortcut-table-end -->
 
 ## 版本變更
+
+### 版本 6.0.1beta1
+
+* 以 Kostya Gladkiy 的 UnigramPlus 6.0.0 為基礎。本分支在 5.5 到 5.8.7 版加入的功能及其設定都保留；兩者修正同一個問題的地方，採用 6.0.0 的程式碼。
+* 來自 6.0.0 的新功能：UnigramPlus 設定中的「在聊天清單中讀出」，可選擇聊天清單是否讀出已靜音與已釘選的聊天、Premium 與已驗證帳號以及上線狀態；Alt+上方向鍵與 Alt+下方向鍵會讀出切換到的聊天；關閉頻道訊息的留言後，焦點會回到該則訊息；空白鍵可在檔案清單中開啟或下載檔案；以及波士尼亞語翻譯。
+* Alt+P（播放或暫停音訊播放器）、Alt+E（關閉它）與 Alt+End（移至聊天結尾）恢復可用，Alt+O 會按下「更多選項」按鈕，Ctrl+S 儲存訊息的檔案，Ctrl+Shift+C 連同格式複製訊息。Ctrl+D 也能取消回覆或編輯，連按兩次可切換語音訊息錄製通知。
+* 修正 6.0.0 程式碼中的問題：它的 Ctrl+R 在 Unigram 13.3 中無法開始錄製，現在再交由 Unigram 處理；Ctrl+Shift+C 能找到 Unigram 11.13.2 及更新版本以新圖示顯示的「複製」；只顯示圖示的按鈕重新有了名稱；介面語言為「正體中文」時，訊息重新能被辨識。
+* 在 Telegram Desktop 中，若已安裝 Telegram Desktop 附加元件就使用它；否則 Alt+1、Alt+2 與 Alt+D 會分別移到聊天、訊息與訊息編輯欄位。
+* 聊天資料夾的未讀數一律讀出，通話按鈕也會自行讀出狀態，因此相關的兩個設定已移除。Alt+2 不再先按下 Unigram 的「移至底部」按鈕；在 Unigram 13.0 到 13.2 中，空白鍵不再播放語音訊息，Unigram 13.3 會自行播放。
+* 更新翻譯。
 
 ### 版本 5.8.7
 

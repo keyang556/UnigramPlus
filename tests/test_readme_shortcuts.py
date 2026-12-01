@@ -81,7 +81,8 @@ def test_preserves_escaped_pipes_in_table_cells():
 
 def test_all_readmes_have_complete_integrated_shortcut_tables():
 	root = Path(__file__).parents[1]
-	readmes = [root / "readme.md", *sorted((root / "addon" / "doc").glob("*/readme.md"))]
+	# The Bosnian manual, new in the author's 6.0.0, keeps his list layout.
+	readmes = [root / "readme.md", *sorted(path for path in (root / "addon" / "doc").glob("*/readme.md") if path.parent.name != "bs")]
 	reference_unigram_shortcuts = None
 
 	assert len(readmes) == 17
@@ -98,14 +99,17 @@ def test_all_readmes_have_complete_integrated_shortcut_tables():
 		assert text.count("<!-- shortcut-table-end -->") == 1, readme
 		assert text.count("|---|---|---|") == 9, readme
 		assert text.count("| Unigram |") == 44, readme
-		assert text.count("| UnigramPlus |") == 53, readme
+		# 6.0.1beta1 adds the author's ALT+Up/Down Arrow, ALT+End, Ctrl+Shift+C, ALT+P, ALT+E and ALT+O.
+		assert text.count("| UnigramPlus |") == 60, readme
 		assert "| **ALT+Shift+M** | UnigramPlus |" in shortcut_table, readme
-		# 5.8.7: Alt+P and Alt+E are gone, Ctrl+Shift+R is new, and Ctrl+Shift+A
-		# went to Unigram's previous track, so attaching a file is ALT+Shift+A.
+		# Ctrl+Shift+R is new in 5.8.7, and Ctrl+Shift+A went to Unigram's previous
+		# track, so attaching a file is ALT+Shift+A. ALT+P and ALT+E, removed in 5.8.7,
+		# are back with the author's 6.0.0, beside Unigram's own Ctrl+Shift+Space and W.
 		assert "| **Ctrl+Shift+R** | UnigramPlus |" in shortcut_table, readme
 		assert "| **ALT+Shift+A** | UnigramPlus |" in shortcut_table, readme
-		for gone in ("| **ALT+P** |", "| **ALT+E** |", "| **Ctrl+Shift+A** | UnigramPlus |"):
-			assert gone not in shortcut_table, (readme, gone)
+		assert "| **Ctrl+Shift+A** | UnigramPlus |" not in shortcut_table, readme
+		for back in ("ALT+P", "ALT+E", "ALT+End", "ALT+O", "Ctrl+S", "Ctrl+Shift+C", "ALT+Down Arrow", "ALT+Up Arrow"):
+			assert shortcut_table.count("| **%s** | UnigramPlus |" % back) == 1, (readme, back)
 		undocumented_shortcuts = [
 			line
 			for line in shortcut_table.splitlines()
@@ -134,7 +138,6 @@ def test_all_readmes_have_complete_integrated_shortcut_tables():
 		assert any("**Delete**" in line for line in undocumented_shortcuts), readme
 		assert not any("**Ctrl+1 through Ctrl+5**" in line for line in undocumented_shortcuts), readme
 		assert "| Search the current page || **ALT+T**" not in text, readme
-		assert "| **ALT+End** |" not in text, readme
 		assert "5.7.0" in text, readme
 		assert "5.6.9" in text, readme
 		assert "5.6.8" in text, readme
@@ -163,12 +166,13 @@ def test_markdown_tables_render_for_addon_documentation():
 	assert markdown(rootReadme, extensions=["markdown.extensions.tables"]).count("<table>") == 9
 
 
-def test_removed_shortcuts_are_not_listed_by_alt_h():
-	"""Alt+H reads only the marked tables, so it never offers a shortcut that is gone."""
+def test_alt_h_lists_the_shortcuts_of_the_tables():
+	"""Alt+H reads only the marked tables, so it offers what they list."""
 	text = (Path(__file__).parents[1] / "readme.md").read_text(encoding="utf-8")
 	shortcuts = extractShortcutText(text)
 
-	assert "ALT+P - " not in shortcuts and "ALT+E - " not in shortcuts
+	assert "ALT+P - UnigramPlus - Play/pause the voice message currently playing" in shortcuts
+	assert "ALT+E - UnigramPlus - Close audio player" in shortcuts
 	assert "Ctrl+Shift+Space - Unigram (undocumented) - Play/pause the voice message currently playing" in shortcuts
 	assert "Ctrl+Shift+W - Unigram (undocumented) - Close audio player" in shortcuts
 	assert "Ctrl+Shift+R - UnigramPlus - Switch between recording voice and video messages" in shortcuts

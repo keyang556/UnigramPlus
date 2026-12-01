@@ -45,8 +45,11 @@ Dacă îți place cu adevărat acest add-on și ai dorința și, cel mai importa
 | **Ctrl+Alt+Home** | Unigram (nedocumentat) | Prima conversație |
 | **Ctrl+Alt+End** | Unigram (nedocumentat) | Ultima conversație |
 | **Ctrl+Alt+Up/Down** | UnigramPlus | Mergi la chatul următor sau anterior cu mențiuni necitite |
+| **ALT+Down Arrow** | UnigramPlus | Mergi la conversația următoare din listă |
+| **ALT+Up Arrow** | UnigramPlus | Mergi la conversația anterioară din listă |
 | **ALT+1** | UnigramPlus | Mută focalizarea pe lista chat-urilor |
 | **ALT+2** | UnigramPlus | Mută focalizarea la ultimul mesaj dintr-un chat deschis |
+| **ALT+End** | UnigramPlus | Mergi la sfârșit |
 | **ALT+3** | UnigramPlus | Mută focalizarea pe eticheta "Mesaje necitite" |
 | **ALT+4** | UnigramPlus | Mută focalizarea la lista de foldere de chat |
 | **ALT+5** | UnigramPlus | Mută focalizarea pe profilul deschis |
@@ -109,6 +112,7 @@ Dacă îți place cu adevărat acest add-on și ai dorința și, cel mai importa
 |---|---|---|
 | **Space** | UnigramPlus | Play or stop the focused voice or video message, or open media attached to the message |
 | **Ctrl+C** | UnigramPlus | Copiază mesajul dacă acesta conține text. Dacă ești focalizat pe un link, acesta va fi copiat. |
+| **Ctrl+Shift+C** | UnigramPlus | Copiază mesaj cu formatarea păstrată |
 | **ALT+Q** | UnigramPlus | Apasă butonul "Instant View", dacă este inclus în mesajul curent |
 | **ALT+Delete** | UnigramPlus | Șterge un mesaj sau un chat |
 | **Shift+Delete** | UnigramPlus | Șterge mesajul sau chat-ul din ambele părți |
@@ -119,7 +123,7 @@ Dacă îți place cu adevărat acest add-on și ai dorința și, cel mai importa
 | **Backspace** | UnigramPlus | Editare mesaj |
 | **ALT+Shift+R** | UnigramPlus | Marchează un chat ca citit |
 | **Ctrl+Space** | UnigramPlus | Comută la modul de selectare |
-| **Unassigned** | UnigramPlus | Salvează fișierul ca... |
+| **Ctrl+S** | UnigramPlus | Salvează fișierul |
 | **Unassigned** | UnigramPlus | Fixează un mesaj sau un chat |
 | **Left Arrow** | UnigramPlus | Anunță mesajul original, cel la care s-a răspuns |
 | **Right Arrow** | UnigramPlus | Move to the next media attachment in the focused message |
@@ -143,8 +147,10 @@ Dacă îți place cu adevărat acest add-on și ai dorința și, cel mai importa
 | Scurtătură | Categorie | Acțiune |
 |---|---|---|
 | **Ctrl+Shift+Space** | Unigram (nedocumentat) | Pune pe pauză sau reia mesajul vocal care se redă acum |
+| **ALT+P** | UnigramPlus | Pune pe pauză sau reia mesajul vocal care se redă acum |
 | **ALT+S** | UnigramPlus | Mărește sau micșorează viteza de redare a mesajelor vocale |
 | **Ctrl+Shift+W** | Unigram (nedocumentat) | Închide playerul audio |
+| **ALT+E** | UnigramPlus | Închide playerul audio |
 | **Ctrl+Shift+A** | Unigram (nedocumentat) | Redă mesajul vocal sau melodia anterioară din playerul audio |
 | **Ctrl+Shift+D** | Unigram (nedocumentat) | Redă mesajul vocal sau melodia următoare din playerul audio |
 | **NVDA+ALT+R** | UnigramPlus | Convertește acest mesaj în text |
@@ -191,6 +197,7 @@ Dacă îți place cu adevărat acest add-on și ai dorința și, cel mai importa
 | **ALT+T** | UnigramPlus | Anunță numele și starea unui chat deschis |
 | **NVDA+Alt+V** | UnigramPlus | Deschide informațiile despre versiunile Unigram și UnigramPlus într-o fereastră doar în citire |
 | **ALT+M** | UnigramPlus | Deschide meniul de navigare |
+| **ALT+O** | UnigramPlus | Apasă butonul "Mai multe opțiuni" într-o conversație deschisă, un chat vocal sau o fereastră de apel |
 | **ALT+Shift+M** | UnigramPlus | Deschide setările Unigram |
 | **ALT+Shift+P** | UnigramPlus | Deschide profilul de chat curent |
 | **ALT+L** | UnigramPlus | Activează citirea automată a mesajelor într-un chat |
@@ -201,6 +208,16 @@ Dacă îți place cu adevărat acest add-on și ai dorința și, cel mai importa
 <!-- shortcut-table-end -->
 
 ##Lista de modificări:
+
+### Versiunea 6.0.1beta1
+
+* Bazată pe UnigramPlus 6.0.0 de Kostya Gladkiy. Funcțiile adăugate de această versiune derivată în versiunile 5.5 – 5.8.7 și setările lor se păstrează; acolo unde ambele au rezolvat aceeași problemă, se folosește codul versiunii 6.0.0.
+* Nou din 6.0.0: "Anunță în lista de conversații" în setările UnigramPlus, care alege dacă lista de conversații anunță conversațiile fără sunet și fixate, conturile Premium și verificate și starea online; Alt+săgeată sus și Alt+săgeată jos anunță conversația la care trec; focalizarea revine la mesajul unui canal după închiderea comentariilor lui; Spațiu deschide sau descarcă un fișier în listele de fișiere; și traducerea în bosniacă.
+* Alt+P (redare sau pauză în playerul audio), Alt+E (închiderea lui) și Alt+End (salt la sfârșitul conversației) funcționează din nou, Alt+O apasă butonul Mai multe opțiuni, Ctrl+S salvează fișierul unui mesaj, iar Ctrl+Shift+C copiază un mesaj cu formatarea lui. Ctrl+D anulează și un răspuns sau o editare, iar apăsat de două ori comută notificarea de înregistrare a mesajelor vocale.
+* Corectat în codul versiunii 6.0.0: Ctrl+R al ei nu pornea nicio înregistrare în Unigram 13.3 și este lăsat din nou pe seama Unigram; Ctrl+Shift+C găsește Copiază, pe care Unigram 11.13.2 și versiunile ulterioare îl afișează cu o pictogramă nouă; butoanele care afișează doar o pictogramă au din nou nume; iar mesajele sunt recunoscute din nou cu "Chineză tradițională" ca limbă a interfeței.
+* În Telegram Desktop se folosește suplimentul Telegram Desktop când este instalat; altfel Alt+1, Alt+2 și Alt+D duc la conversații, la mesaje și la câmpul mesajului.
+* Numărul de necitite al unui dosar de conversații este anunțat întotdeauna, iar butoanele apelului își anunță singure starea, așa că cele două setări pentru ele au dispărut. Alt+2 nu mai apasă întâi butonul Mergi jos al Unigram, iar în Unigram 13.0 – 13.2 Spațiu nu mai redă mesajele vocale, pe care Unigram 13.3 le redă singur.
+* Traduceri actualizate.
 
 ### Versiunea 5.8.7
 

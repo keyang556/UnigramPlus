@@ -39,8 +39,11 @@ UnigramPlus 的声音文件位于插件的 `appModules\media` 文件夹。请打
 | **Ctrl+Alt+Home** | Unigram（官方文档未列出） | 第一个聊天 |
 | **Ctrl+Alt+End** | Unigram（官方文档未列出） | 最后一个聊天 |
 | **Ctrl+Alt+Up/Down** | UnigramPlus | 移到下一个或上一个含未读提及的聊天 |
+| **ALT+Down Arrow** | UnigramPlus | 切换到列表中的下一个聊天 |
+| **ALT+Up Arrow** | UnigramPlus | 切换到列表中的上一个聊天 |
 | **ALT+1** | UnigramPlus | 将焦点移到聊天列表 |
 | **ALT+2** | UnigramPlus | 将焦点移到已打开聊天中的最后一条消息 |
+| **ALT+End** | UnigramPlus | 转到末尾 |
 | **ALT+3** | UnigramPlus | 将焦点移到“未读消息”标签 |
 | **ALT+4** | UnigramPlus | 将焦点移到聊天文件夹列表 |
 | **ALT+5** | UnigramPlus | 将焦点移到已打开的个人资料 |
@@ -103,6 +106,7 @@ UnigramPlus 的声音文件位于插件的 `appModules\media` 文件夹。请打
 |---|---|---|
 | **Space** | UnigramPlus | 播放或停止焦点所在的语音或视频消息，或打开消息附加的媒体 |
 | **Ctrl+C** | UnigramPlus | 如果消息包含文本则复制消息；如果焦点位于链接上，则复制该链接 |
+| **Ctrl+Shift+C** | UnigramPlus | 保留格式复制消息 |
 | **ALT+Q** | UnigramPlus | 如果当前消息中包含“即时预览”按钮，则按下它 |
 | **ALT+Delete** | UnigramPlus | 删除消息或聊天 |
 | **Shift+Delete** | UnigramPlus | 为双方删除消息或聊天 |
@@ -113,7 +117,7 @@ UnigramPlus 的声音文件位于插件的 `appModules\media` 文件夹。请打
 | **Backspace** | UnigramPlus | 编辑消息 |
 | **ALT+Shift+R** | UnigramPlus | 将聊天标记为已读 |
 | **Ctrl+Space** | UnigramPlus | 切换到选择模式 |
-| **Unassigned** | UnigramPlus | 文件另存为... |
+| **Ctrl+S** | UnigramPlus | 保存文件 |
 | **Unassigned** | UnigramPlus | 置顶消息或聊天 |
 | **Left Arrow** | UnigramPlus | 读出原始消息，也就是所回复的消息 |
 | **Right Arrow** | UnigramPlus | 移到焦点消息中的下一个媒体附件 |
@@ -137,8 +141,10 @@ UnigramPlus 的声音文件位于插件的 `appModules\media` 文件夹。请打
 | 快捷键 | 类别 | 操作 |
 |---|---|---|
 | **Ctrl+Shift+Space** | Unigram（官方文档未列出） | 播放或暂停当前正在播放的语音消息 |
+| **ALT+P** | UnigramPlus | 播放或暂停当前正在播放的语音消息 |
 | **ALT+S** | UnigramPlus | 提高或降低语音消息播放速度 |
 | **Ctrl+Shift+W** | Unigram（官方文档未列出） | 关闭音频播放器 |
+| **ALT+E** | UnigramPlus | 关闭音频播放器 |
 | **Ctrl+Shift+A** | Unigram（官方文档未列出） | 播放音频播放器中的上一条语音消息或歌曲 |
 | **Ctrl+Shift+D** | Unigram（官方文档未列出） | 播放音频播放器中的下一条语音消息或歌曲 |
 | **NVDA+ALT+R** | UnigramPlus | 将语音消息转换为文本 |
@@ -185,6 +191,7 @@ UnigramPlus 的声音文件位于插件的 `appModules\media` 文件夹。请打
 | **ALT+T** | UnigramPlus | 读出已打开聊天的名称和状态 |
 | **NVDA+Alt+V** | UnigramPlus | 在只读窗口中打开 Unigram 和 UnigramPlus 的版本信息 |
 | **ALT+M** | UnigramPlus | 打开导航菜单 |
+| **ALT+O** | UnigramPlus | 在已打开的聊天、语音聊天或通话窗口中按下“更多选项”按钮 |
 | **ALT+Shift+M** | UnigramPlus | 打开 Unigram 设置 |
 | **ALT+Shift+P** | UnigramPlus | 打开当前聊天的个人资料 |
 | **ALT+L** | UnigramPlus | 启用当前聊天中新消息的自动读出 |
@@ -195,6 +202,16 @@ UnigramPlus 的声音文件位于插件的 `appModules\media` 文件夹。请打
 <!-- shortcut-table-end -->
 
 ## 版本变更
+
+### 版本 6.0.1beta1
+
+* 以 Kostya Gladkiy 的 UnigramPlus 6.0.0 为基础。本分支在 5.5 至 5.8.7 版加入的功能及其设置均保留；两者修复同一问题之处，采用 6.0.0 的代码。
+* 来自 6.0.0 的新功能：UnigramPlus 设置中的“在聊天列表中读出”，可选择聊天列表是否读出已静音和已置顶的聊天、Premium 和已认证账户以及在线状态；Alt+上箭头和 Alt+下箭头会读出切换到的聊天；关闭频道消息的评论后，焦点回到该消息；空格键可在文件列表中打开或下载文件；以及波斯尼亚语翻译。
+* Alt+P（播放或暂停音频播放器）、Alt+E（关闭它）和 Alt+End（转到聊天末尾）恢复可用，Alt+O 按下“更多选项”按钮，Ctrl+S 保存消息的文件，Ctrl+Shift+C 连同格式复制消息。Ctrl+D 也能取消回复或编辑，连按两次可切换语音消息录制通知。
+* 修复 6.0.0 代码中的问题：它的 Ctrl+R 在 Unigram 13.3 中无法开始录制，现在再交由 Unigram 处理；Ctrl+Shift+C 能找到 Unigram 11.13.2 及更高版本以新图标显示的“复制”；只显示图标的按钮重新有了名称；界面语言为“繁体中文”时，消息重新能被识别。
+* 在 Telegram Desktop 中，若已安装 Telegram Desktop 插件就使用它；否则 Alt+1、Alt+2 和 Alt+D 分别移到聊天、消息和消息编辑字段。
+* 聊天文件夹的未读数一律读出，通话按钮也会自行读出状态，因此相关的两个设置已移除。Alt+2 不再先按下 Unigram 的“转到底部”按钮；在 Unigram 13.0 至 13.2 中，空格键不再播放语音消息，Unigram 13.3 会自行播放。
+* 更新了翻译。
 
 ### 版本 5.8.7
 

@@ -43,8 +43,11 @@ Bu eklentiyi çok seviyorsanız ve geliştiriciyi maddi olarak desteklemek ve b�
 | **Ctrl+Alt+Home** | Unigram (belgelenmemiş) | İlk sohbet |
 | **Ctrl+Alt+End** | Unigram (belgelenmemiş) | Son sohbet |
 | **Ctrl+Alt+Up/Down** | UnigramPlus | Okunmamış bahsetmeleri olan sonraki veya önceki sohbete git |
+| **ALT+Down Arrow** | UnigramPlus | Listedeki sonraki sohbete git |
+| **ALT+Up Arrow** | UnigramPlus | Listedeki önceki sohbete git |
 | **ALT+1** | UnigramPlus | Odağı sohbet listesine taşı |
 | **ALT+2** | UnigramPlus | Odağı sohbetteki son mesaja taşı |
+| **ALT+End** | UnigramPlus | Sonuna git |
 | **ALT+3** | UnigramPlus | Odağı "okunmamış mesajlar" etiketine taşı" |
 | **ALT+4** | UnigramPlus | Odağı klasör listesine taşı |
 | **ALT+5** | UnigramPlus | Odağı açık profile taşı |
@@ -107,6 +110,7 @@ Bu eklentiyi çok seviyorsanız ve geliştiriciyi maddi olarak desteklemek ve b�
 |---|---|---|
 | **Space** | UnigramPlus | Play or stop the focused voice or video message, or open media attached to the message |
 | **Ctrl+C** | UnigramPlus | Metin içeriyorsa, iletiyi kopyalayın. Odak bir bağlantı üzerindeyse, bağlantı kopyalanır |
+| **Ctrl+Shift+C** | UnigramPlus | Mesajları biçimlendirmesini koruyarak kopyala |
 | **ALT+Q** | UnigramPlus | Mevcut mesajda "Anlık görünüm" düğmesi varsa, tıklayın |
 | **ALT+Delete** | UnigramPlus | Mesajı veya sohbeti kaldır |
 | **Shift+Delete** | UnigramPlus | Her iki taraf için mesajı veya sohbeti kaldır |
@@ -117,7 +121,7 @@ Bu eklentiyi çok seviyorsanız ve geliştiriciyi maddi olarak desteklemek ve b�
 | **Backspace** | UnigramPlus | Mesajı düzenle |
 | **ALT+Shift+R** | UnigramPlus | Sohbeti okundu olarak işaretle |
 | **Ctrl+Space** | UnigramPlus | Seçim moduna geç |
-| **Unassigned** | UnigramPlus | Dosyayı farklı kaydet... |
+| **Ctrl+S** | UnigramPlus | Dosyayı kaydeder |
 | **Unassigned** | UnigramPlus | Mesajı veya sohbeti sabitle |
 | **Left Arrow** | UnigramPlus | Yanıtlanan mesajı oku |
 | **Right Arrow** | UnigramPlus | Move to the next media attachment in the focused message |
@@ -141,8 +145,10 @@ Bu eklentiyi çok seviyorsanız ve geliştiriciyi maddi olarak desteklemek ve b�
 | Kısayol | Kategori | İşlem |
 |---|---|---|
 | **Ctrl+Shift+Space** | Unigram (belgelenmemiş) | Şu anda çalınan sesli mesajı Oynat / Duraklat |
+| **ALT+P** | UnigramPlus | Şu anda çalınan sesli mesajı Oynat / Duraklat |
 | **ALT+S** | UnigramPlus | Sesli mesaj çalma hızını hızlandırın/yavaşlatın |
 | **Ctrl+Shift+W** | Unigram (belgelenmemiş) | Ses oynatıcıyı kapat |
+| **ALT+E** | UnigramPlus | Ses oynatıcıyı kapat |
 | **Ctrl+Shift+A** | Unigram (belgelenmemiş) | Ses oynatıcıda önceki sesli mesajı veya şarkıyı çal |
 | **Ctrl+Shift+D** | Unigram (belgelenmemiş) | Ses oynatıcıda sonraki sesli mesajı veya şarkıyı çal |
 | **NVDA+ALT+R** | UnigramPlus | Sesli mesajı metne dönüştür |
@@ -189,6 +195,7 @@ Bu eklentiyi çok seviyorsanız ve geliştiriciyi maddi olarak desteklemek ve b�
 | **ALT+T** | UnigramPlus | Açık bir sohbetin adını ve durumunu duyur |
 | **NVDA+Alt+V** | UnigramPlus | Unigram ve UnigramPlus sürüm bilgilerini salt okunur bir pencerede aç |
 | **ALT+M** | UnigramPlus | Gezinti menüsünü aç |
+| **ALT+O** | UnigramPlus | Açık bir sohbette, sesli sohbette veya arama penceresinde "Diğer seçenekler" düğmesine basar |
 | **ALT+Shift+M** | UnigramPlus | Unigram ayarlarını aç |
 | **ALT+Shift+P** | UnigramPlus | Mevcut sohbetin profilini aç |
 | **ALT+L** | UnigramPlus | Mevcut sohbette yeni mesajların otomatik olarak okunmasını etkinleştir |
@@ -199,6 +206,16 @@ Bu eklentiyi çok seviyorsanız ve geliştiriciyi maddi olarak desteklemek ve b�
 <!-- shortcut-table-end -->
 
 ##Değişiklik listesi:
+
+### Sürüm 6.0.1beta1
+
+* Kostya Gladkiy'nin UnigramPlus 6.0.0 sürümüne dayanır. Bu çatalın 5.5 ile 5.8.7 arasındaki sürümlerde eklediği özellikler ve ayarları korunur; iki sürümün aynı sorunu düzelttiği yerlerde 6.0.0'ın kodu kullanılır.
+* 6.0.0'dan yeni: UnigramPlus ayarlarındaki "Sohbet listesinde duyur", sohbet listesinde sessize alınmış ve sabitlenmiş sohbetlerin, Premium ve doğrulanmış hesapların ve çevrimiçi durumunun duyurulup duyurulmayacağını seçer; Alt+Yukarı Ok ve Alt+Aşağı Ok geçtikleri sohbeti duyurur; bir kanal mesajının yorumları kapatıldıktan sonra odak o mesaja döner; Boşluk, dosya listelerinde bir dosyayı açar veya indirir; ve Boşnakça çeviri.
+* Alt+P (ses oynatıcıyı oynat veya duraklat), Alt+E (kapat) ve Alt+End (sohbetin sonuna git) yeniden çalışıyor, Alt+O Diğer seçenekler düğmesine basar, Ctrl+S bir mesajın dosyasını kaydeder ve Ctrl+Shift+C bir mesajı biçimlendirmesiyle kopyalar. Ctrl+D bir yanıtı veya düzenlemeyi de iptal eder; iki kez basıldığında sesli mesaj kaydı bildirimini değiştirir.
+* 6.0.0'ın kodunda düzeltildi: Ctrl+R'si Unigram 13.3'te kayıt başlatmıyordu ve yeniden Unigram'a bırakıldı; Ctrl+Shift+C, Unigram 11.13.2 ve sonrasının yeni bir simgeyle gösterdiği Kopyala komutunu bulur; yalnızca simge gösteren düğmeler yeniden ad alır; ve arayüz dili "Çince (Geleneksel)" olduğunda mesajlar yeniden tanınır.
+* Telegram Desktop'ta, kuruluysa Telegram Desktop eklentisi kullanılır; değilse Alt+1, Alt+2 ve Alt+D sohbetlere, mesajlara ve mesaj alanına götürür.
+* Bir sohbet klasörünün okunmamış sayısı her zaman duyurulur ve arama düğmeleri kendi durumlarını duyurur, bu yüzden bunlar için olan iki ayar kaldırıldı. Alt+2 artık önce Unigram'ın En alta git düğmesine basmıyor ve Unigram 13.0 ile 13.2 arasında Boşluk artık sesli mesajları oynatmıyor; Unigram 13.3 bunları kendisi oynatır.
+* Çeviriler güncellendi.
 
 ### Sürüm 5.8.7
 

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "unigramplus"
-version = "6.0.0"
+version = "6.0.1beta1"
 description = "NVDA add-on for Unigram"
 maintainers = [
 	{name = "Kostya Gladkiy", email = "gladkiy.kostya@gmail.com"},
