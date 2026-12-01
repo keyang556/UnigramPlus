@@ -308,3 +308,20 @@ def test_every_method_the_add_on_calls_on_itself_exists():
 				assert node.func.attr in known, (name, node.func.attr)
 			elif isinstance(owner, ast.Attribute) and owner.attr == "appModule":
 				assert node.func.attr in app, (name, "appModule." + node.func.attr)
+
+
+def test_every_interface_language_has_message_phrases():
+	"""Messages are recognized by Unigram's phrases in the chosen language (data.py)."""
+	data = {"_": lambda text: text}
+	exec(compile(DATA.read_text(encoding="utf-8-sig"), str(DATA), "exec"), data)
+	keywords = data["keywordsInMessages"]
+	cnf = _module(CNF)
+	(languages,) = [
+		node.value for node in cnf.body
+		if isinstance(node, ast.Assign) and getattr(node.targets[0], "id", "") == "listLanguages"
+	]
+	for key in (key.value for key in languages.keys):
+		assert key in keywords, key
+	# No phrases are known for these yet: they use English's, as in 5.8.7.
+	for key in ("my", "ne", "vi"):
+		assert keywords[key] == keywords["en"], key

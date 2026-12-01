@@ -30,6 +30,10 @@ keywordsInMessages["zh_TW"] = (". 已讀", ". 未讀", ", 傳送於 ", ", 收到
 keywordsInMessages["zh_CN"] = (". 已读", ". 未读", ", 已发送于 ", ", 已收到 ", ", 已发送于 ", ", 已收到 ")
 # Portuguese was one entry until 5.8.7; Brazil and Portugal both use its phrases.
 keywordsInMessages["pt_BR"] = keywordsInMessages["pt_PT"] = keywordsInMessages["pt"]
+# Unigram gets its language packs from Telegram while it runs, so its Burmese, Nepali and
+# Vietnamese wording is not in its source and is not known here. These choices use the
+# English phrases, as they did in 5.8.7, until a translator adds the real ones.
+keywordsInMessages.update({language: keywordsInMessages["en"] for language in ("my", "ne", "vi")})
 
 # Icons on the audio player header. Current Unigram gives its close button no
 # automation id and a localized name, so its glyph is what identifies it (from PR #20).
