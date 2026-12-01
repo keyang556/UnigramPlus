@@ -26,8 +26,8 @@ MESSAGE_FIELD_CHAT_LABEL = (
 RELEASE_CHANGELOG = (
 	"""- Based on Kostya Gladkiy's UnigramPlus 6.0.0. The features this fork added in versions 5.5 to 5.8.7 and their settings are kept; where both fixed the same problem, the code of 6.0.0 is used.
 - New from 6.0.0: "Announce on chat list" in the UnigramPlus settings, which chooses whether muted and pinned chats, Premium and verified accounts and the online status are announced in the chat list; Alt+Up and Alt+Down Arrow announce the chat they switch to; the focus returns to a channel message after its comments are closed; Space opens or downloads a file in lists of files; and the Bosnian translation.
-- Alt+P (play or pause the audio player), Alt+E (close it) and Alt+End (go to the end of the chat) work again, Alt+O presses the More options button, Ctrl+S saves the file of a message and Ctrl+Shift+C copies a message with its formatting. Ctrl+D also cancels a reply or an edit, and pressed twice it switches the voice message recording notification.
-- Fixed in the code of 6.0.0: its Ctrl+R started no recording in Unigram 13.3 and is left to Unigram again; Ctrl+Shift+C finds Copy, which Unigram 11.13.2 and later show with a new icon; buttons that show only an icon are named again; and messages are recognized again with "Chinese (Traditional)" as the interface language. A chat whose name contains a word that is also a status, such as "Pinned", keeps it, and Cancel in the UnigramPlus settings now also undoes changes in "Announce on chat list".
+- Alt+P (play or pause the audio player), Alt+E (close it) and Alt+End (go to the end of the chat) work again, Alt+O presses the More options button, Ctrl+S saves the file of a message and Ctrl+Shift+C copies a message with its formatting.
+- Fixed in the code of 6.0.0: Ctrl+R and Ctrl+D are left to Unigram again, as in 5.8.7, since its Ctrl+R started no recording in Unigram 13.3 and its Ctrl+D also canceled a reply or an edit (Escape does that) and, pressed twice, changed the voice message recording notification; Ctrl+Shift+C finds Copy, which Unigram 11.13.2 and later show with a new icon; buttons that show only an icon are named again; and messages are recognized again with "Chinese (Traditional)" as the interface language. A chat whose name contains a word that is also a status, such as "Pinned", keeps it, and Cancel in the UnigramPlus settings now also undoes changes in "Announce on chat list".
 - In Telegram Desktop the Telegram Desktop add-on is used when it is installed; otherwise Alt+1, Alt+2 and Alt+D move to the chats, the messages and the message field.
 - The unread count of a chat folder is always announced and the call buttons announce their own state, so the two settings for them are gone. Alt+2 no longer presses Unigram's Go to bottom button first, and in Unigram 13.0 to 13.2 Space no longer plays voice messages, which Unigram 13.3 plays itself.
 - Updated translations."""
@@ -279,10 +279,12 @@ def test_every_catalog_translates_the_current_release_changelog():
 		assert "6.0.0" in based and "5.8.7" in based, locale_dir.name
 		# It quotes the author's chat list setting as the catalog names it.
 		assert entries[CHAT_LIST_LABEL].strip().rstrip(":：").strip() in new, locale_dir.name
-		for marker in ("Alt+P", "Alt+E", "Alt+End", "Alt+O", "Ctrl+S", "Ctrl+Shift+C", "Ctrl+D"):
+		for marker in ("Alt+P", "Alt+E", "Alt+End", "Alt+O", "Ctrl+S", "Ctrl+Shift+C"):
 			assert marker in shortcuts, (locale_dir.name, marker)
+		# Ctrl+D is Unigram's again, as in 5.8.7, so the shortcuts line no longer has it.
+		assert "Ctrl+D" not in shortcuts, locale_dir.name
 		# The fixes made to 6.0.0's code, and the language whose messages it missed.
-		for marker in ("6.0.0", "Ctrl+R", "13.3", "Ctrl+Shift+C", "11.13.2", entries[CHINESE_TRADITIONAL]):
+		for marker in ("6.0.0", "Ctrl+R", "Ctrl+D", "5.8.7", "13.3", "Ctrl+Shift+C", "11.13.2", entries[CHINESE_TRADITIONAL]):
 			assert marker in fixed, (locale_dir.name, marker)
 		assert "Telegram Desktop" in telegram and "Alt+D" in telegram, locale_dir.name
 		for marker in ("Alt+2", "13.0", "13.2", "13.3"):

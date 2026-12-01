@@ -3136,6 +3136,9 @@ class AppModule(appModuleHandler.AppModule):
     # Ctrl+R itself (btnVoiceMessage.ToggleRecording), while the record button has no
     # Toggle or Invoke pattern, so pressing it from here raised NotImplementedError and
     # nothing was recorded. The recording is followed in the background instead (5.6.0).
+    # Ctrl+D (btnVoiceMessage.Cancel) and Ctrl+P (pause a locked recording) are left to
+    # ChatView as well, as in 5.8.7: 6.0.0's Ctrl+D also canceled a reply or an edit,
+    # which Unigram's Escape does, and a quick second press changed a setting instead.
     # Switch the record button between voice and video messages
     @script(description=_("Switch between recording voice and video messages"), gesture="kb:control+shift+R")
     def script_switchRecordingMode(self, gesture):
@@ -3481,52 +3484,6 @@ class AppModule(appModuleHandler.AppModule):
         except Exception:
             self._focusBeforeRecordButton = None
             return False
-
-
-    # Keep the 6.0.0 composer shortcuts and pass recording cancellation to Unigram.
-    @script(gesture="kb:control+D")
-    def script_cancelVoiceMessageRecording(self, gesture):
-        if scriptHandler.getLastScriptRepeatCount() == 1:
-            if conf.get("voiceMessageRecordingIndicator") == "none":
-                conf.set("voiceMessageRecordingIndicator", "text")
-                # TRANSLATORS: Message spoken when voice recording notifications are set to text
-                message(_("Voice recording notifications set to text"))
-            elif conf.get("voiceMessageRecordingIndicator") == "text":
-                conf.set("voiceMessageRecordingIndicator", "audio")
-                # TRANSLATORS: Message spoken when voice recording notifications are set to sounds
-                message(_("Voice recording notifications set to sounds"))
-            elif conf.get("voiceMessageRecordingIndicator") == "audio":
-                conf.set("voiceMessageRecordingIndicator", "none")
-                # TRANSLATORS: Message spoken when voice message recording has standard behavior
-                message(_("Recording voice messages has standard behavior"))
-            return
-        if conf.get("voiceMessageRecordingIndicator") == "none":
-            gesture.send()
-            return
-        obj = next(
-            (
-                item for item in reversed(self.getElements())
-                if item.UIAAutomationId == "ElapsedLabel"
-                or (item.role == Role.BUTTON and item.UIAAutomationId == "ComposerHeaderCancel")
-            ),
-            None,
-        )
-        if obj is None or obj.UIAAutomationId == "ElapsedLabel":
-            # Unigram's ChatRecordButton.Cancel raises the recording cancellation notification.
-            gesture.send()
-            return
-
-        lastFocus = api.getFocusObject()
-        obj.doAction()
-        lastFocus.setFocus()
-        if obj.previous.name == "\uea4a":
-            # TRANSLATORS: Message spoken when reply is canceled
-            message(_("Reply canceled"))
-        else:
-            # TRANSLATORS: Message spoken when edit is canceled
-            message(_("Edit canceled"))
-        gesture.send()
-        lastFocus.setFocus()
 
     @staticmethod
     def _received_sender_name(obj, profile_name):
@@ -4609,7 +4566,6 @@ class AppModule(appModuleHandler.AppModule):
     __gestures = {
         "kb:escape": "action_escape_key",
         "kb:space": "actionMediaInMessage",
-        "kb:control+D": "cancelVoiceMessageRecording",
         "kb:alt+downArrow": "navigateToNextChat",
         "kb:alt+upArrow": "navigateToPreviousChat",
         "kb:alt+control+leftArrow": "rewindVoiceMessageBackAltControl",

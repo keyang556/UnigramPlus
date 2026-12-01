@@ -45,24 +45,30 @@ def _load_method(name, namespace):
 
 
 def test_native_recording_shortcuts_are_not_bound_or_intercepted_by_unigramplus():
-	"""Ctrl+R is Unigram's own (ChatView: btnVoiceMessage.ToggleRecording).
+	"""Ctrl+R, Ctrl+D and Ctrl+P are Unigram's own (ChatView), as in 5.8.7.
 
-	The author's 6.0.0 bound it to press the record button, which has no Toggle
-	or Invoke pattern in Unigram 13.3, so NVDA's doAction raised and nothing was
-	recorded. His Ctrl+D stays: it cancels a reply or an edit and otherwise
-	passes the key on to Unigram, which cancels a recording.
+	The author's 6.0.0 bound Ctrl+R to press the record button, which has no
+	Toggle or Invoke pattern in Unigram 13.3, so nothing was recorded. His
+	Ctrl+D also canceled a reply or an edit (Unigram's Escape does that) and a
+	quick second press changed the recording notification instead of reaching
+	Unigram, so both keys go straight to Unigram again.
 	"""
 	app_module = _app_module_ast()
-	names = {node.name for node in app_module.body if isinstance(node, ast.FunctionDef)}
+	legacy_scripts = {
+		"script_recordingVoiceMessage",
+		"script_cancelVoiceMessageRecording",
+	}
+	recording_scripts = {
+		node.name
+		for node in app_module.body
+		if isinstance(node, ast.FunctionDef) and node.name in legacy_scripts
+	}
 	serialized = ast.dump(app_module).casefold()
 
-	assert "script_recordingVoiceMessage" not in names
+	assert recording_scripts == set()
 	assert "control+r'" not in serialized
-	cancel = next(
-		node for node in app_module.body
-		if isinstance(node, ast.FunctionDef) and node.name == "script_cancelVoiceMessageRecording"
-	)
-	assert "gesture.send()" in ast.unparse(cancel)
+	assert "control+d'" not in serialized
+	assert "control+p'" not in serialized
 
 
 def test_native_recording_ui_events_produce_one_start_and_one_stop():
@@ -501,52 +507,6 @@ def test_a_canceled_recording_is_left_to_unigram():
 	assert announcements == []
 	assert sounds == []
 	assert not (ROOT / "addon" / "appModules" / "media" / "cancel_voice_message_recording.wav").exists()
-
-
-def test_ctrl_d_leaves_recording_cancellation_and_focus_to_unigram():
-	for indicator in ("none", "text", "audio"):
-		for elements in ([], [SimpleNamespace(UIAAutomationId="ElapsedLabel")]):
-			sent = []
-			# No speech, sound, or focus APIs are available in this native path.
-			cancel = _load_method("script_cancelVoiceMessageRecording", {
-				"conf": SimpleNamespace(get=lambda key: indicator),
-				"scriptHandler": SimpleNamespace(getLastScriptRepeatCount=lambda: 0),
-			})
-			cancel(SimpleNamespace(getElements=lambda: elements), SimpleNamespace(send=lambda: sent.append(True)))
-			assert sent == [True]
-
-
-def test_ctrl_d_preserves_composer_cancellation_and_the_notification_toggle():
-	for glyph, announcement in (("\uea4a", "Reply canceled"), ("", "Edit canceled")):
-		events = []
-		settings = {"voiceMessageRecordingIndicator": "text"}
-		repeat = 0
-		focus = SimpleNamespace(setFocus=lambda: events.append("focus"))
-		header = SimpleNamespace(
-			UIAAutomationId="ComposerHeaderCancel",
-			role="button",
-			previous=SimpleNamespace(name=glyph),
-			doAction=lambda: events.append("doAction"),
-		)
-		cancel = _load_method("script_cancelVoiceMessageRecording", {
-			"conf": SimpleNamespace(get=settings.get, set=settings.__setitem__),
-			"scriptHandler": SimpleNamespace(getLastScriptRepeatCount=lambda: repeat),
-			"api": SimpleNamespace(getFocusObject=lambda: focus),
-			"Role": SimpleNamespace(BUTTON="button"),
-			"message": events.append,
-			"_": lambda text: text,
-		})
-		instance = SimpleNamespace(getElements=lambda: [header])
-		gesture = SimpleNamespace(send=lambda: events.append("send"))
-
-		cancel(instance, gesture)
-		assert events == ["doAction", "focus", announcement, "send", "focus"]
-
-		events.clear()
-		repeat = 1
-		cancel(instance, gesture)
-		assert settings["voiceMessageRecordingIndicator"] == "audio"
-		assert events == ["Voice recording notifications set to sounds"]
 
 
 def _record_button(location_width=40):
