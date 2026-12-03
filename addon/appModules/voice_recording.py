@@ -91,11 +91,48 @@ def is_recorded_message(obj, video=False, max_elements=64):
 	return VIDEO_MESSAGE_AUTOMATION_IDS.issubset(automation_ids) if video else False
 
 
+def is_received_message(obj, keywords):
+	"""Whether the last row of the message list holds a message someone else sent.
+
+	keywords are the phrases of data.keywordsInMessages for Unigram's language:
+	[2] ends the name of a sent message ("Sent at"), [3] that of a received one
+	("Received at"). The row or the message inside it carries the name. False when
+	it cannot be told: no name yet, or a language whose two phrases are the same.
+	"""
+	if obj is None:
+		return False
+	try:
+		sent, received = keywords[2], keywords[3]
+	except Exception:
+		return False
+	if not received or sent == received:
+		return False
+	nodes = [obj]
+	try:
+		child = obj.firstChild
+		if child is not None:
+			nodes.append(child)
+	except Exception:
+		pass
+	for node in nodes:
+		try:
+			name = (node.name or "")[-200:]
+		except Exception:
+			continue
+		if sent in name:
+			return False
+		if received in name:
+			return True
+	return False
+
+
 class VoiceRecordingOutcome:
 	"""Tell when a stopped recording has been sent, without observing keys.
 
 	A recording that produces no new message before the window closes simply
-	stops being watched. Unigram 13.0 announces a canceled recording itself.
+	stops being watched. A canceled one is Unigram's to announce: Unigram 13.0
+	and later say "Recording canceled" themselves (see canceled), so UnigramPlus
+	says nothing then, and never takes someone else's message for the recording.
 	"""
 
 	_UNRECOGNIZED_MESSAGE_POLLS = 2
@@ -107,6 +144,7 @@ class VoiceRecordingOutcome:
 		self.video = False
 		self._pollsRemaining = 0
 		self._changedMessagePolls = 0
+		self._canceled = False
 
 	def started(self, baseline, video=False):
 		self.pending = False
@@ -114,17 +152,35 @@ class VoiceRecordingOutcome:
 		self.video = video
 		self._pollsRemaining = 0
 		self._changedMessagePolls = 0
+		self._canceled = False
 
 	def stopped(self):
+		if self._canceled:
+			# Unigram said the recording was canceled just before its bar went away
+			self._finish(None)
+			return
 		self.pending = True
 		self._pollsRemaining = self.poll_limit
 		self._changedMessagePolls = 0
 
-	def observe(self, marker, is_recorded):
+	def canceled(self):
+		"""Unigram 13.0 and later raise the UIA notification "RecordingCanceled"
+		(ChatRecordButton.Cancel, for Ctrl+D, the cancel button and sliding away)
+		just before the recording bar goes away: nothing is sent, so the stop that
+		follows is not watched for a send, and one being watched stops."""
+		self._canceled = True
+		self._finish(None)
+
+	def observe(self, marker, is_recorded, is_received=False):
 		if not self.pending:
 			return None
 		marker_changed = self.baseline is not None and marker is not None and marker != self.baseline
-		if marker_changed:
+		if marker_changed and is_received:
+			# Someone else's message came in while recording: it is not the
+			# recording. The recording, if it was sent, comes after it.
+			self.baseline = marker
+			self._changedMessagePolls = 0
+		elif marker_changed:
 			if is_recorded:
 				return self._finish("sent")
 			# During encoding/upload Unigram can append the outgoing item before

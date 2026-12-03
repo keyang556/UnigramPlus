@@ -216,6 +216,7 @@ E lembre-se que todos que leram este post pensaram que alguém definitivamente a
 * "Responder" e "Editando" são sempre anunciados no campo de edição de mensagem, como na 6.1.5, por isso a sua configuração foi removida.
 * Alt+C não procura mais o texto das mensagens ricas, que o Unigram já lê na própria mensagem; mostra o texto da mensagem como na 6.1.5, e a sua configuração foi removida.
 * Se o UnigramPlus 6.1.1 a 6.1.5 alterou um chinês, português ou eslovaco salvo em "Idioma da interface no Unigram", ele volta: para o chinês ou português que o NVDA usa, senão para Chinês (Tradicional) ou Português (Brasil), e para eslovaco. Essas versões também alteraram o nível de notificação das barras de progresso e a ação da seta para cima no campo de edição de mensagem se estavam definidos com opções que só este fork tem, por isso confira-os.
+* O cancelamento da gravação de uma mensagem de voz fica a cargo do Unigram, que o anuncia sozinho: o UnigramPlus não diz mais "Gravação enviada" nem toca o seu som quando chega uma mensagem de outra pessoa durante a gravação.
 * Traduções atualizadas.
 
 ### Versão 6.0.1beta1

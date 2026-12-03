@@ -42,6 +42,7 @@ RELEASE_CHANGELOG = (
 - "Reply" and "Editing" are always announced in the message edit field, as in 6.1.5, so their setting is gone.
 - Alt+C no longer looks for the text of rich messages, which Unigram already reads on the message itself; it shows the message text as in 6.1.5, and its setting is gone.
 - If UnigramPlus 6.1.1 to 6.1.5 changed a saved Chinese, Portuguese or Slovak in "Interface language in Unigram", it is set back: to the Chinese or Portuguese that NVDA uses, else Chinese (Traditional) or Portuguese (Brazil), and to Slovak. Those versions also changed the progress bar notification level and the up arrow action in the message edit field if they were set to choices only this fork has, so check them.
+- A canceled voice message recording is left to Unigram, which says so itself: UnigramPlus no longer says "Record sent" or plays its sound when a message from someone else arrived during the recording.
 - Updated translations."""
 )
 # The 6.0.1beta1 notes, kept as an obsolete entry in each catalog.
@@ -299,8 +300,8 @@ def test_every_catalog_translates_the_current_release_changelog():
 		entries = _parse_po(locale_dir / "LC_MESSAGES" / "nvda.po")
 		assert entries.get(RELEASE_CHANGELOG), locale_dir.name
 		lines = entries[RELEASE_CHANGELOG].split("\n")
-		assert len(lines) == 7, locale_dir.name
-		based, new, group, reply, alt_c, language, _translations = lines
+		assert len(lines) == 8, locale_dir.name
+		based, new, group, reply, alt_c, language, canceled, _translations = lines
 		for marker in ("6.1.5", "6.0.1beta1", "Ctrl+R", "Ctrl+D"):
 			assert marker in based, (locale_dir.name, marker)
 		for marker in ("6.1.0", "6.1.5", "Alt+W"):
@@ -309,6 +310,8 @@ def test_every_catalog_translates_the_current_release_changelog():
 		assert "6.1.5" in reply, locale_dir.name
 		assert "Alt+C" in alt_c and "6.1.5" in alt_c, locale_dir.name
 		assert "6.1.1" in language and "6.1.5" in language, locale_dir.name
+		# A canceled recording is Unigram's to announce; it quotes the catalog's "Record sent"
+		assert entries["Record sent"].strip().rstrip(".။").strip() in canceled, locale_dir.name
 		# The notes of 6.0.1beta1 stay translated in each catalog's history, as Poedit
 		# keeps them once changelog.py moves on, and so do 5.8.7's (the Bosnian catalog is newer).
 		history = _parse_po(locale_dir / "LC_MESSAGES" / "nvda.po", obsolete=True)
@@ -326,7 +329,7 @@ def test_every_manual_has_the_616beta1_notes_above_the_older_ones():
 		# The author's 6.1.x notes, then 6.0.1beta1's, then his 6.0.0
 		assert start < following <= _heading(text, "6.0.1beta1") < _heading(text, "5.8.7"), manual
 		bullets = text[start:following].split("\n* ")[1:]
-		assert len(bullets) == 7, manual
+		assert len(bullets) == 8, manual
 		if language == "en":
 			expected = RELEASE_CHANGELOG
 		else:

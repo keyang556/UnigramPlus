@@ -217,6 +217,7 @@ Dacă îți place cu adevărat acest add-on și ai dorința și, cel mai importa
 * "Răspuns" și "Editare" sunt anunțate întotdeauna în câmpul de editare a mesajului, ca în 6.1.5, așa că setarea lor a fost eliminată.
 * Alt+C nu mai caută textul mesajelor îmbogățite, pe care Unigram îl citește deja pe mesajul însuși; afișează textul mesajului ca în 6.1.5, iar setarea sa a fost eliminată.
 * Dacă UnigramPlus 6.1.1 – 6.1.5 a schimbat o chineză, portugheză sau slovacă salvată în "Limba interfeței în Unigram", aceasta este readusă: la chineza sau portugheza folosită de NVDA, altfel la Chineză tradițională sau Portugheză (Brazilia), și la slovacă. Acele versiuni au schimbat și nivelul de notificare a barei de progres și acțiunea săgeții sus în câmpul de editare a mesajului dacă erau setate pe opțiuni pe care le are doar această versiune derivată, așa că verificați-le.
+* Anularea înregistrării unui mesaj vocal este lăsată pe seama Unigram, care o anunță singur: UnigramPlus nu mai spune "Înregistrare trimisă" și nu mai redă sunetul trimiterii când în timpul înregistrării a sosit un mesaj de la altcineva.
 * Traduceri actualizate.
 
 ### Versiunea 6.0.1beta1

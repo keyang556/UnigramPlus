@@ -38,6 +38,7 @@ from .message_header import message_content_anchor, move_message_header_after_co
 from .voice_recording import (  # noqa: E402
     VoiceRecordingOutcome,
     VoiceRecordingState,
+    is_received_message,
     is_recorded_message,
     is_recording_button,
     message_marker,
@@ -3468,13 +3469,26 @@ class AppModule(appModuleHandler.AppModule):
             self._voiceRecordingOutcome.baseline is not None
             and marker != self._voiceRecordingOutcome.baseline
         )
+        # A message from someone else is checked first: an incoming voice message
+        # also has the controls of a recorded one
+        received = markerChanged and is_received_message(
+            lastMessage, keywordsInMessages.get(conf.get("lang"), keywordsInMessages["en"]))
         transition = self._voiceRecordingOutcome.observe(
             marker,
-            markerChanged and is_recorded_message(lastMessage, self._voiceRecordingOutcome.video),
+            markerChanged and not received and is_recorded_message(lastMessage, self._voiceRecordingOutcome.video),
+            received,
         )
         if transition:
             log.debug("Unigram voice-message recording outcome: %s" % transition)
             self._announceVoiceRecordingTransition(transition)
+
+    def event_UIA_notification(self, obj, nextHandler, activityId=None, **kwargs):
+        # Unigram 13.0 and later say "Recording canceled" themselves (ChatRecordButton.Cancel,
+        # activity "RecordingCanceled"), and NVDA speaks it. UnigramPlus adds nothing to it
+        # and stops watching that recording for a send.
+        if activityId == "RecordingCanceled" and getattr(self, "_voiceRecordingOutcome", None):
+            self._voiceRecordingOutcome.canceled()
+        nextHandler()
 
     def _pollVoiceRecordingState(self):
         if not self._voiceRecordingMonitorRunning:

@@ -215,6 +215,7 @@ Bu eklentiyi çok seviyorsanız ve geliştiriciyi maddi olarak desteklemek ve b�
 * "Yanıt" ve "Düzenleme", 6.1.5'teki gibi mesaj düzenleme alanında her zaman duyurulur, bu yüzden ayarları kaldırıldı.
 * Alt+C artık zengin mesajların metnini aramıyor, çünkü Unigram bunu mesajın kendisinde zaten okuyor; mesaj metnini 6.1.5'teki gibi gösterir ve ayarı kaldırıldı.
 * UnigramPlus 6.1.1 ile 6.1.5 arası "Unigram arayüz dili" ayarında kayıtlı Çince, Portekizce veya Slovakçayı değiştirdiyse geri alınır: NVDA'nın kullandığı Çince veya Portekizceye, aksi halde Çince (Geleneksel) veya Portekizce (Brezilya) seçeneğine ve Slovakçaya. Bu sürümler, yalnızca bu çatalda bulunan seçeneklere ayarlanmışlarsa ilerleme çubuğu bildirim düzeyini ve mesaj düzenleme alanındaki yukarı ok eylemini de değiştirdi; bu yüzden bunları kontrol edin.
+* Sesli mesaj kaydının iptali, bunu kendisi duyuran Unigram'a bırakıldı: Kayıt sırasında başka birinden mesaj geldiğinde UnigramPlus artık "Sesli mesaj gönderildi" demiyor ve gönderme sesini çalmıyor.
 * Çeviriler güncellendi.
 
 ### Sürüm 6.0.1beta1

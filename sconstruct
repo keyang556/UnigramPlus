@@ -96,7 +96,8 @@ for dir in langDirs:
 	translatedManifest = env.NVDATranslatedManifest(
 		dir.File("manifest.ini"), [moFile, "manifest-translated.ini.tpl"]
 	)
-	env.Depends(translatedManifest, ["buildVars.py"])
+	# The translated manifests carry the release notes, which buildVars.py takes from changelog.py
+	env.Depends(translatedManifest, ["buildVars.py", "changelog.py"])
 	env.Depends(addon, [translatedManifest, moTarget])
 
 pythonFiles = expandGlobs(buildVars.pythonSources)
@@ -143,8 +144,8 @@ env.Depends(mergePot, i18nFiles)
 
 # Generate Manifest path
 manifest = env.NVDAManifest(env.File(addonDir/"manifest.ini"), "manifest.ini.tpl")
-# Ensure manifest is rebuilt if buildVars is updated.
-env.Depends(manifest, "buildVars.py")
+# Ensure manifest is rebuilt if buildVars or the release notes in changelog.py are updated.
+env.Depends(manifest, ["buildVars.py", "changelog.py"])
 
 env.Depends(addon, manifest)
 env.Default(addon)

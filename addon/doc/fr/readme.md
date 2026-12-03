@@ -216,6 +216,7 @@ Les sons d'UnigramPlus se trouvent dans le dossier `appModules\media` de l'exten
 * « Réponse » et « Édition en cours » sont toujours annoncés dans le champ d'édition du message, comme dans la 6.1.5 ; leur paramètre a donc été supprimé.
 * Alt+C ne cherche plus le texte des messages enrichis, qu'Unigram lit déjà sur le message lui-même ; il affiche le texte du message comme dans la 6.1.5, et son paramètre a été supprimé.
 * Si UnigramPlus 6.1.1 à 6.1.5 a modifié un chinois, un portugais ou un slovaque enregistré dans « Langue de l'interface dans Unigram », il est rétabli : sur le chinois ou le portugais utilisé par NVDA, sinon sur Chinois (traditionnel) ou Portugais (Brésil), et sur le slovaque. Ces versions ont aussi modifié le niveau de notification des barres de progression et l'action de la flèche haut dans le champ d'édition du message s'ils étaient réglés sur des choix que seule cette version dérivée possède ; vérifiez-les donc.
+* L'annulation d'un enregistrement de message vocal est laissée à Unigram, qui l'annonce lui-même : UnigramPlus ne dit plus « Enregistrement envoyé » et ne joue plus son son lorsqu'un message d'une autre personne est arrivé pendant l'enregistrement.
 * Mise à jour des traductions.
 
 ### Version 6.0.1beta1

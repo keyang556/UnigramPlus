@@ -491,6 +491,7 @@ Added Turkish localization
 * "Odgovori" i "Uređivanje" uvek se najavljuju u polju za uređivanje poruke, kao u verziji 6.1.5, pa je njihovo podešavanje uklonjeno.
 * Alt+C više ne traži tekst obogaćenih poruka, koji Unigram već čita na samoj poruci; prikazuje tekst poruke kao u verziji 6.1.5, a njegovo podešavanje je uklonjeno.
 * Ako je UnigramPlus od 6.1.1 do 6.1.5 promenio sačuvani kineski, portugalski ili slovački u podešavanju "Jezik interfeisa u unigramu", on se vraća: na kineski ili portugalski koji koristi NVDA, inače na tradicionalni kineski ili portugalski (Brazil), i na slovački. Te verzije su promenile i nivo obaveštenja trake napredovanja i radnju strelice na gore u polju za uređivanje poruke ako su bile podešene na izbore koje ima samo ovaj ogranak, pa ih proverite.
+* Otkazano snimanje glasovne poruke prepušteno je Unigramu, koji to sam najavljuje: UnigramPlus više ne kaže "Zapis je poslat" niti reprodukuje zvuk slanja kada tokom snimanja stigne poruka od nekog drugog.
 * Ažurirani prevodi.
 
 ###Verzija 6.0.1beta1

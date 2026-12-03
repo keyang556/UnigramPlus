@@ -219,6 +219,7 @@ I zapamtite da su svi koji su pročitali ovaj red mislili da će netko sigurno p
 * "Odgovor" i "Uredi" uvijek se najavljuju u polju za uređivanje poruke, kao u verziji 6.1.5, pa je njihova postavka uklonjena.
 * Alt+C više ne traži tekst obogaćenih poruka, koji Unigram već čita na samoj poruci; prikazuje tekst poruke kao u verziji 6.1.5, a njegova postavka je uklonjena.
 * Ako je UnigramPlus od 6.1.1 do 6.1.5 promijenio spremljeni kineski, portugalski ili slovački u postavci "Jezik sučelja u Unigramu", vraća se: na kineski ili portugalski koji koristi NVDA, inače na tradicionalni kineski ili portugalski (Brazil), i na slovački. Te su verzije promijenile i razinu obavijesti trake napretka i radnju strelice gore u polju za uređivanje poruke ako su bile postavljene na izbore koje ima samo ovaj ogranak, pa ih provjerite.
+* Otkazano snimanje glasovne poruke prepušteno je Unigramu, koji to sam najavljuje: UnigramPlus više ne kaže "Snimka poslana" niti reproducira zvuk slanja kad tijekom snimanja stigne poruka od nekog drugog.
 * Ažurirani prijevodi.
 
 ### Verzija 6.0.1beta1
