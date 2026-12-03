@@ -1,0 +1,1328 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: UnigramPlus 6.1.6beta1\n"
+"Report-Msgid-Bugs-To: nvda-translations@groups.io\n"
+"POT-Creation-Date: 2026-05-24 00:00+0800\n"
+"PO-Revision-Date: 2026-10-23 11:58+0800\n"
+"Last-Translator: Ken Chang <lindsay714322@gmail.com>\n"
+"Language-Team: Chinese Traditional\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Poedit 3.10\n"
+
+msgid ""
+"- Space plays, opens and downloads the media of a message again in Unigram 13.0 and later, including voice messages.\n"
+"- Space no longer opens stickers or link previews in Unigram 13.0.1 and later.\n"
+"- Right and Left Arrow on a message with several attachments announce each photo, video, file or song again in Unigram 13.0 and later.\n"
+"- Ctrl+Space now also selects chats in the chat list: the first press starts selection mode from the chat's context menu, and each press after that selects or unselects the focused chat.\n"
+"- Alt+Shift+M is a new shortcut that opens Unigram's settings in Unigram 13.1 and later and moves the focus to the top of the settings."
+msgstr ""
+"- 在 Unigram 13.0 以上版本中，空白鍵又能播放、開啟和下載訊息中的媒體了，語音訊息也包括在內。\n"
+"- 在 Unigram 13.0.1 以上版本中，空白鍵不會再開啟貼圖或連結預覽。\n"
+"- 在 Unigram 13.0 以上版本中，在含有多個附件的訊息上按右、左方向鍵，又能讀出每張相片、每部影片、檔案或音樂了。\n"
+"- 在聊天清單中，Ctrl+Space 現在也能選取聊天了：第一次按下會從該聊天的內容功能表進入選取模式，之後每按一次就會選取或取消選取目前焦點所在的聊天。\n"
+"- 新增快速鍵 Alt+Shift+M：在 Unigram 13.1 以上版本中開啟 Unigram 設定，並把焦點移到設定的最上方。"
+
+msgid ""
+"- Alt+M opens the navigation menu again in Unigram 13.1 and later, where the menu button opens a menu instead of the side pane.\n"
+"- Ctrl+Space selects and unselects messages again in Unigram's selection mode, the way Space does in Unigram 13.1.1. In selection mode, Space and Enter on a message also select or unselect it instead of playing its media or replying to it.\n"
+"- Updated compatibility for NVDA 2026.3.\n"
+"- Updated the Polish and Vietnamese translations."
+msgstr ""
+"- 在 Unigram 13.1 以上版本中，Alt+M 又能開啟導覽功能表了，這些版本的功能表按鈕會開啟功能表，而非側邊窗格。\n"
+"- 在 Unigram 的選取模式中，Ctrl+Space 又能選取和取消選取訊息了，就像 Unigram 13.1.1 中的空白鍵一樣。在選取模式中，在訊息上按空白鍵和 Enter 也會選取或取消選取該訊息，而不是播放其中的媒體或回覆該訊息。\n"
+"- 更新了與 NVDA 2026.3 的相容性。\n"
+"- 更新波蘭文與越南文翻譯。"
+
+msgid ""
+"- When \"Automatically move focus to the chat list when Unigram starts\" is on, the focus now stays in a popup that Unigram shows as it starts, such as a request to join a group, instead of moving to the chat list behind it.\n"
+"- Updated the Vietnamese translation."
+msgstr ""
+"- 啟用「Unigram 啟動時自動將焦點移到聊天清單」後，焦點現在會停留在 Unigram 啟動時顯示的彈出視窗（例如申請加入群組）中，不會再移到後方的聊天清單。\n"
+"- 更新越南文翻譯。"
+
+msgid ""
+"- Removed UnigramPlus's own Enter and Space handling in the list of Unigram settings categories: in Unigram 13.0 and later, the categories are buttons that open with these keys themselves. Enter and Space are also no longer intercepted on other tabs, such as the Emoji, GIFs and Stickers tabs.\n"
+"- In Unigram settings, Alt+1 now moves the focus to the open settings category.\n"
+"- Removed code that could no longer run: name replacements for list items from Unigram versions before 9.5, and the quiz explanation window disabled since version 5.2.0.\n"
+"- Updated the Polish and Vietnamese translations."
+msgstr ""
+"- 移除 UnigramPlus 在 Unigram 設定類別清單中對 Enter 與空格鍵的特殊處理：在 Unigram 13.0 及更新版本中，各設定類別都是按鈕，按這兩個鍵即可自行開啟。在其他分頁（例如表情符號、GIF 與貼圖分頁）上，Enter 與空格鍵也不再被攔截。\n"
+"- 在 Unigram 設定中，Alt+1 現在會將焦點移到目前開啟的設定類別。\n"
+"- 移除已無法執行的程式碼：針對 Unigram 9.5 之前版本的清單項目名稱替換，以及自 5.2.0 版起已停用的測驗解釋視窗。\n"
+"- 更新波蘭文與越南文翻譯。"
+
+msgid ""
+"- Fixed NVDA errors with the Unigram WinUI 3 beta each time you switched back to Unigram or typed with an input method (IME).\n"
+"- UnigramPlus no longer interferes with focus announcements in Telegram Desktop when the Telegram Desktop add-on is not installed.\n"
+"- Removed the notification when a voice or video message recording is canceled: Unigram 13.0 and later announce it themselves, so it is no longer heard twice.\n"
+"- Updated the Polish and Vietnamese translations."
+msgstr ""
+"- 修正在 Unigram WinUI 3 測試版中，每次切回 Unigram 或使用輸入法（IME）輸入文字時 NVDA 都會出現錯誤的問題。\n"
+"- 未安裝 Telegram Desktop 附加元件時，UnigramPlus 不再干擾 Telegram Desktop 的焦點朗讀。\n"
+"- 移除取消錄製語音或影片訊息時的通知：Unigram 13.0 及更新版本會自行讀出，因此不會再重複讀出。\n"
+"- 更新波蘭文與越南文翻譯。"
+
+msgid ""
+"- Removed the call duration workaround: Unigram 12.10 and later announce a call message's duration themselves, so it is no longer announced twice.\n"
+"- Fixed the add-on failing to start on older NVDA versions that do not provide the utils.security module.\n"
+"- Updated the Vietnamese translation."
+msgstr ""
+"- 移除通話長度的暫時處理：Unigram 12.10 及更新版本會自行讀出通話訊息的長度，因此不會再重複讀出。\n"
+"- 修正在缺少 utils.security 模組的舊版 NVDA 上附加元件無法啟動的問題。\n"
+"- 更新越南文翻譯。"
+
+msgid "- NVDA+Alt+V displays the UnigramPlus version on a new line."
+msgstr "- NVDA+Alt+V 現在會在新的一行顯示 UnigramPlus 版本。"
+
+#: addon\appModules\cnf.py:10
+msgid "Arabic"
+msgstr "阿拉伯文"
+
+#: addon\appModules\cnf.py:11
+msgid "Belarus"
+msgstr "白俄羅斯文"
+
+#: addon\appModules\cnf.py:12
+msgid "Burmese"
+msgstr "緬甸文"
+
+#: addon\appModules\cnf.py:13
+msgid "Czech"
+msgstr "捷克文"
+
+#: addon\appModules\cnf.py:14
+msgid "English"
+msgstr "英文"
+
+#: addon\appModules\cnf.py:15
+msgid "French"
+msgstr "法文"
+
+#: addon\appModules\cnf.py:16
+msgid "Finnish"
+msgstr "芬蘭文"
+
+#: addon\appModules\cnf.py:17
+msgid "Slovak"
+msgstr "斯洛伐克文"
+
+#: addon\appModules\cnf.py:18
+msgid "Norwegian"
+msgstr "挪威文"
+
+#: addon\appModules\cnf.py:19
+msgid "German"
+msgstr "德文"
+
+#: addon\appModules\cnf.py:20
+msgid "Italian"
+msgstr "義大利文"
+
+#: addon\appModules\cnf.py:21
+msgid "Persian"
+msgstr "波斯文"
+
+#: addon\appModules\cnf.py:22
+msgid "Polish"
+msgstr "波蘭文"
+
+#: addon\appModules\cnf.py:23
+msgid "Portuguese"
+msgstr "葡萄牙文"
+
+#: addon\appModules\cnf.py:24
+msgid "Russian"
+msgstr "俄文"
+
+#: addon\appModules\cnf.py:25
+msgid "Spanish"
+msgstr "西班牙文"
+
+#: addon\appModules\cnf.py:26
+msgid "Turkish"
+msgstr "土耳其文"
+
+#: addon\appModules\cnf.py:27
+msgid "Ukrainian"
+msgstr "烏克蘭文"
+
+#: addon\appModules\cnf.py:28
+msgid "Croatian"
+msgstr "克羅埃西亞文"
+
+#: addon\appModules\cnf.py:29
+msgid "Serbian"
+msgstr "塞爾維亞文"
+
+#: addon\appModules\cnf.py:30
+msgid "Chinese (Traditional)"
+msgstr "正體中文"
+
+#: addon\appModules\cnf.py:31
+msgid "Chinese (Simplified)"
+msgstr "簡體中文"
+
+#: addon\appModules\cnf.py:32
+msgid "Romanian"
+msgstr "羅馬尼亞文"
+
+#: addon\appModules\data.py:48
+msgid "Back"
+msgstr "返回"
+
+#: addon\appModules\data.py:49
+msgid "Menu"
+msgstr "功能表"
+
+#: addon\appModules\data.py:50
+msgid "Attach"
+msgstr "附加"
+
+#: addon\appModules\data.py:51
+msgid "Edit"
+msgstr "編輯"
+
+#: addon\appModules\data.py:52 addon\appModules\unigram.py:429
+msgid "Photo"
+msgstr "相片"
+
+#: addon\appModules\data.py:53 addon\appModules\unigram.py:1611
+msgid "Image"
+msgstr "圖片"
+
+#: addon\appModules\data.py:54
+msgid "Invite link"
+msgstr "邀請連結"
+
+#: addon\appModules\data.py:55
+msgid "Choose time"
+msgstr "選擇時間"
+
+#: addon\appModules\data.py:56
+msgid "Title field"
+msgstr "標題欄位"
+
+#: addon\appModules\data.py:60
+msgid "Go to next reaction"
+msgstr "移至下一個反應"
+
+#: addon\appModules\data.py:61
+msgid "Insert emojis"
+msgstr "插入表情符號"
+
+#: addon\appModules\data.py:62
+msgid "Done"
+msgstr "完成"
+
+#: addon\appModules\data.py:63
+msgid "Next"
+msgstr "下一步"
+
+#: addon\appModules\data.py:64
+msgid "Merge files"
+msgstr "合併檔案"
+
+#: addon\appModules\data.py:65
+msgid "Search"
+msgstr "搜尋"
+
+#: addon\appModules\data.py:66
+msgid "Delete"
+msgstr "刪除"
+
+#: addon\appModules\data.py:67
+msgid "Close"
+msgstr "關閉"
+
+#: addon\appModules\unigram.py:253
+#, python-format
+msgid "%d percent"
+msgstr "百分之 %d"
+
+#: addon\appModules\unigram.py:354 addon\appModules\unigram.py:1220
+msgid "Camera on"
+msgstr "相機開啟"
+
+#: addon\appModules\unigram.py:354 addon\appModules\unigram.py:1221
+msgid "Camera off"
+msgstr "相機關閉"
+
+#: addon\appModules\unigram.py:372
+msgid "Announce the original message, the message that was replied to"
+msgstr "讀出原始訊息，也就是回覆所針對的訊息"
+
+#: addon\appModules\unigram.py:383
+msgid "Show message text in popup window"
+msgstr "在快顯視窗顯示訊息文字"
+
+#: addon\appModules\unigram.py:388 addon\appModules\unigram.py:1244
+#: addon\appModules\unigram.py:1258
+msgid "This message does not contain text"
+msgstr "此訊息沒有文字內容"
+
+#: addon\appModules\unigram.py:396 addon\appModules\unigram.py:1257
+msgid "message text"
+msgstr "訊息文字"
+
+#: addon\appModules\unigram.py:398
+msgid "Open comments"
+msgstr "開啟留言"
+
+#: addon\appModules\unigram.py:404
+msgid "Button to open comments not found"
+msgstr "找不到開啟留言的按鈕"
+
+#: addon\appModules\unigram.py:406
+msgid "Edit message"
+msgstr "編輯訊息"
+
+#: addon\appModules\unigram.py:410
+msgid "Reply to message"
+msgstr "回覆訊息"
+
+#: addon\appModules\unigram.py:430 addon\appModules\unigram.py:1363
+msgid "Video"
+msgstr "影片"
+
+#: addon\appModules\unigram.py:436
+msgid "Announces the time a message was sent or received, as well as a list of reactions. Double-clicking toggles the announcement mode for this information."
+msgstr "讀出訊息的傳送或接收時間，以及反應清單。連按兩次可切換是否讀出此資訊。"
+
+#: addon\appModules\unigram.py:442
+msgid "The display of message sending or receiving time and the list of installed emojis is enabled."
+msgstr "已啟用訊息傳送或接收時間與已安裝表情符號清單的讀出。"
+
+#: addon\appModules\unigram.py:443
+msgid "The display of message sending or receiving time and the list of installed emojis is  disabled."
+msgstr "已停用訊息傳送或接收時間與已安裝表情符號清單的讀出。"
+
+#. message(obj.name)
+#: addon\appModules\unigram.py:490
+msgid "Explanation"
+msgstr "說明"
+
+#. The function of changing the playback speed of a voice message
+#: addon\appModules\unigram.py:833
+msgid "Increase/decrease the playback speed of voice messages"
+msgstr "提高或降低語音訊息播放速度"
+
+#: addon\appModules\unigram.py:839 addon\appModules\unigram.py:851
+#: addon\appModules\unigram.py:861 addon\appModules\unigram.py:1863
+#: addon\appModules\unigram.py:1879
+msgid "Nothing is playing right now"
+msgstr "目前沒有正在播放的項目"
+
+#. Audio player close function
+#: addon\appModules\unigram.py:842
+msgid "Close audio player"
+msgstr "關閉音訊播放器"
+
+#: addon\appModules\unigram.py:850
+msgid "The audio player has been closed"
+msgstr "音訊播放器已關閉"
+
+#. Voice message pause function
+#: addon\appModules\unigram.py:854
+msgid "Play/pause the voice message currently playing"
+msgstr "播放或暫停目前播放中的語音訊息"
+
+#. Go to chat list
+#: addon\appModules\unigram.py:897
+msgid "Move focus to chat list"
+msgstr "將焦點移到聊天清單"
+
+#. contacts_list = self.get_contacts_list()
+#. if contacts_list:
+#. contacts_list.setFocus()
+#. return True
+#: addon\appModules\unigram.py:916
+msgid "Chat list not found"
+msgstr "找不到聊天清單"
+
+#: addon\appModules\unigram.py:924
+msgid "Chat list is empty"
+msgstr "聊天清單是空的"
+
+#. Go to the last message in the chat
+#: addon\appModules\unigram.py:927
+msgid "Move focus to the last message in an open chat"
+msgstr "將焦點移到已開啟聊天中的最後一則訊息"
+
+#: addon\appModules\unigram.py:940 addon\appModules\unigram.py:1123
+#: addon\appModules\unigram.py:1536 addon\appModules\unigram.py:1549
+msgid "This chat is empty"
+msgstr "此聊天是空的"
+
+#: addon\appModules\unigram.py:954 addon\appModules\unigram.py:1114
+#: addon\appModules\unigram.py:1122 addon\appModules\unigram.py:1325
+#: addon\appModules\unigram.py:1532
+msgid "No open chat"
+msgstr "沒有開啟的聊天"
+
+#. Move focus to the list of chat folders
+#: addon\appModules\unigram.py:964
+msgid "Move focus to list of chat folders"
+msgstr "將焦點移到聊天資料夾清單"
+
+#: addon\appModules\unigram.py:970 addon\appModules\unigram.py:978
+#: addon\appModules\unigram.py:979
+msgid "Chat folder list not found"
+msgstr "找不到聊天資料夾清單"
+
+#: addon\appModules\unigram.py:1062
+msgid "Move focus to the list of group threads"
+msgstr "將焦點移到群組主題清單"
+
+#: addon\appModules\unigram.py:1066
+msgid "No list with threads was found"
+msgstr "找不到主題清單"
+
+#. Move focus to open profile
+#: addon\appModules\unigram.py:1087
+msgid "Move focus to open profile"
+msgstr "將焦點移到已開啟的個人資料"
+
+#: addon\appModules\unigram.py:1091
+msgid "There is no open profile"
+msgstr "沒有開啟的個人資料"
+
+#. Announces the profile name and status in an open chat
+#: addon\appModules\unigram.py:1094
+msgid "Announce the name and status of an open chat"
+msgstr "讀出已開啟聊天的名稱與狀態"
+
+#: addon\appModules\unigram.py:1097
+msgid "Chat activity tracking is enabled"
+msgstr "已啟用聊天活動追蹤"
+
+#: addon\appModules\unigram.py:1098
+msgid "Chat activity tracking is disabled"
+msgstr "已停用聊天活動追蹤"
+
+#. Go to "unread messages" label
+#: addon\appModules\unigram.py:1117
+msgid "Move focus to 'unread messages' label"
+msgstr "將焦點移到「未讀訊息」標籤"
+
+#: addon\appModules\unigram.py:1132
+msgid "There are no unread messages in this chat"
+msgstr "此聊天沒有未讀訊息"
+
+#. Call if it's a contact, or enter a voice chat if it's a group
+#: addon\appModules\unigram.py:1135
+msgid "Call if it's a contact, or enter a voice chat if it's a group"
+msgstr "若為聯絡人則撥打電話，若為群組則進入語音聊天"
+
+#: addon\appModules\unigram.py:1140
+msgid "Call unavailable"
+msgstr "無法通話"
+
+#. Make a video call if it's a contact
+#: addon\appModules\unigram.py:1143
+msgid "Press the video call button"
+msgstr "按下視訊通話按鈕"
+
+#: addon\appModules\unigram.py:1147
+msgid "Video call not available"
+msgstr "無法視訊通話"
+
+#. Function to open instant view
+#: addon\appModules\unigram.py:1150
+msgid "Press \"Instant view\" button, if it is included in the current message"
+msgstr "若目前訊息包含「即時檢視」按鈕，則按下它"
+
+#: addon\appModules\unigram.py:1161 addon\appModules\unigram.py:1285
+#: addon\appModules\unigram.py:1292 addon\appModules\unigram.py:1300
+#: addon\appModules\unigram.py:1955 addon\appModules\unigram.py:1984
+#: addon\appModules\unigram.py:1993 addon\appModules\unigram.py:2002
+#: addon\appModules\unigram.py:2011
+msgid "Button not found"
+msgstr "找不到按鈕"
+
+#. Mute/unmute the microphone
+#: addon\appModules\unigram.py:1176
+msgid "Press \"Mute/unmute microphone\" button"
+msgstr "按下「麥克風靜音或取消靜音」按鈕"
+
+#. Turn off/on the camera
+#: addon\appModules\unigram.py:1202
+msgid "Press \"Enable/disable camera\" button"
+msgstr "按下「啟用或停用相機」按鈕"
+
+#. Copy current message to clipboard
+#: addon\appModules\unigram.py:1230
+msgid "Copy the message if it contains text. If the focus is on a link, the link will be copied"
+msgstr "若訊息包含文字則複製訊息；若焦點位於連結上，則複製該連結"
+
+#: addon\appModules\unigram.py:1239
+msgid "Link copied"
+msgstr "已複製連結"
+
+#. Move the focus to the message input field. If the focus is already in this field, then move it to the last element that had focus before this field
+#: addon\appModules\unigram.py:1261
+msgid "Move the focus to the edit field. If the focus is already in the edit field, then after pressing the hotkey, it will move to where it was before"
+msgstr "將焦點移到編輯欄位。若焦點已在編輯欄位中，按下快速鍵後會移回先前所在的位置"
+
+#: addon\appModules\unigram.py:1278
+msgid "Message input field not found"
+msgstr "找不到訊息輸入欄位"
+
+#. Press the "Attach media" button
+#: addon\appModules\unigram.py:1281
+msgid "Press \"Attach file\" button"
+msgstr "按下「附加檔案」按鈕"
+
+#. Press the "New Conversation" button
+#: addon\appModules\unigram.py:1288
+msgid "Press \"New conversation\" button"
+msgstr "按下「新增對話」按鈕"
+
+#. Open navigation menu
+#: addon\appModules\unigram.py:1303
+msgid "Open navigation menu"
+msgstr "開啟主選單"
+
+#: addon\appModules\unigram.py:1309
+msgid "Navigation menu not available"
+msgstr "主選單無法使用"
+
+#. Open Unigram settings
+#: addon\appModules\unigram.py:3146
+msgid "Open Unigram settings"
+msgstr "開啟 Unigram 設定"
+
+#: addon\appModules\unigram.py:3161
+msgid "Settings not available"
+msgstr "設定無法使用"
+
+#. Function to open the profile of the current chat
+#: addon\appModules\unigram.py:1312
+msgid "Open current chat profile"
+msgstr "開啟目前聊天的個人資料"
+
+#: addon\appModules\unigram.py:1343
+msgid "Recording a voice message will not be available until the edit field is empty"
+msgstr "必須清空編輯欄位後才能錄製語音訊息"
+
+#: addon\appModules\unigram.py:1352
+msgid "Record sent"
+msgstr "錄音已傳送"
+
+#: addon\appModules\unigram.py:1366
+msgid "Audio"
+msgstr "音訊"
+
+#: addon\appModules\unigram.py:1385
+msgid "Voice recording notifications set to text"
+msgstr "語音錄製通知已設為文字"
+
+#: addon\appModules\unigram.py:1388
+msgid "Voice recording notifications set to sounds"
+msgstr "語音錄製通知已設為音效"
+
+#: addon\appModules\unigram.py:1391
+msgid "Recording voice messages has standard behavior"
+msgstr "錄製語音訊息使用標準行為"
+
+#: addon\appModules\unigram.py:1401
+msgid "Reply canceled"
+msgstr "已取消回覆"
+
+#: addon\appModules\unigram.py:1402
+msgid "Edit canceled"
+msgstr "已取消編輯"
+
+#: addon\appModules\unigram.py:1429
+msgid "Answer options"
+msgstr "答案選項"
+
+#: addon\appModules\unigram.py:1459
+msgid "You"
+msgstr "您"
+
+#. Check if a message is selected
+#: addon\appModules\unigram.py:1488
+msgid "Selected"
+msgstr "已選取"
+
+#. Change the announce level of progress bars
+#: addon\appModules\unigram.py:1510
+msgid "Toggle progress bar announcements"
+msgstr "切換進度列讀出"
+
+#: addon\appModules\unigram.py:1516
+msgid "Announce progress bars only during upload and download"
+msgstr "只在上傳與下載時讀出進度列"
+
+#: addon\appModules\unigram.py:1520
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:200
+msgid "Announce all progress bars"
+msgstr "讀出所有進度列"
+
+#: addon\appModules\unigram.py:1524
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:202
+msgid "Do not announce any progress bars"
+msgstr "不讀出任何進度列"
+
+#: addon\appModules\unigram.py:1622
+msgid "Editing"
+msgstr "正在編輯"
+
+#: addon\appModules\unigram.py:1623
+msgid "Reply"
+msgstr "回覆"
+
+#: addon\appModules\unigram.py:1632
+msgid "Duration"
+msgstr "長度"
+
+#: addon\appModules\unigram.py:1633
+msgid "Size"
+msgstr "大小"
+
+#: addon\appModules\unigram.py:1645
+msgid "Enable video"
+msgstr "啟用視訊"
+
+#: addon\appModules\unigram.py:1646
+msgid "Disable video"
+msgstr "停用視訊"
+
+#: addon\appModules\unigram.py:1744
+msgid "Delete a message or chat"
+msgstr "刪除訊息或聊天"
+
+#: addon\appModules\unigram.py:1747
+msgid "Delete message or chat from both sides"
+msgstr "在雙方刪除訊息或聊天"
+
+#: addon\appModules\unigram.py:1750
+msgid "Switch to selection mode"
+msgstr "切換到選取模式"
+
+#: addon\appModules\unigram.py:1753
+msgid "Forward message"
+msgstr "轉傳訊息"
+
+#: addon\appModules\unigram.py:1756
+msgid "Mark a chat as read"
+msgstr "將聊天標示為已讀"
+
+#: addon\appModules\unigram.py:1759
+msgid "Save file as..."
+msgstr "另存檔案為..."
+
+#: addon\appModules\unigram.py:1762
+msgid "Pin a message or chat"
+msgstr "置頂訊息或聊天"
+
+#: addon\appModules\unigram.py:1793
+msgid "Message deleted on both sides"
+msgstr "訊息已在雙方刪除"
+
+#: addon\appModules\unigram.py:1794
+msgid "Message deleted"
+msgstr "訊息已刪除"
+
+#: addon\appModules\unigram.py:1797
+msgid "You left the group"
+msgstr "您已離開群組"
+
+#: addon\appModules\unigram.py:1798
+msgid "You left the channel"
+msgstr "您已離開頻道"
+
+#: addon\appModules\unigram.py:1799
+msgid "Bot removed and blocked"
+msgstr "機器人已移除並封鎖"
+
+#: addon\appModules\unigram.py:1800
+msgid "Bot removed"
+msgstr "機器人已移除"
+
+#: addon\appModules\unigram.py:1801
+msgid "Chat deleted on both sides"
+msgstr "聊天已在雙方刪除"
+
+#: addon\appModules\unigram.py:1802
+msgid "Chat deleted"
+msgstr "聊天已刪除"
+
+#. Data copy function for broadcasting
+#: addon\appModules\unigram.py:1840
+msgid "Copy data for broadcasting to the clipboard"
+msgstr "將廣播資料複製到剪貼簿"
+
+#: addon\appModules\unigram.py:1844 addon\appModules\unigram.py:1848
+msgid "Broadcast window not found"
+msgstr "找不到廣播視窗"
+
+#: addon\appModules\unigram.py:1854
+msgid "%url and %key copied to clipboard"
+msgstr "已將 %url 和 %key 複製到剪貼簿"
+
+#: addon\appModules\unigram.py:1890
+msgid "Fast forward a voice message"
+msgstr "快轉語音訊息"
+
+#: addon\appModules\unigram.py:1894
+msgid "Rewind voice message"
+msgstr "倒轉語音訊息"
+
+#. This is necessary for this phrase to appear in the translation dictionary
+#: addon\appModules\unigram.py:1917 addon\appModules\unigram.py:1918
+msgid "Right answer"
+msgstr "正確答案"
+
+#. Converting voice messages to text
+#: addon\appModules\unigram.py:1940
+msgid "Convert voice message to text"
+msgstr "將語音訊息轉換為文字"
+
+#: addon\appModules\unigram.py:1947
+msgid "This voice message is already converted to text"
+msgstr "此語音訊息已轉換為文字"
+
+#: addon\appModules\unigram.py:1948
+msgid "Converting this voice message is already in process"
+msgstr "此語音訊息正在轉換中"
+
+#: addon\appModules\unigram.py:1958
+msgid "Enable automatic reading of new messages in the current chat"
+msgstr "啟用目前聊天中新訊息的自動讀出"
+
+#: addon\appModules\unigram.py:1960
+msgid "Automatic reading of messages is enabled"
+msgstr "已啟用訊息自動讀出"
+
+#: addon\appModules\unigram.py:1961
+msgid "Automatic reading of new messages is disabled"
+msgstr "已停用新訊息自動讀出"
+
+#: addon\appModules\unigram.py:1963
+msgid "Show a list of all UnigramPlus shortcuts"
+msgstr "顯示所有 UnigramPlus 快速鍵清單"
+
+#: addon\appModules\unigram.py:1977
+msgid "List of shortcuts"
+msgstr "快速鍵清單"
+
+#: addon\appModules\unigram.py:1980
+msgid "Go to the end"
+msgstr "移至結尾"
+
+#: addon\appModules\unigram.py:1986
+msgid "Go to the list with search results"
+msgstr "移至搜尋結果清單"
+
+#: addon\appModules\unigram.py:1995
+msgid "Go to the next search result"
+msgstr "移至下一個搜尋結果"
+
+#: addon\appModules\unigram.py:2001
+msgid "No next search result"
+msgstr "沒有下一個搜尋結果"
+
+#: addon\appModules\unigram.py:2004
+msgid "Go to the previous search result"
+msgstr "移至上一個搜尋結果"
+
+#: addon\appModules\unigram.py:2010
+msgid "No previous search result"
+msgstr "沒有上一個搜尋結果"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:29
+msgid "No updates available"
+msgstr "沒有可用的更新"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:30
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:77
+msgid "UnigramPlus update"
+msgstr "UnigramPlus 更新"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:73
+msgid "Unable to open UnigramPlus sounds folder"
+msgstr "無法開啟 UnigramPlus 音效資料夾"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:78
+msgid "A new version of the add-on is available. Do you want to update UnigramPlus to version %version?"
+msgstr "有新版本的附加元件可用。您要將 UnigramPlus 更新到 %version 版嗎？"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:88
+msgid "Yes, update"
+msgstr "是，更新"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:89
+msgid "No, not now"
+msgstr "否，現在不要"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:104
+msgid "Download in progress"
+msgstr "正在下載"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:130
+msgid "Changes in this version:"
+msgstr "此版本的變更："
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:131
+msgid "No update information"
+msgstr "沒有更新資訊"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:156
+msgid "Open UnigramPlus settings window"
+msgstr "開啟 UnigramPlus 設定視窗"
+
+#. Call answer
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:161
+msgid "Accept call"
+msgstr "接聽來電"
+
+#. End a call, decline call, or leave a voice chat
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:172
+msgid "Press \"Decline call\" button  if there is an incoming call, \"End call\" button if a call is in progress or leave voice chat if it is active."
+msgstr "若有來電則按下「拒絕通話」按鈕；若正在通話則按下「結束通話」按鈕；若語音聊天作用中則離開語音聊天。"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:190
+msgid "Before chat name"
+msgstr "在聊天名稱之前"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:191
+msgid "After chat name"
+msgstr "在聊天名稱之後"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:192
+msgid "Do not speak chat type"
+msgstr "不讀出聊天類型"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:195
+msgid "Revert to standard voice message recording behavior"
+msgstr "還原為標準語音訊息錄製行為"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:196
+msgid "Text notification"
+msgstr "文字通知"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:197
+msgid "sound notification"
+msgstr "音效通知"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:201
+msgid "Only announce progress bars during file uploads and downloads"
+msgstr "只在檔案上傳與下載期間讀出進度列"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:206
+msgid "Do not say at all"
+msgstr "完全不讀出"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:207
+msgid "Only in sent messages"
+msgstr "只在已傳送訊息中"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:208
+msgid "Only in received messages"
+msgstr "只在已接收訊息中"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:209
+msgid "In all messages"
+msgstr "在所有訊息中"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:212
+msgid "Do nothing"
+msgstr "不執行任何動作"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:213
+msgid "Activate editing of last sent message"
+msgstr "啟用最後一則已傳送訊息的編輯"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:214
+msgid "Move focus to the last message in a chat"
+msgstr "將焦點移到聊天中的最後一則訊息"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:215
+msgid "Move focus to the last focused message in a chat"
+msgstr "將焦點移到聊天中最後取得焦點的訊息"
+
+#. Selecting an interface language
+#. self.lang = settingsSizerHelper.addLabeledControl(_("Interface language in Unigram:"), wx.Choice, choices=[listLanguages[item] for item in listLanguages])
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:222
+msgid "Interface language in Unigram:"
+msgstr "Unigram 介面語言："
+
+#: addon\appModules\cnf.py:13
+msgid "Belarusian"
+msgstr "白俄羅斯文"
+
+#: addon\appModules\cnf.py:24
+msgid "Nepali"
+msgstr "尼泊爾文"
+
+#: addon\appModules\cnf.py:28
+msgid "Portuguese (Brazil)"
+msgstr "葡萄牙文（巴西）"
+
+#: addon\appModules\cnf.py:29
+msgid "Portuguese (Portugal)"
+msgstr "葡萄牙文（葡萄牙）"
+
+#: addon\appModules\cnf.py:37
+msgid "Vietnamese"
+msgstr "越南文"
+
+#. Chat type announce mode
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:225
+msgid "Speak the type of chat in the chat list:"
+msgstr "在聊天清單中讀出聊天類型："
+
+#. Message sender announcement
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:228
+msgid "Say the sender's name in:"
+msgstr "讀出寄件者名稱的範圍："
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:232
+msgid "Action when pressing the up arrow in the message edit field"
+msgstr "在訊息編輯欄位按上方向鍵時的動作"
+
+#. Report not seen before message content
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:235
+msgid "Speak \"Not Seen\" before reading contents of a message"
+msgstr "讀出訊息內容前先讀出「未讀」"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:239
+msgid "Announce the phrases \"Administrator\" and \"Owner\" on messages in communities"
+msgstr "在群組訊息中讀出「管理員」與「擁有者」"
+
+#. Speak active folder name when switching between them
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:243
+msgid "Speak folder names when switching between them"
+msgstr "切換聊天資料夾時讀出資料夾名稱"
+
+#. Delete alert type
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:246
+msgid "Notify about deleting a message and chat with a sound"
+msgstr "以音效通知訊息與聊天刪除"
+
+#. Show confirmation window when deleting
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:249
+msgid "Display confirmation dialog when deleting messages and chats"
+msgstr "刪除訊息與聊天時顯示確認對話方塊"
+
+#. Type of notification when a voice message recording starts or is sent.
+#. Unigram 13.0 announces a canceled recording itself.
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:252
+msgid "Notification when a voice message recording starts or is sent:"
+msgstr "開始錄製或傳送語音訊息時的通知方式："
+
+#. Progress bar announce
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:255
+msgid "Select the progress bar notification level:"
+msgstr "選擇進度列通知層級："
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:258
+msgid "File transfer progress announcement interval (percent):"
+msgstr "檔案傳輸進度讀出間隔（百分比）："
+
+#. Processing messages containing links
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:261
+msgid "Read description of URLs attached to messages"
+msgstr "讀出訊息中網址的描述"
+
+#. Announcement of the full description of YouTube links
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:264
+msgid "Read full video description in YouTube URLs"
+msgstr "讀出 YouTube 網址的完整影片描述"
+
+#. Report if the group has replies for you
+#. self.isAnnouncesAnswers = settingsSizerHelper.addItem(wx.CheckBox(self, label=_("Announce if there is a reply in the group")))
+#. self.isAnnouncesAnswers.SetValue(conf.get("isAnnouncesAnswers"))
+#. Report information about premium and verified accounts
+#. self.report_premium_accounts = settingsSizerHelper.addItem(wx.CheckBox(self, label=_("Announce premium and confirmed accounts")))
+#. self.report_premium_accounts.SetValue(conf.get("report premium accounts"))
+#. Report if the message contains a reaction
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:273
+msgid "Announce if the message contains a reaction"
+msgstr "訊息包含反應時讀出提示"
+
+#. Fix toggle buttons for some users
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:276
+msgid "Check this box if the voice message recording function or the voice message playback speed change function does not work properly"
+msgstr "若語音訊息錄製功能或語音訊息播放速度變更功能無法正常運作，請勾選此方塊"
+
+#. Play looped Typing.wav while the other side is typing/recording in the open chat
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:279
+msgid "Play a sound while the other side is typing in the open chat"
+msgstr "在已開啟聊天中對方正在輸入時播放音效"
+
+#. Button to open the bundled sounds folder
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:282
+msgid "Open UnigramPlus sounds folder"
+msgstr "開啟 UnigramPlus 音效資料夾"
+
+#. Checking for Updates on NVDA Startup
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:285
+msgid "Check for UnigramPlus updates on NVDA startup"
+msgstr "NVDA 啟動時檢查 UnigramPlus 更新"
+
+#. Button to check for updates
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:288
+msgid "Check for &updates"
+msgstr "檢查更新(&U)"
+
+#. Add-on summary/title, usually the user visible name of the add-on
+#. Translators: Summary/title for this add-on
+#. to be shown on installation and add-on information found in add-on store.
+#: buildVars.py:15
+msgid "UnigramPlus"
+msgstr "UnigramPlus"
+
+#: buildVars.py:19
+msgid "This add-on adds a lot of hotkeys for quick navigation through the main elements of the Unigram application, convenient interaction with Chat messages, and also adds many small improvements that make working in Unigram much easier"
+msgstr "此附加元件新增許多快速鍵，可快速瀏覽 Unigram 應用程式的主要元素、方便與聊天訊息互動，並加入許多小幅改進，讓使用 Unigram 更輕鬆。"
+
+#: buildVars.py:26
+msgid ""
+"- Fixed unwanted chat folder unread-count announcements and limited file transfer progress announcements to Unigram file uploads and downloads.\n"
+"- Added a setting to open the UnigramPlus sounds folder so users can replace bundled sound files.\n"
+"- Added an up-arrow action that moves from the message edit field to the last focused message.\n"
+"- Added separate Traditional Chinese and Simplified Chinese localizations."
+msgstr ""
+"- 修正聊天資料夾未讀數量變化被不必要讀出的問題，並將檔案傳輸進度讀出限制為 Unigram 的檔案上傳與下載。\n"
+"- 新增開啟 UnigramPlus 音效資料夾的設定，讓使用者可以取代內建音效檔案。\n"
+"- 新增上方向鍵動作，可從訊息編輯欄位移到最後取得焦點的訊息。\n"
+"- 新增獨立的正體中文與簡體中文在地化。"
+
+#: addon\appModules\unigram.py:1767
+msgid "Recording a voice message, elapsed time"
+msgstr "正在錄製語音訊息，經過時間"
+
+#: addon\appModules\unigram.py:1767
+msgid "Recording a video message, elapsed time"
+msgstr "正在錄製視訊訊息，經過時間"
+
+#: addon\appModules\unigram.py:1770
+msgid "Record a voice message"
+msgstr "錄製語音訊息"
+
+#: addon\appModules\unigram.py:1770
+msgid "Record a video message"
+msgstr "錄製視訊訊息"
+
+#: addon\appModules\unigram.py:3181
+msgid "Switch between recording voice and video messages"
+msgstr "切換錄製語音訊息與視訊訊息"
+
+#: addon\appModules\unigram.py:3200
+msgid "Recording a voice message"
+msgstr "正在錄製語音訊息"
+
+#: addon\appModules\unigram.py:3200
+msgid "Recording a video message"
+msgstr "正在錄製視訊訊息"
+
+msgid "When recording a voice or video message, NVDA now announces \"Recording a voice message\" or \"Recording a video message\" along with the elapsed time, instead of \"Tn voice message\"."
+msgstr "錄製語音或視訊訊息時，NVDA 現在會朗讀「正在錄製語音訊息」或「正在錄製視訊訊息」並念出經過時間，而不再是「Tn voice message」。"
+
+msgid "Microphone on"
+msgstr "麥克風開啟"
+
+msgid "Microphone muted"
+msgstr "麥克風靜音"
+
+msgid "Microphone button not found"
+msgstr "找不到麥克風按鈕"
+
+msgid "Camera button not found"
+msgstr "找不到鏡頭按鈕"
+
+msgid "This release restores compatibility with Unigram 12.7, where several shortcuts and announcements had stopped working."
+msgstr "此版本修復了與 Unigram 12.7 的相容性，先前有多個快速鍵與語音提示失效。"
+
+msgid "Poll messages again announce the question and answer options, and the forum topic list again announces the message preview."
+msgstr "投票訊息會再次朗讀問題與答案選項，論壇主題清單會再次朗讀訊息預覽。"
+
+msgid "During a one-to-one call, the mute microphone (ALT+A), enable or disable camera (ALT+V) and end call (ALT+N) shortcuts work again, and ALT+End again moves to the latest message."
+msgstr "一對一通話中，靜音麥克風（ALT+A）、開啟或關閉鏡頭（ALT+V）與結束通話（ALT+N）的快速鍵可再次使用，ALT+End 會再次回到最新訊息。"
+
+msgid "Rich message"
+msgstr "豐富訊息"
+
+msgid "Added support for rich messages. Rich messages are now announced when focused and can be opened with Alt+C in a browseable window."
+msgstr "新增豐富訊息支援。豐富訊息取得焦點時會被朗讀，並可按 Alt+C 在可瀏覽視窗中開啟。"
+
+msgid "Links and mixed content in rich messages are preserved, and links can be activated from the browseable window."
+msgstr "豐富訊息中的連結與混合內容會被保留，且可在可瀏覽視窗中啟用連結。"
+
+msgid "Automatically move focus to the chat list when Unigram starts"
+msgstr "Unigram 啟動時自動將焦點移到聊天清單"
+
+msgid ""
+"- Fixed file-transfer progress tracking so it stops at 100% and no longer creates a new thread on every polling cycle.\n"
+"- When Unigram opens, focus now moves automatically to the chat list.\n"
+"- Added Ctrl+Alt+Up/Down to move through chats with unread mentions."
+msgstr ""
+"- 修正檔案傳輸進度追蹤：進度到達 100% 時停止，且不再於每次輪詢建立新的執行緒。\n"
+"- 開啟 Unigram 時，焦點現在會自動移到聊天清單。\n"
+"- 新增 Ctrl+Alt+Up/Down，用於瀏覽含未讀提及的聊天室。"
+
+msgid "Move to the next or previous chat with unread mentions"
+msgstr "移到下一個或上一個含未讀提及的聊天"
+
+msgid "No more chats with unread mentions in this direction"
+msgstr "此方向沒有更多含未讀提及的聊天"
+
+msgid "- Fixed file-transfer progress tracking so it stops at 100% and no longer creates a new thread on every polling cycle."
+msgstr "- 修正檔案傳輸進度追蹤：進度到達 100% 時停止，且不再於每次輪詢建立新的執行緒。"
+
+msgid "- When Unigram opens, focus now moves automatically to the chat list."
+msgstr "- 開啟 Unigram 時，焦點現在會自動移到聊天清單。"
+
+msgid "- Added Ctrl+Alt+Up/Down to move through chats with unread mentions."
+msgstr "- 新增 Ctrl+Alt+Up/Down，用於瀏覽含未讀提及的聊天室。"
+
+msgid "Fixed automatic updates: releases are now retrieved securely from GitHub and the downloaded add-on is validated before installation."
+msgstr "修正自動更新：現在會從 GitHub 安全取得版本，並在安裝前驗證下載的附加元件。"
+
+msgid "Toggle whether message headers are announced before or after the message content"
+msgstr "切換在訊息內容之前或之後讀出訊息標頭"
+
+msgid "Message headers will be announced after the message content"
+msgstr "將在訊息內容之後讀出訊息標頭"
+
+msgid "Message headers will be announced before the message content"
+msgstr "將在訊息內容之前讀出訊息標頭"
+
+msgid "No search results"
+msgstr "沒有搜尋結果"
+
+msgid ""
+"- Fixed Ctrl+Alt+Left/Right so they seek the current voice message playback again.\n"
+"- Fixed Alt+I so it moves to Unigram's inline chat search results list.\n"
+"- Added Alt+[ to announce message headers after the content, so file names can be announced before sender names in profile media sections."
+msgstr ""
+"- 修正 Ctrl+Alt+Left/Right，使其可再次在目前播放的語音訊息中倒轉或快轉。\n"
+"- 修正 Alt+I，使其將焦點移到 Unigram 的聊天內嵌搜尋結果清單。\n"
+"- 新增 Alt+[，用於在內容之後讀出訊息標頭，讓個人資料的媒體區段可以先讀出檔名，再讀出寄件者名稱。"
+
+msgid "Announce message headers after the message content"
+msgstr "在訊息內容之後讀出訊息標頭"
+
+msgid "Play a sound when reaching the end of a chat"
+msgstr "到達聊天室末尾時播放聲音"
+
+msgid ""
+"- Fixed Enter for replying to messages and Alt+Shift+R for marking chats as read in current Unigram versions.\n"
+"- Removed the web view mode and its setting; Alt+C now always opens message text in the original wx popup window.\n"
+"- Updated all translations and manuals for version 5.6.5."
+msgstr ""
+"- 修正目前 Unigram 版本中按 Enter 回覆訊息，以及按 Alt+Shift+R 將聊天標示為已讀的問題。\n"
+"- 移除 Web 檢視模式及其設定；Alt+C 現在一律在原始 wx 快顯視窗中開啟訊息文字。\n"
+"- 已將所有翻譯與說明文件更新至版本 5.6.5。"
+
+msgid "Open Unigram and UnigramPlus version information in a read-only window"
+msgstr "在唯讀視窗中開啟 Unigram 與 UnigramPlus 的版本資訊"
+
+msgid ""
+"Unigram version: {unigramVersion}.\n"
+"UnigramPlus version: {addonVersion}."
+msgstr ""
+"Unigram 版本：{unigramVersion}。\n"
+"UnigramPlus 版本：{addonVersion}。"
+
+msgid ""
+"- Added NVDA+Shift+V to announce the installed Unigram and UnigramPlus versions.\n"
+"- Removed the temporary Unigram 12.9 inline-button workaround after Unigram 12.9.1 fixed button labels; this avoids UIA stalls in bot lists, message navigation, reactions, and the chat list.\n"
+"- Updated all translations and manuals for version 5.6.6."
+msgstr ""
+"- 新增 NVDA+Shift+V，用來讀出已安裝的 Unigram 與 UnigramPlus 版本。\n"
+"- Unigram 12.9.1 已修正按鈕標籤，因此移除針對 Unigram 12.9 inline 按鈕的暫時解法；這可避免機器人清單、訊息導覽、表情回應與聊天清單發生 UIA 卡頓。\n"
+"- 已更新 5.6.6 版的所有翻譯與說明文件。"
+
+msgid ""
+"- Fixed an intermittent issue where NVDA announced \"list\" before a message while navigating with the Up and Down Arrow keys.\n"
+"- Added a setting for the Alt+[ behavior that announces message headers after their content; it is disabled by default.\n"
+"- Added an optional sound notification when reaching the end of a chat."
+msgstr ""
+"- 修正使用向上、向下方向鍵在訊息間移動時，NVDA 偶爾會在訊息前讀出「清單」的問題。\n"
+"- 新增 Alt+[ 功能的設定：在訊息內容之後讀出訊息標頭；此功能預設為關閉。\n"
+"- 新增到達聊天室末尾時的可選聲音提示。"
+
+msgid "- Restored folder-switch announcements with a nonzero unread count while retaining the file-transfer progress tracker safeguards."
+msgstr "已恢復切換資料夾時讀出非零未讀數的功能，同時保留檔案傳輸進度追蹤器的保護範圍。"
+
+msgid "- Updated the shortcut lists from the current Unigram source and identified built-in shortcuts not yet listed in Unigram's official Shortcuts.md."
+msgstr "已依據目前的 Unigram 原始碼更新快速鍵清單，並標示官方 Shortcuts.md 尚未列出的內建快速鍵。"
+
+#. Translators: the name of the message edit field. %s is the open chat's name, or the topic's name in a forum topic.
+#: addon\appModules\unigram.py:1057
+#, python-format
+msgid "Message to %s"
+msgstr "傳訊息給 %s"
+
+#. Translators: the name of the message edit field while replying to a message. %s is the open chat's name, or the topic's name in a forum topic.
+#: addon\appModules\unigram.py:1053
+#, python-format
+msgid "Reply to %s"
+msgstr "回覆 %s"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:395
+msgid "Announce the chat or topic a message will be sent to in the message edit field. When unchecked, version 6.1.5 behavior is used and the field is announced without it"
+msgstr "在訊息輸入欄位讀出訊息將傳送到的聊天室或話題。取消勾選時使用 6.1.5 版的行為，讀出輸入欄位時不包含此資訊"
+
+#. Type of notification when recording voice messages
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:228
+msgid "Set voice message recording notification method as:"
+msgstr "設定語音訊息錄製通知方式為："
+
+msgid "Announce on chat list:"
+msgstr "在聊天清單中讀出："
+
+msgid "Announce the roles such as \"Administrator\" and \"Owner\" on messages in communities"
+msgstr "在群組訊息中讀出「管理員」與「擁有者」"
+
+msgid "Announcement of message time and reactions is disabled."
+msgstr "已停用訊息傳送或接收時間與已安裝表情符號清單的讀出。"
+
+msgid "Announcement of message time and reactions is enabled."
+msgstr "已啟用訊息傳送或接收時間與已安裝表情符號清單的讀出。"
+
+msgid "Fast forwards voice message"
+msgstr "快轉語音訊息"
+
+msgid "Media"
+msgstr "媒體"
+
+msgid "Muted"
+msgstr "已靜音"
+
+msgid "Muted chat"
+msgstr "已靜音的聊天"
+
+msgid "Navigate to next chat in the list"
+msgstr "切換到清單中的下一個聊天"
+
+msgid "Navigate to previous chat in the list"
+msgstr "切換到清單中的上一個聊天"
+
+msgid "Online status"
+msgstr "上線狀態"
+
+msgid "Pinned"
+msgstr "已釘選"
+
+msgid "Pinned chat"
+msgstr "已釘選的聊天"
+
+msgid "Premium account"
+msgstr "Premium 帳號"
+
+msgid "Press \"Decline call\" button if there is an incoming call, \"End call\" button if a call is in progress or leave voice chat if it is active."
+msgstr "若有來電則按下「拒絕通話」按鈕；若正在通話則按下「結束通話」按鈕；若語音聊天作用中則離開語音聊天。"
+
+msgid "Repeat"
+msgstr "重複"
+
+msgid "Rewinds voice message"
+msgstr "倒轉語音訊息"
+
+msgid "Saves file"
+msgstr "儲存檔案"
+
+msgid "Verified account"
+msgstr "已驗證帳號"
+
+msgid "online"
+msgstr "線上"
+
+msgid "The new version of UnigramPlus is not compatible with this version of NVDA. Please update NVDA first."
+msgstr "新版 UnigramPlus 與此版本的 NVDA 不相容。請先更新 NVDA。"
+
+msgid "Press \"More Options\" button in an open chat, voice chat, or call window"
+msgstr "在已開啟的聊天、語音聊天或通話視窗中按下「更多選項」按鈕"
+
+msgid "Copy messages with formatting preserved"
+msgstr "保留格式複製訊息"
+
+msgid "Message copied"
+msgstr "已複製訊息"
+
+msgid "Move focus to the list of messages"
+msgstr "將焦點移到訊息清單"
+
+msgid "Move focus to the message edit field"
+msgstr "將焦點移到訊息編輯欄位"
+
+#: changelog.py:5
+msgid ""
+"- Based on Kostya Gladkiy's UnigramPlus 6.1.5. The features of this fork's 6.0.1beta1 are kept; where both changed the same thing, the code of 6.1.5 is used, except that Ctrl+R and Ctrl+D stay Unigram's own, as in 6.0.1beta1.\n"
+"- New from 6.1.0 to 6.1.5: messages that Unigram shows before naming them, or outside the message list, are recognized, so the message shortcuts such as Alt+W work on them; in a message with several songs or files, Space on the one chosen with the arrows keeps the focus on the message; and the UnigramPlus settings open properly whatever was saved. The typing sound is now that of 6.1.0, which also plays in a chat opened from the chat list with Enter and stops when Unigram is closed.\n"
+"- In the UnigramPlus settings, the group of behavior added after version 5.4 is now the group of behavior added after version 6.1.5: what this fork adds to 6.1.5, where unchecking an item gives the 6.1.5 behavior. Moving the focus to the chat list at startup, the end-of-chat sound and message headers after the content are in it too; the typing sound, which 6.1.5 also has, stays with the other settings.\n"
+"- \"Reply\" and \"Editing\" are always announced in the message edit field, as in 6.1.5, so their setting is gone.\n"
+"- Alt+C no longer looks for the text of rich messages, which Unigram already reads on the message itself; it shows the message text as in 6.1.5, and its setting is gone.\n"
+"- If UnigramPlus 6.1.1 to 6.1.5 changed a saved Chinese, Portuguese or Slovak in \"Interface language in Unigram\", it is set back: to the Chinese or Portuguese that NVDA uses, else Chinese (Traditional) or Portuguese (Brazil), and to Slovak. Those versions also changed the progress bar notification level and the up arrow action in the message edit field if they were set to choices only this fork has, so check them.\n"
+"- A canceled voice message recording is left to Unigram, which says so itself: UnigramPlus no longer says \"Record sent\" or plays its sound when a message from someone else arrived during the recording.\n"
+"- Updated translations."
+msgstr ""
+"- 以 Kostya Gladkiy 的 UnigramPlus 6.1.5 為基礎。本分支 6.0.1beta1 的功能都保留；兩者修改同一處的地方採用 6.1.5 的程式碼，但 Ctrl+R 與 Ctrl+D 如同 6.0.1beta1 仍交由 Unigram 處理。\n"
+"- 來自 6.1.0 到 6.1.5 的新功能：Unigram 尚未命名或顯示在訊息清單外的訊息也能被辨識，Alt+W 等訊息快速鍵可對它們使用；在含有多首歌曲或多個檔案的訊息中，對以方向鍵選擇的項目按空白鍵後，焦點會留在訊息上；無論儲存了什麼值，UnigramPlus 設定都能正常開啟。打字音效改用 6.1.0 的程式碼，從聊天清單按 Enter 開啟的聊天也會播放，關閉 Unigram 時會停止。\n"
+"- UnigramPlus 設定中 5.4 版之後新增行為的群組，現在改為 6.1.5 版之後新增行為的群組：列出本分支在 6.1.5 之外新增的功能，取消勾選某個項目即使用 6.1.5 版的行為。Unigram 啟動時將焦點移到聊天清單、到達聊天室末尾時的聲音，以及在訊息內容之後讀出訊息標頭，也都移入此群組；6.1.5 也有的打字音效則留在其他設定中。\n"
+"- 訊息編輯欄位一律讀出「回覆」與「正在編輯」，與 6.1.5 相同，因此相關設定已移除。\n"
+"- Alt+C 不再另外尋找豐富訊息的文字，Unigram 已在訊息本身讀出這些文字；Alt+C 如同 6.1.5 顯示訊息文字，相關設定已移除。\n"
+"- 若 UnigramPlus 6.1.1 到 6.1.5 更改了「Unigram 介面語言」中儲存的中文、葡萄牙文或斯洛伐克文，現在會改回來：中文與葡萄牙文改為 NVDA 使用的版本，否則為正體中文或葡萄牙文（巴西），斯洛伐克文則改回斯洛伐克文。這些版本也會在進度列通知層級與訊息編輯欄位的上方向鍵動作設為本分支獨有的選項時更改它們，請檢查這兩項設定。\n"
+"- 取消語音訊息錄製交由 Unigram 自行讀出：錄製期間若收到他人的訊息，UnigramPlus 不再誤報「錄音已傳送」或播放傳送音效。\n"
+"- 更新翻譯。"
+
+msgid "Behavior added after version 6.1.5 (uncheck an item to use the version 6.1.5 behavior)"
+msgstr "6.1.5 版之後新增的行為（取消勾選某個項目即使用 6.1.5 版的行為）"
+
+msgid "Like version 6.1.5: keep the focus in the message field and never announce the button"
+msgstr "與 6.1.5 版相同：焦點留在訊息輸入欄位，且一律不讀出此按鈕"
+
+msgid "In a group or channel profile, announce the chat name and member count instead of \"Identity root\" when tabbing past the name. When unchecked, version 6.1.5 behavior is used and the button is announced as \"Identity root\""
+msgstr "在群組或頻道的個人資料中，按 Tab 經過名稱時讀出聊天名稱與成員數，而非「Identity root」。取消勾選時使用 6.1.5 版的行為，此按鈕會讀成「Identity root」"
+
+msgid "Do not announce \"list\" before a message when moving through a chat with the arrow keys. When unchecked, version 6.1.5 behavior is used and NVDA announces the message list as usual"
+msgstr "以方向鍵在聊天中移動時，不在訊息前讀出「清單」。取消勾選時使用 6.1.5 版的行為，NVDA 會如常讀出訊息清單"
+
+#~ msgid ""
+#~ "- Ctrl+Shift+R is a new shortcut that moves the focus to the record button and switches it between voice and video messages.\n"
+#~ "- Removed Alt+P and Alt+E: use Unigram's own Ctrl+Shift+Space to play or pause the audio player in Unigram 13.0 and later, and Ctrl+Shift+W to close it in Unigram 11.14.1 and later.\n"
+#~ "- The \"Attach file\" shortcut is now Alt+Shift+A, because Unigram 13.0 and later use Ctrl+Shift+A to play the previous voice message or song in the audio player.\n"
+#~ "- The \"Interface language in Unigram\" list now has Portuguese (Brazil), Portuguese (Portugal) and Nepali, and a Portuguese choice saved before carries over.\n"
+#~ "- In Unigram 13.0 and later, a message whose file is downloading or uploading again starts with how far it is, such as \"5.0 / 50.0 MB\", or with a percentage for photos and streamed videos.\n"
+#~ "- The progress of a download started with Space is announced while the focus stays on the message, and the file transfer progress interval now counts from the last percentage announced.\n"
+#~ "- In Unigram 13.3 and later, Space on a message goes to Unigram, which plays or opens its media itself and opens the link of a link preview; UnigramPlus still handles Space on albums and round video messages.\n"
+#~ "- The message edit field is now announced with the chat or forum topic the message will be sent to, such as \"Message to Alice\"; this can be turned off in the UnigramPlus settings.\n"
+#~ "- Alt+M (navigation menu), Alt+Shift+M (Unigram settings), Alt+1 in the settings and other shortcuts that look for Unigram's buttons, such as Ctrl+Shift+R and Alt+Shift+A, now also work in Unigram 13.3 and later.\n"
+#~ "- Updated the Polish and Vietnamese translations."
+#~ msgstr ""
+#~ "- 新增快速鍵 Ctrl+Shift+R：將焦點移到錄製按鈕，並將其在語音訊息與視訊訊息之間切換。\n"
+#~ "- 移除 Alt+P 與 Alt+E：請改用 Unigram 內建的快速鍵，在 Unigram 13.0 以上版本中用 Ctrl+Shift+Space 播放或暫停音訊播放器，在 Unigram 11.14.1 以上版本中用 Ctrl+Shift+W 關閉音訊播放器。\n"
+#~ "- 「附加檔案」快速鍵改為 Alt+Shift+A，因為 Unigram 13.0 以上版本使用 Ctrl+Shift+A 播放音訊播放器中的上一則語音訊息或歌曲。\n"
+#~ "- 「Unigram 介面語言」清單現在包含葡萄牙文（巴西）、葡萄牙文（葡萄牙）與尼泊爾文，先前儲存的葡萄牙文選擇會保留。\n"
+#~ "- 在 Unigram 13.0 以上版本中，檔案正在下載或上傳的訊息又會先讀出進度，例如「5.0 / 50.0 MB」；相片和串流播放的影片則先讀出百分比。\n"
+#~ "- 用空白鍵開始下載後，焦點停留在訊息上時也會讀出下載進度；「檔案傳輸進度讀出間隔」現在從上一次讀出的百分比起算。\n"
+#~ "- 在 Unigram 13.3 以上版本中，訊息上的空白鍵交給 Unigram 處理，由它自己播放或開啟媒體，並開啟連結預覽的連結；相簿和圓形影片訊息上的空白鍵仍由 UnigramPlus 處理。\n"
+#~ "- 訊息輸入欄位現在會讀出訊息將傳送到的聊天室或論壇話題，例如「傳訊息給 Alice」；可在 UnigramPlus 設定中關閉。\n"
+#~ "- 在 Unigram 13.3 以上版本中，Alt+M（主選單）、Alt+Shift+M（Unigram 設定）、設定內的 Alt+1，以及 Ctrl+Shift+R、Alt+Shift+A 等需要尋找 Unigram 按鈕的其他快速鍵現在也能正常使用。\n"
+#~ "- 更新波蘭語與越南語翻譯。"
+
+#~ msgid ""
+#~ "- Based on Kostya Gladkiy's UnigramPlus 6.0.0. The features this fork added in versions 5.5 to 5.8.7 and their settings are kept; where both fixed the same problem, the code of 6.0.0 is used.\n"
+#~ "- New from 6.0.0: \"Announce on chat list\" in the UnigramPlus settings, which chooses whether muted and pinned chats, Premium and verified accounts and the online status are announced in the chat list; Alt+Up and Alt+Down Arrow announce the chat they switch to; the focus returns to a channel message after its comments are closed; Space opens or downloads a file in lists of files; and the Bosnian translation.\n"
+#~ "- Alt+P (play or pause the audio player), Alt+E (close it) and Alt+End (go to the end of the chat) work again, Alt+O presses the More options button, Ctrl+S saves the file of a message and Ctrl+Shift+C copies a message with its formatting.\n"
+#~ "- Fixed in the code of 6.0.0: Ctrl+R and Ctrl+D are left to Unigram again, as in 5.8.7, since its Ctrl+R started no recording in Unigram 13.3 and its Ctrl+D also canceled a reply or an edit (Escape does that) and, pressed twice, changed the voice message recording notification; Ctrl+Shift+C finds Copy, which Unigram 11.13.2 and later show with a new icon; buttons that show only an icon are named again; and messages are recognized again with \"Chinese (Traditional)\" as the interface language. A chat whose name contains a word that is also a status, such as \"Pinned\", keeps it, and Cancel in the UnigramPlus settings now also undoes changes in \"Announce on chat list\".\n"
+#~ "- In Telegram Desktop the Telegram Desktop add-on is used when it is installed; otherwise Alt+1, Alt+2 and Alt+D move to the chats, the messages and the message field.\n"
+#~ "- The unread count of a chat folder is always announced and the call buttons announce their own state, so the two settings for them are gone. Alt+2 no longer presses Unigram's Go to bottom button first, and in Unigram 13.0 to 13.2 Space no longer plays voice messages, which Unigram 13.3 plays itself.\n"
+#~ "- Updated translations."
+#~ msgstr ""
+#~ "- 以 Kostya Gladkiy 的 UnigramPlus 6.0.0 為基礎。本分支在 5.5 到 5.8.7 版加入的功能及其設定都保留；兩者修正同一個問題的地方，採用 6.0.0 的程式碼。\n"
+#~ "- 來自 6.0.0 的新功能：UnigramPlus 設定中的「在聊天清單中讀出」，可選擇聊天清單是否讀出已靜音與已釘選的聊天、Premium 與已驗證帳號以及上線狀態；Alt+上方向鍵與 Alt+下方向鍵會讀出切換到的聊天；關閉頻道訊息的留言後，焦點會回到該則訊息；空白鍵可在檔案清單中開啟或下載檔案；以及波士尼亞語翻譯。\n"
+#~ "- Alt+P（播放或暫停音訊播放器）、Alt+E（關閉它）與 Alt+End（移至聊天結尾）恢復可用，Alt+O 會按下「更多選項」按鈕，Ctrl+S 儲存訊息的檔案，Ctrl+Shift+C 連同格式複製訊息。\n"
+#~ "- 修正 6.0.0 程式碼中的問題：Ctrl+R 與 Ctrl+D 如同 5.8.7 再交由 Unigram 處理，因為它的 Ctrl+R 在 Unigram 13.3 中無法開始錄製，而它的 Ctrl+D 還會取消回覆或編輯（Esc 本來就能做到），連按兩次則會切換語音訊息錄製通知；Ctrl+Shift+C 能找到 Unigram 11.13.2 及更新版本以新圖示顯示的「複製」；只顯示圖示的按鈕重新有了名稱；介面語言為「正體中文」時，訊息重新能被辨識。名稱中含有與狀態相同字詞（例如「已釘選」）的聊天會保留該字詞；UnigramPlus 設定中的「取消」現在也會復原「在聊天清單中讀出」中的變更。\n"
+#~ "- 在 Telegram Desktop 中，若已安裝 Telegram Desktop 附加元件就使用它；否則 Alt+1、Alt+2 與 Alt+D 會分別移到聊天、訊息與訊息編輯欄位。\n"
+#~ "- 聊天資料夾的未讀數一律讀出，通話按鈕也會自行讀出狀態，因此相關的兩個設定已移除。Alt+2 不再先按下 Unigram 的「移至底部」按鈕；在 Unigram 13.0 到 13.2 中，空白鍵不再播放語音訊息，Unigram 13.3 會自行播放。\n"
+#~ "- 更新翻譯。"

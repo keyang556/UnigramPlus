@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: UnigramPlus 6.0.0\n"
+"Project-Id-Version: UnigramPlus 6.1.6beta1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-01-22 13:37+0100\n"
 "PO-Revision-Date: 2026-01-22 13:42+0100\n"
@@ -995,10 +995,10 @@ msgstr "Obavijesti o brisanju poruke i razgovora zvukom"
 msgid "Display confirmation dialog when deleting messages and chats"
 msgstr "Prikaži dijalog potvrde prilikom brisanja poruka i razgovora"
 
-#. TRANSLATORS: Label for voice message recording notification combo box
+#. TRANSLATORS: Unigram announces recording cancellation itself.
 #: GlobalPlugins\UnigramPlus\__init__.py:273
-msgid "Set voice message recording notification method as:"
-msgstr "Način snimanja glasovne poruke:"
+msgid "Notification when a voice message recording starts or is sent:"
+msgstr "Obavijest kada snimanje glasovne poruke počne ili kada se poruka pošalje:"
 
 #. TRANSLATORS: Label for progress bar announcement combo box
 #: GlobalPlugins\UnigramPlus\__init__.py:276
@@ -1039,6 +1039,18 @@ msgstr "Provjeravaj ažuriranja prilikom NVDA pokretanja"
 msgid "Check for &updates"
 msgstr "Provjeri ima li ažuriranja"
 
+msgid "Behavior added after version 6.1.5 (uncheck an item to use the version 6.1.5 behavior)"
+msgstr "Ponašanje dodano nakon verzije 6.1.5 (poništite oznaku stavke da biste koristili ponašanje verzije 6.1.5)"
+
+msgid "Like version 6.1.5: keep the focus in the message field and never announce the button"
+msgstr "Kao u verziji 6.1.5: zadrži fokus u polju za poruku i nikad ne najavljuj dugme"
+
+msgid "In a group or channel profile, announce the chat name and member count instead of \"Identity root\" when tabbing past the name. When unchecked, version 6.1.5 behavior is used and the button is announced as \"Identity root\""
+msgstr "U profilu grupe ili kanala najavi naziv razgovora i broj članova umjesto \"Identity root\" pri prelasku tipkom Tab preko naziva. Kad nije označeno, koristi se ponašanje verzije 6.1.5 i dugme se najavljuje kao \"Identity root\""
+
+msgid "Do not announce \"list\" before a message when moving through a chat with the arrow keys. When unchecked, version 6.1.5 behavior is used and NVDA announces the message list as usual"
+msgstr "Ne najavljuj \"lista\" prije poruke pri kretanju kroz razgovor strelicama. Kad nije označeno, koristi se ponašanje verzije 6.1.5 i NVDA najavljuje listu poruka kao i obično"
+
 #, fuzzy
 #~| msgid "Rewind voice message forward"
 #~ msgid "Rewind voice message with Alt+Control+left arrow"
@@ -1048,6 +1060,123 @@ msgstr "Provjeri ima li ažuriranja"
 #~| msgid "Rewind voice message forward"
 #~ msgid "Rewind voice message with Alt+Control+right arrow"
 #~ msgstr "Перемотати голосове повідомлення вперед"
+
+msgid "The new version of UnigramPlus is not compatible with this version of NVDA. Please update NVDA first."
+msgstr "Nova verzija dodatka UnigramPlus nije kompatibilna s ovom verzijom NVDA-a. Najprije ažurirajte NVDA."
+
+msgid "Move focus to the list of messages"
+msgstr "Premješta fokus na popis poruka"
+
+msgid "Move focus to the message edit field"
+msgstr "Premješta fokus na polje za uređivanje poruke"
+
+#: changelog.py:5
+msgid ""
+"- Based on Kostya Gladkiy's UnigramPlus 6.1.5. The features of this fork's 6.0.1beta1 are kept; where both changed the same thing, the code of 6.1.5 is used, except that Ctrl+R and Ctrl+D stay Unigram's own, as in 6.0.1beta1.\n"
+"- New from 6.1.0 to 6.1.5: messages that Unigram shows before naming them, or outside the message list, are recognized, so the message shortcuts such as Alt+W work on them; in a message with several songs or files, Space on the one chosen with the arrows keeps the focus on the message; and the UnigramPlus settings open properly whatever was saved. The typing sound is now that of 6.1.0, which also plays in a chat opened from the chat list with Enter and stops when Unigram is closed.\n"
+"- In the UnigramPlus settings, the group of behavior added after version 5.4 is now the group of behavior added after version 6.1.5: what this fork adds to 6.1.5, where unchecking an item gives the 6.1.5 behavior. Moving the focus to the chat list at startup, the end-of-chat sound and message headers after the content are in it too; the typing sound, which 6.1.5 also has, stays with the other settings.\n"
+"- \"Reply\" and \"Editing\" are always announced in the message edit field, as in 6.1.5, so their setting is gone.\n"
+"- Alt+C no longer looks for the text of rich messages, which Unigram already reads on the message itself; it shows the message text as in 6.1.5, and its setting is gone.\n"
+"- If UnigramPlus 6.1.1 to 6.1.5 changed a saved Chinese, Portuguese or Slovak in \"Interface language in Unigram\", it is set back: to the Chinese or Portuguese that NVDA uses, else Chinese (Traditional) or Portuguese (Brazil), and to Slovak. Those versions also changed the progress bar notification level and the up arrow action in the message edit field if they were set to choices only this fork has, so check them.\n"
+"- A canceled voice message recording is left to Unigram, which says so itself: UnigramPlus no longer says \"Record sent\" or plays its sound when a message from someone else arrived during the recording.\n"
+"- Updated translations."
+msgstr ""
+"- Zasnovano na dodatku UnigramPlus 6.1.5, čiji je autor Kostya Gladkiy. Funkcije verzije 6.0.1beta1 ovog ogranka su zadržane; gdje su obje verzije promijenile istu stvar, koristi se kod verzije 6.1.5, osim što Ctrl+R i Ctrl+D ostaju prepušteni Unigramu, kao u verziji 6.0.1beta1.\n"
+"- Novo iz verzija od 6.1.0 do 6.1.5: prepoznaju se poruke koje Unigram prikaže prije nego što ih imenuje ili izvan popisa poruka, pa na njima rade prečice za poruke kao što je Alt+W; u poruci s više pjesama ili datoteka razmaknica na stavci odabranoj strelicama ostavlja fokus na poruci; a postavke UnigramPlusa ispravno se otvaraju bez obzira na to šta je sačuvano. Zvuk kucanja je sada onaj iz verzije 6.1.0, koji se reproducira i u razgovoru otvorenom s popisa razgovora tipkom Enter i prestaje kada se Unigram zatvori.\n"
+"- U postavkama UnigramPlusa grupa ponašanja dodanog nakon verzije 5.4 sada je grupa ponašanja dodanog nakon verzije 6.1.5: ono što ovaj ogranak dodaje verziji 6.1.5, gdje poništavanje oznake stavke vraća ponašanje verzije 6.1.5. U njoj su sada i premještanje fokusa na popis razgovora pri pokretanju, zvuk na kraju razgovora i zaglavlja poruka nakon sadržaja; zvuk kucanja, koji ima i verzija 6.1.5, ostaje uz ostale postavke.\n"
+"- \"Odgovor\" i \"Uređivanje\" uvijek se najavljuju u polju za uređivanje poruke, kao u verziji 6.1.5, pa je njihova postavka uklonjena.\n"
+"- Alt+C više ne traži tekst obogaćenih poruka, koji Unigram već čita na samoj poruci; prikazuje tekst poruke kao u verziji 6.1.5, a njegova postavka je uklonjena.\n"
+"- Ako je UnigramPlus od 6.1.1 do 6.1.5 promijenio sačuvani kineski, portugalski ili slovački u postavci \"Jezik Unigrama\", on se vraća: na kineski ili portugalski koji koristi NVDA, inače na tradicionalni kineski ili portugalski (Brazil), i na slovački. Te verzije su promijenile i razinu obavještenja traka napretka i radnju strelice gore u polju za unos poruke ako su bile postavljene na izbore koje ima samo ovaj ogranak, pa ih provjerite.\n"
+"- Otkazano snimanje glasovne poruke prepušteno je Unigramu, koji to sam najavljuje: UnigramPlus više ne kaže \"Poruka je poslana\" niti reproducira zvuk slanja kada tokom snimanja stigne poruka od nekog drugog.\n"
+"- Ažurirani prijevodi."
+
+msgid "Announce message headers after the message content"
+msgstr "Izgovaraj zaglavlja poruka nakon sadržaja poruke"
+
+msgid "Announce the chat or topic a message will be sent to in the message edit field. When unchecked, version 6.1.5 behavior is used and the field is announced without it"
+msgstr "U polju za uređivanje poruke najavi razgovor ili temu kojoj će poruka biti poslana. Kad nije označeno, koristi se ponašanje verzije 6.1.5 i polje se najavljuje bez te informacije"
+
+msgid "Automatically move focus to the chat list when Unigram starts"
+msgstr "Automatski premjesti fokus na popis razgovora pri pokretanju Unigrama"
+
+msgid "Belarusian"
+msgstr "bjeloruski"
+
+msgid "Burmese"
+msgstr "burmanski"
+
+msgid "Chinese (Simplified)"
+msgstr "kineski (pojednostavljeni)"
+
+msgid "File transfer progress announcement interval (percent):"
+msgstr "Interval najave napretka prijenosa datoteka (postotak):"
+
+msgid "Message headers will be announced after the message content"
+msgstr "Zaglavlja poruka izgovarat će se nakon sadržaja poruke"
+
+msgid "Message headers will be announced before the message content"
+msgstr "Zaglavlja poruka izgovarat će se prije sadržaja poruke"
+
+msgid "Message to %s"
+msgstr "Poruka za %s"
+
+msgid "Move to the next or previous chat with unread mentions"
+msgstr "Premješta se na sljedeći ili prethodni razgovor s nepročitanim spominjanjima"
+
+msgid "Nepali"
+msgstr "nepalski"
+
+msgid "No more chats with unread mentions in this direction"
+msgstr "Nema više razgovora s nepročitanim spominjanjima u ovom smjeru"
+
+msgid "No search results"
+msgstr "Nema rezultata pretraživanja"
+
+msgid "Open Unigram and UnigramPlus version information in a read-only window"
+msgstr "Otvori podatke o verziji programa Unigram i dodatka UnigramPlus u prozoru samo za čitanje"
+
+msgid "Open Unigram settings"
+msgstr "Otvara postavke Unigrama"
+
+msgid "Play a sound when reaching the end of a chat"
+msgstr "Reproduciraj zvuk pri dosezanju kraja razgovora"
+
+msgid "Portuguese (Brazil)"
+msgstr "portugalski (Brazil)"
+
+msgid "Portuguese (Portugal)"
+msgstr "portugalski (Portugal)"
+
+msgid "Recording a video message"
+msgstr "Snimanje videoporuke"
+
+msgid "Recording a voice message"
+msgstr "Snimanje glasovne poruke"
+
+msgid "Reply to %s"
+msgstr "Odgovor za %s"
+
+msgid "Rich message"
+msgstr "Obogaćena poruka"
+
+msgid "Settings not available"
+msgstr "Postavke nisu dostupne"
+
+msgid "Switch between recording voice and video messages"
+msgstr "Prebacuje između snimanja glasovnih poruka i videoporuka"
+
+msgid "Toggle whether message headers are announced before or after the message content"
+msgstr "Prebaci izgovaranje zaglavlja poruka između položaja prije i nakon sadržaja poruke"
+
+msgid ""
+"Unigram version: {unigramVersion}.\n"
+"UnigramPlus version: {addonVersion}."
+msgstr ""
+"Verzija programa Unigram: {unigramVersion}.\n"
+"Verzija dodatka UnigramPlus: {addonVersion}."
+
+msgid "Vietnamese"
+msgstr "vijetnamski"
 
 #~ msgid "Premium accounts"
 #~ msgstr "Premium račun"
@@ -1138,3 +1267,20 @@ msgstr "Provjeri ima li ažuriranja"
 
 #~ msgid "Answer"
 #~ msgstr "Відповідь"
+
+#~ msgid ""
+#~ "- Based on Kostya Gladkiy's UnigramPlus 6.0.0. The features this fork added in versions 5.5 to 5.8.7 and their settings are kept; where both fixed the same problem, the code of 6.0.0 is used.\n"
+#~ "- New from 6.0.0: \"Announce on chat list\" in the UnigramPlus settings, which chooses whether muted and pinned chats, Premium and verified accounts and the online status are announced in the chat list; Alt+Up and Alt+Down Arrow announce the chat they switch to; the focus returns to a channel message after its comments are closed; Space opens or downloads a file in lists of files; and the Bosnian translation.\n"
+#~ "- Alt+P (play or pause the audio player), Alt+E (close it) and Alt+End (go to the end of the chat) work again, Alt+O presses the More options button, Ctrl+S saves the file of a message and Ctrl+Shift+C copies a message with its formatting.\n"
+#~ "- Fixed in the code of 6.0.0: Ctrl+R and Ctrl+D are left to Unigram again, as in 5.8.7, since its Ctrl+R started no recording in Unigram 13.3 and its Ctrl+D also canceled a reply or an edit (Escape does that) and, pressed twice, changed the voice message recording notification; Ctrl+Shift+C finds Copy, which Unigram 11.13.2 and later show with a new icon; buttons that show only an icon are named again; and messages are recognized again with \"Chinese (Traditional)\" as the interface language. A chat whose name contains a word that is also a status, such as \"Pinned\", keeps it, and Cancel in the UnigramPlus settings now also undoes changes in \"Announce on chat list\".\n"
+#~ "- In Telegram Desktop the Telegram Desktop add-on is used when it is installed; otherwise Alt+1, Alt+2 and Alt+D move to the chats, the messages and the message field.\n"
+#~ "- The unread count of a chat folder is always announced and the call buttons announce their own state, so the two settings for them are gone. Alt+2 no longer presses Unigram's Go to bottom button first, and in Unigram 13.0 to 13.2 Space no longer plays voice messages, which Unigram 13.3 plays itself.\n"
+#~ "- Updated translations."
+#~ msgstr ""
+#~ "- Zasnovano na dodatku UnigramPlus 6.0.0, čiji je autor Kostya Gladkiy. Funkcije koje je ovaj ogranak dodao u verzijama od 5.5 do 5.8.7 i njihove postavke su zadržane; gdje su obje verzije ispravile isti problem, koristi se kod verzije 6.0.0.\n"
+#~ "- Novo iz verzije 6.0.0: \"Na popisu razgovora najavljivat će se oznake za\" u postavkama UnigramPlusa, gdje se bira da li će se na popisu razgovora najavljivati utišani i zakačeni razgovori, Premium i potvrđeni računi te status na mreži; Alt+strelica gore i Alt+strelica dolje najavljuju razgovor na koji prebacuju; fokus se vraća na poruku kanala nakon zatvaranja njenih komentara; razmaknica otvara ili preuzima datoteku na popisima datoteka; te bosanski prijevod.\n"
+#~ "- Alt+P (reprodukcija ili pauza reproduktora zvuka), Alt+E (zatvaranje) i Alt+End (odlazak na kraj razgovora) ponovo rade, Alt+O pritišće dugme Više opcija, Ctrl+S sprema datoteku poruke, a Ctrl+Shift+C kopira poruku s oblikovanjem.\n"
+#~ "- Ispravljeno u kodu verzije 6.0.0: Ctrl+R i Ctrl+D ponovo su prepušteni Unigramu, kao u verziji 5.8.7, jer njen Ctrl+R u Unigramu 13.3 nije pokretao snimanje, a njen Ctrl+D je poništavao i odgovor ili uređivanje (to radi Escape) i dvostrukim pritiskom mijenjao obavijest pri snimanju glasovne poruke; Ctrl+Shift+C pronalazi naredbu Kopiraj, koju Unigram 11.13.2 i noviji prikazuju s novom ikonom; dugmad koja prikazuju samo ikonu ponovo imaju naziv; a poruke se ponovo prepoznaju uz \"kineski (tradicionalni)\" kao jezik interfejsa. Razgovor čiji naziv sadrži riječ koja je i oznaka stanja, poput \"Prikvačeno\", zadržava tu riječ, a Otkaži u postavkama UnigramPlusa sada poništava i promjene u \"Na popisu razgovora najavljivat će se oznake za\".\n"
+#~ "- U Telegram Desktopu koristi se dodatak Telegram Desktop kada je instaliran; inače Alt+1, Alt+2 i Alt+D premještaju na razgovore, poruke i polje za poruku.\n"
+#~ "- Broj nepročitanih u folderu razgovora uvijek se najavljuje, a dugmad poziva najavljuju vlastito stanje, pa su dvije postavke za njih uklonjene. Alt+2 više ne pritišće prvo Unigramovo dugme Idi na dno, a u Unigramu od 13.0 do 13.2 razmaknica više ne reproducira glasovne poruke, koje Unigram 13.3 reproducira sam.\n"
+#~ "- Ažurirani prijevodi."
