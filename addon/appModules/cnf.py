@@ -6,39 +6,91 @@ import languageHandler
 import addonHandler
 addonHandler.initTranslation()
 
-lang = languageHandler.getLanguage().split("_")[0]
-
+# The language Unigram's interface is in, which picks the phrases in data.py that
+# UnigramPlus looks for in Unigram's text. In alphabetical order of the English names.
 listLanguages = {
     "ar": _("Arabic"),
-    "be": _("Belarus"),
+    "be": _("Belarusian"),
+    "my": _("Burmese"),
+    "zh_CN": _("Chinese (Simplified)"),
+    "zh_TW": _("Chinese (Traditional)"),
+    "hr": _("Croatian"),
     "cs": _("Czech"),
     "en": _("English"),
-    "fr": _("French"),
     "fi": _("Finnish"),
-    "sl": _("Slovak"),
-    "nb": _("Norwegian"),
+    "fr": _("French"),
     "de": _("German"),
     "it": _("Italian"),
+    "ne": _("Nepali"),
+    "nb": _("Norwegian"),
     "fa": _("Persian"),
     "pl": _("Polish"),
-    "pt": _("Portuguese"),
+    "pt_BR": _("Portuguese (Brazil)"),
+    "pt_PT": _("Portuguese (Portugal)"),
+    "ro": _("Romanian"),
     "ru": _("Russian"),
+    "sr": _("Serbian"),
+    "sk": _("Slovak"),
     "es": _("Spanish"),
     "tr": _("Turkish"),
     "uk": _("Ukrainian"),
-    "hr": _("Croatian"),
-    "sr": _("Serbian"),
-    "zh": _("Chinese (Traditional)"),
-    "ro": _("Romanian"),
+    "vi": _("Vietnamese"),
 }
 
+# Keys that older versions saved and the list no longer has: Slovak was stored
+# under "sl", which is Slovenian's code, before 5.8.7 and in Kostya Gladkiy's
+# UnigramPlus 6.0.0 to 6.1.5.
+_RENAMED_LANGUAGES = {
+    "sl": "sk",
+}
+
+
+def getDefaultLang():
+    lang = languageHandler.getLanguage()
+    if lang in listLanguages:
+        return lang
+    baseLang = lang.split("_")[0]
+    if baseLang == "zh":
+        # Chinese has no entry of its own, only the two scripts.
+        return "zh_CN" if lang in ("zh_CN", "zh_SG") else "zh_TW"
+    if baseLang == "pt":
+        return "pt_BR"
+    return baseLang if baseLang in listLanguages else "en"
+
+
+def migrateLanguage(saved, default):
+    """Map a saved interface language onto the current list.
+
+    Portuguese is a single "pt" and Chinese a single "zh" before 5.8.7 and in
+    Kostya Gladkiy's UnigramPlus 6.0.0 to 6.1.5, whose 6.1.1 also turned the
+    pt_BR, pt_PT, zh_CN and zh_TW saved by this fork into "pt" and "zh". So a saved
+    "pt" or "zh" becomes the variant NVDA itself uses, else Brazil's and
+    Traditional (the phrases "zh" had). Anything else the list does not have falls
+    back to the default, so the settings panel can always show the saved choice.
+    """
+    if saved in listLanguages:
+        return saved
+    if saved == "pt":
+        return default if default in ("pt_BR", "pt_PT") else "pt_BR"
+    if saved == "zh":
+        return default if default in ("zh_CN", "zh_TW") else "zh_TW"
+    renamed = _RENAMED_LANGUAGES.get(saved)
+    if renamed in listLanguages:
+        return renamed
+    return default if default in listLanguages else "en"
+
+
+lang = getDefaultLang()
+
 spec = (
-    f"lang = string(default='{lang if lang in listLanguages else 'en'}')",
+    f"lang = string(default='{lang}')",
     "voiceTypeAfterChatName = string(default='beforeName')",
+    "autoFocusChatList = boolean(default=True)",
     "unreadBeforeMessageContent = boolean(default=True)",
     "voiceFolderNames = boolean(default=True)",
     "voiceMessageRecordingIndicator = string(default='audio')",
-    "voicingPerformanceIndicators = string(default='none')",
+    "voicingPerformanceIndicators = string(default='upload_download')",
+    "fileTransferProgressInterval = integer(default=1, min=1, max=100)",
     "audioPlaybackWhenDeleted = boolean(default=False)",
     "confirmation_at_deletion = boolean(default=False)",
     "actionDescriptionForLinks = boolean(default=True)",
@@ -47,6 +99,7 @@ spec = (
     "is_automatically_check_for_updates = boolean(default=True)",
     "isFixedToggleButton = boolean(default=False)",
     "saySenderName = string(default='none')",
+    "messageHeaderAtTheEnd = boolean(default=False)",
     "voice_the_presence_of_a_reaction = boolean(default=True)",
     "report premium accounts = boolean(default=True)",
     "automatically announce new messages = boolean(default=False)",
@@ -62,29 +115,33 @@ spec = (
     "announce_muted_chats = boolean(default=True)",
     "announce_pinned_chats = boolean(default=True)",
     # TRANSLATORS: Setting for announcing online status in chat list
-    "announce_online_status = boolean(default=True)"
+    "announce_online_status = boolean(default=True)",
+    "play_end_of_chat_sound = boolean(default=True)",
+    # Behavior that this fork has and Kostya Gladkiy's UnigramPlus 6.1.5 does not.
+    # Each is on by default and can be turned off to get the 6.1.5 behavior back.
+    # How the voice/video record button is announced (5.5.7).
+    "voiceRecordingButtonLabel = string(default='withElapsedTime')",
+    # Name the profile identity button after the chat instead of "Identity root" (5.5.6).
+    "labelProfileIdentityButton = boolean(default=True)",
+    # Suppress the transient "list" announcement before a message (5.6.3).
+    "suppressMessagesListAnnouncement = boolean(default=True)",
+    # Name the message field after the chat it sends to, as LINE MR does (5.8.7).
+    "announceMessageFieldChat = boolean(default=True)",
 )
-
-# Values that the builds of the fork (5.5-5.8.7, the same add-on id) saved and this version
-# does not have, mapped to the closest value of this version. The fork renamed Chinese, Slovak
-# and Portuguese, and its default progress bar mode is "upload_download".
-_FORK_VALUES = {
-    "lang": {"zh_CN": "zh", "zh_TW": "zh", "sk": "sl", "pt_BR": "pt", "pt_PT": "pt"},
-    # Until now such a value acted as "all": only "none" turned the progress bars off
-    "voicingPerformanceIndicators": {"upload_download": "all"},
-    "action_when_pressing_up_arrow_in_text_field": {"to_last_focused_message": "to_messages"},
-}
 
 # The values each choice of the settings panel can have. The panel shows the label of the saved
 # value, so an unknown one stopped the panel halfway, and NVDA showed what it had built over
 # another settings panel. Any other value is replaced with the default from spec.
+# Every value that Kostya Gladkiy's UnigramPlus 6.0.0 to 6.1.5 (the same add-on id) saves is
+# one of these, except the language, which migrateLanguage maps onto listLanguages.
 _CHOICES = {
     "lang": tuple(listLanguages),
     "voiceTypeAfterChatName": ("beforeName", "afterName", "don'tVoice"),
     "voiceMessageRecordingIndicator": ("none", "text", "audio"),
-    "voicingPerformanceIndicators": ("all", "none"),
+    "voicingPerformanceIndicators": ("upload_download", "all", "none"),
     "saySenderName": ("none", "sent", "received", "all"),
-    "action_when_pressing_up_arrow_in_text_field": ("block", "normal", "to_messages"),
+    "action_when_pressing_up_arrow_in_text_field": ("block", "normal", "to_messages", "to_last_focused_message"),
+    "voiceRecordingButtonLabel": ("withElapsedTime", "labelOnly", "none"),
 }
 
 
@@ -93,6 +150,8 @@ class cnf:
         self.path = os.path.join(globalVars.appArgs.configPath, "UnigramPlus.ini")
         self.conf = ConfigObj(self.path, configspec=spec)
         validator = Validator()
+        # A saved progress level is kept, "none" from UnigramPlus 6.0.0 too: it may have
+        # been chosen. The default "upload_download" only applies where none was saved.
         self.conf.validate(validator, copy=True)
         if self._fix_unknown_choices():
             # Puts the defaults in place of the removed values
@@ -100,31 +159,36 @@ class cnf:
         self.conf.write()
 
     def _fix_unknown_choices(self):
-        """Maps the values of the fork and removes the other unknown ones. True if any was removed."""
+        """Maps the saved language and removes the other unknown values. True if any was removed."""
+        self.conf["lang"] = migrateLanguage(self.conf.get("lang"), getDefaultLang())
         removed = False
         for key, allowed in _CHOICES.items():
-            value = self.conf.get(key)
-            value = _FORK_VALUES.get(key, {}).get(value, value)
-            if value in allowed:
-                self.conf[key] = value
-            else:
+            if self.conf.get(key) not in allowed:
                 self.conf.pop(key, None)
                 removed = True
         return removed
-    
+
     def get(self, key, default=None):
         try:
             return self.conf[key]
         except KeyError:
             return default
-    
+
     def set(self, key, value):
         self.conf[key] = value
         self.conf.write()
 
-try: 
+try:
     conf = cnf()
-except:
+except OSError:
+    # Environmental failure (e.g. permissions, locked file, full disk): the
+    # ini itself may still be valid, so don't destroy it - just propagate.
+    raise
+except Exception:
+    # Anything else (parse/validation errors, unexpected values, etc.) means
+    # the ini content itself is the problem: drop it and rebuild from defaults.
+    from logHandler import log
+    log.error("UnigramPlus.ini could not be loaded, recreating it with defaults", exc_info=True)
     path = os.path.join(globalVars.appArgs.configPath, "UnigramPlus.ini")
     if os.path.exists(path):
         os.remove(path)
