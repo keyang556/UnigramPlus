@@ -984,8 +984,7 @@ msgstr ""
 #: addon/GlobalPlugins/UnigramPlus/__init__.py:252
 msgid "Play a sound while the other side is typing in the open chat"
 msgstr ""
-"Reproducir un sonido mientras la otra parte está escribiendo en el chat "
-"abierto"
+"Reproducir un sonido mientras el interlocutor escribe en el chat abierto"
 
 #: addon\appModules\unigram.py:1188
 msgid "Announce progress bars only during upload and download"
@@ -1182,16 +1181,18 @@ msgid "Announce on chat list:"
 msgstr "Anunciar en la lista de chats:"
 
 msgid "Announce the roles such as \"Administrator\" and \"Owner\" on messages in communities"
-msgstr "Anunciar las frases \"administrador\" y \"propietario\" en los mensajes de comunidades"
+msgstr ""
+"Anunciar los roles como \"Administrador\" y \"Propietario\" en los mensajes "
+"de comunidades"
 
 msgid "Announcement of message time and reactions is disabled."
-msgstr "El anuncio de la hora del mensaje y de las reacciones está desactivado."
+msgstr "Anuncio de la hora del mensaje y las reacciones desactivado."
 
 msgid "Announcement of message time and reactions is enabled."
-msgstr "El anuncio de la hora del mensaje y de las reacciones está activado."
+msgstr "Anuncio de la hora del mensaje y las reacciones activado."
 
 msgid "Fast forwards voice message"
-msgstr "Adelanta el mensaje de voz"
+msgstr "Avanza el mensaje de voz"
 
 msgid "Media"
 msgstr "Multimedia"
@@ -1203,7 +1204,7 @@ msgid "Muted chat"
 msgstr "Chat silenciado"
 
 msgid "Navigate to next chat in the list"
-msgstr "Ir al siguiente chat de la lista"
+msgstr "Ir al chat siguiente de la lista"
 
 msgid "Navigate to previous chat in the list"
 msgstr "Ir al chat anterior de la lista"
@@ -1218,10 +1219,13 @@ msgid "Pinned chat"
 msgstr "Chat fijado"
 
 msgid "Premium account"
-msgstr "Cuenta Premium"
+msgstr "Cuenta premium"
 
 msgid "Press \"Decline call\" button if there is an incoming call, \"End call\" button if a call is in progress or leave voice chat if it is active."
-msgstr "Presionar el botón \"rechazar llamada\" si hay una llamada entrante, el botón \"finalizar llamada\" si hay una llamada en curso o salir del chat de voz si éste se encuentra activo."
+msgstr ""
+"Presionar el botón \"Rechazar llamada\" si hay una llamada entrante, el "
+"botón \"Finalizar llamada\" si hay una llamada en curso o salir del chat de "
+"voz si está activo."
 
 msgid "Repeat"
 msgstr "Repetir"
@@ -1233,16 +1237,20 @@ msgid "Saves file"
 msgstr "Guarda el archivo"
 
 msgid "Verified account"
-msgstr "Cuenta verificada"
+msgstr "Verificado"
 
 msgid "online"
 msgstr "en línea"
 
 msgid "The new version of UnigramPlus is not compatible with this version of NVDA. Please update NVDA first."
-msgstr "La nueva versión de UnigramPlus no es compatible con esta versión de NVDA. Actualiza NVDA primero."
+msgstr ""
+"La nueva versión de UnigramPlus no es compatible con esta versión de NVDA. "
+"Por favor, actualice NVDA primero."
 
 msgid "Press \"More Options\" button in an open chat, voice chat, or call window"
-msgstr "Presiona el botón \"Más opciones\" en un chat abierto, un chat de voz o una ventana de llamada"
+msgstr ""
+"Presionar el botón \"Más opciones\" en un chat abierto, un chat de voz o la "
+"ventana de llamada"
 
 msgid "Set voice message recording notification method as:"
 msgstr "Establecer el método de notificación de la grabación de mensajes de voz como:"
@@ -1254,7 +1262,10 @@ msgid "Message copied"
 msgstr "Mensaje copiado"
 
 msgid "Announces the time a message was sent or received, as well as a list of reactions. Double-clicking toggles the announcement mode for this information."
-msgstr "Anuncia la hora en que se envió o recibió un mensaje, así como la lista de reacciones. Al pulsarlo dos veces se activa o desactiva el anuncio de esta información."
+msgstr ""
+"Anuncia la hora en que se envió o recibió un mensaje, así como la lista de "
+"reacciones. Al pulsar dos veces se alterna el modo de anuncio de esta "
+"información."
 
 msgid "Move focus to the list of messages"
 msgstr "Mueve el foco a la lista de mensajes"
@@ -1293,6 +1304,14 @@ msgstr "En el perfil de un grupo o canal, anunciar el nombre del chat y el núme
 
 msgid "Do not announce \"list\" before a message when moving through a chat with the arrow keys. When unchecked, version 6.1.5 behavior is used and NVDA announces the message list as usual"
 msgstr "No anunciar \"lista\" antes de un mensaje al moverse por un chat con las flechas. Si se desmarca, se usa el comportamiento de la versión 6.1.5 y NVDA anuncia la lista de mensajes como de costumbre"
+
+#: appModules/unigram.py:3087
+msgid "Fast forward a voice message"
+msgstr "Avanzar un mensaje de voz"
+
+#: appModules/unigram.py:3095
+msgid "Rewind voice message"
+msgstr "Retroceder un mensaje de voz"
 
 #~ msgid ""
 #~ "- Ctrl+Shift+R is a new shortcut that moves the focus to the record button and switches it between voice and video messages.\n"

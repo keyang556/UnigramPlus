@@ -482,15 +482,12 @@ msgid "Open current chat profile"
 msgstr "Otvara profil trenutnog razgovora"
 
 #: addon\appModules\unigram.py:817
-#, fuzzy
-#| msgid ""
-#| "It will not be possible to record a voice message until the edit field is "
-#| "empty"
 msgid ""
 "Recording a voice message will not be available until the edit field is "
 "empty"
 msgstr ""
-"Neće biti moguće snimiti glasovnu poruku dok polje za uređivanje nije prazno"
+"Snimanje glasovne poruke neće biti dostupno dok polje za uređivanje nije "
+"prazno"
 
 #: addon\appModules\unigram.py:824
 msgid "Record sent"
@@ -822,10 +819,8 @@ msgid "Activate editing of last sent message"
 msgstr "Aktiviraj uređivanje posljednje poslane poruke"
 
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:191
-#, fuzzy
-#| msgid "Move focus to the last message in an open chat"
 msgid "Move focus to the last message in a chat"
-msgstr "Premješta fokus na posljednju poruku u otvorenom razgovoru"
+msgstr "Premješta fokus na posljednju poruku u razgovoru"
 
 #. Selecting an interface language
 #. self.lang = settingsSizerHelper.addLabeledControl(_("Interface language in
@@ -1026,34 +1021,36 @@ msgid "Announce the chat or topic a message will be sent to in the message edit 
 msgstr "U polju za uređivanje poruke najavi razgovor ili temu kojoj će poruka biti poslana. Kad nije označeno, koristi se ponašanje verzije 6.1.5 i polje se najavljuje bez te informacije"
 
 msgid "Announce on chat list:"
-msgstr "Najavljuj na popisu razgovora:"
+msgstr "Na popisu razgovora najavljuj:"
 
 msgid "Announce the roles such as \"Administrator\" and \"Owner\" on messages in communities"
-msgstr "Najavi fraze \"Administrator\" i \"Vlasnik\" na porukama u zajednicama"
+msgstr ""
+"Najavljuj uloge poput \"Administrator\" i \"Vlasnik\" na porukama u "
+"zajednicama"
 
 msgid "Announcement of message time and reactions is disabled."
-msgstr "Najava vremena poruke i reakcija je isključena."
+msgstr "Najavljivanje vremena poruke i reakcija je onemogućeno."
 
 msgid "Announcement of message time and reactions is enabled."
-msgstr "Najava vremena poruke i reakcija je uključena."
+msgstr "Najavljivanje vremena poruke i reakcija je omogućeno."
 
 msgid "Fast forwards voice message"
-msgstr "Premotava glasovnu poruku naprijed"
+msgstr "Premotava glasovnu poruku unaprijed"
 
 msgid "Media"
-msgstr "Mediji"
+msgstr "Medij"
 
 msgid "Muted"
 msgstr "Utišano"
 
 msgid "Muted chat"
-msgstr "Utišani razgovor"
+msgstr "Utišan razgovor"
 
 msgid "Navigate to next chat in the list"
-msgstr "Otvara sljedeći razgovor na popisu"
+msgstr "Prelazi na sljedeći razgovor na popisu"
 
 msgid "Navigate to previous chat in the list"
-msgstr "Otvara prethodni razgovor na popisu"
+msgstr "Prelazi na prethodni razgovor na popisu"
 
 msgid "Online status"
 msgstr "Status na mreži"
@@ -1062,34 +1059,40 @@ msgid "Pinned"
 msgstr "Prikvačeno"
 
 msgid "Pinned chat"
-msgstr "Prikvačeni razgovor"
+msgstr "Prikvačen razgovor"
 
 msgid "Premium account"
 msgstr "Premium račun"
 
 msgid "Press \"Decline call\" button if there is an incoming call, \"End call\" button if a call is in progress or leave voice chat if it is active."
-msgstr "Pritišće \"Odbij poziv\" ako postoji dolazni poziv, gumb \"Završi poziv\" ako je poziv u tijeku ili napušta glasovni razgovor ako je aktivan."
+msgstr ""
+"Pritišće gumb \"Odbij poziv\" ako postoji dolazni poziv, gumb \"Završi "
+"poziv\" ako je poziv u tijeku ili napušta glasovni razgovor ako je aktivan."
 
 msgid "Repeat"
-msgstr "Ponovi"
+msgstr "Ponavljanje"
 
 msgid "Rewinds voice message"
-msgstr "Premotava glasovnu poruku natrag"
+msgstr "Premotava glasovnu poruku unatrag"
 
 msgid "Saves file"
 msgstr "Sprema datoteku"
 
 msgid "Verified account"
-msgstr "Potvrđeni račun"
+msgstr "Verificirano"
 
 msgid "online"
 msgstr "na mreži"
 
 msgid "The new version of UnigramPlus is not compatible with this version of NVDA. Please update NVDA first."
-msgstr "Nova verzija dodatka UnigramPlus nije kompatibilna s ovom verzijom NVDA-a. Najprije ažurirajte NVDA."
+msgstr ""
+"Nova verzija UnigramPlusa nije kompatibilna s ovom verzijom NVDA. Najprije "
+"ažurirajte NVDA."
 
 msgid "Press \"More Options\" button in an open chat, voice chat, or call window"
-msgstr "Pritišće gumb \"Više mogućnosti\" u otvorenom razgovoru, glasovnom razgovoru ili prozoru poziva"
+msgstr ""
+"Pritišće gumb \"Više opcija\" u otvorenom razgovoru, glasovnom razgovoru ili"
+" prozoru poziva"
 
 msgid "Set voice message recording notification method as:"
 msgstr "Postavi način obavijesti pri snimanju glasovne poruke:"
@@ -1101,7 +1104,9 @@ msgid "Message copied"
 msgstr "Poruka kopirana"
 
 msgid "Announces the time a message was sent or received, as well as a list of reactions. Double-clicking toggles the announcement mode for this information."
-msgstr "Najavljuje vrijeme slanja ili primanja poruke te popis reakcija. Dvostruki pritisak uključuje ili isključuje najavu ovih podataka."
+msgstr ""
+"Najavljuje vrijeme slanja ili primanja poruke te popis reakcija. Dvostrukim "
+"pritiskom mijenja se način najavljivanja tih informacija."
 
 msgid "Move focus to the list of messages"
 msgstr "Premješta fokus na popis poruka"
@@ -1140,6 +1145,14 @@ msgstr "U profilu grupe ili kanala najavi naziv razgovora i broj članova umjest
 
 msgid "Do not announce \"list\" before a message when moving through a chat with the arrow keys. When unchecked, version 6.1.5 behavior is used and NVDA announces the message list as usual"
 msgstr "Ne najavljuj \"popis\" prije poruke pri kretanju kroz razgovor strelicama. Kad nije označeno, koristi se ponašanje verzije 6.1.5 i NVDA najavljuje popis poruka kao i obično"
+
+#: appModules/unigram.py:3087
+msgid "Fast forward a voice message"
+msgstr "Premotava glasovnu poruku unaprijed"
+
+#: appModules/unigram.py:3095
+msgid "Rewind voice message"
+msgstr "Premotava glasovnu poruku unatrag"
 
 #~ msgid "Inline results not found"
 #~ msgstr "Inline rezultati nisu pronađeni"
@@ -1362,9 +1375,9 @@ msgstr "Ažurirani su popisi prečaca prema trenutačnom izvornom kodu Unigrama 
 #~ "- Updated translations."
 #~ msgstr ""
 #~ "- Temelji se na dodatku UnigramPlus 6.0.0, čiji je autor Kostya Gladkiy. Značajke koje je ovaj ogranak dodao u verzijama od 5.5 do 5.8.7 i njihove postavke zadržane su; gdje su obje verzije ispravile isti problem, koristi se kod verzije 6.0.0.\n"
-#~ "- Novo iz verzije 6.0.0: \"Najavljuj na popisu razgovora\" u postavkama UnigramPlusa, gdje se bira hoće li se na popisu razgovora najavljivati utišani i prikvačeni razgovori, Premium i potvrđeni računi te status na mreži; Alt+strelica gore i Alt+strelica dolje najavljuju razgovor na koji prebacuju; fokus se vraća na poruku kanala nakon zatvaranja njezinih komentara; razmaknica otvara ili preuzima datoteku na popisima datoteka; te bosanski prijevod.\n"
+#~ "- Novo iz verzije 6.0.0: \"Na popisu razgovora najavljuj\" u postavkama UnigramPlusa, gdje se bira hoće li se na popisu razgovora najavljivati utišani i prikvačeni razgovori, Premium i potvrđeni računi te status na mreži; Alt+strelica gore i Alt+strelica dolje najavljuju razgovor na koji prebacuju; fokus se vraća na poruku kanala nakon zatvaranja njezinih komentara; razmaknica otvara ili preuzima datoteku na popisima datoteka; te bosanski prijevod.\n"
 #~ "- Alt+P (reprodukcija ili pauza audioreproduktora), Alt+E (zatvaranje) i Alt+End (odlazak na kraj razgovora) ponovno rade, Alt+O pritišće gumb Više mogućnosti, Ctrl+S sprema datoteku poruke, a Ctrl+Shift+C kopira poruku s oblikovanjem.\n"
-#~ "- Ispravljeno u kodu verzije 6.0.0: Ctrl+R i Ctrl+D ponovno su prepušteni Unigramu, kao u verziji 5.8.7, jer njegov Ctrl+R u Unigramu 13.3 nije pokretao snimanje, a njegov Ctrl+D poništavao je i odgovor ili uređivanje (to radi Escape) te dvostrukim pritiskom mijenjao obavijest pri snimanju glasovne poruke; Ctrl+Shift+C pronalazi naredbu Kopiraj, koju Unigram 11.13.2 i noviji prikazuju s novom ikonom; gumbi koji prikazuju samo ikonu ponovno imaju naziv; a poruke se ponovno prepoznaju uz \"kineski (tradicionalni)\" kao jezik sučelja. Razgovor čiji naziv sadrži riječ koja je ujedno i oznaka stanja, poput \"Prikvačeno\", zadržava tu riječ, a Odustani u postavkama UnigramPlusa sada poništava i promjene u \"Najavljuj na popisu razgovora\".\n"
+#~ "- Ispravljeno u kodu verzije 6.0.0: Ctrl+R i Ctrl+D ponovno su prepušteni Unigramu, kao u verziji 5.8.7, jer njegov Ctrl+R u Unigramu 13.3 nije pokretao snimanje, a njegov Ctrl+D poništavao je i odgovor ili uređivanje (to radi Escape) te dvostrukim pritiskom mijenjao obavijest pri snimanju glasovne poruke; Ctrl+Shift+C pronalazi naredbu Kopiraj, koju Unigram 11.13.2 i noviji prikazuju s novom ikonom; gumbi koji prikazuju samo ikonu ponovno imaju naziv; a poruke se ponovno prepoznaju uz \"kineski (tradicionalni)\" kao jezik sučelja. Razgovor čiji naziv sadrži riječ koja je ujedno i oznaka stanja, poput \"Prikvačeno\", zadržava tu riječ, a Odustani u postavkama UnigramPlusa sada poništava i promjene u \"Na popisu razgovora najavljuj\".\n"
 #~ "- U Telegram Desktopu koristi se dodatak Telegram Desktop kada je instaliran; inače Alt+1, Alt+2 i Alt+D premještaju na razgovore, poruke i polje za poruku.\n"
 #~ "- Broj nepročitanih u mapi razgovora uvijek se najavljuje, a gumbi poziva najavljuju vlastito stanje, pa su dvije postavke za njih uklonjene. Alt+2 više ne pritišće najprije Unigramov gumb Idi na dno, a u Unigramu od 13.0 do 13.2 razmaknica više ne reproducira glasovne poruke, koje Unigram 13.3 reproducira sam.\n"
 #~ "- Ažurirani prijevodi."

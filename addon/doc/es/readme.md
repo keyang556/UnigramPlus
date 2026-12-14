@@ -46,7 +46,7 @@ Y recuerde que todos los que leyeron esta línea pensaron alguien definitivament
 | **Ctrl+Alt+Home** | Unigram (sin documentar) | Primer chat |
 | **Ctrl+Alt+End** | Unigram (sin documentar) | Último chat |
 | **Ctrl+Alt+Up/Down** | UnigramPlus | Ir al chat siguiente o anterior con menciones sin leer |
-| **ALT+Down Arrow** | UnigramPlus | Ir al siguiente chat de la lista |
+| **ALT+Down Arrow** | UnigramPlus | Ir al chat siguiente de la lista |
 | **ALT+Up Arrow** | UnigramPlus | Ir al chat anterior de la lista |
 | **ALT+1** | UnigramPlus | Mover el foco a la lista de chats |
 | **ALT+2** | UnigramPlus | Mover el foco al último mensaje en el chat actual |
@@ -179,7 +179,7 @@ Y recuerde que todos los que leyeron esta línea pensaron alguien definitivament
 | **ALT+Shift+C** | UnigramPlus | Llamar si se trata de un contacto, o entrar al chat de voz si se trata de un grupo |
 | **ALT+Shift+V** | UnigramPlus | Presionar el botón videollamar |
 | **ALT+Y** | UnigramPlus | Aceptar llamada |
-| **ALT+N** | UnigramPlus | Presionar el botón "rechazar llamada" si hay una llamada entrante, el botón "finalizar llamada" si hay una llamada en curso o salir del chat de voz si éste se encuentra activo. |
+| **ALT+N** | UnigramPlus | Presionar el botón "Rechazar llamada" si hay una llamada entrante, el botón "Finalizar llamada" si hay una llamada en curso o salir del chat de voz si está activo. |
 | **ALT+A** | UnigramPlus | Presionar el botón "silenciar/desilenciar micrófono" |
 | **ALT+V** | UnigramPlus | Presionar el botón "activar/desactivar cámara" |
 
@@ -198,7 +198,7 @@ Y recuerde que todos los que leyeron esta línea pensaron alguien definitivament
 | **ALT+T** | UnigramPlus | Anunciar nombre y estado del chat actual |
 | **NVDA+Alt+V** | UnigramPlus | Abrir la información de versión de Unigram y UnigramPlus en una ventana de solo lectura |
 | **ALT+M** | UnigramPlus | Abrir menú de navegación |
-| **ALT+O** | UnigramPlus | Presiona el botón "Más opciones" en un chat abierto, un chat de voz o una ventana de llamada |
+| **ALT+O** | UnigramPlus | Presionar el botón "Más opciones" en un chat abierto, un chat de voz o la ventana de llamada |
 | **ALT+Shift+M** | UnigramPlus | Abrir la configuración de Unigram |
 | **ALT+Shift+P** | UnigramPlus | Abrir el perfil del chat actual |
 | **ALT+L** | UnigramPlus | Activar lectura automática de nuevos mensajes en el chat actual |

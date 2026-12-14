@@ -122,7 +122,7 @@ UnigramPlus sound files are stored in the add-on's `appModules\media` folder. Op
 | **Backspace** | UnigramPlus | सन्देश सम्पादन गर्नुहोस् |
 | **ALT+Shift+R** | UnigramPlus | च्याटलाई पढिएको भनी चिन्ह लगाउनुहोस् |
 | **Ctrl+Space** | UnigramPlus | चयन मोडमा जाँनुहोस् |
-| **Ctrl+S** | UnigramPlus | फाइल सुरक्षित गर्छ |
+| **Ctrl+S** | UnigramPlus | फाइल बचत गर्छ |
 | **Unassigned** | UnigramPlus | सन्देश वा च्याट पिन गर्नुहोस् |
 | **Left Arrow** | UnigramPlus | कुन् शन्देशमा जबाफ प्राप्त भएकोहो, त्यो पनि पढ्नुहोस । |
 | **Right Arrow** | UnigramPlus | Move to the next media attachment in the focused message |
@@ -153,8 +153,8 @@ UnigramPlus sound files are stored in the add-on's `appModules\media` folder. Op
 | **Ctrl+Shift+A** | Unigram (कागजातमा उल्लेख नभएको) | अडियो प्लेयरमा अघिल्लो आवाज सन्देश वा गीत बजाउनुहोस् |
 | **Ctrl+Shift+D** | Unigram (कागजातमा उल्लेख नभएको) | अडियो प्लेयरमा अर्को आवाज सन्देश वा गीत बजाउनुहोस् |
 | **NVDA+ALT+R** | UnigramPlus | आवाज सन्देशलाई लेख्य रुपमा रूपान्तरण गर्नुहोस् |
-| **Ctrl+ALT+Right Arrow** | UnigramPlus | आवाज सन्देशलाइ फर्वार्ड गर्नुहोस |
-| **Ctrl+ALT+Left Arrow** | UnigramPlus | आवाज सन्देश रिवाइन्ड गर्नुहोस् |
+| **Ctrl+ALT+Right Arrow** | UnigramPlus | आवाज सन्देश अगाडि सार्छ |
+| **Ctrl+ALT+Left Arrow** | UnigramPlus | आवाज सन्देश पछाडि सार्छ |
 
 ### सन्देश रेकर्डिङ
 
@@ -177,7 +177,7 @@ UnigramPlus sound files are stored in the add-on's `appModules\media` folder. Op
 | **ALT+Shift+C** | UnigramPlus | यदि ब्यक्तिलाई हो भने कल गर्नुहोस्, यदि समूह हो भने भ्वाइस च्याट मा जाँनुहोस |
 | **ALT+Shift+V** | UnigramPlus | भिडियो कल बटनमा थिच्नुहोस |
 | **ALT+Y** | UnigramPlus | कल स्वीकार गर्नुहोस् |
-| **ALT+N** | UnigramPlus | यदि आगमन कल हो भने "कल अस्वीकार गर्नुहोस्" बटन थिच्नुहोस्, यदि कल चलिरहेको छ भने "कल अन्त्य गर्नुहोस्" बटन थिच्नुहोस् वा यदि भ्वाइस च्याट चलिरहेको छ भने, छोड्नुहोस् बटनमा थिच्नुहोस। |
+| **ALT+N** | UnigramPlus | यदि आगमन कल छ भने "कल अस्वीकार गर्नुहोस्" बटन थिच्नुहोस्, यदि कल चलिरहेको छ भने "कल अन्त्य गर्नुहोस्" बटन थिच्नुहोस्, वा भ्वाइस च्याट सक्रिय छ भने त्यसलाई छोड्नुहोस्। |
 | **ALT+A** | UnigramPlus | "म्युट/अनम्युट माइक्रोफोन" बटन थिच्नुहोस् |
 | **ALT+V** | UnigramPlus | "क्यामेरा सक्षम/असक्षम गर्नुहोस्" बटन थिच्नुहोस् |
 

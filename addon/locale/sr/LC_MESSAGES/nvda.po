@@ -360,16 +360,12 @@ msgid "Announce the name and status of an open chat"
 msgstr "Najavi ime i status otvorenog ćaskanja"
 
 #: addon\appModules\unigram.py:572
-#, fuzzy
-#| msgid "Chat activity tracking enabled"
 msgid "Chat activity tracking is enabled"
-msgstr "Praćenje aktivnosti za ćaskanje uključeno"
+msgstr "Praćenje aktivnosti ćaskanja je uključeno"
 
 #: addon\appModules\unigram.py:573
-#, fuzzy
-#| msgid "Chat activity tracking disabled"
 msgid "Chat activity tracking is disabled"
-msgstr "Praćenje aktivnosti za ćaskanje isključeno"
+msgstr "Praćenje aktivnosti ćaskanja je isključeno"
 
 #. Go to "unread messages" label
 #: addon\appModules\unigram.py:592
@@ -482,14 +478,12 @@ msgid "Open current chat profile"
 msgstr "Otvori trenutni profil za ćaskanje"
 
 #: addon\appModules\unigram.py:817
-#, fuzzy
-#| msgid ""
-#| "It will not be possible to record a voice message until the edit field is "
-#| "empty"
 msgid ""
 "Recording a voice message will not be available until the edit field is "
 "empty"
-msgstr "Snimanje poruke neće biti moguće dok polje za uređivanje nije prazno"
+msgstr ""
+"Snimanje glasovne poruke neće biti dostupno dok polje za uređivanje nije "
+"prazno"
 
 #: addon\appModules\unigram.py:824
 msgid "Record sent"
@@ -654,7 +648,7 @@ msgstr "Prozor za emitovanje nije pronađen"
 
 #: addon\appModules\unigram.py:1319
 msgid "%url and %key copied to clipboard"
-msgstr "%url and %ključ su kopirani u privremenu memoriju"
+msgstr "%url i %key su kopirani u privremenu memoriju"
 
 #: addon\appModules\unigram.py:1379
 msgid "Right answer"
@@ -821,10 +815,8 @@ msgid "Activate editing of last sent message"
 msgstr "Aktiviraj uređivanje poslednje poslate poruke"
 
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:191
-#, fuzzy
-#| msgid "Move focus to the last message in an open chat"
 msgid "Move focus to the last message in a chat"
-msgstr "Pomeranje fokusa na poslednju poruku u ćaskanju"
+msgstr "Pomera fokus na poslednju poruku u ćaskanju"
 
 #. Selecting an interface language
 #. self.lang = settingsSizerHelper.addLabeledControl(_("Interface language in
@@ -1040,10 +1032,12 @@ msgid "Set voice message recording notification method as:"
 msgstr "Podesi način obaveštenja o snimanju glasovne poruke kao:"
 
 msgid "Announce on chat list:"
-msgstr "Najavljuj na listi ćaskanja:"
+msgstr "Najavljuj u listi ćaskanja:"
 
 msgid "Announce the roles such as \"Administrator\" and \"Owner\" on messages in communities"
-msgstr "Najavi fraze administrator i vlasnik na porukama u zajednicama"
+msgstr ""
+"Najavljuj uloge kao što su \"Administrator\" i \"Vlasnik\" na porukama u "
+"zajednicama"
 
 msgid "Announcement of message time and reactions is disabled."
 msgstr "Najava vremena poruke i reakcija je isključena."
@@ -1052,52 +1046,54 @@ msgid "Announcement of message time and reactions is enabled."
 msgstr "Najava vremena poruke i reakcija je uključena."
 
 msgid "Fast forwards voice message"
-msgstr "Premotaj glasovnu poruku unapred"
+msgstr "Premotava glasovnu poruku unapred"
 
 msgid "Media"
-msgstr "Mediji"
+msgstr "Medij"
 
 msgid "Muted"
-msgstr "Utišano"
+msgstr "Искључено обавештење"
 
 msgid "Muted chat"
 msgstr "Utišano ćaskanje"
 
 msgid "Navigate to next chat in the list"
-msgstr "Prelazi na sledeće ćaskanje na listi"
+msgstr "Prelazi na sledeće ćaskanje u listi"
 
 msgid "Navigate to previous chat in the list"
-msgstr "Prelazi na prethodno ćaskanje na listi"
+msgstr "Prelazi na prethodno ćaskanje u listi"
 
 msgid "Online status"
 msgstr "Status na mreži"
 
 msgid "Pinned"
-msgstr "Zakačeno"
+msgstr "Закачено"
 
 msgid "Pinned chat"
 msgstr "Zakačeno ćaskanje"
 
 msgid "Premium account"
-msgstr "Premium nalog"
+msgstr "Премијум налог"
 
 msgid "Press \"Decline call\" button if there is an incoming call, \"End call\" button if a call is in progress or leave voice chat if it is active."
-msgstr "Pritisni odbij poziv ako postoji dolazni poziv, dugme završi poziv ako je poziv u toku ili napusti glasovno ćaskanje ako je aktivno."
+msgstr ""
+"Pritiska dugme \"Odbij poziv\" ako postoji dolazni poziv, dugme \"Završi "
+"poziv\" ako je poziv u toku ili napušta glasovno ćaskanje ako je aktivno."
 
 msgid "Repeat"
-msgstr "Ponavljaj"
+msgstr "Ponavljanje"
 
 msgid "Rewinds voice message"
-msgstr "Premotajte glasovnu poruku unazad"
+msgstr "Premotava glasovnu poruku unazad"
 
 msgid "Saves file"
 msgstr "Čuva datoteku"
 
 msgid "Verified account"
-msgstr "Potvrđeni nalog"
+msgstr "Верификовано"
 
 msgid "online"
-msgstr "na mreži"
+msgstr "на мрежи"
 
 msgid "The new version of UnigramPlus is not compatible with this version of NVDA. Please update NVDA first."
 msgstr "Nova verzija dodatka UnigramPlus nije kompatibilna sa ovom verzijom NVDA. Prvo ažurirajte NVDA."
@@ -1400,9 +1396,9 @@ msgstr "Ažurirane su liste prečica prema trenutnom izvornom kodu Unigrama i oz
 #~ "- Updated translations."
 #~ msgstr ""
 #~ "- Zasnovano na dodatku UnigramPlus 6.0.0, čiji je autor Kostya Gladkiy. Funkcije koje je ovaj ogranak dodao u verzijama od 5.5 do 5.8.7 i njihova podešavanja su zadržani; gde su obe verzije ispravile isti problem, koristi se kod verzije 6.0.0.\n"
-#~ "- Novo iz verzije 6.0.0: \"Najavljuj na listi ćaskanja\" u podešavanjima UnigramPlusa, gde se bira da li će se na listi ćaskanja najavljivati utišana i zakačena ćaskanja, Premium i potvrđeni nalozi i status na mreži; Alt+strelica gore i Alt+strelica dole najavljuju ćaskanje na koje prebacuju; fokus se vraća na poruku kanala posle zatvaranja njenih komentara; razmaknica otvara ili preuzima datoteku na listama datoteka; i bosanski prevod.\n"
+#~ "- Novo iz verzije 6.0.0: \"Najavljuj u listi ćaskanja\" u podešavanjima UnigramPlusa, gde se bira da li će se na listi ćaskanja najavljivati utišana i zakačena ćaskanja, Premium i potvrđeni nalozi i status na mreži; Alt+strelica gore i Alt+strelica dole najavljuju ćaskanje na koje prebacuju; fokus se vraća na poruku kanala posle zatvaranja njenih komentara; razmaknica otvara ili preuzima datoteku na listama datoteka; i bosanski prevod.\n"
 #~ "- Alt+P (reprodukcija ili pauza audio plejera), Alt+E (zatvaranje) i Alt+End (odlazak na kraj ćaskanja) ponovo rade, Alt+O pritiska dugme Više opcija, Ctrl+S čuva datoteku poruke, a Ctrl+Shift+C kopira poruku sa formatiranjem.\n"
-#~ "- Ispravljeno u kodu verzije 6.0.0: Ctrl+R i Ctrl+D ponovo su prepušteni Unigramu, kao u verziji 5.8.7, jer njen Ctrl+R u Unigramu 13.3 nije pokretao snimanje, a njen Ctrl+D je otkazivao i odgovor ili uređivanje (to radi Escape) i dvostrukim pritiskom menjao obaveštenje pri snimanju glasovne poruke; Ctrl+Shift+C pronalazi komandu Kopiraj, koju Unigram 11.13.2 i noviji prikazuju sa novom ikonom; dugmad koja prikazuju samo ikonu ponovo imaju naziv; a poruke se ponovo prepoznaju uz \"Kineski, tradicionalni\" kao jezik interfejsa. Ćaskanje čiji naziv sadrži reč koja je ujedno i oznaka stanja, poput \"Zakačeno\", zadržava tu reč, a Otkaži u podešavanjima UnigramPlusa sada poništava i promene u \"Najavljuj na listi ćaskanja\".\n"
+#~ "- Ispravljeno u kodu verzije 6.0.0: Ctrl+R i Ctrl+D ponovo su prepušteni Unigramu, kao u verziji 5.8.7, jer njen Ctrl+R u Unigramu 13.3 nije pokretao snimanje, a njen Ctrl+D je otkazivao i odgovor ili uređivanje (to radi Escape) i dvostrukim pritiskom menjao obaveštenje pri snimanju glasovne poruke; Ctrl+Shift+C pronalazi komandu Kopiraj, koju Unigram 11.13.2 i noviji prikazuju sa novom ikonom; dugmad koja prikazuju samo ikonu ponovo imaju naziv; a poruke se ponovo prepoznaju uz \"Kineski, tradicionalni\" kao jezik interfejsa. Ćaskanje čiji naziv sadrži reč koja je ujedno i oznaka stanja, poput \"Закачено\", zadržava tu reč, a Otkaži u podešavanjima UnigramPlusa sada poništava i promene u \"Najavljuj u listi ćaskanja\".\n"
 #~ "- U Telegram Desktopu koristi se dodatak Telegram Desktop kada je instaliran; inače Alt+1, Alt+2 i Alt+D premeštaju na ćaskanja, poruke i polje za poruku.\n"
 #~ "- Broj nepročitanih u fascikli ćaskanja uvek se najavljuje, a dugmad poziva najavljuju sopstveno stanje, pa su dva podešavanja za njih uklonjena. Alt+2 više ne pritiska prvo Unigramovo dugme Idi na dno, a u Unigramu od 13.0 do 13.2 razmaknica više ne reprodukuje glasovne poruke, koje Unigram 13.3 reprodukuje sam.\n"
 #~ "- Ažurirani prevodi."

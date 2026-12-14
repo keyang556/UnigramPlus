@@ -1195,7 +1195,7 @@ msgid "Media"
 msgstr "Multimedia"
 
 msgid "Muted"
-msgstr "Wyciszony"
+msgstr "Wyciszono"
 
 msgid "Muted chat"
 msgstr "Wyciszony czat"
@@ -1216,7 +1216,7 @@ msgid "Pinned chat"
 msgstr "Przypięty czat"
 
 msgid "Premium account"
-msgstr "Konto Premium"
+msgstr "Konto premium"
 
 msgid "Press \"Decline call\" button if there is an incoming call, \"End call\" button if a call is in progress or leave voice chat if it is active."
 msgstr "Odrzuca połączenie przychodzące, kończy trwające połączenie lub opuszcza aktywny czat głosowy."
@@ -1231,7 +1231,7 @@ msgid "Saves file"
 msgstr "Zapisuje plik"
 
 msgid "Verified account"
-msgstr "Zweryfikowane konto"
+msgstr "Zweryfikowane"
 
 msgid "online"
 msgstr "online"

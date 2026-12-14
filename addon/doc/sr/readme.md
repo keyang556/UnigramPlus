@@ -49,8 +49,8 @@ I zapamtite da su svi koji su pročitali ovaj red mislili da će neko sigurno po
 | **Ctrl+Alt+Home** | Unigram (nedokumentovano) | Prvi razgovor |
 | **Ctrl+Alt+End** | Unigram (nedokumentovano) | Poslednji razgovor |
 | **Ctrl+Alt+Up/Down** | UnigramPlus | Prelazak na sledeće ili prethodno ćaskanje sa nepročitanim pominjanjima |
-| **ALT+Down Arrow** | UnigramPlus | Prelazi na sledeće ćaskanje na listi |
-| **ALT+Up Arrow** | UnigramPlus | Prelazi na prethodno ćaskanje na listi |
+| **ALT+Down Arrow** | UnigramPlus | Prelazi na sledeće ćaskanje u listi |
+| **ALT+Up Arrow** | UnigramPlus | Prelazi na prethodno ćaskanje u listi |
 | **ALT+1** | UnigramPlus | Pomeranje fokusa u listu ćaskanja |
 | **ALT+2** | UnigramPlus | Pomeranje fokusa na poslednju poruku u ćaskanju |
 | **ALT+End** | UnigramPlus | Idi do kraja |
@@ -182,7 +182,7 @@ I zapamtite da su svi koji su pročitali ovaj red mislili da će neko sigurno po
 | **ALT+Shift+C** | UnigramPlus | Pozovite ako je kontakt ili uđite u glasovno ćaskanje ako je grupa |
 | **ALT+Shift+V** | UnigramPlus | Pritisni video poziv dugme |
 | **ALT+Y** | UnigramPlus | Prihvati poziv |
-| **ALT+N** | UnigramPlus | Pritisni odbij poziv ako postoji dolazni poziv, dugme završi poziv ako je poziv u toku ili napusti glasovno ćaskanje ako je aktivno. |
+| **ALT+N** | UnigramPlus | Pritiska dugme "Odbij poziv" ako postoji dolazni poziv, dugme "Završi poziv" ako je poziv u toku ili napušta glasovno ćaskanje ako je aktivno. |
 | **ALT+A** | UnigramPlus | Pritisni "Uključi/isključi mikrofon" dugme |
 | **ALT+V** | UnigramPlus | Pritisni "Uključi/isključi kameru" dugme |
 
@@ -497,9 +497,9 @@ Added Turkish localization
 ###Verzija 6.0.1beta1
 
 * Zasnovano na dodatku UnigramPlus 6.0.0, čiji je autor Kostya Gladkiy. Funkcije koje je ovaj ogranak dodao u verzijama od 5.5 do 5.8.7 i njihova podešavanja su zadržani; gde su obe verzije ispravile isti problem, koristi se kod verzije 6.0.0.
-* Novo iz verzije 6.0.0: "Najavljuj na listi ćaskanja" u podešavanjima UnigramPlusa, gde se bira da li će se na listi ćaskanja najavljivati utišana i zakačena ćaskanja, Premium i potvrđeni nalozi i status na mreži; Alt+strelica gore i Alt+strelica dole najavljuju ćaskanje na koje prebacuju; fokus se vraća na poruku kanala posle zatvaranja njenih komentara; razmaknica otvara ili preuzima datoteku na listama datoteka; i bosanski prevod.
+* Novo iz verzije 6.0.0: "Najavljuj u listi ćaskanja" u podešavanjima UnigramPlusa, gde se bira da li će se na listi ćaskanja najavljivati utišana i zakačena ćaskanja, Premium i potvrđeni nalozi i status na mreži; Alt+strelica gore i Alt+strelica dole najavljuju ćaskanje na koje prebacuju; fokus se vraća na poruku kanala posle zatvaranja njenih komentara; razmaknica otvara ili preuzima datoteku na listama datoteka; i bosanski prevod.
 * Alt+P (reprodukcija ili pauza audio plejera), Alt+E (zatvaranje) i Alt+End (odlazak na kraj ćaskanja) ponovo rade, Alt+O pritiska dugme Više opcija, Ctrl+S čuva datoteku poruke, a Ctrl+Shift+C kopira poruku sa formatiranjem.
-* Ispravljeno u kodu verzije 6.0.0: Ctrl+R i Ctrl+D ponovo su prepušteni Unigramu, kao u verziji 5.8.7, jer njen Ctrl+R u Unigramu 13.3 nije pokretao snimanje, a njen Ctrl+D je otkazivao i odgovor ili uređivanje (to radi Escape) i dvostrukim pritiskom menjao obaveštenje pri snimanju glasovne poruke; Ctrl+Shift+C pronalazi komandu Kopiraj, koju Unigram 11.13.2 i noviji prikazuju sa novom ikonom; dugmad koja prikazuju samo ikonu ponovo imaju naziv; a poruke se ponovo prepoznaju uz "Kineski, tradicionalni" kao jezik interfejsa. Ćaskanje čiji naziv sadrži reč koja je ujedno i oznaka stanja, poput "Zakačeno", zadržava tu reč, a Otkaži u podešavanjima UnigramPlusa sada poništava i promene u "Najavljuj na listi ćaskanja".
+* Ispravljeno u kodu verzije 6.0.0: Ctrl+R i Ctrl+D ponovo su prepušteni Unigramu, kao u verziji 5.8.7, jer njen Ctrl+R u Unigramu 13.3 nije pokretao snimanje, a njen Ctrl+D je otkazivao i odgovor ili uređivanje (to radi Escape) i dvostrukim pritiskom menjao obaveštenje pri snimanju glasovne poruke; Ctrl+Shift+C pronalazi komandu Kopiraj, koju Unigram 11.13.2 i noviji prikazuju sa novom ikonom; dugmad koja prikazuju samo ikonu ponovo imaju naziv; a poruke se ponovo prepoznaju uz "Kineski, tradicionalni" kao jezik interfejsa. Ćaskanje čiji naziv sadrži reč koja je ujedno i oznaka stanja, poput "Закачено", zadržava tu reč, a Otkaži u podešavanjima UnigramPlusa sada poništava i promene u "Najavljuj u listi ćaskanja".
 * U Telegram Desktopu koristi se dodatak Telegram Desktop kada je instaliran; inače Alt+1, Alt+2 i Alt+D premeštaju na ćaskanja, poruke i polje za poruku.
 * Broj nepročitanih u fascikli ćaskanja uvek se najavljuje, a dugmad poziva najavljuju sopstveno stanje, pa su dva podešavanja za njih uklonjena. Alt+2 više ne pritiska prvo Unigramovo dugme Idi na dno, a u Unigramu od 13.0 do 13.2 razmaknica više ne reprodukuje glasovne poruke, koje Unigram 13.3 reprodukuje sam.
 * Ažurirani prevodi.

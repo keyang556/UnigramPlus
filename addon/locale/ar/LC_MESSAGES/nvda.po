@@ -1038,16 +1038,16 @@ msgid "Announce on chat list:"
 msgstr "الإعلان في قائمة الدردشات:"
 
 msgid "Announce the roles such as \"Administrator\" and \"Owner\" on messages in communities"
-msgstr "نطق كلمة \"Administrator\" قبل اسماء المشرفين وكلمة \"Owner\" قبل اسم مُنشئ المجموعة"
+msgstr "الإعلان عن الأدوار مثل \"المشرف\" و\"المالك\" في رسائل المجتمعات"
 
 msgid "Announcement of message time and reactions is disabled."
-msgstr "تم تعطيل الإعلان عن وقت الرسالة والتفاعلات."
+msgstr "تم تعطيل الإعلان عن وقت الرسائل والتفاعلات."
 
 msgid "Announcement of message time and reactions is enabled."
-msgstr "تم تفعيل الإعلان عن وقت الرسالة والتفاعلات."
+msgstr "تم تفعيل الإعلان عن وقت الرسائل والتفاعلات."
 
 msgid "Fast forwards voice message"
-msgstr "تقديم الرسالة الصوتية"
+msgstr "يُقدّم الرسالة الصوتية"
 
 msgid "Media"
 msgstr "وسائط"
@@ -1056,7 +1056,7 @@ msgid "Muted"
 msgstr "مكتومة"
 
 msgid "Muted chat"
-msgstr "الدردشة المكتومة"
+msgstr "دردشة مكتومة"
 
 msgid "Navigate to next chat in the list"
 msgstr "الانتقال إلى الدردشة التالية في القائمة"
@@ -1071,31 +1071,36 @@ msgid "Pinned"
 msgstr "مثبتة"
 
 msgid "Pinned chat"
-msgstr "الدردشة المثبتة"
+msgstr "دردشة مثبتة"
 
 msgid "Premium account"
-msgstr "حساب بريميوم"
+msgstr "حساب مُميّز"
 
 msgid "Press \"Decline call\" button if there is an incoming call, \"End call\" button if a call is in progress or leave voice chat if it is active."
-msgstr "اضغط على زر \"رفض المكالمة\" إذا كانت هناك مكالمة واردة أو زر \"إنهاء المكالمة\" إذا كانت هناك مكالمة جارية أو اترك الدردشة الصوتية إذا كانت نشطة."
+msgstr ""
+"الضغط على زر \"رفض المكالمة\" إذا كانت هناك مكالمة واردة، أو زر \"إنهاء "
+"المكالمة\" إذا كانت هناك مكالمة جارية، أو مغادرة الدردشة الصوتية إذا كانت "
+"نشطة."
 
 msgid "Repeat"
 msgstr "تكرار"
 
 msgid "Rewinds voice message"
-msgstr "إرجاع الرسائل الصوتية"
+msgstr "يُرجع الرسالة الصوتية"
 
 msgid "Saves file"
 msgstr "يحفظ الملف"
 
 msgid "Verified account"
-msgstr "حساب موثق"
+msgstr "تم التحقق"
 
 msgid "online"
 msgstr "متصل"
 
 msgid "The new version of UnigramPlus is not compatible with this version of NVDA. Please update NVDA first."
-msgstr "الإصدار الجديد من UnigramPlus غير متوافق مع هذا الإصدار من NVDA. يرجى تحديث NVDA أولاً."
+msgstr ""
+"الإصدار الجديد من UnigramPlus غير متوافق مع هذا الإصدار من NVDA. يُرجى تحديث"
+" NVDA أولًا."
 
 msgid "Press \"More Options\" button in an open chat, voice chat, or call window"
 msgstr "الضغط على زر \"مزيد من الخيارات\" في دردشة مفتوحة أو دردشة صوتية أو نافذة مكالمة"

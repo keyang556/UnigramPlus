@@ -363,7 +363,7 @@ msgstr "Nabídka"
 
 #: appModules/data.py:43
 msgid "Attach"
-msgstr "Připojit"
+msgstr "Připnout"
 
 #: appModules/data.py:44
 msgid "Edit"
@@ -814,19 +814,19 @@ msgid "Announce the chat or topic a message will be sent to in the message edit 
 msgstr "V poli pro úpravu zprávy oznamovat chat nebo téma, kam bude zpráva odeslána. Po zrušení zaškrtnutí se použije chování verze 6.1.5 a pole se oznamuje bez této informace"
 
 msgid "Announce on chat list:"
-msgstr "Oznamovat v seznamu chatů:"
+msgstr "Oznamovat v seznamu konverzací:"
 
 msgid "Announce the roles such as \"Administrator\" and \"Owner\" on messages in communities"
 msgstr "Oznamovat role jako \"Správce\" a \"Vlastník\" u zpráv v komunitách"
 
 msgid "Announcement of message time and reactions is disabled."
-msgstr "Oznamování času zprávy a reakcí je vypnuto."
+msgstr "Oznamování času zpráv a reakcí je vypnuto."
 
 msgid "Announcement of message time and reactions is enabled."
-msgstr "Oznamování času zprávy a reakcí je zapnuto."
+msgstr "Oznamování času zpráv a reakcí je zapnuto."
 
 msgid "Fast forwards voice message"
-msgstr "Převinout vpřed hlasovou zprávu"
+msgstr "Převine hlasovou zprávu vpřed"
 
 msgid "Media"
 msgstr "Média"
@@ -835,13 +835,13 @@ msgid "Muted"
 msgstr "Ztlumeno"
 
 msgid "Muted chat"
-msgstr "Ztlumený chat"
+msgstr "Ztlumená konverzace"
 
 msgid "Navigate to next chat in the list"
-msgstr "Přejít na další chat v seznamu"
+msgstr "Přejít na další konverzaci v seznamu"
 
 msgid "Navigate to previous chat in the list"
-msgstr "Přejít na předchozí chat v seznamu"
+msgstr "Přejít na předchozí konverzaci v seznamu"
 
 msgid "Online status"
 msgstr "Stav online"
@@ -850,25 +850,28 @@ msgid "Pinned"
 msgstr "Připnuto"
 
 msgid "Pinned chat"
-msgstr "Připnutý chat"
+msgstr "Připnutá konverzace"
 
 msgid "Premium account"
-msgstr "Účet Premium"
+msgstr "Prémiový účet"
 
 msgid "Press \"Decline call\" button if there is an incoming call, \"End call\" button if a call is in progress or leave voice chat if it is active."
-msgstr "Stisknout tlačítko \"Odmítnout hovor\" při příchozím hovoru, tlačítko \"Ukončit hovor\" při probíhajícím hlasovém hovoru nebo pro opuštění aktivního videohovoru."
+msgstr ""
+"Stisknout tlačítko \"Odmítnout hovor\" při příchozím hovoru, tlačítko "
+"\"Ukončit hovor\" při probíhajícím hovoru, nebo opustit hlasový chat, je-li "
+"aktivní."
 
 msgid "Repeat"
 msgstr "Opakovat"
 
 msgid "Rewinds voice message"
-msgstr "Převinout zpět hlasovou zprávu"
+msgstr "Převine hlasovou zprávu zpět"
 
 msgid "Saves file"
 msgstr "Uloží soubor"
 
 msgid "Verified account"
-msgstr "Ověřený účet"
+msgstr "Ověřeno"
 
 msgid "online"
 msgstr "online"
@@ -886,7 +889,9 @@ msgid "Go to the end"
 msgstr "Přejít na konec"
 
 msgid "Announces the time a message was sent or received, as well as a list of reactions. Double-clicking toggles the announcement mode for this information."
-msgstr "Oznámí čas odeslání nebo přijetí zprávy a seznam reakcí. Dvojité stisknutí přepne režim oznamování těchto informací."
+msgstr ""
+"Oznamuje čas odeslání nebo přijetí zprávy a seznam reakcí. Dvojitým stiskem "
+"se přepíná režim oznamování těchto informací."
 
 msgid "Move focus to the list of messages"
 msgstr "Přesunout fokus na seznam zpráv"
@@ -925,6 +930,131 @@ msgstr "V profilu skupiny nebo kanálu oznamovat místo \"Identity root\" název
 
 msgid "Do not announce \"list\" before a message when moving through a chat with the arrow keys. When unchecked, version 6.1.5 behavior is used and NVDA announces the message list as usual"
 msgstr "Neoznamovat \"seznam\" před zprávou při procházení chatu šipkami. Po zrušení zaškrtnutí se použije chování verze 6.1.5 a NVDA oznamuje seznam zpráv jako obvykle"
+
+#: appModules/data.py:63
+msgid "Go to next reaction"
+msgstr "Přejít na další reakci"
+
+#: appModules/unigram.py:444
+msgid "Announce the original message, the message that was replied to"
+msgstr "Oznámit původní zprávu, na kterou bylo odpovězeno"
+
+#: appModules/unigram.py:1401
+msgid "Move focus to list of chat folders"
+msgstr "Přemístit fokus do seznamu složek konverzací"
+
+#: appModules/unigram.py:1413 appModules/unigram.py:1423
+#: appModules/unigram.py:1426
+msgid "Chat folder list not found"
+msgstr "Seznam složek konverzací nenalezen"
+
+#: appModules/unigram.py:1464
+msgid "Move focus to the list of group threads"
+msgstr "Přemístit fokus do seznamu vláken skupiny"
+
+#: appModules/unigram.py:1472
+msgid "No list with threads was found"
+msgstr "Seznam vláken nenalezen"
+
+#: appModules/unigram.py:1495
+msgid "Move focus to open profile"
+msgstr "Přemístit fokus do otevřeného profilu"
+
+#: appModules/unigram.py:1503
+msgid "There is no open profile"
+msgstr "Žádný otevřený profil"
+
+#: appModules/unigram.py:1514
+msgid "Chat activity tracking is enabled"
+msgstr "Sledování aktivity v konverzaci je zapnuto"
+
+#: appModules/unigram.py:1517
+msgid "Chat activity tracking is disabled"
+msgstr "Sledování aktivity v konverzaci je vypnuto"
+
+#: appModules/unigram.py:1830
+msgid "Press \"Attach file\" button"
+msgstr "Stisknout tlačítko \"Připojit soubor\""
+
+#: appModules/unigram.py:1842
+msgid "Press \"New conversation\" button"
+msgstr "Stisknout tlačítko \"Nová konverzace\""
+
+#: appModules/unigram.py:2070
+msgid "Selected"
+msgstr "Vybráno"
+
+#: appModules/unigram.py:2830
+msgid "Pin a message or chat"
+msgstr "Připnout zprávu nebo konverzaci"
+
+#: appModules/unigram.py:3160
+msgid "Convert voice message to text"
+msgstr "Převést hlasovou zprávu na text"
+
+#: appModules/unigram.py:3170
+msgid "This voice message is already converted to text"
+msgstr "Tato hlasová zpráva již byla převedena na text"
+
+#: appModules/unigram.py:3173
+msgid "Converting this voice message is already in process"
+msgstr "Převod této hlasové zprávy již probíhá"
+
+#: appModules/unigram.py:3187
+msgid "Enable automatic reading of new messages in the current chat"
+msgstr "Zapnout automatické čtení nových zpráv v aktuální konverzaci"
+
+#: appModules/unigram.py:3193
+msgid "Automatic reading of messages is enabled"
+msgstr "Automatické čtení zpráv je zapnuto"
+
+#: appModules/unigram.py:3196
+msgid "Automatic reading of new messages is disabled"
+msgstr "Automatické čtení nových zpráv je vypnuto"
+
+#: appModules/unigram.py:3200
+msgid "Show a list of all UnigramPlus shortcuts"
+msgstr "Zobrazit seznam všech klávesových zkratek UnigramPlus"
+
+#: appModules/unigram.py:3217
+msgid "List of shortcuts"
+msgstr "Seznam klávesových zkratek"
+
+#: appModules/unigram.py:3234
+msgid "Go to the list with search results"
+msgstr "Přejít na seznam výsledků hledání"
+
+#: appModules/unigram.py:3303
+msgid "Go to the next search result"
+msgstr "Přejít na další výsledek hledání"
+
+#: appModules/unigram.py:3312
+msgid "No next search result"
+msgstr "Žádný další výsledek hledání"
+
+#: appModules/unigram.py:3319
+msgid "Go to the previous search result"
+msgstr "Přejít na předchozí výsledek hledání"
+
+#: appModules/unigram.py:3328
+msgid "No previous search result"
+msgstr "Žádný předchozí výsledek hledání"
+
+#: GlobalPlugins/UnigramPlus/__init__.py:289
+msgid "Do nothing"
+msgstr "Nedělat nic"
+
+#: GlobalPlugins/UnigramPlus/__init__.py:290
+msgid "Activate editing of last sent message"
+msgstr "Upravit poslední odeslanou zprávu"
+
+#: GlobalPlugins/UnigramPlus/__init__.py:291
+msgid "Move focus to the last message in a chat"
+msgstr "Přemístit fokus na poslední zprávu v konverzaci"
+
+#: GlobalPlugins/UnigramPlus/__init__.py:343
+msgid "Action when pressing the up arrow in the message edit field"
+msgstr "Akce při stisku šipky nahoru v editačním poli zprávy"
 
 #~ msgid "Selected"
 #~ msgstr "Vybráno"
@@ -1045,7 +1175,7 @@ msgid "Message headers will be announced before the message content"
 msgstr "Záhlaví zpráv budou oznamována před obsahem zprávy"
 
 msgid "No search results"
-msgstr "Žádné výsledky vyhledávání"
+msgstr "Žádné výsledky hledání"
 
 msgid ""
 "- Fixed Ctrl+Alt+Left/Right so they seek the current voice message playback again.\n"
@@ -1134,9 +1264,9 @@ msgstr "Aktualizovány seznamy klávesových zkratek podle aktuálního zdrojov�
 #~ "- Updated translations."
 #~ msgstr ""
 #~ "- Založeno na UnigramPlus 6.0.0, jehož autorem je Kostya Gladkiy. Funkce, které tato odnož přidala ve verzích 5.5 až 5.8.7, i jejich nastavení zůstávají; kde obě verze opravily stejný problém, používá se kód verze 6.0.0.\n"
-#~ "- Nové z verze 6.0.0: \"Oznamovat v seznamu chatů\" v nastavení UnigramPlus, kde se volí, zda se v seznamu chatů oznamují ztlumené a připnuté chaty, účty Premium a ověřené účty a stav online; Alt+šipka nahoru a Alt+šipka dolů oznámí chat, na který přepnou; fokus se vrátí na zprávu kanálu po zavření jejích komentářů; mezerník otevře nebo stáhne soubor v seznamech souborů; a bosenský překlad.\n"
+#~ "- Nové z verze 6.0.0: \"Oznamovat v seznamu konverzací\" v nastavení UnigramPlus, kde se volí, zda se v seznamu chatů oznamují ztlumené a připnuté chaty, účty Premium a ověřené účty a stav online; Alt+šipka nahoru a Alt+šipka dolů oznámí chat, na který přepnou; fokus se vrátí na zprávu kanálu po zavření jejích komentářů; mezerník otevře nebo stáhne soubor v seznamech souborů; a bosenský překlad.\n"
 #~ "- Alt+P (přehrát nebo pozastavit přehrávač zvuku), Alt+E (zavřít jej) a Alt+End (přejít na konec chatu) opět fungují, Alt+O stiskne tlačítko Další možnosti, Ctrl+S uloží soubor zprávy a Ctrl+Shift+C zkopíruje zprávu i s formátováním.\n"
-#~ "- Opraveno v kódu verze 6.0.0: Ctrl+R a Ctrl+D jsou opět ponechány Unigramu jako ve verzi 5.8.7, protože jeho Ctrl+R v Unigramu 13.3 nespustilo nahrávání a jeho Ctrl+D rušilo i odpověď nebo úpravu (to dělá Escape) a dvojím stisknutím přepínalo upozornění při nahrávání hlasové zprávy; Ctrl+Shift+C najde příkaz Kopírovat, který Unigram 11.13.2 a novější zobrazuje s novou ikonou; tlačítka, která zobrazují jen ikonu, mají opět název; a zprávy jsou opět rozpoznány s jazykem rozhraní \"Čínština (tradiční)\". Chat, jehož název obsahuje slovo, které je zároveň stavem, například \"Připnuto\", si ho ponechá a tlačítko Storno v nastavení UnigramPlus nyní vrátí i změny v \"Oznamovat v seznamu chatů\".\n"
+#~ "- Opraveno v kódu verze 6.0.0: Ctrl+R a Ctrl+D jsou opět ponechány Unigramu jako ve verzi 5.8.7, protože jeho Ctrl+R v Unigramu 13.3 nespustilo nahrávání a jeho Ctrl+D rušilo i odpověď nebo úpravu (to dělá Escape) a dvojím stisknutím přepínalo upozornění při nahrávání hlasové zprávy; Ctrl+Shift+C najde příkaz Kopírovat, který Unigram 11.13.2 a novější zobrazuje s novou ikonou; tlačítka, která zobrazují jen ikonu, mají opět název; a zprávy jsou opět rozpoznány s jazykem rozhraní \"Čínština (tradiční)\". Chat, jehož název obsahuje slovo, které je zároveň stavem, například \"Připnuto\", si ho ponechá a tlačítko Storno v nastavení UnigramPlus nyní vrátí i změny v \"Oznamovat v seznamu konverzací\".\n"
 #~ "- V Telegram Desktop se použije doplněk Telegram Desktop, pokud je nainstalován; jinak Alt+1, Alt+2 a Alt+D přesunou na chaty, zprávy a pole zprávy.\n"
 #~ "- Počet nepřečtených ve složce chatů se oznamuje vždy a tlačítka hovoru oznamují svůj vlastní stav, takže dvě nastavení pro ně zmizela. Alt+2 už nejprve nestiskne tlačítko Unigramu Přejít dolů a v Unigramu 13.0 až 13.2 mezerník již nepřehrává hlasové zprávy, které Unigram 13.3 přehrává sám.\n"
 #~ "- Aktualizovány překlady."

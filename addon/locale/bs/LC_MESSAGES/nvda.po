@@ -1062,7 +1062,9 @@ msgstr "Ne najavljuj \"lista\" prije poruke pri kretanju kroz razgovor strelicam
 #~ msgstr "Перемотати голосове повідомлення вперед"
 
 msgid "The new version of UnigramPlus is not compatible with this version of NVDA. Please update NVDA first."
-msgstr "Nova verzija dodatka UnigramPlus nije kompatibilna s ovom verzijom NVDA-a. Najprije ažurirajte NVDA."
+msgstr ""
+"Nova verzija UnigramPlusa nije kompatibilna s ovom verzijom NVDA. Prvo "
+"ažurirajte NVDA."
 
 msgid "Move focus to the list of messages"
 msgstr "Premješta fokus na popis poruka"
@@ -1130,7 +1132,7 @@ msgid "No more chats with unread mentions in this direction"
 msgstr "Nema više razgovora s nepročitanim spominjanjima u ovom smjeru"
 
 msgid "No search results"
-msgstr "Nema rezultata pretraživanja"
+msgstr "Nema rezultata pretrage"
 
 msgid "Open Unigram and UnigramPlus version information in a read-only window"
 msgstr "Otvori podatke o verziji programa Unigram i dodatka UnigramPlus u prozoru samo za čitanje"
@@ -1177,6 +1179,10 @@ msgstr ""
 
 msgid "Vietnamese"
 msgstr "vijetnamski"
+
+#: GlobalPlugins/UnigramPlus/__init__.py:382
+msgid "Play a sound while the other side is typing in the open chat"
+msgstr "Reprodukuj zvuk dok druga strana kuca u otvorenom razgovoru"
 
 #~ msgid "Premium accounts"
 #~ msgstr "Premium račun"

@@ -236,10 +236,8 @@ msgid "Camera off"
 msgstr "Caméra inactive"
 
 #: addon\appModules\unigram.py:54
-#, fuzzy
-#| msgid "Announce if the message contains a reaction"
 msgid "Announce the original message, the message that was replied to"
-msgstr "Annoncer si un message contient une réaction"
+msgstr "Annoncer le message d'origine, celui auquel on a répondu"
 
 #: addon\appModules\unigram.py:59
 msgid "Edit message"
@@ -313,10 +311,8 @@ msgid "Chat folder list not found"
 msgstr "Dossier d'échanges non trouvé"
 
 #: addon\appModules\unigram.py:391
-#, fuzzy
-#| msgid "Move focus to list of chat folders"
 msgid "Move focus to the list of group threads"
-msgstr "Déplace le focus à la liste des dossiers des échanges"
+msgstr "Déplace le focus vers la liste des sujets du groupe"
 
 #: addon\appModules\unigram.py:395
 msgid "No list with threads was found"
@@ -488,16 +484,12 @@ msgid "Open current chat profile"
 msgstr "Ouvrir le profil de l'échange en cours"
 
 #: addon\appModules\unigram.py:701
-#, fuzzy
-#| msgid ""
-#| "It will not be possible to record a voice message until the edit field is "
-#| "empty"
 msgid ""
 "Recording a voice message will not be available until the edit field is "
 "empty"
 msgstr ""
-"Il ne sera pas possible d'enregistrer un message vocal tant que le champ "
-"d'édition n'est pas vide"
+"L'enregistrement d'un message vocal ne sera pas disponible tant que le champ"
+" d'édition n'est pas vide"
 
 #: addon\appModules\unigram.py:708
 msgid "Record sent"
@@ -975,9 +967,7 @@ msgstr ""
 
 #: addon/GlobalPlugins/UnigramPlus/__init__.py:252
 msgid "Play a sound while the other side is typing in the open chat"
-msgstr ""
-"Jouer un son lorsque l'autre partie est en train d'écrire dans la "
-"conversation ouverte"
+msgstr "Jouer un son pendant que l'interlocuteur écrit dans l'échange ouvert"
 
 #: addon\appModules\unigram.py:1188
 msgid "Announce progress bars only during upload and download"
@@ -1016,61 +1006,66 @@ msgid "Announce the chat or topic a message will be sent to in the message edit 
 msgstr "Annoncer dans le champ d'édition du message la discussion ou le sujet auquel le message sera envoyé. Si la case est décochée, le comportement de la version 6.1.5 est utilisé et le champ est annoncé sans cette information"
 
 msgid "Announce on chat list:"
-msgstr "Annoncer dans la liste des discussions :"
+msgstr "Annoncer dans la liste des échanges :"
 
 msgid "Announce the roles such as \"Administrator\" and \"Owner\" on messages in communities"
-msgstr "Annoncer les expressions \"administrateur\" et \"propriétaire\" dans les messages au sein des communautés"
+msgstr ""
+"Annoncer les rôles tels que \"Administrateur\" et \"Propriétaire\" dans les "
+"messages des communautés"
 
 msgid "Announcement of message time and reactions is disabled."
-msgstr "L'annonce de l'heure du message et des réactions est désactivée."
+msgstr "Annonce de l'heure des messages et des réactions désactivée."
 
 msgid "Announcement of message time and reactions is enabled."
-msgstr "L'annonce de l'heure du message et des réactions est activée."
+msgstr "Annonce de l'heure des messages et des réactions activée."
 
 msgid "Fast forwards voice message"
-msgstr "Avancer rapidement dans un message vocal"
+msgstr "Avance rapidement dans le message vocal"
 
 msgid "Media"
 msgstr "Média"
 
 msgid "Muted"
-msgstr "En sourdine"
+msgstr "Muet"
 
 msgid "Muted chat"
-msgstr "Discussion en sourdine"
+msgstr "Échange en sourdine"
 
 msgid "Navigate to next chat in the list"
-msgstr "Aller à la discussion suivante de la liste"
+msgstr "Aller à l'échange suivant dans la liste"
 
 msgid "Navigate to previous chat in the list"
-msgstr "Aller à la discussion précédente de la liste"
+msgstr "Aller à l'échange précédent dans la liste"
 
 msgid "Online status"
 msgstr "Statut en ligne"
 
 msgid "Pinned"
-msgstr "Épinglée"
+msgstr "Épinglé"
 
 msgid "Pinned chat"
-msgstr "Discussion épinglée"
+msgstr "Échange épinglé"
 
 msgid "Premium account"
 msgstr "Compte Premium"
 
 msgid "Press \"Decline call\" button if there is an incoming call, \"End call\" button if a call is in progress or leave voice chat if it is active."
-msgstr "Activer le bouton \"refuser l'appel\" lors d'un appell entrant, \"terminer l'appel\" si un appel est en cours ou quitter l'échange vocal s'il est actif"
+msgstr ""
+"Activer le bouton \"Refuser l'appel\" lors d'un appel entrant, le bouton "
+"\"Terminer l'appel\" si un appel est en cours, ou quitter l'échange vocal "
+"s'il est actif."
 
 msgid "Repeat"
 msgstr "Répéter"
 
 msgid "Rewinds voice message"
-msgstr "Reculer dans un message vocal"
+msgstr "Recule dans le message vocal"
 
 msgid "Saves file"
 msgstr "Enregistre le fichier"
 
 msgid "Verified account"
-msgstr "Compte vérifié"
+msgstr "Certifié"
 
 msgid "online"
 msgstr "en ligne"
@@ -1088,7 +1083,9 @@ msgid "Go to the end"
 msgstr "Aller à la fin"
 
 msgid "Announces the time a message was sent or received, as well as a list of reactions. Double-clicking toggles the announcement mode for this information."
-msgstr "Annonce l'heure d'envoi ou de réception d'un message ainsi que la liste des réactions. Un double appui active ou désactive l'annonce de ces informations."
+msgstr ""
+"Annonce l'heure d'envoi ou de réception d'un message, ainsi que la liste des"
+" réactions. Un double appui bascule le mode d'annonce de ces informations."
 
 msgid "Move focus to the list of messages"
 msgstr "Déplace le focus sur la liste des messages"
@@ -1127,6 +1124,51 @@ msgstr "Dans le profil d'un groupe ou d'un canal, annoncer le nom de la discussi
 
 msgid "Do not announce \"list\" before a message when moving through a chat with the arrow keys. When unchecked, version 6.1.5 behavior is used and NVDA announces the message list as usual"
 msgstr "Ne pas annoncer « liste » avant un message en parcourant une discussion avec les flèches. Si la case est décochée, le comportement de la version 6.1.5 est utilisé et NVDA annonce la liste des messages comme d'habitude"
+
+#: appModules/unigram.py:3200
+msgid "Show a list of all UnigramPlus shortcuts"
+msgstr "Afficher la liste de tous les raccourcis d'UnigramPlus"
+
+#: appModules/unigram.py:3217
+msgid "List of shortcuts"
+msgstr "Liste des raccourcis"
+
+#: appModules/unigram.py:3234
+msgid "Go to the list with search results"
+msgstr "Aller à la liste des résultats de recherche"
+
+#: appModules/unigram.py:3303
+msgid "Go to the next search result"
+msgstr "Aller au résultat de recherche suivant"
+
+#: appModules/unigram.py:3312
+msgid "No next search result"
+msgstr "Aucun résultat de recherche suivant"
+
+#: appModules/unigram.py:3319
+msgid "Go to the previous search result"
+msgstr "Aller au résultat de recherche précédent"
+
+#: appModules/unigram.py:3328
+msgid "No previous search result"
+msgstr "Aucun résultat de recherche précédent"
+
+#: GlobalPlugins/UnigramPlus/__init__.py:289
+msgid "Do nothing"
+msgstr "Ne rien faire"
+
+#: GlobalPlugins/UnigramPlus/__init__.py:290
+msgid "Activate editing of last sent message"
+msgstr "Modifier le dernier message envoyé"
+
+#: GlobalPlugins/UnigramPlus/__init__.py:291
+msgid "Move focus to the last message in a chat"
+msgstr "Déplace le focus vers le dernier message d'un échange"
+
+#: GlobalPlugins/UnigramPlus/__init__.py:343
+msgid "Action when pressing the up arrow in the message edit field"
+msgstr ""
+"Action lors de l'appui sur flèche haut dans le champ d'édition du message"
 
 #~ msgid "Announce some progress bars"
 #~ msgstr "Озвучувати деякі індикатори виконання"
@@ -1357,9 +1399,9 @@ msgstr "Mise à jour des listes de raccourcis à partir du code source actuel de
 #~ "- Updated translations."
 #~ msgstr ""
 #~ "- Basée sur UnigramPlus 6.0.0 de Kostya Gladkiy. Les fonctionnalités ajoutées par cette version dérivée dans les versions 5.5 à 5.8.7 et leurs paramètres sont conservés ; lorsque les deux ont corrigé le même problème, le code de la 6.0.0 est utilisé.\n"
-#~ "- Nouveautés de la 6.0.0 : « Annoncer dans la liste des discussions » dans les paramètres d'UnigramPlus, qui choisit si la liste des discussions annonce les discussions en sourdine et épinglées, les comptes Premium et vérifiés et le statut en ligne ; Alt+Flèche haut et Alt+Flèche bas annoncent la discussion vers laquelle ils basculent ; le focus revient sur le message d'un canal après la fermeture de ses commentaires ; Espace ouvre ou télécharge un fichier dans les listes de fichiers ; et la traduction en bosnien.\n"
+#~ "- Nouveautés de la 6.0.0 : « Annoncer dans la liste des échanges » dans les paramètres d'UnigramPlus, qui choisit si la liste des discussions annonce les discussions en sourdine et épinglées, les comptes Premium et vérifiés et le statut en ligne ; Alt+Flèche haut et Alt+Flèche bas annoncent la discussion vers laquelle ils basculent ; le focus revient sur le message d'un canal après la fermeture de ses commentaires ; Espace ouvre ou télécharge un fichier dans les listes de fichiers ; et la traduction en bosnien.\n"
 #~ "- Alt+P (lecture ou pause du lecteur audio), Alt+E (le fermer) et Alt+End (aller à la fin de la discussion) fonctionnent à nouveau, Alt+O appuie sur le bouton Plus d'options, Ctrl+S enregistre le fichier d'un message et Ctrl+Shift+C copie un message avec sa mise en forme.\n"
-#~ "- Corrigé dans le code de la 6.0.0 : Ctrl+R et Ctrl+D sont de nouveau laissés à Unigram, comme dans la 5.8.7, car son Ctrl+R ne lançait aucun enregistrement dans Unigram 13.3 et son Ctrl+D annulait aussi une réponse ou une modification (ce que fait Échap) et, appuyé deux fois, changeait la notification d'enregistrement des messages vocaux ; Ctrl+Shift+C trouve Copier, qu'Unigram 11.13.2 et versions ultérieures affichent avec une nouvelle icône ; les boutons qui n'affichent qu'une icône ont de nouveau un nom ; et les messages sont de nouveau reconnus avec « Chinois (traditionnel) » comme langue de l'interface. Une discussion dont le nom contient un mot qui est aussi un état, comme « Épinglée », le conserve, et Annuler dans les paramètres d'UnigramPlus annule désormais aussi les changements de « Annoncer dans la liste des discussions ».\n"
+#~ "- Corrigé dans le code de la 6.0.0 : Ctrl+R et Ctrl+D sont de nouveau laissés à Unigram, comme dans la 5.8.7, car son Ctrl+R ne lançait aucun enregistrement dans Unigram 13.3 et son Ctrl+D annulait aussi une réponse ou une modification (ce que fait Échap) et, appuyé deux fois, changeait la notification d'enregistrement des messages vocaux ; Ctrl+Shift+C trouve Copier, qu'Unigram 11.13.2 et versions ultérieures affichent avec une nouvelle icône ; les boutons qui n'affichent qu'une icône ont de nouveau un nom ; et les messages sont de nouveau reconnus avec « Chinois (traditionnel) » comme langue de l'interface. Une discussion dont le nom contient un mot qui est aussi un état, comme « Épinglé », le conserve, et Annuler dans les paramètres d'UnigramPlus annule désormais aussi les changements de « Annoncer dans la liste des échanges ».\n"
 #~ "- Dans Telegram Desktop, l'extension Telegram Desktop est utilisée lorsqu'elle est installée ; sinon Alt+1, Alt+2 et Alt+D vont aux discussions, aux messages et au champ de message.\n"
 #~ "- Le nombre de non lus d'un dossier de discussions est toujours annoncé et les boutons d'appel annoncent leur propre état, les deux paramètres qui les concernaient ont donc disparu. Alt+2 n'appuie plus d'abord sur le bouton Aller en bas d'Unigram, et dans Unigram 13.0 à 13.2, Espace ne lit plus les messages vocaux, qu'Unigram 13.3 lit lui-même.\n"
 #~ "- Mise à jour des traductions."

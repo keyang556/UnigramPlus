@@ -44,8 +44,8 @@ Les sons d'UnigramPlus se trouvent dans le dossier `appModules\media` de l'exten
 | **Ctrl+Alt+Home** | Unigram (non documenté) | Première discussion |
 | **Ctrl+Alt+End** | Unigram (non documenté) | Dernière discussion |
 | **Ctrl+Alt+Up/Down** | UnigramPlus | Aller à l’échange suivant ou précédent contenant des mentions non lues |
-| **ALT+Down Arrow** | UnigramPlus | Aller à la discussion suivante de la liste |
-| **ALT+Up Arrow** | UnigramPlus | Aller à la discussion précédente de la liste |
+| **ALT+Down Arrow** | UnigramPlus | Aller à l'échange suivant dans la liste |
+| **ALT+Up Arrow** | UnigramPlus | Aller à l'échange précédent dans la liste |
 | **ALT+1** | UnigramPlus | Déplacer le focus vers la liste des échanges |
 | **ALT+2** | UnigramPlus | Déplace le focus au dernier message d'un échange ouvert |
 | **ALT+End** | UnigramPlus | Aller à la fin |
@@ -153,8 +153,8 @@ Les sons d'UnigramPlus se trouvent dans le dossier `appModules\media` de l'exten
 | **Ctrl+Shift+A** | Unigram (non documenté) | Lire le message vocal ou le morceau précédent dans le lecteur audio |
 | **Ctrl+Shift+D** | Unigram (non documenté) | Lire le message vocal ou le morceau suivant dans le lecteur audio |
 | **NVDA+ALT+R** | UnigramPlus | Convertir le message vocal en texte |
-| **Ctrl+ALT+Right Arrow** | UnigramPlus | Avancer rapidement dans un message vocal |
-| **Ctrl+ALT+Left Arrow** | UnigramPlus | Reculer dans un message vocal |
+| **Ctrl+ALT+Right Arrow** | UnigramPlus | Avance rapidement dans le message vocal |
+| **Ctrl+ALT+Left Arrow** | UnigramPlus | Recule dans le message vocal |
 
 ### Enregistrement de messages
 
@@ -177,7 +177,7 @@ Les sons d'UnigramPlus se trouvent dans le dossier `appModules\media` de l'exten
 | **ALT+Shift+C** | UnigramPlus | Appeler s'il s'agit d'un contact, ou initier un échange vocal s'il s'agit d'un groupe |
 | **ALT+Shift+V** | UnigramPlus | Activer le bouton Appell vidéo |
 | **ALT+Y** | UnigramPlus | Accepter l'appel |
-| **ALT+N** | UnigramPlus | Activer le bouton "refuser l'appel" lors d'un appell entrant, "terminer l'appel" si un appel est en cours ou quitter l'échange vocal s'il est actif |
+| **ALT+N** | UnigramPlus | Activer le bouton "Refuser l'appel" lors d'un appel entrant, le bouton "Terminer l'appel" si un appel est en cours, ou quitter l'échange vocal s'il est actif. |
 | **ALT+A** | UnigramPlus | Activer le bouton "activer/désactiver le micro" |
 | **ALT+V** | UnigramPlus | Activer le bouton "activer/désactiver la caméra |
 
@@ -222,9 +222,9 @@ Les sons d'UnigramPlus se trouvent dans le dossier `appModules\media` de l'exten
 ### Version 6.0.1beta1
 
 * Basée sur UnigramPlus 6.0.0 de Kostya Gladkiy. Les fonctionnalités ajoutées par cette version dérivée dans les versions 5.5 à 5.8.7 et leurs paramètres sont conservés ; lorsque les deux ont corrigé le même problème, le code de la 6.0.0 est utilisé.
-* Nouveautés de la 6.0.0 : « Annoncer dans la liste des discussions » dans les paramètres d'UnigramPlus, qui choisit si la liste des discussions annonce les discussions en sourdine et épinglées, les comptes Premium et vérifiés et le statut en ligne ; Alt+Flèche haut et Alt+Flèche bas annoncent la discussion vers laquelle ils basculent ; le focus revient sur le message d'un canal après la fermeture de ses commentaires ; Espace ouvre ou télécharge un fichier dans les listes de fichiers ; et la traduction en bosnien.
+* Nouveautés de la 6.0.0 : « Annoncer dans la liste des échanges » dans les paramètres d'UnigramPlus, qui choisit si la liste des discussions annonce les discussions en sourdine et épinglées, les comptes Premium et vérifiés et le statut en ligne ; Alt+Flèche haut et Alt+Flèche bas annoncent la discussion vers laquelle ils basculent ; le focus revient sur le message d'un canal après la fermeture de ses commentaires ; Espace ouvre ou télécharge un fichier dans les listes de fichiers ; et la traduction en bosnien.
 * Alt+P (lecture ou pause du lecteur audio), Alt+E (le fermer) et Alt+End (aller à la fin de la discussion) fonctionnent à nouveau, Alt+O appuie sur le bouton Plus d'options, Ctrl+S enregistre le fichier d'un message et Ctrl+Shift+C copie un message avec sa mise en forme.
-* Corrigé dans le code de la 6.0.0 : Ctrl+R et Ctrl+D sont de nouveau laissés à Unigram, comme dans la 5.8.7, car son Ctrl+R ne lançait aucun enregistrement dans Unigram 13.3 et son Ctrl+D annulait aussi une réponse ou une modification (ce que fait Échap) et, appuyé deux fois, changeait la notification d'enregistrement des messages vocaux ; Ctrl+Shift+C trouve Copier, qu'Unigram 11.13.2 et versions ultérieures affichent avec une nouvelle icône ; les boutons qui n'affichent qu'une icône ont de nouveau un nom ; et les messages sont de nouveau reconnus avec « Chinois (traditionnel) » comme langue de l'interface. Une discussion dont le nom contient un mot qui est aussi un état, comme « Épinglée », le conserve, et Annuler dans les paramètres d'UnigramPlus annule désormais aussi les changements de « Annoncer dans la liste des discussions ».
+* Corrigé dans le code de la 6.0.0 : Ctrl+R et Ctrl+D sont de nouveau laissés à Unigram, comme dans la 5.8.7, car son Ctrl+R ne lançait aucun enregistrement dans Unigram 13.3 et son Ctrl+D annulait aussi une réponse ou une modification (ce que fait Échap) et, appuyé deux fois, changeait la notification d'enregistrement des messages vocaux ; Ctrl+Shift+C trouve Copier, qu'Unigram 11.13.2 et versions ultérieures affichent avec une nouvelle icône ; les boutons qui n'affichent qu'une icône ont de nouveau un nom ; et les messages sont de nouveau reconnus avec « Chinois (traditionnel) » comme langue de l'interface. Une discussion dont le nom contient un mot qui est aussi un état, comme « Épinglé », le conserve, et Annuler dans les paramètres d'UnigramPlus annule désormais aussi les changements de « Annoncer dans la liste des échanges ».
 * Dans Telegram Desktop, l'extension Telegram Desktop est utilisée lorsqu'elle est installée ; sinon Alt+1, Alt+2 et Alt+D vont aux discussions, aux messages et au champ de message.
 * Le nombre de non lus d'un dossier de discussions est toujours annoncé et les boutons d'appel annoncent leur propre état, les deux paramètres qui les concernaient ont donc disparu. Alt+2 n'appuie plus d'abord sur le bouton Aller en bas d'Unigram, et dans Unigram 13.0 à 13.2, Espace ne lit plus les messages vocaux, qu'Unigram 13.3 lit lui-même.
 * Mise à jour des traductions.

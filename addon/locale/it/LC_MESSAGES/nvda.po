@@ -454,10 +454,8 @@ msgstr "Premi il pulsante \"Allega file\""
 
 #. Press the "New Conversation" button
 #: addon\appModules\unigram.py:763
-#, fuzzy
-#| msgid "Press \"New chat\" button"
 msgid "Press \"New conversation\" button"
-msgstr "Premi il pulsante nuova chat"
+msgstr "Premi il pulsante \"Nuova chat\""
 
 #. Open navigation menu
 #: addon\appModules\unigram.py:778
@@ -693,20 +691,16 @@ msgid "List of shortcuts"
 msgstr "Elenco di scorciatoie da tastiera"
 
 #: addon\appModules\unigram.py:1442
-#, fuzzy
-#| msgid "Go to next reaction"
 msgid "Go to the end"
-msgstr "Vai alla reazione successiva."
+msgstr "Vai alla fine"
 
 #: addon\appModules\unigram.py:1448
 msgid "Go to the list with search results"
 msgstr "Vai all'elenco con i risultati di ricerca"
 
 #: addon\appModules\unigram.py:1457
-#, fuzzy
-#| msgid "Go to next reaction"
 msgid "Go to the next search result"
-msgstr "Vai alla reazione successiva."
+msgstr "Vai al risultato di ricerca successivo"
 
 #: addon\appModules\unigram.py:1463
 msgid "No next search result"
@@ -826,10 +820,8 @@ msgid "Activate editing of last sent message"
 msgstr "Attiva la modifica dell'ultimo messaggio inviato"
 
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:191
-#, fuzzy
-#| msgid "Move focus to the last message in an open chat"
 msgid "Move focus to the last message in a chat"
-msgstr "Posiziona il focus sull'ultimo messaggio di una chat aperta"
+msgstr "Posiziona il focus sull'ultimo messaggio di una chat"
 
 #. Selecting an interface language
 #. self.lang = settingsSizerHelper.addLabeledControl(_("Interface language in
@@ -991,7 +983,7 @@ msgstr "Questo componente aggiuntivo aggiunge diversi tasti di scelta rapida per
 #: addon/GlobalPlugins/UnigramPlus/__init__.py:252
 msgid "Play a sound while the other side is typing in the open chat"
 msgstr ""
-"Riproduci un suono mentre l'altra parte sta scrivendo nella chat aperta"
+"Riproduci un suono mentre l'interlocutore sta scrivendo nella chat aperta"
 
 #: addon\appModules\unigram.py:1188
 msgid "Announce progress bars only during upload and download"
@@ -1035,13 +1027,15 @@ msgid "Announce on chat list:"
 msgstr "Annuncia nell'elenco delle chat:"
 
 msgid "Announce the roles such as \"Administrator\" and \"Owner\" on messages in communities"
-msgstr "Annunciare gli attributi \"Amministratore\" e \"Proprietario\" sui messaggi nelle comunità"
+msgstr ""
+"Annuncia i ruoli come \"Amministratore\" e \"Proprietario\" nei messaggi "
+"delle comunità"
 
 msgid "Announcement of message time and reactions is disabled."
-msgstr "L'annuncio dell'ora del messaggio e delle reazioni è disattivato."
+msgstr "Annuncio dell'ora dei messaggi e delle reazioni disattivato."
 
 msgid "Announcement of message time and reactions is enabled."
-msgstr "L'annuncio dell'ora del messaggio e delle reazioni è attivato."
+msgstr "Annuncio dell'ora dei messaggi e delle reazioni attivato."
 
 msgid "Fast forwards voice message"
 msgstr "Manda avanti il messaggio vocale"
@@ -1050,7 +1044,7 @@ msgid "Media"
 msgstr "Media"
 
 msgid "Muted"
-msgstr "Silenziata"
+msgstr "Silenziato"
 
 msgid "Muted chat"
 msgstr "Chat silenziata"
@@ -1071,10 +1065,13 @@ msgid "Pinned chat"
 msgstr "Chat fissata"
 
 msgid "Premium account"
-msgstr "Account Premium"
+msgstr "Account premium"
 
 msgid "Press \"Decline call\" button if there is an incoming call, \"End call\" button if a call is in progress or leave voice chat if it is active."
-msgstr "Preme il pulsante \"Rifiuta chiamata\" se c'è una chiamata in arrivo, il pulsante \"Termina chiamata\" se è in corso una chiamata o abbandona la chat vocale se è attiva."
+msgstr ""
+"Preme il pulsante \"Rifiuta chiamata\" se c'è una chiamata in arrivo, il "
+"pulsante \"Termina chiamata\" se è in corso una chiamata, oppure abbandona "
+"la chat vocale se è attiva."
 
 msgid "Repeat"
 msgstr "Ripeti"
@@ -1086,13 +1083,15 @@ msgid "Saves file"
 msgstr "Salva il file"
 
 msgid "Verified account"
-msgstr "Account verificato"
+msgstr "Verificato"
 
 msgid "online"
-msgstr "online"
+msgstr "in linea"
 
 msgid "The new version of UnigramPlus is not compatible with this version of NVDA. Please update NVDA first."
-msgstr "La nuova versione di UnigramPlus non è compatibile con questa versione di NVDA. Aggiorna prima NVDA."
+msgstr ""
+"La nuova versione di UnigramPlus non è compatibile con questa versione di "
+"NVDA. Aggiornare prima NVDA."
 
 msgid "Press \"More Options\" button in an open chat, voice chat, or call window"
 msgstr "Preme il pulsante \"Altre opzioni\" in una chat aperta, in una chat vocale o nella finestra di una chiamata"
@@ -1104,7 +1103,10 @@ msgid "Message copied"
 msgstr "Messaggio copiato"
 
 msgid "Announces the time a message was sent or received, as well as a list of reactions. Double-clicking toggles the announcement mode for this information."
-msgstr "Annuncia l'ora in cui un messaggio è stato inviato o ricevuto e l'elenco delle reazioni. Premendolo due volte si attiva o disattiva l'annuncio di queste informazioni."
+msgstr ""
+"Annuncia l'ora di invio o ricezione di un messaggio e l'elenco delle "
+"reazioni. Premendo due volte si cambia la modalità di annuncio di queste "
+"informazioni."
 
 msgid "Move focus to the list of messages"
 msgstr "Sposta il focus sull'elenco dei messaggi"
@@ -1143,6 +1145,14 @@ msgstr "Nel profilo di un gruppo o di un canale, annuncia il nome della chat e i
 
 msgid "Do not announce \"list\" before a message when moving through a chat with the arrow keys. When unchecked, version 6.1.5 behavior is used and NVDA announces the message list as usual"
 msgstr "Non annunciare \"elenco\" prima di un messaggio quando ci si sposta in una chat con le frecce. Se deselezionato, viene usato il comportamento della versione 6.1.5 e NVDA annuncia l'elenco dei messaggi come al solito"
+
+#: appModules/unigram.py:3087
+msgid "Fast forward a voice message"
+msgstr "Avanzamento rapido di un messaggio vocale"
+
+#: appModules/unigram.py:3095
+msgid "Rewind voice message"
+msgstr "Riavvolgimento di un messaggio vocale"
 
 #~ msgid "Inline results not found"
 #~ msgstr "Risultati in linea non trovati"

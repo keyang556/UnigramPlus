@@ -965,8 +965,7 @@ msgstr ""
 
 #: addon/GlobalPlugins/UnigramPlus/__init__.py:252
 msgid "Play a sound while the other side is typing in the open chat"
-msgstr ""
-"Reprodu un sunet în timp ce cealaltă parte tastează în conversația deschisă"
+msgstr "Redă un sunet în timp ce interlocutorul scrie în chat-ul deschis"
 
 #: addon\appModules\unigram.py:1188
 msgid "Announce progress bars only during upload and download"
@@ -1003,64 +1002,69 @@ msgid "Announce the chat or topic a message will be sent to in the message edit 
 msgstr "Anunță în câmpul de editare a mesajului conversația sau subiectul către care va fi trimis mesajul. Când este debifat, se folosește comportamentul versiunii 6.1.5, iar câmpul este anunțat fără această informație"
 
 msgid "Announce on chat list:"
-msgstr "Anunță în lista de conversații:"
+msgstr "Anunță în lista chat-urilor:"
 
 msgid "Announce the roles such as \"Administrator\" and \"Owner\" on messages in communities"
-msgstr "Citește frazele ”Admin” și ”Owner” în mesajele din grupuri"
+msgstr ""
+"Anunță rolurile precum \"Administrator\" și \"Proprietar\" în mesajele din "
+"comunități"
 
 msgid "Announcement of message time and reactions is disabled."
-msgstr "Anunțarea orei mesajului și a reacțiilor este dezactivată."
+msgstr "Anunțarea orei mesajelor și a reacțiilor este dezactivată."
 
 msgid "Announcement of message time and reactions is enabled."
-msgstr "Anunțarea orei mesajului și a reacțiilor este activată."
+msgstr "Anunțarea orei mesajelor și a reacțiilor este activată."
 
 msgid "Fast forwards voice message"
-msgstr "Avansarea rapidă a unui mesaj vocal"
+msgstr "Derulează înainte mesajul vocal"
 
 msgid "Media"
 msgstr "Media"
 
 msgid "Muted"
-msgstr "Fără sunet"
+msgstr "Mut"
 
 msgid "Muted chat"
-msgstr "Conversație fără sunet"
+msgstr "Chat fără sunet"
 
 msgid "Navigate to next chat in the list"
-msgstr "Mergi la conversația următoare din listă"
+msgstr "Mergi la următorul chat din listă"
 
 msgid "Navigate to previous chat in the list"
-msgstr "Mergi la conversația anterioară din listă"
+msgstr "Mergi la chat-ul anterior din listă"
 
 msgid "Online status"
 msgstr "Starea online"
 
 msgid "Pinned"
-msgstr "Fixată"
+msgstr "Fixat"
 
 msgid "Pinned chat"
-msgstr "Conversație fixată"
+msgstr "Chat fixat"
 
 msgid "Premium account"
 msgstr "Cont Premium"
 
 msgid "Press \"Decline call\" button if there is an incoming call, \"End call\" button if a call is in progress or leave voice chat if it is active."
-msgstr "Apasă butonul \"Decline call\" (Refuz apel) dacă există un apel primit, butonul \"End call\" (Terminare apel) dacă un apel qeste în desfășurare sau părăsește chat-ul vocal dacă acesta este activ."
+msgstr ""
+"Apasă butonul \"Respinge apelul\" dacă există un apel primit, butonul "
+"\"Termină apelul\" dacă un apel este în desfășurare sau părăsește chat-ul "
+"vocal dacă acesta este activ."
 
 msgid "Repeat"
 msgstr "Repetă"
 
 msgid "Rewinds voice message"
-msgstr "Derulare înapoi a mesajului vocal"
+msgstr "Derulează înapoi mesajul vocal"
 
 msgid "Saves file"
 msgstr "Salvează fișierul"
 
 msgid "Verified account"
-msgstr "Cont verificat"
+msgstr "Verificat"
 
 msgid "online"
-msgstr "online"
+msgstr "activ"
 
 msgid "The new version of UnigramPlus is not compatible with this version of NVDA. Please update NVDA first."
 msgstr "Noua versiune UnigramPlus nu este compatibilă cu această versiune de NVDA. Vă rugăm să actualizați mai întâi NVDA."
@@ -1075,7 +1079,10 @@ msgid "Go to the end"
 msgstr "Mergi la sfârșit"
 
 msgid "Announces the time a message was sent or received, as well as a list of reactions. Double-clicking toggles the announcement mode for this information."
-msgstr "Anunță ora la care un mesaj a fost trimis sau primit, precum și lista reacțiilor. Apăsarea de două ori comută modul de anunțare a acestor informații."
+msgstr ""
+"Anunță ora la care a fost trimis sau primit un mesaj, precum și lista "
+"reacțiilor. Apăsarea de două ori comută modul de anunțare a acestor "
+"informații."
 
 msgid "Move focus to the list of messages"
 msgstr "Mută focalizarea pe lista de mesaje"
@@ -1114,6 +1121,42 @@ msgstr "În profilul unui grup sau canal, anunță numele conversației și num�
 
 msgid "Do not announce \"list\" before a message when moving through a chat with the arrow keys. When unchecked, version 6.1.5 behavior is used and NVDA announces the message list as usual"
 msgstr "Nu anunța \"listă\" înaintea unui mesaj la deplasarea printr-o conversație cu săgețile. Când este debifat, se folosește comportamentul versiunii 6.1.5, iar NVDA anunță lista de mesaje ca de obicei"
+
+#: appModules/unigram.py:3234
+msgid "Go to the list with search results"
+msgstr "Mergi la lista cu rezultatele căutării"
+
+#: appModules/unigram.py:3303
+msgid "Go to the next search result"
+msgstr "Mergi la următorul rezultat al căutării"
+
+#: appModules/unigram.py:3312
+msgid "No next search result"
+msgstr "Niciun rezultat următor al căutării"
+
+#: appModules/unigram.py:3319
+msgid "Go to the previous search result"
+msgstr "Mergi la rezultatul anterior al căutării"
+
+#: appModules/unigram.py:3328
+msgid "No previous search result"
+msgstr "Niciun rezultat anterior al căutării"
+
+#: GlobalPlugins/UnigramPlus/__init__.py:289
+msgid "Do nothing"
+msgstr "Nu face nimic"
+
+#: GlobalPlugins/UnigramPlus/__init__.py:290
+msgid "Activate editing of last sent message"
+msgstr "Editează ultimul mesaj trimis"
+
+#: GlobalPlugins/UnigramPlus/__init__.py:291
+msgid "Move focus to the last message in a chat"
+msgstr "Mută focalizarea la ultimul mesaj dintr-un chat"
+
+#: GlobalPlugins/UnigramPlus/__init__.py:343
+msgid "Action when pressing the up arrow in the message edit field"
+msgstr "Acțiunea la apăsarea săgeții sus în câmpul de editare a mesajului"
 
 #~ msgid "Premium"
 #~ msgstr "Premium"
@@ -1359,9 +1402,9 @@ msgstr "Listele de comenzi rapide au fost actualizate din sursa curentă Unigram
 #~ "- Updated translations."
 #~ msgstr ""
 #~ "- Bazată pe UnigramPlus 6.0.0 de Kostya Gladkiy. Funcțiile adăugate de această versiune derivată în versiunile 5.5 – 5.8.7 și setările lor se păstrează; acolo unde ambele au rezolvat aceeași problemă, se folosește codul versiunii 6.0.0.\n"
-#~ "- Nou din 6.0.0: \"Anunță în lista de conversații\" în setările UnigramPlus, care alege dacă lista de conversații anunță conversațiile fără sunet și fixate, conturile Premium și verificate și starea online; Alt+săgeată sus și Alt+săgeată jos anunță conversația la care trec; focalizarea revine la mesajul unui canal după închiderea comentariilor lui; Spațiu deschide sau descarcă un fișier în listele de fișiere; și traducerea în bosniacă.\n"
+#~ "- Nou din 6.0.0: \"Anunță în lista chat-urilor\" în setările UnigramPlus, care alege dacă lista de conversații anunță conversațiile fără sunet și fixate, conturile Premium și verificate și starea online; Alt+săgeată sus și Alt+săgeată jos anunță conversația la care trec; focalizarea revine la mesajul unui canal după închiderea comentariilor lui; Spațiu deschide sau descarcă un fișier în listele de fișiere; și traducerea în bosniacă.\n"
 #~ "- Alt+P (redare sau pauză în playerul audio), Alt+E (închiderea lui) și Alt+End (salt la sfârșitul conversației) funcționează din nou, Alt+O apasă butonul Mai multe opțiuni, Ctrl+S salvează fișierul unui mesaj, iar Ctrl+Shift+C copiază un mesaj cu formatarea lui.\n"
-#~ "- Corectat în codul versiunii 6.0.0: Ctrl+R și Ctrl+D sunt lăsate din nou pe seama Unigram, ca în 5.8.7, deoarece Ctrl+R al ei nu pornea nicio înregistrare în Unigram 13.3, iar Ctrl+D al ei anula și un răspuns sau o editare (lucru pe care îl face Escape) și, apăsat de două ori, comuta notificarea de înregistrare a mesajelor vocale; Ctrl+Shift+C găsește Copiază, pe care Unigram 11.13.2 și versiunile ulterioare îl afișează cu o pictogramă nouă; butoanele care afișează doar o pictogramă au din nou nume; iar mesajele sunt recunoscute din nou cu \"Chineză tradițională\" ca limbă a interfeței. O conversație al cărei nume conține un cuvânt care este și o stare, precum \"Fixată\", îl păstrează, iar Anulare din setările UnigramPlus anulează acum și modificările din \"Anunță în lista de conversații\".\n"
+#~ "- Corectat în codul versiunii 6.0.0: Ctrl+R și Ctrl+D sunt lăsate din nou pe seama Unigram, ca în 5.8.7, deoarece Ctrl+R al ei nu pornea nicio înregistrare în Unigram 13.3, iar Ctrl+D al ei anula și un răspuns sau o editare (lucru pe care îl face Escape) și, apăsat de două ori, comuta notificarea de înregistrare a mesajelor vocale; Ctrl+Shift+C găsește Copiază, pe care Unigram 11.13.2 și versiunile ulterioare îl afișează cu o pictogramă nouă; butoanele care afișează doar o pictogramă au din nou nume; iar mesajele sunt recunoscute din nou cu \"Chineză tradițională\" ca limbă a interfeței. O conversație al cărei nume conține un cuvânt care este și o stare, precum \"Fixat\", îl păstrează, iar Anulare din setările UnigramPlus anulează acum și modificările din \"Anunță în lista chat-urilor\".\n"
 #~ "- În Telegram Desktop se folosește suplimentul Telegram Desktop când este instalat; altfel Alt+1, Alt+2 și Alt+D duc la conversații, la mesaje și la câmpul mesajului.\n"
 #~ "- Numărul de necitite al unui dosar de conversații este anunțat întotdeauna, iar butoanele apelului își anunță singure starea, așa că cele două setări pentru ele au dispărut. Alt+2 nu mai apasă întâi butonul Mergi jos al Unigram, iar în Unigram 13.0 – 13.2 Spațiu nu mai redă mesajele vocale, pe care Unigram 13.3 le redă singur.\n"
 #~ "- Traduceri actualizate."

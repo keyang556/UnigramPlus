@@ -835,7 +835,7 @@ msgstr "प्रसारण विन्डो फेला परेन"
 
 #: appModules/unigram.py:1153
 msgid "%url and %key copied to clipboard"
-msgstr "%url र % कुञ्जी क्लिपबोर्डमा प्रतिलिपि गरियो"
+msgstr "%url र %key क्लिपबोर्डमा प्रतिलिपि गरियो"
 
 #: appModules/unigram.py:1169
 msgid "Fast forward a voice message"
@@ -875,7 +875,7 @@ msgstr "नयाँ सन्देशहरूको स्वचालित 
 
 #: addon/GlobalPlugins/UnigramPlus/__init__.py:252
 msgid "Play a sound while the other side is typing in the open chat"
-msgstr "खुलेको कुराकानीमा अर्को पक्षले टाइप गरिरहेको बेला आवाज बजाउनुहोस्"
+msgstr "खुला च्याटमा अर्को पक्षले टाइप गरिरहेको बेला ध्वनि बजाउनुहोस्"
 
 #: addon\appModules\unigram.py:1188
 msgid "Announce progress bars only during upload and download"
@@ -916,13 +916,13 @@ msgid "Announce the roles such as \"Administrator\" and \"Owner\" on messages in
 msgstr "समुदायका सन्देशहरूमा \"प्रशासक\" र \"मालिक\" जस्ता भूमिकाहरू घोषणा गर्नुहोस्"
 
 msgid "Announcement of message time and reactions is disabled."
-msgstr "सन्देशको समय र प्रतिक्रियाहरूको घोषणा निष्क्रिय गरियो।"
+msgstr "सन्देशको समय र प्रतिक्रियाहरूको घोषणा अक्षम गरियो।"
 
 msgid "Announcement of message time and reactions is enabled."
-msgstr "सन्देशको समय र प्रतिक्रियाहरूको घोषणा सक्रिय गरियो।"
+msgstr "सन्देशको समय र प्रतिक्रियाहरूको घोषणा सक्षम गरियो।"
 
 msgid "Fast forwards voice message"
-msgstr "आवाज सन्देशलाइ फर्वार्ड गर्नुहोस"
+msgstr "आवाज सन्देश अगाडि सार्छ"
 
 msgid "Media"
 msgstr "मिडिया"
@@ -952,16 +952,19 @@ msgid "Premium account"
 msgstr "प्रिमियम खाता"
 
 msgid "Press \"Decline call\" button if there is an incoming call, \"End call\" button if a call is in progress or leave voice chat if it is active."
-msgstr "यदि आगमन कल हो भने \"कल अस्वीकार गर्नुहोस्\" बटन थिच्नुहोस्, यदि कल चलिरहेको छ भने \"कल अन्त्य गर्नुहोस्\" बटन थिच्नुहोस् वा यदि भ्वाइस च्याट चलिरहेको छ भने, छोड्नुहोस् बटनमा थिच्नुहोस।"
+msgstr ""
+"यदि आगमन कल छ भने \"कल अस्वीकार गर्नुहोस्\" बटन थिच्नुहोस्, यदि कल चलिरहेको "
+"छ भने \"कल अन्त्य गर्नुहोस्\" बटन थिच्नुहोस्, वा भ्वाइस च्याट सक्रिय छ भने "
+"त्यसलाई छोड्नुहोस्।"
 
 msgid "Repeat"
 msgstr "दोहोर्याउनुहोस्"
 
 msgid "Rewinds voice message"
-msgstr "आवाज सन्देश रिवाइन्ड गर्नुहोस्"
+msgstr "आवाज सन्देश पछाडि सार्छ"
 
 msgid "Saves file"
-msgstr "फाइल सुरक्षित गर्छ"
+msgstr "फाइल बचत गर्छ"
 
 msgid "Verified account"
 msgstr "प्रमाणित खाता"
@@ -982,7 +985,9 @@ msgid "Go to the end"
 msgstr "अन्त्यमा जानुहोस्"
 
 msgid "Announces the time a message was sent or received, as well as a list of reactions. Double-clicking toggles the announcement mode for this information."
-msgstr "सन्देश पठाइएको वा प्राप्त भएको समय र प्रतिक्रियाहरूको सूची घोषणा गर्छ। दुई पटक थिच्दा यो जानकारीको घोषणा मोड परिवर्तन हुन्छ।"
+msgstr ""
+"सन्देश पठाइएको वा प्राप्त भएको समय तथा प्रतिक्रियाहरूको सूची घोषणा गर्छ। दुई"
+" पटक थिच्दा यो जानकारीको घोषणा मोड परिवर्तन हुन्छ।"
 
 msgid "Move focus to the list of messages"
 msgstr "फोकस सन्देशहरूको सूचीमा सार्नुहोस्"
@@ -1021,6 +1026,58 @@ msgstr "समूह वा च्यानलको प्रोफाइलम
 
 msgid "Do not announce \"list\" before a message when moving through a chat with the arrow keys. When unchecked, version 6.1.5 behavior is used and NVDA announces the message list as usual"
 msgstr "एरो कुञ्जीहरूले च्याटमा सर्दा सन्देशअघि \"सूची\" घोषणा नगर्नुहोस्। अनचेक गर्दा संस्करण 6.1.5 को व्यवहार प्रयोग हुन्छ र NVDA ले सधैँझैँ सन्देश सूची घोषणा गर्छ"
+
+#: appModules/unigram.py:1464
+msgid "Move focus to the list of group threads"
+msgstr "फोकस लाई समूहका थ्रेडहरूको सूचीमा सार्नुहोस्"
+
+#: appModules/unigram.py:1472
+msgid "No list with threads was found"
+msgstr "थ्रेडहरू भएको कुनै सूची फेला परेन"
+
+#: appModules/unigram.py:3200
+msgid "Show a list of all UnigramPlus shortcuts"
+msgstr "UnigramPlus का सबै सर्टकटहरूको सूची देखाउनुहोस्"
+
+#: appModules/unigram.py:3217
+msgid "List of shortcuts"
+msgstr "सर्टकटहरूको सूची"
+
+#: appModules/unigram.py:3234
+msgid "Go to the list with search results"
+msgstr "खोज नतिजाहरूको सूचीमा जानुहोस्"
+
+#: appModules/unigram.py:3303
+msgid "Go to the next search result"
+msgstr "अर्को खोज नतिजामा जानुहोस्"
+
+#: appModules/unigram.py:3312
+msgid "No next search result"
+msgstr "अर्को खोज नतिजा छैन"
+
+#: appModules/unigram.py:3319
+msgid "Go to the previous search result"
+msgstr "अघिल्लो खोज नतिजामा जानुहोस्"
+
+#: appModules/unigram.py:3328
+msgid "No previous search result"
+msgstr "अघिल्लो खोज नतिजा छैन"
+
+#: GlobalPlugins/UnigramPlus/__init__.py:289
+msgid "Do nothing"
+msgstr "केही नगर्नुहोस्"
+
+#: GlobalPlugins/UnigramPlus/__init__.py:290
+msgid "Activate editing of last sent message"
+msgstr "अन्तिम पठाइएको सन्देश सम्पादन सक्रिय गर्नुहोस्"
+
+#: GlobalPlugins/UnigramPlus/__init__.py:291
+msgid "Move focus to the last message in a chat"
+msgstr "फोकसलाई च्याटको अन्तिम सन्देशमा सार्नुहोस्"
+
+#: GlobalPlugins/UnigramPlus/__init__.py:343
+msgid "Action when pressing the up arrow in the message edit field"
+msgstr "सन्देश सम्पादन बाकसमा माथिको तीर थिच्दा गरिने कार्य"
 
 #~ msgid "Announce some progress bars"
 #~ msgstr "Озвучувати деякі індикатори виконання"
@@ -1162,7 +1219,7 @@ msgid "Message headers will be announced before the message content"
 msgstr "सन्देश हेडरहरू सन्देशको सामग्रीअघि घोषणा गरिनेछन्"
 
 msgid "No search results"
-msgstr "खोज परिणामहरू छैनन्"
+msgstr "कुनै खोज नतिजा छैन"
 
 msgid ""
 "- Fixed Ctrl+Alt+Left/Right so they seek the current voice message playback again.\n"
