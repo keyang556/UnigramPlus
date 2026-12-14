@@ -111,7 +111,6 @@ Les sons d'UnigramPlus se trouvent dans le dossier `appModules\media` de l'exten
 |---|---|---|
 | **Space** | UnigramPlus | Play or stop the focused voice or video message, or open media attached to the message |
 | **Ctrl+C** | UnigramPlus | Copier le message s'il contient du texte. Si le focus est sur un lien, ce dernier sera copié |
-| **Ctrl+Shift+C** | UnigramPlus | Copier le message en préservant le formatage |
 | **ALT+Q** | UnigramPlus | Activer le bouton "affichage instantanée" s'il est inclus dans le message courant. |
 | **ALT+Delete** | UnigramPlus | Supprimer un message ou un échange |
 | **Shift+Delete** | UnigramPlus | Supprimer un message ou un échange pour tout le monde |
@@ -207,6 +206,13 @@ Les sons d'UnigramPlus se trouvent dans le dossier `appModules\media` de l'exten
 <!-- shortcut-table-end -->
 
 ##Liste des changements :
+
+### Version 6.1.6beta2
+
+* Dans l'onglet Fichiers du profil d'une discussion, les fichiers sont de nouveau annoncés comme Unigram les nomme, avec leur extension, leur expéditeur et leur légende, comme dans la 5.8.7 ; depuis la 6.0.0, UnigramPlus ne disait que le nom jusqu'à l'extension, la taille et la date. Dans un message contenant plusieurs fichiers, le fichier choisi avec les flèches gauche et droite inclut aussi son extension, et avec les en-têtes de message après le contenu (Alt+[), l'expéditeur d'un fichier ou d'un morceau partagé est de nouveau annoncé après celui-ci.
+* Ctrl+C sur un message est de nouveau laissé à Unigram, comme de la 5.5.6 à la 5.8.7 : Unigram copie le message avec sa mise en forme, seulement la partie sélectionnée de son texte, ou tous les messages choisis en mode sélection, et l'annonce lui-même. Sur un lien dans un message, Ctrl+C copie toujours le lien. La 6.0.0 avait rétabli la copie propre à UnigramPlus, qui ne copiait que le texte brut du message ayant le focus.
+* Suppression de Ctrl+Shift+C, qui copiait un message via son menu contextuel, car le Ctrl+C d'Unigram conserve déjà la mise en forme.
+* Mise à jour des traductions, y compris les mises à jour faites par Kostya Gladkiy après la 6.1.5 ; le chinois garde les traductions de cette version dérivée. Dans plusieurs langues, les statuts des discussions dans la liste des discussions, comme en sourdine et épinglé, correspondent désormais aux mots d'Unigram, afin que les paramètres d'UnigramPlus puissent les omettre.
 
 ### Version 6.1.6beta1
 

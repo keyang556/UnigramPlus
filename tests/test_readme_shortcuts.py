@@ -99,8 +99,10 @@ def test_all_readmes_have_complete_integrated_shortcut_tables():
 		assert text.count("<!-- shortcut-table-end -->") == 1, readme
 		assert text.count("|---|---|---|") == 9, readme
 		assert text.count("| Unigram |") == 44, readme
-		# 6.0.1beta1 adds the author's ALT+Up/Down Arrow, ALT+End, Ctrl+Shift+C, ALT+P, ALT+E and ALT+O.
-		assert text.count("| UnigramPlus |") == 60, readme
+		# 6.0.1beta1 adds the author's ALT+Up/Down Arrow, ALT+End, Ctrl+Shift+C, ALT+P, ALT+E and ALT+O;
+		# 6.1.6beta2 removes Ctrl+Shift+C again, since Unigram's Ctrl+C keeps the formatting.
+		assert text.count("| UnigramPlus |") == 59, readme
+		assert "**Ctrl+Shift+C**" not in shortcut_table, readme
 		assert "| **ALT+Shift+M** | UnigramPlus |" in shortcut_table, readme
 		# Ctrl+Shift+R is new in 5.8.7, and Ctrl+Shift+A went to Unigram's previous
 		# track, so attaching a file is ALT+Shift+A. ALT+P and ALT+E, removed in 5.8.7,
@@ -108,7 +110,7 @@ def test_all_readmes_have_complete_integrated_shortcut_tables():
 		assert "| **Ctrl+Shift+R** | UnigramPlus |" in shortcut_table, readme
 		assert "| **ALT+Shift+A** | UnigramPlus |" in shortcut_table, readme
 		assert "| **Ctrl+Shift+A** | UnigramPlus |" not in shortcut_table, readme
-		for back in ("ALT+P", "ALT+E", "ALT+End", "ALT+O", "Ctrl+S", "Ctrl+Shift+C", "ALT+Down Arrow", "ALT+Up Arrow"):
+		for back in ("ALT+P", "ALT+E", "ALT+End", "ALT+O", "Ctrl+S", "ALT+Down Arrow", "ALT+Up Arrow"):
 			assert shortcut_table.count("| **%s** | UnigramPlus |" % back) == 1, (readme, back)
 		undocumented_shortcuts = [
 			line

@@ -111,7 +111,6 @@ E lembre-se que todos que leram este post pensaram que alguém definitivamente a
 |---|---|---|
 | **Space** | UnigramPlus | Play or stop the focused voice or video message, or open media attached to the message |
 | **Ctrl+C** | UnigramPlus | Copy the message if it contains text. If the focus is on a link, the link will be copied |
-| **Ctrl+Shift+C** | UnigramPlus | Copiar mensagem se contiver texto |
 | **ALT+Q** | UnigramPlus | Pressione o botão "Visão instantânea", se estiver contido na mensagem actual |
 | **ALT+Delete** | UnigramPlus | Excluir uma mensagem ou conversa |
 | **Shift+Delete** | UnigramPlus | Excluir mensagem ou conversa para ambos os lados |
@@ -207,6 +206,13 @@ E lembre-se que todos que leram este post pensaram que alguém definitivamente a
 <!-- shortcut-table-end -->
 
 ## Lista de alterações:
+
+### Versão 6.1.6beta2
+
+* Na aba Arquivos do perfil de uma conversa, os arquivos voltam a ser anunciados como o Unigram os nomeia, com a extensão, o remetente e a legenda, como na 5.8.7; desde a 6.0.0 o UnigramPlus dizia só o nome até a extensão, o tamanho e a data. Em uma mensagem com vários arquivos, o arquivo escolhido com as setas para a esquerda e para a direita também inclui sua extensão e, com os cabeçalhos das mensagens depois do conteúdo (Alt+[), o remetente de um arquivo ou música compartilhado volta a ser dito depois dele.
+* O Ctrl+C em uma mensagem volta a ficar a cargo do Unigram, como da 5.5.6 à 5.8.7: o Unigram copia a mensagem com sua formatação, apenas a parte selecionada do texto ou todas as mensagens escolhidas no modo de seleção, e anuncia isso ele mesmo. Em um link de uma mensagem, o Ctrl+C continua copiando o link. A 6.0.0 tinha trazido de volta a cópia própria do UnigramPlus, que copiava apenas o texto simples da mensagem em foco.
+* Removido o Ctrl+Shift+C, que copiava uma mensagem pelo menu de contexto dela, porque o Ctrl+C do Unigram já mantém a formatação.
+* Traduções atualizadas, incluindo as atualizações feitas por Kostya Gladkiy depois da 6.1.5; o chinês mantém as traduções deste fork. Em vários idiomas, os status das conversas na lista de conversas, como silenciada e fixada, agora correspondem às palavras do próprio Unigram, para que as configurações do UnigramPlus possam omiti-los.
 
 ### Versão 6.1.6beta1
 

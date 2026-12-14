@@ -113,20 +113,6 @@ def test_space_follows_a_round_video_message_it_downloads():
 	assert watched == [(button, message)]
 
 
-def test_ctrl_shift_c_finds_copy_by_unigrams_current_icon():
-	"""Unigram 11.13.2 (0fdd2e130) shows Copy with Icons.Copy, not Icons.DocumentCopy."""
-	data = {"_": lambda text: text}
-	exec(compile(DATA.read_text(encoding="utf-8-sig"), str(DATA), "exec"), data)
-	icons = data["icons_from_context_menu"]
-	assert icons["copy"] == ""
-	assert icons["copy_before_11_13_2"] == ""
-
-	requested = []
-	copy = _app_method("script_copy", {"icons_from_context_menu": icons})
-	copy(SimpleNamespace(activate_option_for_menu=lambda icons, list_name: requested.append((icons, list_name))), None)
-	assert requested == [(("", ""), "Messages")]
-
-
 def test_ctrl_r_is_left_to_unigram():
 	"""The record button has no Toggle or Invoke pattern in Unigram 13.3, so pressing it raised."""
 	names = {

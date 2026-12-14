@@ -45,9 +45,6 @@ icons_from_context_menu = {
     "attach": "\ue840",
     "unpin": "\ue77a",
     "reply": "\ue248",
-    # Icons.Copy. Before Unigram 11.13.2 Copy showed Icons.DocumentCopy, "\ue8c8".
-    "copy": "\ueac9",
-    "copy_before_11_13_2": "\ue8c8",
     "edit": "\ue104",
     "forward": "\ue72d",
     "delete": "\ue74d",

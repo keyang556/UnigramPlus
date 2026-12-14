@@ -34,8 +34,16 @@ SUPPRESS_LIST_LABEL = (
 	'Do not announce "list" before a message when moving through a chat with the arrow keys. '
 	'When unchecked, version 6.1.5 behavior is used and NVDA announces the message list as usual'
 )
-# 6.1.6beta1: the author's UnigramPlus 6.1.5 merged, with this fork's 6.0.1beta1 features kept.
+# 6.1.6beta2: the file extension in the Files tab, and Ctrl+C left to Unigram again.
 RELEASE_CHANGELOG = (
+	"""- In the Files tab of a chat profile, files are announced again as Unigram names them, with the file extension, the sender and the caption, as in 5.8.7; since 6.0.0 UnigramPlus said only the name up to the extension, the size and the date. In a message with several files, the file chosen with the Left and Right Arrow keys also includes its extension, and with message headers after the content (Alt+[) the sender of a shared file or song is said after it again.
+- Ctrl+C on a message is left to Unigram again, as in 5.5.6 to 5.8.7: Unigram copies the message with its formatting, only the selected part of its text, or all the messages picked in selection mode, and says so itself. On a link in a message, Ctrl+C still copies the link. 6.0.0 had brought back UnigramPlus's own copy, which copied only the plain text of the focused message.
+- Removed Ctrl+Shift+C, which copied a message through its context menu, because Unigram's Ctrl+C already keeps the formatting.
+- Updated translations, including Kostya Gladkiy's updates after 6.1.5; Chinese keeps this fork's translations. In several languages the chat statuses in the chat list, such as muted and pinned, now match Unigram's own words, so that the UnigramPlus settings can leave them out."""
+)
+# 6.1.6beta1: the author's UnigramPlus 6.1.5 merged, with this fork's 6.0.1beta1 features kept.
+# Kept as an obsolete entry in each catalog.
+BETA1_CHANGELOG = (
 	"""- Based on Kostya Gladkiy's UnigramPlus 6.1.5. The features of this fork's 6.0.1beta1 are kept; where both changed the same thing, the code of 6.1.5 is used, except that Ctrl+R and Ctrl+D stay Unigram's own, as in 6.0.1beta1.
 - New from 6.1.0 to 6.1.5: messages that Unigram shows before naming them, or outside the message list, are recognized, so the message shortcuts such as Alt+W work on them; in a message with several songs or files, Space on the one chosen with the arrows keeps the focus on the message; and the UnigramPlus settings open properly whatever was saved. The typing sound is now that of 6.1.0, which also plays in a chat opened from the chat list with Enter and stops when Unigram is closed.
 - In the UnigramPlus settings, the group of behavior added after version 5.4 is now the group of behavior added after version 6.1.5: what this fork adds to 6.1.5, where unchecking an item gives the 6.1.5 behavior. Moving the focus to the chat list at startup, the end-of-chat sound and message headers after the content are in it too; the typing sound, which 6.1.5 also has, stays with the other settings.
@@ -46,7 +54,7 @@ RELEASE_CHANGELOG = (
 - Updated translations."""
 )
 # The 6.0.1beta1 notes, kept as an obsolete entry in each catalog.
-PREVIOUS_RELEASE_CHANGELOG = (
+RELEASE_601BETA1_CHANGELOG = (
 	"""- Based on Kostya Gladkiy's UnigramPlus 6.0.0. The features this fork added in versions 5.5 to 5.8.7 and their settings are kept; where both fixed the same problem, the code of 6.0.0 is used.
 - New from 6.0.0: "Announce on chat list" in the UnigramPlus settings, which chooses whether muted and pinned chats, Premium and verified accounts and the online status are announced in the chat list; Alt+Up and Alt+Down Arrow announce the chat they switch to; the focus returns to a channel message after its comments are closed; Space opens or downloads a file in lists of files; and the Bosnian translation.
 - Alt+P (play or pause the audio player), Alt+E (close it) and Alt+End (go to the end of the chat) work again, Alt+O presses the More options button, Ctrl+S saves the file of a message and Ctrl+Shift+C copies a message with its formatting.
@@ -183,7 +191,6 @@ REQUIRED_TRANSLATIONS = {
 	"Navigate to previous chat in the list",
 	"Move focus to the list of messages",
 	"Move focus to the message edit field",
-	"Copy messages with formatting preserved",
 	"Saves file",
 	"Go to the end",
 	"Press \"More Options\" button in an open chat, voice chat, or call window",
@@ -261,16 +268,16 @@ def test_required_strings_are_translated_in_every_locale():
 		)
 
 
-def test_release_version_is_616beta1():
+def test_release_version_is_616beta2():
 	build_vars = (ROOT / "buildVars.py").read_text(encoding="utf-8")
 	pyproject = (ROOT / "pyproject.toml").read_text(encoding="utf-8")
 	lockfile = (ROOT / "uv.lock").read_text(encoding="utf-8")
 
-	assert 'addon_version="6.1.6beta1"' in build_vars
+	assert 'addon_version="6.1.6beta2"' in build_vars
 	assert 'addon_lastTestedNVDAVersion="2026.3.0"' in build_vars
-	assert 'version = "6.1.6beta1"' in pyproject
+	assert 'version = "6.1.6beta2"' in pyproject
 	# uv writes the normalized (PEP 440) version
-	assert 'name = "unigramplus"\nversion = "6.1.6b1"' in lockfile
+	assert 'name = "unigramplus"\nversion = "6.1.6b2"' in lockfile
 
 	# addon/manifest.ini is a gitignored build artifact and may be stale, so the
 	# template is what gets checked: it is what carries addon_version into the build.
@@ -278,11 +285,11 @@ def test_release_version_is_616beta1():
 	assert "version = {addon_version}" in template
 
 
-def test_catalogs_keep_the_616beta1_translation_metadata():
+def test_catalogs_keep_the_616beta2_translation_metadata():
 	for locale_dir in sorted(path for path in LOCALE_DIR.iterdir() if path.is_dir()):
 		catalog_path = locale_dir / "LC_MESSAGES" / "nvda.po"
 		catalog = catalog_path.read_text(encoding="utf-8")
-		assert '"Project-Id-Version: UnigramPlus 6.1.6beta1\\n"' in catalog
+		assert '"Project-Id-Version: UnigramPlus 6.1.6beta2\\n"' in catalog
 
 
 def test_current_release_changelog_comes_from_the_changelog_source():
@@ -291,7 +298,7 @@ def test_current_release_changelog_comes_from_the_changelog_source():
 	exec(compile(changelog, "changelog.py", "exec"), namespace)
 
 	assert namespace["value"] == RELEASE_CHANGELOG
-	for marker in ("6.1.5", "6.0.1beta1", "6.1.0", "6.1.1", "5.4", "Ctrl+R", "Ctrl+D", "Alt+W", "Alt+C", '"Reply"', '"Editing"', '"Interface language in Unigram"'):
+	for marker in ("Files", "5.8.7", "6.0.0", "Alt+[", "Ctrl+C", "5.5.6", "Ctrl+Shift+C", "6.1.5"):
 		assert marker in changelog, marker
 
 
@@ -300,27 +307,45 @@ def test_every_catalog_translates_the_current_release_changelog():
 		entries = _parse_po(locale_dir / "LC_MESSAGES" / "nvda.po")
 		assert entries.get(RELEASE_CHANGELOG), locale_dir.name
 		lines = entries[RELEASE_CHANGELOG].split("\n")
-		assert len(lines) == 8, locale_dir.name
-		based, new, group, reply, alt_c, language, canceled, _translations = lines
-		for marker in ("6.1.5", "6.0.1beta1", "Ctrl+R", "Ctrl+D"):
-			assert marker in based, (locale_dir.name, marker)
-		for marker in ("6.1.0", "6.1.5", "Alt+W"):
-			assert marker in new, (locale_dir.name, marker)
-		assert "5.4" in group and "6.1.5" in group, locale_dir.name
-		assert "6.1.5" in reply, locale_dir.name
-		assert "Alt+C" in alt_c and "6.1.5" in alt_c, locale_dir.name
-		assert "6.1.1" in language and "6.1.5" in language, locale_dir.name
-		# A canceled recording is Unigram's to announce; it quotes the catalog's "Record sent"
-		assert entries["Record sent"].strip().rstrip(".။").strip() in canceled, locale_dir.name
-		# The notes of 6.0.1beta1 stay translated in each catalog's history, as Poedit
-		# keeps them once changelog.py moves on, and so do 5.8.7's (the Bosnian catalog is newer).
+		assert len(lines) == 4, locale_dir.name
+		files, copy, removed, translations = lines
+		for marker in ("5.8.7", "6.0.0", "Alt+["):
+			assert marker in files, (locale_dir.name, marker)
+		for marker in ("Ctrl+C", "5.5.6", "5.8.7", "6.0.0"):
+			assert marker in copy, (locale_dir.name, marker)
+		assert "Ctrl+Shift+C" in removed and "Ctrl+C" in removed, locale_dir.name
+		assert "6.1.5" in translations, locale_dir.name
+		# The notes of 6.1.6beta1 and 6.0.1beta1 stay translated in each catalog's history, as
+		# Poedit keeps them once changelog.py moves on, and so do 5.8.7's (the Bosnian catalog is newer).
 		history = _parse_po(locale_dir / "LC_MESSAGES" / "nvda.po", obsolete=True)
-		assert history.get(PREVIOUS_RELEASE_CHANGELOG), locale_dir.name
+		beta1 = history.get(BETA1_CHANGELOG)
+		assert beta1, locale_dir.name
+		assert len(beta1.split("\n")) == 8, locale_dir.name
+		# A canceled recording is Unigram's to announce; it quotes the catalog's "Record sent"
+		assert entries["Record sent"].strip().rstrip(".။").strip() in beta1.split("\n")[6], locale_dir.name
+		assert history.get(RELEASE_601BETA1_CHANGELOG), locale_dir.name
 		if locale_dir.name != "bs":
 			assert history.get(RELEASE_587_CHANGELOG), locale_dir.name
 
 
-def test_every_manual_has_the_616beta1_notes_above_the_older_ones():
+def test_every_manual_has_the_616beta2_notes_above_the_616beta1_ones():
+	for manual in _manuals():
+		text = manual.read_text(encoding="utf-8")
+		language = "en" if manual.parent == ROOT else manual.parent.name
+		start = _heading(text, "6.1.6beta2")
+		following = _heading(text, "6.1.6beta1")
+		assert start < following, manual
+		bullets = text[start:following].split("\n* ")[1:]
+		assert len(bullets) == 4, manual
+		if language == "en":
+			expected = RELEASE_CHANGELOG
+		else:
+			expected = _parse_po(LOCALE_DIR / {"NE": "ne"}.get(language, language) / "LC_MESSAGES" / "nvda.po")[RELEASE_CHANGELOG]
+		# The catalog's changelog says the same, line by line.
+		assert [line[2:] for line in expected.split("\n")] == [bullet.strip() for bullet in bullets], manual
+
+
+def test_every_manual_keeps_the_616beta1_notes_above_the_older_ones():
 	for manual in _manuals():
 		text = manual.read_text(encoding="utf-8")
 		language = "en" if manual.parent == ROOT else manual.parent.name
@@ -331,10 +356,10 @@ def test_every_manual_has_the_616beta1_notes_above_the_older_ones():
 		bullets = text[start:following].split("\n* ")[1:]
 		assert len(bullets) == 8, manual
 		if language == "en":
-			expected = RELEASE_CHANGELOG
+			expected = BETA1_CHANGELOG
 		else:
-			expected = _parse_po(LOCALE_DIR / {"NE": "ne"}.get(language, language) / "LC_MESSAGES" / "nvda.po")[RELEASE_CHANGELOG]
-		# The catalog's changelog says the same, line by line.
+			expected = _parse_po(LOCALE_DIR / {"NE": "ne"}.get(language, language) / "LC_MESSAGES" / "nvda.po", obsolete=True)[BETA1_CHANGELOG]
+		# The catalog's notes of 6.1.6beta1 say the same, line by line.
 		assert [line[2:] for line in expected.split("\n")] == [bullet.strip() for bullet in bullets], manual
 
 
@@ -357,7 +382,7 @@ def test_every_manual_keeps_the_601beta1_notes():
 			entries = _parse_po(LOCALE_DIR / {"NE": "ne"}.get(language, language) / "LC_MESSAGES" / "nvda.po")
 			history = _parse_po(LOCALE_DIR / {"NE": "ne"}.get(language, language) / "LC_MESSAGES" / "nvda.po", obsolete=True)
 			# The catalog's notes of 6.0.1beta1 say the same, line by line.
-			assert [line[2:] for line in history[PREVIOUS_RELEASE_CHANGELOG].split("\n")] == [bullet.strip() for bullet in bullets], manual
+			assert [line[2:] for line in history[RELEASE_601BETA1_CHANGELOG].split("\n")] == [bullet.strip() for bullet in bullets], manual
 		assert entries[CHAT_LIST_LABEL].strip().rstrip(":：").strip() in bullets[1], manual
 		assert entries[CHINESE_TRADITIONAL] in bullets[3], manual
 

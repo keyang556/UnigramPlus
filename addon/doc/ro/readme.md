@@ -112,7 +112,6 @@ Dacă îți place cu adevărat acest add-on și ai dorința și, cel mai importa
 |---|---|---|
 | **Space** | UnigramPlus | Play or stop the focused voice or video message, or open media attached to the message |
 | **Ctrl+C** | UnigramPlus | Copiază mesajul dacă acesta conține text. Dacă ești focalizat pe un link, acesta va fi copiat. |
-| **Ctrl+Shift+C** | UnigramPlus | Copiază mesaj cu formatarea păstrată |
 | **ALT+Q** | UnigramPlus | Apasă butonul "Instant View", dacă este inclus în mesajul curent |
 | **ALT+Delete** | UnigramPlus | Șterge un mesaj sau un chat |
 | **Shift+Delete** | UnigramPlus | Șterge mesajul sau chat-ul din ambele părți |
@@ -208,6 +207,13 @@ Dacă îți place cu adevărat acest add-on și ai dorința și, cel mai importa
 <!-- shortcut-table-end -->
 
 ##Lista de modificări:
+
+### Versiunea 6.1.6beta2
+
+* În fila Fișiere din profilul unei conversații, fișierele sunt din nou anunțate așa cum le numește Unigram, cu extensia, expeditorul și descrierea, ca în 5.8.7; de la 6.0.0, UnigramPlus spunea doar numele până la extensie, dimensiunea și data. Într-un mesaj cu mai multe fișiere, fișierul ales cu săgețile stânga și dreapta își include și el extensia, iar cu antetele mesajelor după conținut (Alt+[) expeditorul unui fișier sau al unei melodii partajate este din nou spus după acesta.
+* Ctrl+C pe un mesaj este din nou lăsat în seama Unigram, ca de la 5.5.6 la 5.8.7: Unigram copiază mesajul cu formatarea sa, doar partea selectată din text sau toate mesajele alese în modul de selecție și anunță singur acest lucru. Pe un link dintr-un mesaj, Ctrl+C copiază în continuare linkul. Versiunea 6.0.0 readusese copierea proprie a UnigramPlus, care copia doar textul simplu al mesajului focalizat.
+* A fost eliminat Ctrl+Shift+C, care copia un mesaj prin meniul său contextual, deoarece Ctrl+C din Unigram păstrează deja formatarea.
+* Traduceri actualizate, inclusiv actualizările făcute de Kostya Gladkiy după 6.1.5; chineza păstrează traducerile acestei versiuni derivate. În mai multe limbi, stările conversațiilor din lista de conversații, precum fără sunet și fixat, corespund acum cuvintelor folosite de Unigram, astfel încât setările UnigramPlus să le poată omite.
 
 ### Versiunea 6.1.6beta1
 

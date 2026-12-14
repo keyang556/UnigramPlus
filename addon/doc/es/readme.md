@@ -113,7 +113,6 @@ Y recuerde que todos los que leyeron esta línea pensaron alguien definitivament
 |---|---|---|
 | **Space** | UnigramPlus | Play or stop the focused voice or video message, or open media attached to the message |
 | **Ctrl+C** | UnigramPlus | Copiar mensaje si éste contiene texto. Si el mensaje contiene un enlace, éste se copiará |
-| **Ctrl+Shift+C** | UnigramPlus | Copiar mensajes conservando el formato |
 | **ALT+Q** | UnigramPlus | Presionar el botón vista rápida, si el mensaje actual lo incluye |
 | **ALT+Delete** | UnigramPlus | Eliminar mensaje o chat |
 | **Shift+Delete** | UnigramPlus | Eliminar mensaje o chat para ambos participantes |
@@ -209,6 +208,13 @@ Y recuerde que todos los que leyeron esta línea pensaron alguien definitivament
 <!-- shortcut-table-end -->
 
 ##Lista de cambios:
+
+### Versión 6.1.6beta2
+
+* En la pestaña Archivos del perfil de un chat, los archivos se anuncian de nuevo como los nombra Unigram, con la extensión, el remitente y la descripción, como en la 5.8.7; desde la 6.0.0 UnigramPlus solo decía el nombre hasta la extensión, el tamaño y la fecha. En un mensaje con varios archivos, el archivo elegido con las flechas izquierda y derecha también incluye su extensión, y con los encabezados de los mensajes después del contenido (Alt+[) el remitente de un archivo o una canción compartidos vuelve a decirse después.
+* Ctrl+C en un mensaje vuelve a quedar en manos de Unigram, como de la 5.5.6 a la 5.8.7: Unigram copia el mensaje con su formato, solo la parte seleccionada de su texto o todos los mensajes elegidos en el modo de selección, y lo anuncia él mismo. En un enlace de un mensaje, Ctrl+C sigue copiando el enlace. La 6.0.0 había recuperado la copia propia de UnigramPlus, que solo copiaba el texto sin formato del mensaje enfocado.
+* Se eliminó Ctrl+Shift+C, que copiaba un mensaje desde su menú contextual, porque el Ctrl+C de Unigram ya conserva el formato.
+* Traducciones actualizadas, con las actualizaciones de Kostya Gladkiy posteriores a la 6.1.5; el chino conserva las traducciones de esta bifurcación. En varios idiomas, los estados de los chats en la lista de chats, como silenciado y fijado, ahora coinciden con las palabras de Unigram, para que los ajustes de UnigramPlus puedan omitirlos.
 
 ### Versión 6.1.6beta1
 

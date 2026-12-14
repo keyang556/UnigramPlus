@@ -116,7 +116,6 @@ I zapamtite da su svi koji su pročitali ovaj red mislili da će neko sigurno po
 |---|---|---|
 | **Space** | UnigramPlus | Play or stop the focused voice or video message, or open media attached to the message |
 | **Ctrl+C** | UnigramPlus | Kopiraj poruku ako sadrži tekst. Ako je fokus na linku, link će biti kopiran |
-| **Ctrl+Shift+C** | UnigramPlus | Kopira poruke uz zadržano formatiranje |
 | **ALT+Q** | UnigramPlus | Pritisni instant viev ako se nalazi u trenutnoj poruci |
 | **ALT+Delete** | UnigramPlus | Brisanje poruke ili ćaskanja |
 | **Shift+Delete** | UnigramPlus | Brisanje poruke ili ćaskanja obe strane |
@@ -482,6 +481,13 @@ This update adds a combination that press "Instant View" button in the message, 
 Added Turkish localization
 
 
+
+###Verzija 6.1.6beta2
+
+* Na kartici Datoteke u profilu ćaskanja datoteke se ponovo najavljuju onako kako ih Unigram imenuje, sa ekstenzijom, pošiljaocem i opisom, kao u verziji 5.8.7; od verzije 6.0.0 UnigramPlus je izgovarao samo naziv do ekstenzije, veličinu i datum. U poruci sa više datoteka i datoteka izabrana strelicama levo i desno uključuje svoju ekstenziju, a sa zaglavljima poruka posle sadržaja (Alt+[) pošiljalac deljene datoteke ili pesme ponovo se izgovara posle nje.
+* Ctrl+C na poruci ponovo je prepušten Unigramu, kao od verzije 5.5.6 do 5.8.7: Unigram kopira poruku sa njenim formatiranjem, samo izabrani deo njenog teksta ili sve poruke izabrane u režimu izbora i sam to najavljuje. Na linku u poruci Ctrl+C i dalje kopira link. Verzija 6.0.0 vratila je sopstveno kopiranje dodatka UnigramPlus, koje je kopiralo samo običan tekst poruke u fokusu.
+* Uklonjen je Ctrl+Shift+C, koji je kopirao poruku kroz njen kontekstni meni, jer Unigramov Ctrl+C već zadržava formatiranje.
+* Ažurirani prevodi, uključujući ažuriranja koja je Kostya Gladkiy napravio posle verzije 6.1.5; kineski zadržava prevode ovog ogranka. U nekoliko jezika statusi ćaskanja na listi ćaskanja, kao što su utišano i zakačeno, sada odgovaraju Unigramovim rečima, kako bi ih podešavanja dodatka UnigramPlus mogla izostaviti.
 
 ###Verzija 6.1.6beta1
 

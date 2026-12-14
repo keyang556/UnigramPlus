@@ -111,7 +111,6 @@ E lembre-se que todos que leram este post pensaram que alguém definitivamente a
 |---|---|---|
 | **Space** | UnigramPlus | Play or stop the focused voice or video message, or open media attached to the message |
 | **Ctrl+C** | UnigramPlus | Copy the message if it contains text. If the focus is on a link, the link will be copied |
-| **Ctrl+Shift+C** | UnigramPlus | Copiar mensagem se contiver texto |
 | **ALT+Q** | UnigramPlus | Pressione o botão "Visão instantânea", se estiver contido na mensagem actual |
 | **ALT+Delete** | UnigramPlus | Eliminar uma mensagem ou conversa |
 | **Shift+Delete** | UnigramPlus | Eliminar mensagem ou conversa para ambos os lados |
@@ -207,6 +206,13 @@ E lembre-se que todos que leram este post pensaram que alguém definitivamente a
 <!-- shortcut-table-end -->
 
 ## Lista de alterações:
+
+### Versão 6.1.6beta2
+
+* No separador Ficheiros do perfil de uma conversa, os ficheiros voltam a ser anunciados como o Unigram os nomeia, com a extensão, o remetente e a legenda, como na 5.8.7; desde a 6.0.0 o UnigramPlus dizia só o nome até à extensão, o tamanho e a data. Numa mensagem com vários ficheiros, o ficheiro escolhido com as setas para a esquerda e para a direita também inclui a sua extensão e, com os cabeçalhos das mensagens depois do conteúdo (Alt+[), o remetente de um ficheiro ou música partilhado volta a ser dito depois dele.
+* O Ctrl+C numa mensagem volta a ficar a cargo do Unigram, como da 5.5.6 à 5.8.7: o Unigram copia a mensagem com a sua formatação, apenas a parte selecionada do texto ou todas as mensagens escolhidas no modo de seleção, e anuncia-o ele próprio. Numa ligação de uma mensagem, o Ctrl+C continua a copiar a ligação. A 6.0.0 tinha trazido de volta a cópia própria do UnigramPlus, que copiava apenas o texto simples da mensagem em foco.
+* Removido o Ctrl+Shift+C, que copiava uma mensagem através do respetivo menu de contexto, porque o Ctrl+C do Unigram já mantém a formatação.
+* Traduções atualizadas, incluindo as atualizações feitas por Kostya Gladkiy depois da 6.1.5; o chinês mantém as traduções desta versão derivada. Em vários idiomas, os estados das conversas na lista de conversas, como silenciada e afixada, correspondem agora às palavras do próprio Unigram, para que as definições do UnigramPlus os possam omitir.
 
 ### Versão 6.1.6beta1
 

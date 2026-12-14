@@ -114,7 +114,6 @@ I zapamtite da su svi koji su pročitali ovaj red mislili da će netko sigurno p
 |---|---|---|
 | **Space** | UnigramPlus | Play or stop the focused voice or video message, or open media attached to the message |
 | **Ctrl+C** | UnigramPlus | Kopira poruku ako sadrži tekst. Ako je fokus na poveznici, poveznica će se kopirati |
-| **Ctrl+Shift+C** | UnigramPlus | Kopira poruke uz očuvano oblikovanje |
 | **ALT+Q** | UnigramPlus | Pritišće gumb "Trenutni prikaz", ako je uključen u trenutnu poruku |
 | **ALT+Delete** | UnigramPlus | Briše poruku ili razgovor |
 | **Shift+Delete** | UnigramPlus | Briše poruku ili razgovor za obje strane |
@@ -210,6 +209,13 @@ I zapamtite da su svi koji su pročitali ovaj red mislili da će netko sigurno p
 <!-- shortcut-table-end -->
 
 ##Popis promjena:
+
+### Verzija 6.1.6beta2
+
+* Na kartici Datoteke u profilu razgovora datoteke se ponovno najavljuju onako kako ih Unigram imenuje, s ekstenzijom, pošiljateljem i opisom, kao u verziji 5.8.7; od verzije 6.0.0 UnigramPlus je izgovarao samo naziv do ekstenzije, veličinu i datum. U poruci s više datoteka i datoteka odabrana strelicama lijevo i desno uključuje svoju ekstenziju, a sa zaglavljima poruka nakon sadržaja (Alt+[) pošiljatelj dijeljene datoteke ili pjesme ponovno se izgovara nakon nje.
+* Ctrl+C na poruci ponovno je prepušten Unigramu, kao od verzije 5.5.6 do 5.8.7: Unigram kopira poruku s njezinim oblikovanjem, samo označeni dio njezina teksta ili sve poruke odabrane u načinu odabira te to sam najavljuje. Na poveznici u poruci Ctrl+C i dalje kopira poveznicu. Verzija 6.0.0 vratila je vlastito kopiranje dodatka UnigramPlus, koje je kopiralo samo običan tekst poruke u fokusu.
+* Uklonjen je Ctrl+Shift+C, koji je kopirao poruku putem njezina kontekstnog izbornika, jer Unigramov Ctrl+C već zadržava oblikovanje.
+* Ažurirani prijevodi, uključujući ažuriranja koja je Kostya Gladkiy napravio nakon verzije 6.1.5; kineski zadržava prijevode ovog ogranka. U nekoliko jezika statusi razgovora na popisu razgovora, poput utišano i prikvačeno, sada odgovaraju Unigramovim riječima, kako bi ih postavke dodatka UnigramPlus mogle izostaviti.
 
 ### Verzija 6.1.6beta1
 
