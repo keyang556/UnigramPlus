@@ -48,7 +48,7 @@ E lembre-se que todos que leram este post pensaram que alguém definitivamente a
 | **ALT+Up Arrow** | UnigramPlus | Ir para a conversa anterior da lista |
 | **ALT+1** | UnigramPlus | Mover o foco para a lista de conversação |
 | **ALT+2** | UnigramPlus | Move focus to the last message in an open chat |
-| **ALT+End** | UnigramPlus | Ir para o fim |
+| **ALT+End** | UnigramPlus | Ir para o final |
 | **ALT+3** | UnigramPlus | Mover o foco para o rótulo de 'mensagens não lidas |
 | **ALT+4** | UnigramPlus | Move focus to list of chat folders |
 | **ALT+5** | UnigramPlus | Move focus to open profile |
@@ -111,10 +111,9 @@ E lembre-se que todos que leram este post pensaram que alguém definitivamente a
 |---|---|---|
 | **Space** | UnigramPlus | Play or stop the focused voice or video message, or open media attached to the message |
 | **Ctrl+C** | UnigramPlus | Copy the message if it contains text. If the focus is on a link, the link will be copied |
-| **Ctrl+Shift+C** | UnigramPlus | Copiar mensagem se contiver texto |
 | **ALT+Q** | UnigramPlus | Pressione o botão "Visão instantânea", se estiver contido na mensagem actual |
 | **ALT+Delete** | UnigramPlus | Excluir uma mensagem ou conversa |
-| **Shift+Delete** | UnigramPlus | Excluir mensagem ou conversa de ambos os lados |
+| **Shift+Delete** | UnigramPlus | Excluir mensagem ou conversa para ambos os lados |
 | **Delete** | Unigram (não documentado) | Excluir a mensagem selecionada ou em foco |
 | **Ctrl+ALT+C** | UnigramPlus | Abrir comentários |
 | **Enter** | UnigramPlus | Responder à mensagem |
@@ -177,7 +176,7 @@ E lembre-se que todos que leram este post pensaram que alguém definitivamente a
 | **ALT+Shift+C** | UnigramPlus | Telefonar se for um contacto ou entrar na conversação de voz se for um grupo |
 | **ALT+Shift+V** | UnigramPlus | Pressionar o botão de videochamada |
 | **ALT+Y** | UnigramPlus | Aceitar chamada |
-| **ALT+N** | UnigramPlus | Premir botão "Declinar chamada" se houver uma chamada recebida, botão "Terminar chamada" se uma chamada estiver em curso ou deixar conversa por voz se estiver activa. |
+| **ALT+N** | UnigramPlus | Pressionar o botão "Recusar chamada" se houver uma chamada recebida, o botão "Encerrar chamada" se houver uma chamada em andamento ou sair do chat de voz se estiver ativo. |
 | **ALT+A** | UnigramPlus | Pressionar o botão "Activar/desactivar microfone" |
 | **ALT+V** | UnigramPlus | Pressionar o botão "Activar/desactivar câmera |
 
@@ -193,7 +192,7 @@ E lembre-se que todos que leram este post pensaram que alguém definitivamente a
 | **Ctrl+L** | Unigram (não documentado) | Bloquear o Unigram |
 | **Ctrl+M** | Unigram (não documentado) | Minimizar o Unigram |
 | **Ctrl+J** | Unigram (não documentado) | Abrir downloads |
-| **ALT+T** | UnigramPlus | Anunciar o nome e o status de uma conversa aberta |
+| **ALT+T** | UnigramPlus | Anunciar o nome e o status da conversa aberta |
 | **NVDA+Alt+V** | UnigramPlus | Abrir informações de versão do Unigram e do UnigramPlus em uma janela somente leitura |
 | **ALT+M** | UnigramPlus | Abrir menu de navegação |
 | **ALT+O** | UnigramPlus | Prima o botão "Mais Opções" numa conversação aberta, conversa por voz, ou janela de chamada |
@@ -202,11 +201,18 @@ E lembre-se que todos que leram este post pensaram que alguém definitivamente a
 | **ALT+L** | UnigramPlus | Enable automatic reading of new messages in the current chat |
 | **ALT+H** | UnigramPlus | Show a list of all UnigramPlus shortcuts |
 | **ALT+U** | UnigramPlus | Alternar anúncios da barra de progresso |
-| **ALT+Shift+L** | UnigramPlus | Copiar dados de transmissão para a área de transferência |
+| **ALT+Shift+L** | UnigramPlus | Copiar os dados de transmissão para a área de transferência |
 | **NVDA+ALT+U** | UnigramPlus | Open UnigramPlus settings window |
 <!-- shortcut-table-end -->
 
 ## Lista de alterações:
+
+### Versão 6.1.6beta2
+
+* Na aba Arquivos do perfil de uma conversa, os arquivos voltam a ser anunciados como o Unigram os nomeia, com a extensão, o remetente e a legenda, como na 5.8.7; desde a 6.0.0 o UnigramPlus dizia só o nome até a extensão, o tamanho e a data. Em uma mensagem com vários arquivos, o arquivo escolhido com as setas para a esquerda e para a direita também inclui sua extensão e, com os cabeçalhos das mensagens depois do conteúdo (Alt+[), o remetente de um arquivo ou música compartilhado volta a ser dito depois dele.
+* O Ctrl+C em uma mensagem volta a ficar a cargo do Unigram, como da 5.5.6 à 5.8.7: o Unigram copia a mensagem com sua formatação, apenas a parte selecionada do texto ou todas as mensagens escolhidas no modo de seleção, e anuncia isso ele mesmo. Em um link de uma mensagem, o Ctrl+C continua copiando o link. A 6.0.0 tinha trazido de volta a cópia própria do UnigramPlus, que copiava apenas o texto simples da mensagem em foco.
+* Removido o Ctrl+Shift+C, que copiava uma mensagem pelo menu de contexto dela, porque o Ctrl+C do Unigram já mantém a formatação.
+* Traduções atualizadas, incluindo as atualizações feitas por Kostya Gladkiy depois da 6.1.5; o chinês mantém as traduções deste fork. Em vários idiomas, os status das conversas na lista de conversas, como silenciada e fixada, agora correspondem às palavras do próprio Unigram, para que as configurações do UnigramPlus possam omiti-los.
 
 ### Versão 6.1.6beta1
 
@@ -215,7 +221,7 @@ E lembre-se que todos que leram este post pensaram que alguém definitivamente a
 * Nas configurações do UnigramPlus, o grupo do comportamento adicionado depois da versão 5.4 agora é o do comportamento adicionado depois da versão 6.1.5: o que este fork adiciona à 6.1.5, onde desmarcar um item dá o comportamento da 6.1.5. Mover o foco para a lista de conversas ao iniciar, o som do fim da conversa e os cabeçalhos das mensagens depois do conteúdo agora também estão nele; o som de digitação, que a 6.1.5 também tem, fica com as outras configurações.
 * "Responder" e "Editando" são sempre anunciados no campo de edição de mensagem, como na 6.1.5, por isso a sua configuração foi removida.
 * Alt+C não procura mais o texto das mensagens ricas, que o Unigram já lê na própria mensagem; mostra o texto da mensagem como na 6.1.5, e a sua configuração foi removida.
-* Se o UnigramPlus 6.1.1 a 6.1.5 alterou um chinês, português ou eslovaco salvo em "Idioma da interface no Unigram", ele volta: para o chinês ou português que o NVDA usa, senão para Chinês (Tradicional) ou Português (Brasil), e para eslovaco. Essas versões também alteraram o nível de notificação das barras de progresso e a ação da seta para cima no campo de edição de mensagem se estavam definidos com opções que só este fork tem, por isso confira-os.
+* Se o UnigramPlus 6.1.1 a 6.1.5 alterou um chinês, português ou eslovaco salvo em "Idioma da interface do Unigram", ele volta: para o chinês ou português que o NVDA usa, senão para Chinês (Tradicional) ou Português (Brasil), e para eslovaco. Essas versões também alteraram o nível de notificação das barras de progresso e a ação da seta para cima no campo de edição de mensagem se estavam definidos com opções que só este fork tem, por isso confira-os.
 * O cancelamento da gravação de uma mensagem de voz fica a cargo do Unigram, que o anuncia sozinho: o UnigramPlus não diz mais "Gravação enviada" nem toca o seu som quando chega uma mensagem de outra pessoa durante a gravação.
 * Traduções atualizadas.
 
@@ -224,7 +230,7 @@ E lembre-se que todos que leram este post pensaram que alguém definitivamente a
 * Baseada no UnigramPlus 6.0.0 de Kostya Gladkiy. Os recursos que este fork adicionou nas versões 5.5 a 5.8.7 e suas configurações foram mantidos; onde as duas corrigiram o mesmo problema, é usado o código da 6.0.0.
 * Novidades da 6.0.0: "Anunciar na lista de conversas" nas configurações do UnigramPlus, que escolhe se a lista de conversas anuncia conversas silenciadas e fixadas, contas Premium e verificadas e o status online; Alt+seta para cima e Alt+seta para baixo anunciam a conversa para a qual mudam; o foco volta para a mensagem de um canal depois que seus comentários são fechados; Espaço abre ou baixa um arquivo em listas de arquivos; e a tradução para o bósnio.
 * Alt+P (reproduzir ou pausar o player de áudio), Alt+E (fechá-lo) e Alt+End (ir para o fim da conversa) voltam a funcionar, Alt+O pressiona o botão Mais opções, Ctrl+S salva o arquivo de uma mensagem e Ctrl+Shift+C copia uma mensagem com a formatação.
-* Corrigido no código da 6.0.0: Ctrl+R e Ctrl+D voltam a ficar a cargo do Unigram, como na 5.8.7, porque o seu Ctrl+R não iniciava nenhuma gravação no Unigram 13.3 e o seu Ctrl+D também cancelava uma resposta ou edição (o Escape já faz isso) e, pressionado duas vezes, alternava a notificação de gravação de mensagens de voz; Ctrl+Shift+C encontra Copiar, que o Unigram 11.13.2 e posteriores mostram com um ícone novo; os botões que mostram apenas um ícone voltam a ter nome; e as mensagens voltam a ser reconhecidas com "Chinês (Tradicional)" como idioma da interface. Uma conversa cujo nome contém uma palavra que também é um estado, como "Fixada", mantém essa palavra, e Cancelar nas configurações do UnigramPlus agora também desfaz as alterações em "Anunciar na lista de conversas".
+* Corrigido no código da 6.0.0: Ctrl+R e Ctrl+D voltam a ficar a cargo do Unigram, como na 5.8.7, porque o seu Ctrl+R não iniciava nenhuma gravação no Unigram 13.3 e o seu Ctrl+D também cancelava uma resposta ou edição (o Escape já faz isso) e, pressionado duas vezes, alternava a notificação de gravação de mensagens de voz; Ctrl+Shift+C encontra Copiar, que o Unigram 11.13.2 e posteriores mostram com um ícone novo; os botões que mostram apenas um ícone voltam a ter nome; e as mensagens voltam a ser reconhecidas com "Chinês (Tradicional)" como idioma da interface. Uma conversa cujo nome contém uma palavra que também é um estado, como "Fixado", mantém essa palavra, e Cancelar nas configurações do UnigramPlus agora também desfaz as alterações em "Anunciar na lista de conversas".
 * No Telegram Desktop é usado o complemento Telegram Desktop quando ele está instalado; caso contrário, Alt+1, Alt+2 e Alt+D levam às conversas, às mensagens e ao campo da mensagem.
 * O número de não lidas de uma pasta de conversas é sempre anunciado e os botões de chamada anunciam o próprio estado, por isso as duas configurações para eles foram removidas. Alt+2 não pressiona mais primeiro o botão Ir para o final do Unigram, e no Unigram 13.0 a 13.2 o Espaço não reproduz mais mensagens de voz, que o Unigram 13.3 reproduz sozinho.
 * Traduções atualizadas.
@@ -235,7 +241,7 @@ E lembre-se que todos que leram este post pensaram que alguém definitivamente a
 * Removidos Alt+P e Alt+E, porque o Unigram tem seus próprios atalhos para eles, que funcionam em qualquer lugar do Unigram: Ctrl+Shift+Space reproduz ou pausa a mensagem de voz ou a música do player de áudio no Unigram 13.0 e posteriores, e Ctrl+Shift+W fecha o player de áudio no Unigram 11.14.1 e posteriores.
 * O atalho "Anexar arquivo" mudou de Ctrl+Shift+A para Alt+Shift+A. O Unigram 13.0 e posteriores usam Ctrl+Shift+A para reproduzir a mensagem de voz ou a música anterior no player de áudio, e Ctrl+Shift+D para reproduzir a seguinte. O próprio Ctrl+O do Unigram abre o seletor de arquivos para enviar um documento.
 * A lista de atalhos agora inclui Ctrl+Shift+Space, Ctrl+Shift+W, Ctrl+Shift+A e Ctrl+Shift+D do Unigram.
-* A lista "Idioma da interface no Unigram" das configurações do UnigramPlus agora tem Português (Brasil) e Português (Portugal) em vez de um único Português; os dois reconhecem as frases do Unigram em português, e uma escolha de português salva antes é mantida. Nepalês foi adicionado, Eslovaco agora é escolhido por padrão quando o próprio NVDA está em eslovaco, e todos os nomes de idioma da lista agora estão traduzidos.
+* A lista "Idioma da interface do Unigram" das configurações do UnigramPlus agora tem Português (Brasil) e Português (Portugal) em vez de um único Português; os dois reconhecem as frases do Unigram em português, e uma escolha de português salva antes é mantida. Nepalês foi adicionado, Eslovaco agora é escolhido por padrão quando o próprio NVDA está em eslovaco, e todos os nomes de idioma da lista agora estão traduzidos.
 * No Unigram 13.0 e versões posteriores, uma mensagem cujo arquivo está sendo baixado ou enviado volta a começar pelo progresso da transferência, como "5.0 / 50.0 MB", e o tamanho do arquivo não é mais repetido depois dele. O Unigram 13.0 moveu esse texto para dentro do botão do arquivo, onde o UnigramPlus não o encontrava mais. Fotos, e vídeos que o Unigram reproduz por streaming, não mostram tamanhos, então a porcentagem deles é anunciada. Uma música que está tocando começa pela posição, como "1:23 / 3:45", como antes.
 * Quando a barra de espaço começa a baixar um arquivo, o progresso agora é anunciado enquanto o foco permanece na mensagem, e também ao voltar a uma mensagem cujo arquivo ainda está sendo baixado. A opção "Intervalo de anúncio do progresso da transferência de arquivos (porcentagem)" agora conta a partir da última porcentagem anunciada, então uma transferência que avança aos poucos é anunciada a cada passo. Um download cancelado não é mais anunciado como "0 por cento".
 * No Unigram 13.3 e versões posteriores, a barra de espaço em uma mensagem vai para o Unigram, que agora reproduz ou abre sozinho a foto, o vídeo, o GIF, o arquivo, a música ou a mensagem de voz da mensagem, em vez de o UnigramPlus fazer isso. Como no Unigram, a barra de espaço em uma mensagem com prévia de link agora abre o link em vez da foto ou do vídeo da prévia. A barra de espaço do Unigram não faz nada em um álbum nem em uma mensagem de vídeo redonda, por isso o UnigramPlus continua abrindo o item do álbum escolhido com as setas para a esquerda e para a direita, ou o primeiro, e reproduzindo mensagens de vídeo redondas. No modo de seleção, a barra de espaço continua selecionando ou desmarcando a mensagem, o Escape continua voltando do visualizador para a mensagem e o progresso de um download iniciado com a barra de espaço continua sendo anunciado. As versões anteriores do Unigram mantêm a barra de espaço do próprio UnigramPlus.

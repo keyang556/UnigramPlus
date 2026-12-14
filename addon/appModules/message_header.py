@@ -48,7 +48,12 @@ def move_profile_header_after_content(name, content_anchor=""):
 	if not name:
 		return name
 	if content_anchor:
-		content_index = name.rfind(content_anchor)
+		# Unigram names the row "<sender>: <file>, <caption>, <size>" (Automation.GetSummary joins
+		# them with ": " in every language). The sender may hold ": " and the caption may repeat
+		# the file name, so the file is the first anchor right after ": " (6.1.6beta2).
+		content_index = name.find(": " + content_anchor)
+		if content_index >= 0:
+			content_index += 2
 	else:
 		separator_index = name.find(": ")
 		content_index = separator_index + 2 if separator_index >= 0 else -1

@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: UnigramPlus 6.1.6beta1\n"
+"Project-Id-Version: UnigramPlus 6.1.6beta2\n"
 "Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
 "POT-Creation-Date: 2023-12-14 22:48+0200\n"
 "PO-Revision-Date: 2023-12-15 00:48+0300\n"
@@ -479,14 +479,10 @@ msgid "Open current chat profile"
 msgstr "Mevcut sohbetin profilini aç"
 
 #: addon\appModules\unigram.py:817
-#, fuzzy
-#| msgid ""
-#| "It will not be possible to record a voice message until the edit field is "
-#| "empty"
 msgid ""
 "Recording a voice message will not be available until the edit field is "
 "empty"
-msgstr "Metin alanı boşalana kadar sesli mesaj kayıt edilmeyecektir"
+msgstr "Metin alanı boşalana kadar sesli mesaj kaydı kullanılamaz"
 
 #: addon\appModules\unigram.py:824
 msgid "Record sent"
@@ -820,8 +816,6 @@ msgid "Activate editing of last sent message"
 msgstr "Gönderilen son mesajın düzenlenmesini etkinleştir"
 
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:191
-#, fuzzy
-#| msgid "Move focus to the last message in an open chat"
 msgid "Move focus to the last message in a chat"
 msgstr "Odağı sohbetteki son mesaja taşı"
 
@@ -989,7 +983,7 @@ msgstr ""
 
 #: addon/GlobalPlugins/UnigramPlus/__init__.py:252
 msgid "Play a sound while the other side is typing in the open chat"
-msgstr "Karşı taraf açık sohbette yazarken bir ses çal"
+msgstr "Açık sohbette karşı taraf yazarken ses çal"
 
 #: addon\appModules\unigram.py:1188
 msgid "Announce progress bars only during upload and download"
@@ -1046,19 +1040,19 @@ msgid "Set voice message recording notification method as:"
 msgstr "Sesli mesajları kaydederken bildirim türünü şu şekilde ayarlayın:"
 
 msgid "Announce on chat list:"
-msgstr "Sohbet listesinde duyur:"
+msgstr "Sohbet listesinde seslendir:"
 
 msgid "Announce the roles such as \"Administrator\" and \"Owner\" on messages in communities"
-msgstr "Gruplardaki mesajlarda \"Yönetici\" ve \"Sahip\" ifadelerini  oku"
+msgstr "Topluluklardaki mesajlarda \"Yönetici\" ve \"Sahip\" gibi rolleri seslendir"
 
 msgid "Announcement of message time and reactions is disabled."
-msgstr "Mesaj zamanı ve tepkilerin duyurulması kapatıldı."
+msgstr "Mesaj zamanı ve tepkilerin seslendirilmesi devre dışı bırakıldı."
 
 msgid "Announcement of message time and reactions is enabled."
-msgstr "Mesaj zamanı ve tepkilerin duyurulması açıldı."
+msgstr "Mesaj zamanı ve tepkilerin seslendirilmesi etkinleştirildi."
 
 msgid "Fast forwards voice message"
-msgstr "Sesli mesajı ileri sar"
+msgstr "Sesli mesajı ileri sarar"
 
 msgid "Media"
 msgstr "Medya"
@@ -1079,7 +1073,7 @@ msgid "Online status"
 msgstr "Çevrimiçi durumu"
 
 msgid "Pinned"
-msgstr "Sabitlenmiş"
+msgstr "Sabitlendi"
 
 msgid "Pinned chat"
 msgstr "Sabitlenmiş sohbet"
@@ -1088,19 +1082,22 @@ msgid "Premium account"
 msgstr "Premium hesap"
 
 msgid "Press \"Decline call\" button if there is an incoming call, \"End call\" button if a call is in progress or leave voice chat if it is active."
-msgstr "Gelen bir çağrı geldiğinde \"aramayı Reddet\" düğmesine tıklayın arama  devam ederse\" aramayı Sonlandır \" düğmesine tıklayın veya sesli sohbet etkinse Sesli sohbetten ayrılın."
+msgstr ""
+"Gelen bir arama varsa \"Aramayı reddet\" düğmesine, devam eden bir arama "
+"varsa \"Aramayı sonlandır\" düğmesine bas veya etkin bir sesli sohbet varsa "
+"sesli sohbetten ayrıl."
 
 msgid "Repeat"
 msgstr "Tekrarla"
 
 msgid "Rewinds voice message"
-msgstr "Sesli mesajı geri sar"
+msgstr "Sesli mesajı geri sarar"
 
 msgid "Saves file"
 msgstr "Dosyayı kaydeder"
 
 msgid "Verified account"
-msgstr "Doğrulanmış hesap"
+msgstr "Onaylı"
 
 msgid "online"
 msgstr "çevrimiçi"
@@ -1125,23 +1122,15 @@ msgstr "Odağı mesaj düzenleme alanına taşı"
 
 #: changelog.py:5
 msgid ""
-"- Based on Kostya Gladkiy's UnigramPlus 6.1.5. The features of this fork's 6.0.1beta1 are kept; where both changed the same thing, the code of 6.1.5 is used, except that Ctrl+R and Ctrl+D stay Unigram's own, as in 6.0.1beta1.\n"
-"- New from 6.1.0 to 6.1.5: messages that Unigram shows before naming them, or outside the message list, are recognized, so the message shortcuts such as Alt+W work on them; in a message with several songs or files, Space on the one chosen with the arrows keeps the focus on the message; and the UnigramPlus settings open properly whatever was saved. The typing sound is now that of 6.1.0, which also plays in a chat opened from the chat list with Enter and stops when Unigram is closed.\n"
-"- In the UnigramPlus settings, the group of behavior added after version 5.4 is now the group of behavior added after version 6.1.5: what this fork adds to 6.1.5, where unchecking an item gives the 6.1.5 behavior. Moving the focus to the chat list at startup, the end-of-chat sound and message headers after the content are in it too; the typing sound, which 6.1.5 also has, stays with the other settings.\n"
-"- \"Reply\" and \"Editing\" are always announced in the message edit field, as in 6.1.5, so their setting is gone.\n"
-"- Alt+C no longer looks for the text of rich messages, which Unigram already reads on the message itself; it shows the message text as in 6.1.5, and its setting is gone.\n"
-"- If UnigramPlus 6.1.1 to 6.1.5 changed a saved Chinese, Portuguese or Slovak in \"Interface language in Unigram\", it is set back: to the Chinese or Portuguese that NVDA uses, else Chinese (Traditional) or Portuguese (Brazil), and to Slovak. Those versions also changed the progress bar notification level and the up arrow action in the message edit field if they were set to choices only this fork has, so check them.\n"
-"- A canceled voice message recording is left to Unigram, which says so itself: UnigramPlus no longer says \"Record sent\" or plays its sound when a message from someone else arrived during the recording.\n"
-"- Updated translations."
+"- In the Files tab of a chat profile, files are announced again as Unigram names them, with the file extension, the sender and the caption, as in 5.8.7; since 6.0.0 UnigramPlus said only the name up to the extension, the size and the date. In a message with several files, the file chosen with the Left and Right Arrow keys also includes its extension, and with message headers after the content (Alt+[) the sender of a shared file or song is said after it again.\n"
+"- Ctrl+C on a message is left to Unigram again, as in 5.5.6 to 5.8.7: Unigram copies the message with its formatting, only the selected part of its text, or all the messages picked in selection mode, and says so itself. On a link in a message, Ctrl+C still copies the link. 6.0.0 had brought back UnigramPlus's own copy, which copied only the plain text of the focused message.\n"
+"- Removed Ctrl+Shift+C, which copied a message through its context menu, because Unigram's Ctrl+C already keeps the formatting.\n"
+"- Updated translations, including Kostya Gladkiy's updates after 6.1.5; Chinese keeps this fork's translations. In several languages the chat statuses in the chat list, such as muted and pinned, now match Unigram's own words, so that the UnigramPlus settings can leave them out."
 msgstr ""
-"- Kostya Gladkiy'nin UnigramPlus 6.1.5 sürümüne dayanır. Bu çatalın 6.0.1beta1 sürümündeki özellikler korunur; iki sürümün aynı şeyi değiştirdiği yerlerde 6.1.5'in kodu kullanılır, ancak Ctrl+R ve Ctrl+D, 6.0.1beta1'deki gibi Unigram'a bırakılmaya devam eder.\n"
-"- 6.1.0 ile 6.1.5 arasından yeni: Unigram'ın ad vermeden önce veya mesaj listesinin dışında gösterdiği mesajlar tanınır, böylece Alt+W gibi mesaj kısayolları bunlarda çalışır; birkaç şarkı veya dosya içeren bir mesajda, oklarla seçilen öğede Boşluk odağı mesajda tutar; ve UnigramPlus ayarları kayıtlı değer ne olursa olsun düzgün açılır. Yazma sesi artık 6.1.0'ınkidir; sohbet listesinden Enter ile açılan bir sohbette de çalar ve Unigram kapatıldığında durur.\n"
-"- UnigramPlus ayarlarında, 5.4 sürümünden sonra eklenen davranışlar grubu artık 6.1.5 sürümünden sonra eklenen davranışlar grubudur: bu çatalın 6.1.5'e eklediği şeyler; bir öğenin işaretini kaldırmak 6.1.5 davranışını verir. Başlangıçta odağı sohbet listesine taşıma, sohbet sonu sesi ve mesaj başlıklarını içerikten sonra seslendirme de artık bu gruptadır; 6.1.5'te de bulunan yazma sesi diğer ayarlarla birlikte kalır.\n"
-"- \"Yanıt\" ve \"Düzenleme\", 6.1.5'teki gibi mesaj düzenleme alanında her zaman duyurulur, bu yüzden ayarları kaldırıldı.\n"
-"- Alt+C artık zengin mesajların metnini aramıyor, çünkü Unigram bunu mesajın kendisinde zaten okuyor; mesaj metnini 6.1.5'teki gibi gösterir ve ayarı kaldırıldı.\n"
-"- UnigramPlus 6.1.1 ile 6.1.5 arası \"Unigram arayüz dili\" ayarında kayıtlı Çince, Portekizce veya Slovakçayı değiştirdiyse geri alınır: NVDA'nın kullandığı Çince veya Portekizceye, aksi halde Çince (Geleneksel) veya Portekizce (Brezilya) seçeneğine ve Slovakçaya. Bu sürümler, yalnızca bu çatalda bulunan seçeneklere ayarlanmışlarsa ilerleme çubuğu bildirim düzeyini ve mesaj düzenleme alanındaki yukarı ok eylemini de değiştirdi; bu yüzden bunları kontrol edin.\n"
-"- Sesli mesaj kaydının iptali, bunu kendisi duyuran Unigram'a bırakıldı: Kayıt sırasında başka birinden mesaj geldiğinde UnigramPlus artık \"Sesli mesaj gönderildi\" demiyor ve gönderme sesini çalmıyor.\n"
-"- Çeviriler güncellendi."
+"- Bir sohbet profilinin Dosyalar sekmesinde dosyalar, 5.8.7'deki gibi yeniden Unigram'ın verdiği adla, dosya uzantısı, gönderen ve açıklamayla birlikte duyurulur; 6.0.0'dan beri UnigramPlus yalnızca uzantıya kadar olan adı, boyutu ve tarihi söylüyordu. Birden çok dosya içeren bir mesajda sol ve sağ ok tuşlarıyla seçilen dosya da uzantısını içerir ve mesaj başlıkları içerikten sonra okunurken (Alt+[) paylaşılan dosyanın veya şarkının göndereni yeniden ondan sonra söylenir.\n"
+"- Bir mesajda Ctrl+C, 5.5.6 ile 5.8.7 arasındaki gibi yeniden Unigram'a bırakıldı: Unigram mesajı biçimlendirmesiyle, metninin yalnızca seçili kısmını veya seçim modunda seçilen tüm mesajları kopyalar ve bunu kendisi duyurur. Bir mesajdaki bağlantıda Ctrl+C yine bağlantıyı kopyalar. 6.0.0, UnigramPlus'ın yalnızca odaktaki mesajın düz metnini kopyalayan kendi kopyalama özelliğini geri getirmişti.\n"
+"- Bir mesajı bağlam menüsü üzerinden kopyalayan Ctrl+Shift+C kaldırıldı, çünkü Unigram'ın Ctrl+C'si biçimlendirmeyi zaten korur.\n"
+"- Çeviriler güncellendi; buna Kostya Gladkiy'nin 6.1.5'ten sonra yaptığı güncellemeler de dahildir. Çince bu çatalın çevirilerini korur. Birkaç dilde sohbet listesindeki sessiz ve sabitlenmiş gibi sohbet durumları artık Unigram'ın kendi sözcükleriyle aynı olduğundan UnigramPlus ayarları bunları atlayabilir."
 
 msgid "Behavior added after version 6.1.5 (uncheck an item to use the version 6.1.5 behavior)"
 msgstr "6.1.5 sürümünden sonra eklenen davranışlar (6.1.5 sürümünün davranışını kullanmak için bir öğenin işaretini kaldırın)"
@@ -1154,6 +1143,25 @@ msgstr "Bir grup veya kanal profilinde, adın ötesine Tab ile geçerken \"Ident
 
 msgid "Do not announce \"list\" before a message when moving through a chat with the arrow keys. When unchecked, version 6.1.5 behavior is used and NVDA announces the message list as usual"
 msgstr "Bir sohbette ok tuşlarıyla gezinirken mesajdan önce \"liste\" duyurma. İşaretlenmediğinde sürüm 6.1.5 davranışı kullanılır ve NVDA mesaj listesini her zamanki gibi duyurur"
+
+#~ msgid ""
+#~ "- Based on Kostya Gladkiy's UnigramPlus 6.1.5. The features of this fork's 6.0.1beta1 are kept; where both changed the same thing, the code of 6.1.5 is used, except that Ctrl+R and Ctrl+D stay Unigram's own, as in 6.0.1beta1.\n"
+#~ "- New from 6.1.0 to 6.1.5: messages that Unigram shows before naming them, or outside the message list, are recognized, so the message shortcuts such as Alt+W work on them; in a message with several songs or files, Space on the one chosen with the arrows keeps the focus on the message; and the UnigramPlus settings open properly whatever was saved. The typing sound is now that of 6.1.0, which also plays in a chat opened from the chat list with Enter and stops when Unigram is closed.\n"
+#~ "- In the UnigramPlus settings, the group of behavior added after version 5.4 is now the group of behavior added after version 6.1.5: what this fork adds to 6.1.5, where unchecking an item gives the 6.1.5 behavior. Moving the focus to the chat list at startup, the end-of-chat sound and message headers after the content are in it too; the typing sound, which 6.1.5 also has, stays with the other settings.\n"
+#~ "- \"Reply\" and \"Editing\" are always announced in the message edit field, as in 6.1.5, so their setting is gone.\n"
+#~ "- Alt+C no longer looks for the text of rich messages, which Unigram already reads on the message itself; it shows the message text as in 6.1.5, and its setting is gone.\n"
+#~ "- If UnigramPlus 6.1.1 to 6.1.5 changed a saved Chinese, Portuguese or Slovak in \"Interface language in Unigram\", it is set back: to the Chinese or Portuguese that NVDA uses, else Chinese (Traditional) or Portuguese (Brazil), and to Slovak. Those versions also changed the progress bar notification level and the up arrow action in the message edit field if they were set to choices only this fork has, so check them.\n"
+#~ "- A canceled voice message recording is left to Unigram, which says so itself: UnigramPlus no longer says \"Record sent\" or plays its sound when a message from someone else arrived during the recording.\n"
+#~ "- Updated translations."
+#~ msgstr ""
+#~ "- Kostya Gladkiy'nin UnigramPlus 6.1.5 sürümüne dayanır. Bu çatalın 6.0.1beta1 sürümündeki özellikler korunur; iki sürümün aynı şeyi değiştirdiği yerlerde 6.1.5'in kodu kullanılır, ancak Ctrl+R ve Ctrl+D, 6.0.1beta1'deki gibi Unigram'a bırakılmaya devam eder.\n"
+#~ "- 6.1.0 ile 6.1.5 arasından yeni: Unigram'ın ad vermeden önce veya mesaj listesinin dışında gösterdiği mesajlar tanınır, böylece Alt+W gibi mesaj kısayolları bunlarda çalışır; birkaç şarkı veya dosya içeren bir mesajda, oklarla seçilen öğede Boşluk odağı mesajda tutar; ve UnigramPlus ayarları kayıtlı değer ne olursa olsun düzgün açılır. Yazma sesi artık 6.1.0'ınkidir; sohbet listesinden Enter ile açılan bir sohbette de çalar ve Unigram kapatıldığında durur.\n"
+#~ "- UnigramPlus ayarlarında, 5.4 sürümünden sonra eklenen davranışlar grubu artık 6.1.5 sürümünden sonra eklenen davranışlar grubudur: bu çatalın 6.1.5'e eklediği şeyler; bir öğenin işaretini kaldırmak 6.1.5 davranışını verir. Başlangıçta odağı sohbet listesine taşıma, sohbet sonu sesi ve mesaj başlıklarını içerikten sonra seslendirme de artık bu gruptadır; 6.1.5'te de bulunan yazma sesi diğer ayarlarla birlikte kalır.\n"
+#~ "- \"Yanıt\" ve \"Düzenleme\", 6.1.5'teki gibi mesaj düzenleme alanında her zaman duyurulur, bu yüzden ayarları kaldırıldı.\n"
+#~ "- Alt+C artık zengin mesajların metnini aramıyor, çünkü Unigram bunu mesajın kendisinde zaten okuyor; mesaj metnini 6.1.5'teki gibi gösterir ve ayarı kaldırıldı.\n"
+#~ "- UnigramPlus 6.1.1 ile 6.1.5 arası \"Unigram arayüz dili\" ayarında kayıtlı Çince, Portekizce veya Slovakçayı değiştirdiyse geri alınır: NVDA'nın kullandığı Çince veya Portekizceye, aksi halde Çince (Geleneksel) veya Portekizce (Brezilya) seçeneğine ve Slovakçaya. Bu sürümler, yalnızca bu çatalda bulunan seçeneklere ayarlanmışlarsa ilerleme çubuğu bildirim düzeyini ve mesaj düzenleme alanındaki yukarı ok eylemini de değiştirdi; bu yüzden bunları kontrol edin.\n"
+#~ "- Sesli mesaj kaydının iptali, bunu kendisi duyuran Unigram'a bırakıldı: Kayıt sırasında başka birinden mesaj geldiğinde UnigramPlus artık \"Sesli mesaj gönderildi\" demiyor ve gönderme sesini çalmıyor.\n"
+#~ "- Çeviriler güncellendi."
 
 #~ msgid "Inline results not found"
 #~ msgstr "Satır içi sonuçlar bulunamadı"
@@ -1425,9 +1433,9 @@ msgstr "Kısayol listeleri mevcut Unigram kaynak koduna göre güncellendi ve Un
 #~ "- Updated translations."
 #~ msgstr ""
 #~ "- Kostya Gladkiy'nin UnigramPlus 6.0.0 sürümüne dayanır. Bu çatalın 5.5 ile 5.8.7 arasındaki sürümlerde eklediği özellikler ve ayarları korunur; iki sürümün aynı sorunu düzelttiği yerlerde 6.0.0'ın kodu kullanılır.\n"
-#~ "- 6.0.0'dan yeni: UnigramPlus ayarlarındaki \"Sohbet listesinde duyur\", sohbet listesinde sessize alınmış ve sabitlenmiş sohbetlerin, Premium ve doğrulanmış hesapların ve çevrimiçi durumunun duyurulup duyurulmayacağını seçer; Alt+Yukarı Ok ve Alt+Aşağı Ok geçtikleri sohbeti duyurur; bir kanal mesajının yorumları kapatıldıktan sonra odak o mesaja döner; Boşluk, dosya listelerinde bir dosyayı açar veya indirir; ve Boşnakça çeviri.\n"
+#~ "- 6.0.0'dan yeni: UnigramPlus ayarlarındaki \"Sohbet listesinde seslendir\", sohbet listesinde sessize alınmış ve sabitlenmiş sohbetlerin, Premium ve doğrulanmış hesapların ve çevrimiçi durumunun duyurulup duyurulmayacağını seçer; Alt+Yukarı Ok ve Alt+Aşağı Ok geçtikleri sohbeti duyurur; bir kanal mesajının yorumları kapatıldıktan sonra odak o mesaja döner; Boşluk, dosya listelerinde bir dosyayı açar veya indirir; ve Boşnakça çeviri.\n"
 #~ "- Alt+P (ses oynatıcıyı oynat veya duraklat), Alt+E (kapat) ve Alt+End (sohbetin sonuna git) yeniden çalışıyor, Alt+O Diğer seçenekler düğmesine basar, Ctrl+S bir mesajın dosyasını kaydeder ve Ctrl+Shift+C bir mesajı biçimlendirmesiyle kopyalar.\n"
-#~ "- 6.0.0'ın kodunda düzeltildi: Ctrl+R ve Ctrl+D, 5.8.7'deki gibi yeniden Unigram'a bırakıldı, çünkü Ctrl+R'si Unigram 13.3'te kayıt başlatmıyordu, Ctrl+D'si ise bir yanıtı veya düzenlemeyi de iptal ediyordu (bunu Escape yapar) ve iki kez basıldığında sesli mesaj kaydı bildirimini değiştiriyordu; Ctrl+Shift+C, Unigram 11.13.2 ve sonrasının yeni bir simgeyle gösterdiği Kopyala komutunu bulur; yalnızca simge gösteren düğmeler yeniden ad alır; ve arayüz dili \"Çince (Geleneksel)\" olduğunda mesajlar yeniden tanınır. Adında bir durum da olan bir sözcük, örneğin \"Sabitlenmiş\" geçen sohbet bu sözcüğü korur ve UnigramPlus ayarlarındaki İptal artık \"Sohbet listesinde duyur\" değişikliklerini de geri alır.\n"
+#~ "- 6.0.0'ın kodunda düzeltildi: Ctrl+R ve Ctrl+D, 5.8.7'deki gibi yeniden Unigram'a bırakıldı, çünkü Ctrl+R'si Unigram 13.3'te kayıt başlatmıyordu, Ctrl+D'si ise bir yanıtı veya düzenlemeyi de iptal ediyordu (bunu Escape yapar) ve iki kez basıldığında sesli mesaj kaydı bildirimini değiştiriyordu; Ctrl+Shift+C, Unigram 11.13.2 ve sonrasının yeni bir simgeyle gösterdiği Kopyala komutunu bulur; yalnızca simge gösteren düğmeler yeniden ad alır; ve arayüz dili \"Çince (Geleneksel)\" olduğunda mesajlar yeniden tanınır. Adında bir durum da olan bir sözcük, örneğin \"Sabitlendi\" geçen sohbet bu sözcüğü korur ve UnigramPlus ayarlarındaki İptal artık \"Sohbet listesinde seslendir\" değişikliklerini de geri alır.\n"
 #~ "- Telegram Desktop'ta, kuruluysa Telegram Desktop eklentisi kullanılır; değilse Alt+1, Alt+2 ve Alt+D sohbetlere, mesajlara ve mesaj alanına götürür.\n"
 #~ "- Bir sohbet klasörünün okunmamış sayısı her zaman duyurulur ve arama düğmeleri kendi durumlarını duyurur, bu yüzden bunlar için olan iki ayar kaldırıldı. Alt+2 artık önce Unigram'ın En alta git düğmesine basmıyor ve Unigram 13.0 ile 13.2 arasında Boşluk artık sesli mesajları oynatmıyor; Unigram 13.3 bunları kendisi oynatır.\n"
 #~ "- Çeviriler güncellendi."

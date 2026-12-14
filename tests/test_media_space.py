@@ -148,7 +148,7 @@ def _album_item_name():
 		if isinstance(node, ast.ClassDef) and node.name == "Message_list_item"
 	)
 	nodes = [node for node in cls.body if isinstance(node, ast.FunctionDef) and node.name == "_album_item_name"]
-	namespace = _load_functions(["_relative"], {"_": lambda text: f"[{text}]"})
+	namespace = _load_functions(["_relative", "_file_title_text"], {"_": lambda text: f"[{text}]"})
 	return _exec(nodes, namespace)["_album_item_name"]
 
 

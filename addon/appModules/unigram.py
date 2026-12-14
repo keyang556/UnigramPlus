@@ -34,7 +34,7 @@ from .data import *
 from .unigramplus_text_window import TextWindow
 from .cnf import conf, lang
 from .readme_shortcuts import extractShortcutText  # noqa: E402
-from .message_header import message_content_anchor, move_message_header_after_content  # noqa: E402
+from .message_header import message_content_anchor, move_message_header_after_content, move_profile_header_after_content  # noqa: E402
 from .voice_recording import (  # noqa: E402
     VoiceRecordingOutcome,
     VoiceRecordingState,
@@ -438,6 +438,36 @@ def _album_item_has_title(item):
         except Exception:
             pass
     return False
+
+
+def _file_title_text(title):
+    """A "Title" text with the file extension Unigram shows beside it.
+
+    SharedFileCell (the files of a chat's profile), DocumentContent and AudioContent split a file
+    name at its last dot: "jfw_vlc." in Title and "exe" in a "TitleTrim" text right after it, so
+    that a long name is cut before the extension. Title alone loses the extension (6.1.6beta2)."""
+    try:
+        text = title.name or ""
+    except Exception:
+        return ""
+    trim = _relative(title, "next")
+    if text and getattr(trim, "UIAAutomationId", "") == "TitleTrim":
+        try:
+            text += trim.name or ""
+        except Exception:
+            pass
+    return text
+
+
+# A list item that Unigram does not name itself is named after its data object: .NET Native's
+# "EETypeRva…", a class name, or a TDLib dump such as "forumTopic {" or "premiumFeature… {".
+_RAW_ITEM_NAME = re.compile(r"^(?:EETypeRva|(?:Telegram|Unigram)\.[\w.`]+$|[a-z][A-Za-z0-9]* \{)")
+
+
+def _is_raw_item_name(name):
+    """Whether a list item has no name of its own (empty, or the name of its data object)."""
+    name = (name or "").strip()
+    return not name or bool(_RAW_ITEM_NAME.match(name))
 
 
 def _is_inside(obj, ancestor, max_depth=4):
@@ -1316,7 +1346,7 @@ class Message_list_item(ListItem):
             except Exception: pass
         for item in parts:
             try:
-                if item.UIAAutomationId == "Title" and item.name: return item.name
+                if item.UIAAutomationId == "Title" and item.name: return _file_title_text(item)
             except Exception: pass
         if first_child_id == "Button":
             ids = {getattr(item, "UIAAutomationId", "") for item in parts}
@@ -3072,7 +3102,13 @@ class AppModule(appModuleHandler.AppModule):
         # TRANSLATORS: Message spoken when button is not found
         message(_("Button not found"))
 
-    # Copy current message to clipboard - IMPROVED IMPLEMENTATION
+    # Copy the focused link to the clipboard. For anything else Unigram's own Ctrl+C is used, as
+    # in 5.5.6 to 5.8.7, so the shortcut is never handled twice. Unigram's ChatView copies the
+    # focused message with its formatting (only the selected part of its text, if any), the
+    # messages picked in selection mode, a rich message or a contact's number, and says "Text
+    # copied" itself; it does nothing while the focus is on a link. 6.0.0 brought back the add-on's
+    # own plain-text copy of the whole message and Ctrl+Shift+C, which copied through the
+    # message's context menu; both are gone again (6.1.6beta2).
     @script(
         # TRANSLATORS: Input help message for copying messages or links
         description=_("Copy the message if it contains text. If the focus is on a link, the link will be copied"),
@@ -3080,41 +3116,18 @@ class AppModule(appModuleHandler.AppModule):
     )
     def script_copyMessage(self, gesture):
         obj = api.getFocusObject()
-        
-        # If focus is on a link inside a message
-        if getattr(_relative(obj, "parent"), "UIAAutomationId", "") in ("Message", "TextBlock"):
-            textMessage = obj.name
+        if getattr(_relative(obj, "parent"), "UIAAutomationId", "") not in ("Message", "TextBlock"):
+            # Not on a link: Unigram copies, so it is not done twice
+            gesture.send()
+            return
+        textMessage = obj.name
+        if textMessage:
             api.copyToClip(textMessage.strip())
             # TRANSLATORS: Message spoken when link is copied
             message(_("Link copied"))
-            return
-            
-        # If focus is on a message
-        if self.is_message_object(obj):
-            text = _message_text(obj)
-            if not text:
-                # TRANSLATORS: Message spoken when message doesn't contain text
-                message(_("This message does not contain text"))
-                return
-
-            # Copy to clipboard
-            api.copyToClip(text)
-            # TRANSLATORS: Message spoken when message is copied
-            message(_("Message copied"))
-            return
-            
-        # Default behavior for other cases
-        gesture.send()
-
-    # Copy message via context menu
-    @script(
-        # TRANSLATORS: Input help message for copying messages with formatting
-        description=_("Copy messages with formatting preserved"),
-        gesture="kb:control+shift+C"
-    )
-    def script_copy(self, gesture):
-        # Unigram 11.13.2 and later show Copy with Icons.Copy, before it Icons.DocumentCopy
-        self.activate_option_for_menu((icons_from_context_menu["copy"], icons_from_context_menu["copy_before_11_13_2"]), "Messages")
+        else:
+            # TRANSLATORS: Message spoken when message doesn't contain text
+            message(_("This message does not contain text"))
 
     # Press the "More options" button in an open chat
     @script(
@@ -3881,19 +3894,68 @@ class AppModule(appModuleHandler.AppModule):
         # Prvo pokušaj pronaći direktne child elemente
         for child in obj.children:
             if child.UIAAutomationId == "Title":
-                title = child.name
+                # With the file extension, which Unigram puts in a TitleTrim beside it
+                title = _file_title_text(child)
             elif child.UIAAutomationId == "Subtitle":
                 subtitle = child.name
-        
+
         # If not found among direct children, search the whole subtree (the first element with a non-empty name)
         if not title:
             element = find_descendant_by_automation_id(obj, "Title", non_empty_name=True)
-            if element: title = element.name
+            if element: title = _file_title_text(element)
         if not subtitle:
             element = find_descendant_by_automation_id(obj, "Subtitle", non_empty_name=True)
             if element: subtitle = element.name
-        
+
         return title, subtitle
+
+    def _profile_media_content_anchor(self, obj):
+        """The file or song title in a row of a chat profile's Files or Music tab, for Alt+[ to move
+        the sender after it (5.6.2, lost in the 6.1.6beta1 merge); "" or None for other rows."""
+        try:
+            if obj.parent.UIAAutomationId != "ScrollingHost":
+                return None
+        except Exception:
+            return None
+        inside_profile_context = False
+        ancestor = obj.parent
+        for _depth in range(10):
+            if not ancestor:
+                break
+            try:
+                class_name = str(getattr(ancestor, "UIAClassName", "") or "").casefold()
+                automation_id = str(getattr(ancestor, "UIAAutomationId", "") or "").casefold()
+                if "profile" in class_name or automation_id in ("profile", "profilepage"):
+                    inside_profile_context = True
+                    break
+                parent = ancestor.parent
+            except Exception:
+                break
+            if not parent or parent is ancestor:
+                break
+            ancestor = parent
+        if not inside_profile_context:
+            # UnigramPlusRussianMod's profile-media signature: a Title in the surrounding profile
+            # tab and a VerticalScrollBar right after its ScrollingHost. XAML page class names are
+            # not UIA ancestors in every Unigram and NVDA version.
+            try:
+                tab_title = obj.parent.parent.firstChild.next.next
+                scrollbar = obj.parent.next
+                inside_profile_context = (
+                    tab_title.UIAAutomationId == "Title"
+                    and scrollbar.UIAAutomationId == "VerticalScrollBar"
+                )
+            except Exception:
+                pass
+        if not inside_profile_context:
+            return None
+        # The shared file/song cell's signature, since search and settings lists are ScrollingHosts too
+        title = find_descendant_by_automation_id(obj, "Title", non_empty_name=True)
+        subtitle = find_descendant_by_automation_id(obj, "Subtitle")
+        file_button = find_descendant_by_automation_id(obj, "Download") or find_descendant_by_automation_id(obj, "Button")
+        if not title or not subtitle or not file_button:
+            return None
+        return _file_title_text(title)
 
     def get_caret_position(self):
         """Dohvati trenutnu poziciju kursora u tekstualnom objektu"""
@@ -4084,23 +4146,34 @@ class AppModule(appModuleHandler.AppModule):
                 # A raw TDLib dump of a forum topic, also in the 12.x topic list, which is a ScrollingHost (from PR #18)
                 obj.name = self._format_forum_topic_name(obj)
             elif obj.parent.UIAAutomationId == "ScrollingHost":
-                # Ovo su stavke u postavkama, uključujući Telegram Premium
-                # Pronađi Title i Subtitle elemente (slično kao u whatsapp.py za vrijeme)
-                title, subtitle = self.find_title_and_subtitle_elements(obj)
-                
-                if title and subtitle:
-                    # Ako imamo oba, spojimo ih
-                    obj.name = f"{title}: {subtitle}"
-                elif title:
-                    obj.name = title
-                elif subtitle:
-                    obj.name = subtitle
-                elif obj.name == "" and obj.childCount != 0:
-                    for item in obj.children: obj.name+=item.name
-                elif obj.name.startswith("inlineQueryResult"):
-                    # Processing inline results
-                    name = [item.name for item in obj.children if item.name != ""]
-                    obj.name = ". ".join(name)
+                if not _is_raw_item_name(obj.name):
+                    # Unigram named the item itself, so its name is kept, as up to 5.8.7: a file in
+                    # a chat profile's Files tab says "You: jfw_vlc.exe, caption, 132.7 KB", and a
+                    # Premium feature "title: subtitle" (Unigram 12.10.3). 6.0.0 replaced every name
+                    # here with "Title: Subtitle", which lost the file's extension, sender and caption.
+                    if conf.get("messageHeaderAtTheEnd"):
+                        # Alt+[ also puts the sender of a shared file or song after it (5.6.2)
+                        content_anchor = self._profile_media_content_anchor(obj)
+                        if content_anchor:
+                            obj.name = move_profile_header_after_content(obj.name, content_anchor)
+                else:
+                    # Ovo su stavke u postavkama, uključujući Telegram Premium
+                    # Pronađi Title i Subtitle elemente (slično kao u whatsapp.py za vrijeme)
+                    title, subtitle = self.find_title_and_subtitle_elements(obj)
+
+                    if title and subtitle:
+                        # Ako imamo oba, spojimo ih
+                        obj.name = f"{title}: {subtitle}"
+                    elif title:
+                        obj.name = title
+                    elif subtitle:
+                        obj.name = subtitle
+                    elif obj.name == "" and obj.childCount != 0:
+                        for item in obj.children: obj.name+=item.name
+                    elif obj.name.startswith("inlineQueryResult"):
+                        # Processing inline results
+                        name = [item.name for item in obj.children if item.name != ""]
+                        obj.name = ". ".join(name)
             elif obj.name == "Unigram.ViewModels.MessageViewModel": obj.name = obj.firstChild.name
             elif obj.name.startswith("EETypeRva"): 
                 # Ovo su također Premium stavke, ali možda nemaju Title/Subtitle strukturu

@@ -47,8 +47,8 @@ I zapamtite da su svi koji su pročitali ovaj red mislili da će netko sigurno p
 | **Ctrl+Alt+Home** | Unigram (nedokumentirano) | Prvi razgovor |
 | **Ctrl+Alt+End** | Unigram (nedokumentirano) | Posljednji razgovor |
 | **Ctrl+Alt+Up/Down** | UnigramPlus | Premješta se na sljedeći ili prethodni razgovor s nepročitanim spominjanjima |
-| **ALT+Down Arrow** | UnigramPlus | Otvara sljedeći razgovor na popisu |
-| **ALT+Up Arrow** | UnigramPlus | Otvara prethodni razgovor na popisu |
+| **ALT+Down Arrow** | UnigramPlus | Prelazi na sljedeći razgovor na popisu |
+| **ALT+Up Arrow** | UnigramPlus | Prelazi na prethodni razgovor na popisu |
 | **ALT+1** | UnigramPlus | Premješta fokus na popis razgovora |
 | **ALT+2** | UnigramPlus | Premješta fokus na posljednju poruku u otvorenom razgovoru |
 | **ALT+End** | UnigramPlus | Idi do kraja |
@@ -114,7 +114,6 @@ I zapamtite da su svi koji su pročitali ovaj red mislili da će netko sigurno p
 |---|---|---|
 | **Space** | UnigramPlus | Play or stop the focused voice or video message, or open media attached to the message |
 | **Ctrl+C** | UnigramPlus | Kopira poruku ako sadrži tekst. Ako je fokus na poveznici, poveznica će se kopirati |
-| **Ctrl+Shift+C** | UnigramPlus | Kopira poruke uz očuvano oblikovanje |
 | **ALT+Q** | UnigramPlus | Pritišće gumb "Trenutni prikaz", ako je uključen u trenutnu poruku |
 | **ALT+Delete** | UnigramPlus | Briše poruku ili razgovor |
 | **Shift+Delete** | UnigramPlus | Briše poruku ili razgovor za obje strane |
@@ -180,7 +179,7 @@ I zapamtite da su svi koji su pročitali ovaj red mislili da će netko sigurno p
 | **ALT+Shift+C** | UnigramPlus | Poziva ako je u pitanju kontakt ili se pridružuje glasovnom razgovoru ako je u pitanju grupa |
 | **ALT+Shift+V** | UnigramPlus | Pritišće gumb za videopoziv |
 | **ALT+Y** | UnigramPlus | Prihvaća poziv |
-| **ALT+N** | UnigramPlus | Pritišće "Odbij poziv" ako postoji dolazni poziv, gumb "Završi poziv" ako je poziv u tijeku ili napušta glasovni razgovor ako je aktivan. |
+| **ALT+N** | UnigramPlus | Pritišće gumb "Odbij poziv" ako postoji dolazni poziv, gumb "Završi poziv" ako je poziv u tijeku ili napušta glasovni razgovor ako je aktivan. |
 | **ALT+A** | UnigramPlus | Pritišće gumb "Uključi/isključi mikrofon" |
 | **ALT+V** | UnigramPlus | Pritišće gumb "Omogući/onemogući kameru" |
 
@@ -199,7 +198,7 @@ I zapamtite da su svi koji su pročitali ovaj red mislili da će netko sigurno p
 | **ALT+T** | UnigramPlus | Najavljuje naziv i status otvorenog razgovora |
 | **NVDA+Alt+V** | UnigramPlus | Otvori podatke o verziji programa Unigram i dodatka UnigramPlus u prozoru samo za čitanje |
 | **ALT+M** | UnigramPlus | Otvara navigacijski izbornik |
-| **ALT+O** | UnigramPlus | Pritišće gumb "Više mogućnosti" u otvorenom razgovoru, glasovnom razgovoru ili prozoru poziva |
+| **ALT+O** | UnigramPlus | Pritišće gumb "Više opcija" u otvorenom razgovoru, glasovnom razgovoru ili prozoru poziva |
 | **ALT+Shift+M** | UnigramPlus | Otvara postavke Unigrama |
 | **ALT+Shift+P** | UnigramPlus | Otvara profil trenutnog razgovora |
 | **ALT+L** | UnigramPlus | Omogućava automatsko čitanje novih poruka u trenutnom razgovoru |
@@ -210,6 +209,13 @@ I zapamtite da su svi koji su pročitali ovaj red mislili da će netko sigurno p
 <!-- shortcut-table-end -->
 
 ##Popis promjena:
+
+### Verzija 6.1.6beta2
+
+* Na kartici Datoteke u profilu razgovora datoteke se ponovno najavljuju onako kako ih Unigram imenuje, s ekstenzijom, pošiljateljem i opisom, kao u verziji 5.8.7; od verzije 6.0.0 UnigramPlus je izgovarao samo naziv do ekstenzije, veličinu i datum. U poruci s više datoteka i datoteka odabrana strelicama lijevo i desno uključuje svoju ekstenziju, a sa zaglavljima poruka nakon sadržaja (Alt+[) pošiljatelj dijeljene datoteke ili pjesme ponovno se izgovara nakon nje.
+* Ctrl+C na poruci ponovno je prepušten Unigramu, kao od verzije 5.5.6 do 5.8.7: Unigram kopira poruku s njezinim oblikovanjem, samo označeni dio njezina teksta ili sve poruke odabrane u načinu odabira te to sam najavljuje. Na poveznici u poruci Ctrl+C i dalje kopira poveznicu. Verzija 6.0.0 vratila je vlastito kopiranje dodatka UnigramPlus, koje je kopiralo samo običan tekst poruke u fokusu.
+* Uklonjen je Ctrl+Shift+C, koji je kopirao poruku putem njezina kontekstnog izbornika, jer Unigramov Ctrl+C već zadržava oblikovanje.
+* Ažurirani prijevodi, uključujući ažuriranja koja je Kostya Gladkiy napravio nakon verzije 6.1.5; kineski zadržava prijevode ovog ogranka. U nekoliko jezika statusi razgovora na popisu razgovora, poput utišano i prikvačeno, sada odgovaraju Unigramovim riječima, kako bi ih postavke dodatka UnigramPlus mogle izostaviti.
 
 ### Verzija 6.1.6beta1
 
@@ -225,9 +231,9 @@ I zapamtite da su svi koji su pročitali ovaj red mislili da će netko sigurno p
 ### Verzija 6.0.1beta1
 
 * Temelji se na dodatku UnigramPlus 6.0.0, čiji je autor Kostya Gladkiy. Značajke koje je ovaj ogranak dodao u verzijama od 5.5 do 5.8.7 i njihove postavke zadržane su; gdje su obje verzije ispravile isti problem, koristi se kod verzije 6.0.0.
-* Novo iz verzije 6.0.0: "Najavljuj na popisu razgovora" u postavkama UnigramPlusa, gdje se bira hoće li se na popisu razgovora najavljivati utišani i prikvačeni razgovori, Premium i potvrđeni računi te status na mreži; Alt+strelica gore i Alt+strelica dolje najavljuju razgovor na koji prebacuju; fokus se vraća na poruku kanala nakon zatvaranja njezinih komentara; razmaknica otvara ili preuzima datoteku na popisima datoteka; te bosanski prijevod.
+* Novo iz verzije 6.0.0: "Na popisu razgovora najavljuj" u postavkama UnigramPlusa, gdje se bira hoće li se na popisu razgovora najavljivati utišani i prikvačeni razgovori, Premium i potvrđeni računi te status na mreži; Alt+strelica gore i Alt+strelica dolje najavljuju razgovor na koji prebacuju; fokus se vraća na poruku kanala nakon zatvaranja njezinih komentara; razmaknica otvara ili preuzima datoteku na popisima datoteka; te bosanski prijevod.
 * Alt+P (reprodukcija ili pauza audioreproduktora), Alt+E (zatvaranje) i Alt+End (odlazak na kraj razgovora) ponovno rade, Alt+O pritišće gumb Više mogućnosti, Ctrl+S sprema datoteku poruke, a Ctrl+Shift+C kopira poruku s oblikovanjem.
-* Ispravljeno u kodu verzije 6.0.0: Ctrl+R i Ctrl+D ponovno su prepušteni Unigramu, kao u verziji 5.8.7, jer njegov Ctrl+R u Unigramu 13.3 nije pokretao snimanje, a njegov Ctrl+D poništavao je i odgovor ili uređivanje (to radi Escape) te dvostrukim pritiskom mijenjao obavijest pri snimanju glasovne poruke; Ctrl+Shift+C pronalazi naredbu Kopiraj, koju Unigram 11.13.2 i noviji prikazuju s novom ikonom; gumbi koji prikazuju samo ikonu ponovno imaju naziv; a poruke se ponovno prepoznaju uz "kineski (tradicionalni)" kao jezik sučelja. Razgovor čiji naziv sadrži riječ koja je ujedno i oznaka stanja, poput "Prikvačeno", zadržava tu riječ, a Odustani u postavkama UnigramPlusa sada poništava i promjene u "Najavljuj na popisu razgovora".
+* Ispravljeno u kodu verzije 6.0.0: Ctrl+R i Ctrl+D ponovno su prepušteni Unigramu, kao u verziji 5.8.7, jer njegov Ctrl+R u Unigramu 13.3 nije pokretao snimanje, a njegov Ctrl+D poništavao je i odgovor ili uređivanje (to radi Escape) te dvostrukim pritiskom mijenjao obavijest pri snimanju glasovne poruke; Ctrl+Shift+C pronalazi naredbu Kopiraj, koju Unigram 11.13.2 i noviji prikazuju s novom ikonom; gumbi koji prikazuju samo ikonu ponovno imaju naziv; a poruke se ponovno prepoznaju uz "kineski (tradicionalni)" kao jezik sučelja. Razgovor čiji naziv sadrži riječ koja je ujedno i oznaka stanja, poput "Prikvačeno", zadržava tu riječ, a Odustani u postavkama UnigramPlusa sada poništava i promjene u "Na popisu razgovora najavljuj".
 * U Telegram Desktopu koristi se dodatak Telegram Desktop kada je instaliran; inače Alt+1, Alt+2 i Alt+D premještaju na razgovore, poruke i polje za poruku.
 * Broj nepročitanih u mapi razgovora uvijek se najavljuje, a gumbi poziva najavljuju vlastito stanje, pa su dvije postavke za njih uklonjene. Alt+2 više ne pritišće najprije Unigramov gumb Idi na dno, a u Unigramu od 13.0 do 13.2 razmaknica više ne reproducira glasovne poruke, koje Unigram 13.3 reproducira sam.
 * Ažurirani prijevodi.

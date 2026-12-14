@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: UnigramPlus 6.1.6beta1\n"
+"Project-Id-Version: UnigramPlus 6.1.6beta2\n"
 "POT-Creation-Date: 2023-12-15 11:58+0200\n"
 "PO-Revision-Date: 2023-12-15 12:00+0200\n"
 "Last-Translator: \n"
@@ -846,7 +846,7 @@ msgstr "Вікна з даними для трансляції не знайде
 
 #: appModules/unigram.py:1319
 msgid "%url and %key copied to clipboard"
-msgstr "%url і %ключ скопійовано до буферу обміну"
+msgstr "%url і %key скопійовано до буферу обміну"
 
 #: appModules/unigram.py:1379
 msgid "Right answer"
@@ -964,67 +964,73 @@ msgid "Rewind voice message"
 msgstr "Перемотати голосове повідомлення назад"
 
 msgid "Announce on chat list:"
-msgstr "Озвучувати у списку чатів:"
+msgstr "Озвучувати в списку чатів:"
 
 msgid "Announce the roles such as \"Administrator\" and \"Owner\" on messages in communities"
-msgstr "Озвучувати фразу «Адміністратор» та фразу «Власник» у повідомленнях спільнот"
+msgstr ""
+"Озвучувати ролі, як-от «Адміністратор» і «Власник», у повідомленнях спільнот"
 
 msgid "Announcement of message time and reactions is disabled."
-msgstr "Озвучення часу повідомлення та реакцій вимкнено."
+msgstr "Озвучення часу повідомлень і реакцій вимкнено."
 
 msgid "Announcement of message time and reactions is enabled."
-msgstr "Озвучення часу повідомлення та реакцій увімкнено."
+msgstr "Озвучення часу повідомлень і реакцій увімкнено."
 
 msgid "Fast forwards voice message"
-msgstr "Перемотати голосове повідомлення вперед"
+msgstr "Перемотує голосове повідомлення вперед"
 
 msgid "Media"
 msgstr "Медіа"
 
 msgid "Muted"
-msgstr "Без звуку"
+msgstr "Сповіщення вимкнено"
 
 msgid "Muted chat"
 msgstr "Чат без звуку"
 
 msgid "Navigate to next chat in the list"
-msgstr "Перейти до наступного чату у списку"
+msgstr "Перейти до наступного чату в списку"
 
 msgid "Navigate to previous chat in the list"
-msgstr "Перейти до попереднього чату у списку"
+msgstr "Перейти до попереднього чату в списку"
 
 msgid "Online status"
-msgstr "Статус «у мережі»"
+msgstr "Статус «в мережі»"
 
 msgid "Pinned"
-msgstr "Закріплено"
+msgstr "Прикріплений"
 
 msgid "Pinned chat"
 msgstr "Закріплений чат"
 
 msgid "Premium account"
-msgstr "Premium-акаунт"
+msgstr "Акаунт Premium"
 
 msgid "Press \"Decline call\" button if there is an incoming call, \"End call\" button if a call is in progress or leave voice chat if it is active."
-msgstr "Натиснути кнопку \"відхилити виклик\" , Якщо є вхідний дзвінок, кнопку \"завершити виклик\" , якщо виклик виконується, або покинути голосовий чат, якщо він активний."
+msgstr ""
+"Натиснути кнопку «Відхилити виклик», якщо є вхідний дзвінок, кнопку "
+"«Завершити виклик», якщо триває дзвінок, або покинути голосовий чат, якщо "
+"він активний."
 
 msgid "Repeat"
 msgstr "Повторювати"
 
 msgid "Rewinds voice message"
-msgstr "Перемотати голосове повідомлення назад"
+msgstr "Перемотує голосове повідомлення назад"
 
 msgid "Saves file"
 msgstr "Зберігає файл"
 
 msgid "Verified account"
-msgstr "Підтверджений акаунт"
+msgstr "Верифікований акаунт"
 
 msgid "online"
 msgstr "у мережі"
 
 msgid "The new version of UnigramPlus is not compatible with this version of NVDA. Please update NVDA first."
-msgstr "Нова версія UnigramPlus несумісна з цією версією NVDA. Спершу оновіть NVDA."
+msgstr ""
+"Нова версія UnigramPlus несумісна з цією версією NVDA. Спочатку оновіть "
+"NVDA."
 
 msgid "Press \"More Options\" button in an open chat, voice chat, or call window"
 msgstr "Натиснути кнопку «Ще» у відкритому чаті, голосовому чаті або вікні дзвінка"
@@ -1043,23 +1049,15 @@ msgstr "Перемістити фокус до поля введення пов�
 
 #: changelog.py:5
 msgid ""
-"- Based on Kostya Gladkiy's UnigramPlus 6.1.5. The features of this fork's 6.0.1beta1 are kept; where both changed the same thing, the code of 6.1.5 is used, except that Ctrl+R and Ctrl+D stay Unigram's own, as in 6.0.1beta1.\n"
-"- New from 6.1.0 to 6.1.5: messages that Unigram shows before naming them, or outside the message list, are recognized, so the message shortcuts such as Alt+W work on them; in a message with several songs or files, Space on the one chosen with the arrows keeps the focus on the message; and the UnigramPlus settings open properly whatever was saved. The typing sound is now that of 6.1.0, which also plays in a chat opened from the chat list with Enter and stops when Unigram is closed.\n"
-"- In the UnigramPlus settings, the group of behavior added after version 5.4 is now the group of behavior added after version 6.1.5: what this fork adds to 6.1.5, where unchecking an item gives the 6.1.5 behavior. Moving the focus to the chat list at startup, the end-of-chat sound and message headers after the content are in it too; the typing sound, which 6.1.5 also has, stays with the other settings.\n"
-"- \"Reply\" and \"Editing\" are always announced in the message edit field, as in 6.1.5, so their setting is gone.\n"
-"- Alt+C no longer looks for the text of rich messages, which Unigram already reads on the message itself; it shows the message text as in 6.1.5, and its setting is gone.\n"
-"- If UnigramPlus 6.1.1 to 6.1.5 changed a saved Chinese, Portuguese or Slovak in \"Interface language in Unigram\", it is set back: to the Chinese or Portuguese that NVDA uses, else Chinese (Traditional) or Portuguese (Brazil), and to Slovak. Those versions also changed the progress bar notification level and the up arrow action in the message edit field if they were set to choices only this fork has, so check them.\n"
-"- A canceled voice message recording is left to Unigram, which says so itself: UnigramPlus no longer says \"Record sent\" or plays its sound when a message from someone else arrived during the recording.\n"
-"- Updated translations."
+"- In the Files tab of a chat profile, files are announced again as Unigram names them, with the file extension, the sender and the caption, as in 5.8.7; since 6.0.0 UnigramPlus said only the name up to the extension, the size and the date. In a message with several files, the file chosen with the Left and Right Arrow keys also includes its extension, and with message headers after the content (Alt+[) the sender of a shared file or song is said after it again.\n"
+"- Ctrl+C on a message is left to Unigram again, as in 5.5.6 to 5.8.7: Unigram copies the message with its formatting, only the selected part of its text, or all the messages picked in selection mode, and says so itself. On a link in a message, Ctrl+C still copies the link. 6.0.0 had brought back UnigramPlus's own copy, which copied only the plain text of the focused message.\n"
+"- Removed Ctrl+Shift+C, which copied a message through its context menu, because Unigram's Ctrl+C already keeps the formatting.\n"
+"- Updated translations, including Kostya Gladkiy's updates after 6.1.5; Chinese keeps this fork's translations. In several languages the chat statuses in the chat list, such as muted and pinned, now match Unigram's own words, so that the UnigramPlus settings can leave them out."
 msgstr ""
-"- Заснована на UnigramPlus 6.1.5 від Kostya Gladkiy. Функції версії 6.0.1beta1 цього форка збережено; там, де обидві версії змінили те саме, використано код версії 6.1.5, але Ctrl+R і Ctrl+D і далі залишені Unigram, як у 6.0.1beta1.\n"
-"- Нове з версій від 6.1.0 до 6.1.5: розпізнаються повідомлення, які Unigram показує до того, як дасть їм назву, або поза списком повідомлень, тож на них працюють команди повідомлень, як-от Alt+W; у повідомленні з кількома піснями чи файлами Пробіл на вибраному стрілками елементі залишає фокус на повідомленні; а налаштування UnigramPlus правильно відкриваються за будь-яких збережених значень. Звук набору тексту тепер із версії 6.1.0: він лунає й у чаті, відкритому зі списку чатів клавішею Enter, і стихає, коли Unigram закрито.\n"
-"- У налаштуваннях UnigramPlus група поведінки, доданої після версії 5.4, тепер стала групою поведінки, доданої після версії 6.1.5: те, що цей форк додає до 6.1.5; зняття прапорця з пункту повертає поведінку версії 6.1.5. До неї тепер також входять переміщення фокуса до списку чатів під час запуску, звук наприкінці чату й заголовки повідомлень після вмісту; звук набору тексту, який є і в 6.1.5, залишається серед інших налаштувань.\n"
-"- «Відповідь» і «Редагування» в полі редагування повідомлення оголошуються завжди, як у 6.1.5, тому їхнє налаштування вилучено.\n"
-"- Alt+C більше не шукає текст розширених повідомлень, який Unigram уже читає в самому повідомленні; він показує текст повідомлення, як у 6.1.5, а його налаштування вилучено.\n"
-"- Якщо UnigramPlus від 6.1.1 до 6.1.5 змінив збережену китайську, португальську або словацьку в «Мова інтерфейсу в Unigram», її повернуто: на китайську чи португальську, яку використовує NVDA, інакше на китайську (традиційну) або португальську (Бразилія), і на словацьку. Ці версії також змінили рівень оповіщень індикаторів виконання й дію стрілки вгору в полі редагування повідомлення, якщо вони були встановлені на варіанти, які є лише в цьому форку, тож перевірте їх.\n"
-"- Скасування запису голосового повідомлення залишено Unigram, який сам про це повідомляє: UnigramPlus більше не каже «Запис надіслано» і не відтворює звук надсилання, якщо під час запису надійшло повідомлення від когось іншого.\n"
-"- Оновлено переклади."
+"- На вкладці «Файли» в профілі чату файли знову оголошуються так, як їх називає Unigram, з розширенням, відправником і підписом, як у 5.8.7; починаючи з 6.0.0 UnigramPlus промовляв лише ім'я до розширення, розмір і дату. У повідомленні з кількома файлами файл, вибраний стрілками вліво та вправо, теж містить своє розширення, а із заголовками повідомлень після вмісту (Alt+[) відправник спільного файлу або пісні знову промовляється після нього.\n"
+"- Ctrl+C на повідомленні знову залишено Unigram, як у версіях від 5.5.6 до 5.8.7: Unigram копіює повідомлення з форматуванням, лише виділену частину його тексту або всі повідомлення, вибрані в режимі виділення, і сам про це повідомляє. На посиланні в повідомленні Ctrl+C і далі копіює посилання. Версія 6.0.0 повернула власне копіювання UnigramPlus, яке копіювало лише простий текст повідомлення у фокусі.\n"
+"- Вилучено Ctrl+Shift+C, що копіювало повідомлення через його контекстне меню, бо Ctrl+C в Unigram уже зберігає форматування.\n"
+"- Оновлено переклади, зокрема оновлення, зроблені Kostya Gladkiy після 6.1.5; китайська зберігає переклади цього форка. У кількох мовах статуси чатів у списку чатів, як-от вимкнений звук і закріплення, тепер збігаються зі словами самого Unigram, щоб налаштування UnigramPlus могли їх пропускати."
 
 msgid "Behavior added after version 6.1.5 (uncheck an item to use the version 6.1.5 behavior)"
 msgstr "Поведінка, додана після версії 6.1.5 (зніміть прапорець із пункту, щоб використовувати поведінку версії 6.1.5)"
@@ -1072,6 +1070,25 @@ msgstr "У профілі групи або каналу оголошувати 
 
 msgid "Do not announce \"list\" before a message when moving through a chat with the arrow keys. When unchecked, version 6.1.5 behavior is used and NVDA announces the message list as usual"
 msgstr "Не оголошувати «список» перед повідомленням під час переміщення чатом стрілками. Якщо прапорець знято, використовується поведінка версії 6.1.5, і NVDA оголошує список повідомлень як зазвичай"
+
+#~ msgid ""
+#~ "- Based on Kostya Gladkiy's UnigramPlus 6.1.5. The features of this fork's 6.0.1beta1 are kept; where both changed the same thing, the code of 6.1.5 is used, except that Ctrl+R and Ctrl+D stay Unigram's own, as in 6.0.1beta1.\n"
+#~ "- New from 6.1.0 to 6.1.5: messages that Unigram shows before naming them, or outside the message list, are recognized, so the message shortcuts such as Alt+W work on them; in a message with several songs or files, Space on the one chosen with the arrows keeps the focus on the message; and the UnigramPlus settings open properly whatever was saved. The typing sound is now that of 6.1.0, which also plays in a chat opened from the chat list with Enter and stops when Unigram is closed.\n"
+#~ "- In the UnigramPlus settings, the group of behavior added after version 5.4 is now the group of behavior added after version 6.1.5: what this fork adds to 6.1.5, where unchecking an item gives the 6.1.5 behavior. Moving the focus to the chat list at startup, the end-of-chat sound and message headers after the content are in it too; the typing sound, which 6.1.5 also has, stays with the other settings.\n"
+#~ "- \"Reply\" and \"Editing\" are always announced in the message edit field, as in 6.1.5, so their setting is gone.\n"
+#~ "- Alt+C no longer looks for the text of rich messages, which Unigram already reads on the message itself; it shows the message text as in 6.1.5, and its setting is gone.\n"
+#~ "- If UnigramPlus 6.1.1 to 6.1.5 changed a saved Chinese, Portuguese or Slovak in \"Interface language in Unigram\", it is set back: to the Chinese or Portuguese that NVDA uses, else Chinese (Traditional) or Portuguese (Brazil), and to Slovak. Those versions also changed the progress bar notification level and the up arrow action in the message edit field if they were set to choices only this fork has, so check them.\n"
+#~ "- A canceled voice message recording is left to Unigram, which says so itself: UnigramPlus no longer says \"Record sent\" or plays its sound when a message from someone else arrived during the recording.\n"
+#~ "- Updated translations."
+#~ msgstr ""
+#~ "- Заснована на UnigramPlus 6.1.5 від Kostya Gladkiy. Функції версії 6.0.1beta1 цього форка збережено; там, де обидві версії змінили те саме, використано код версії 6.1.5, але Ctrl+R і Ctrl+D і далі залишені Unigram, як у 6.0.1beta1.\n"
+#~ "- Нове з версій від 6.1.0 до 6.1.5: розпізнаються повідомлення, які Unigram показує до того, як дасть їм назву, або поза списком повідомлень, тож на них працюють команди повідомлень, як-от Alt+W; у повідомленні з кількома піснями чи файлами Пробіл на вибраному стрілками елементі залишає фокус на повідомленні; а налаштування UnigramPlus правильно відкриваються за будь-яких збережених значень. Звук набору тексту тепер із версії 6.1.0: він лунає й у чаті, відкритому зі списку чатів клавішею Enter, і стихає, коли Unigram закрито.\n"
+#~ "- У налаштуваннях UnigramPlus група поведінки, доданої після версії 5.4, тепер стала групою поведінки, доданої після версії 6.1.5: те, що цей форк додає до 6.1.5; зняття прапорця з пункту повертає поведінку версії 6.1.5. До неї тепер також входять переміщення фокуса до списку чатів під час запуску, звук наприкінці чату й заголовки повідомлень після вмісту; звук набору тексту, який є і в 6.1.5, залишається серед інших налаштувань.\n"
+#~ "- «Відповідь» і «Редагування» в полі редагування повідомлення оголошуються завжди, як у 6.1.5, тому їхнє налаштування вилучено.\n"
+#~ "- Alt+C більше не шукає текст розширених повідомлень, який Unigram уже читає в самому повідомленні; він показує текст повідомлення, як у 6.1.5, а його налаштування вилучено.\n"
+#~ "- Якщо UnigramPlus від 6.1.1 до 6.1.5 змінив збережену китайську, португальську або словацьку в «Мова інтерфейсу в Unigram», її повернуто: на китайську чи португальську, яку використовує NVDA, інакше на китайську (традиційну) або португальську (Бразилія), і на словацьку. Ці версії також змінили рівень оповіщень індикаторів виконання й дію стрілки вгору в полі редагування повідомлення, якщо вони були встановлені на варіанти, які є лише в цьому форку, тож перевірте їх.\n"
+#~ "- Скасування запису голосового повідомлення залишено Unigram, який сам про це повідомляє: UnigramPlus більше не каже «Запис надіслано» і не відтворює звук надсилання, якщо під час запису надійшло повідомлення від когось іншого.\n"
+#~ "- Оновлено переклади."
 
 #~ msgid "Inline results not found"
 #~ msgstr "Інлайн результатів не виявлено"
@@ -1323,9 +1340,9 @@ msgstr "Оновлено списки сполучень клавіш за по�
 #~ "- Updated translations."
 #~ msgstr ""
 #~ "- Заснована на UnigramPlus 6.0.0 від Kostya Gladkiy. Функції, які цей форк додав у версіях від 5.5 до 5.8.7, і їхні налаштування збережено; там, де обидві версії виправили ту саму проблему, використано код версії 6.0.0.\n"
-#~ "- Нове з версії 6.0.0: «Озвучувати у списку чатів» у налаштуваннях UnigramPlus, де можна вибрати, чи озвучувати у списку чатів чати без звуку й закріплені чати, Premium- і підтверджені акаунти та статус «у мережі»; Alt+стрілка вгору і Alt+стрілка вниз озвучують чат, на який перемикають; фокус повертається на повідомлення каналу після закриття його коментарів; пробіл відкриває або завантажує файл у списках файлів; і боснійський переклад.\n"
+#~ "- Нове з версії 6.0.0: «Озвучувати в списку чатів» у налаштуваннях UnigramPlus, де можна вибрати, чи озвучувати у списку чатів чати без звуку й закріплені чати, Premium- і підтверджені акаунти та статус «у мережі»; Alt+стрілка вгору і Alt+стрілка вниз озвучують чат, на який перемикають; фокус повертається на повідомлення каналу після закриття його коментарів; пробіл відкриває або завантажує файл у списках файлів; і боснійський переклад.\n"
 #~ "- Alt+P (відтворення або пауза аудіоплеєра), Alt+E (його закриття) і Alt+End (перехід у кінець чату) знову працюють, Alt+O натискає кнопку «Ще», Ctrl+S зберігає файл повідомлення, а Ctrl+Shift+C копіює повідомлення з форматуванням.\n"
-#~ "- Виправлено в коді версії 6.0.0: Ctrl+R і Ctrl+D знову залишені Unigram, як у 5.8.7, бо її Ctrl+R в Unigram 13.3 не починав запис, а її Ctrl+D також скасовував відповідь або редагування (це робить Escape) і подвійним натисканням перемикав оповіщення під час запису голосового повідомлення; Ctrl+Shift+C знаходить «Копіювати», яке Unigram 11.13.2 і новіші показують з новим значком; кнопки, що показують лише значок, знову мають назву; а повідомлення знову розпізнаються з мовою інтерфейсу «Китайська (традиційна)». Чат, у назві якого є слово, що збігається зі станом, наприклад «Закріплено», зберігає це слово, а «Скасувати» в налаштуваннях UnigramPlus тепер скасовує й зміни в «Озвучувати у списку чатів».\n"
+#~ "- Виправлено в коді версії 6.0.0: Ctrl+R і Ctrl+D знову залишені Unigram, як у 5.8.7, бо її Ctrl+R в Unigram 13.3 не починав запис, а її Ctrl+D також скасовував відповідь або редагування (це робить Escape) і подвійним натисканням перемикав оповіщення під час запису голосового повідомлення; Ctrl+Shift+C знаходить «Копіювати», яке Unigram 11.13.2 і новіші показують з новим значком; кнопки, що показують лише значок, знову мають назву; а повідомлення знову розпізнаються з мовою інтерфейсу «Китайська (традиційна)». Чат, у назві якого є слово, що збігається зі станом, наприклад «Прикріплений», зберігає це слово, а «Скасувати» в налаштуваннях UnigramPlus тепер скасовує й зміни в «Озвучувати в списку чатів».\n"
 #~ "- У Telegram Desktop використовується доповнення Telegram Desktop, якщо його встановлено; інакше Alt+1, Alt+2 і Alt+D переходять до чатів, повідомлень і поля повідомлення.\n"
 #~ "- Кількість непрочитаних у папці чатів тепер озвучується завжди, а кнопки дзвінка самі озвучують свій стан, тому два налаштування для них прибрано. Alt+2 більше не натискає спершу кнопку Unigram «Донизу», а в Unigram від 13.0 до 13.2 пробіл більше не відтворює голосові повідомлення, які Unigram 13.3 відтворює сам.\n"
 #~ "- Оновлено переклади."

@@ -106,7 +106,6 @@ UnigramPlus 的音效檔案位於附加元件的 `appModules\media` 資料夾。
 |---|---|---|
 | **Space** | UnigramPlus | 播放或停止焦點所在的語音或視訊訊息，或開啟訊息附加的媒體 |
 | **Ctrl+C** | UnigramPlus | 若訊息包含文字則複製訊息；若焦點位於連結上，則複製該連結 |
-| **Ctrl+Shift+C** | UnigramPlus | 保留格式複製訊息 |
 | **ALT+Q** | UnigramPlus | 若目前訊息包含「即時檢視」按鈕，則按下它 |
 | **ALT+Delete** | UnigramPlus | 刪除訊息或聊天 |
 | **Shift+Delete** | UnigramPlus | 在雙方刪除訊息或聊天 |
@@ -202,6 +201,13 @@ UnigramPlus 的音效檔案位於附加元件的 `appModules\media` 資料夾。
 <!-- shortcut-table-end -->
 
 ## 版本變更
+
+### 版本 6.1.6beta2
+
+* 在聊天個人資料的「檔案」分頁中，檔案又會像 5.8.7 一樣以 Unigram 的名稱讀出，包含附檔名、傳送者與說明文字；從 6.0.0 起 UnigramPlus 只讀出附檔名之前的檔名、大小與日期。在含有多個檔案的訊息中，以左右方向鍵選擇的檔案也會讀出附檔名；在訊息內容之後讀出訊息標頭（Alt+[）時，共享檔案或歌曲的傳送者又會在其後讀出。
+* 訊息上的 Ctrl+C 又交由 Unigram 處理，與 5.5.6 到 5.8.7 相同：Unigram 會複製帶格式的訊息、只複製已選取的部分文字，或複製選取模式中選取的所有訊息，並自行讀出結果。在訊息中的連結上，Ctrl+C 仍會複製該連結。6.0.0 曾恢復 UnigramPlus 自己的複製功能，只複製焦點所在訊息的純文字。
+* 移除 Ctrl+Shift+C（透過內容功能表複製訊息），因為 Unigram 的 Ctrl+C 已會保留格式。
+* 更新翻譯，包含 Kostya Gladkiy 在 6.1.5 之後的翻譯更新；中文仍使用本分支的翻譯。在數種語言中，聊天清單裡的聊天狀態（例如已靜音、已釘選）現在與 Unigram 自己的用詞一致，因此 UnigramPlus 設定能將它們略過。
 
 ### 版本 6.1.6beta1
 

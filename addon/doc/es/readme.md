@@ -46,7 +46,7 @@ Y recuerde que todos los que leyeron esta línea pensaron alguien definitivament
 | **Ctrl+Alt+Home** | Unigram (sin documentar) | Primer chat |
 | **Ctrl+Alt+End** | Unigram (sin documentar) | Último chat |
 | **Ctrl+Alt+Up/Down** | UnigramPlus | Ir al chat siguiente o anterior con menciones sin leer |
-| **ALT+Down Arrow** | UnigramPlus | Ir al siguiente chat de la lista |
+| **ALT+Down Arrow** | UnigramPlus | Ir al chat siguiente de la lista |
 | **ALT+Up Arrow** | UnigramPlus | Ir al chat anterior de la lista |
 | **ALT+1** | UnigramPlus | Mover el foco a la lista de chats |
 | **ALT+2** | UnigramPlus | Mover el foco al último mensaje en el chat actual |
@@ -113,7 +113,6 @@ Y recuerde que todos los que leyeron esta línea pensaron alguien definitivament
 |---|---|---|
 | **Space** | UnigramPlus | Play or stop the focused voice or video message, or open media attached to the message |
 | **Ctrl+C** | UnigramPlus | Copiar mensaje si éste contiene texto. Si el mensaje contiene un enlace, éste se copiará |
-| **Ctrl+Shift+C** | UnigramPlus | Copiar mensajes conservando el formato |
 | **ALT+Q** | UnigramPlus | Presionar el botón vista rápida, si el mensaje actual lo incluye |
 | **ALT+Delete** | UnigramPlus | Eliminar mensaje o chat |
 | **Shift+Delete** | UnigramPlus | Eliminar mensaje o chat para ambos participantes |
@@ -179,7 +178,7 @@ Y recuerde que todos los que leyeron esta línea pensaron alguien definitivament
 | **ALT+Shift+C** | UnigramPlus | Llamar si se trata de un contacto, o entrar al chat de voz si se trata de un grupo |
 | **ALT+Shift+V** | UnigramPlus | Presionar el botón videollamar |
 | **ALT+Y** | UnigramPlus | Aceptar llamada |
-| **ALT+N** | UnigramPlus | Presionar el botón "rechazar llamada" si hay una llamada entrante, el botón "finalizar llamada" si hay una llamada en curso o salir del chat de voz si éste se encuentra activo. |
+| **ALT+N** | UnigramPlus | Presionar el botón "Rechazar llamada" si hay una llamada entrante, el botón "Finalizar llamada" si hay una llamada en curso o salir del chat de voz si está activo. |
 | **ALT+A** | UnigramPlus | Presionar el botón "silenciar/desilenciar micrófono" |
 | **ALT+V** | UnigramPlus | Presionar el botón "activar/desactivar cámara" |
 
@@ -198,7 +197,7 @@ Y recuerde que todos los que leyeron esta línea pensaron alguien definitivament
 | **ALT+T** | UnigramPlus | Anunciar nombre y estado del chat actual |
 | **NVDA+Alt+V** | UnigramPlus | Abrir la información de versión de Unigram y UnigramPlus en una ventana de solo lectura |
 | **ALT+M** | UnigramPlus | Abrir menú de navegación |
-| **ALT+O** | UnigramPlus | Presiona el botón "Más opciones" en un chat abierto, un chat de voz o una ventana de llamada |
+| **ALT+O** | UnigramPlus | Presionar el botón "Más opciones" en un chat abierto, un chat de voz o la ventana de llamada |
 | **ALT+Shift+M** | UnigramPlus | Abrir la configuración de Unigram |
 | **ALT+Shift+P** | UnigramPlus | Abrir el perfil del chat actual |
 | **ALT+L** | UnigramPlus | Activar lectura automática de nuevos mensajes en el chat actual |
@@ -209,6 +208,13 @@ Y recuerde que todos los que leyeron esta línea pensaron alguien definitivament
 <!-- shortcut-table-end -->
 
 ##Lista de cambios:
+
+### Versión 6.1.6beta2
+
+* En la pestaña Archivos del perfil de un chat, los archivos se anuncian de nuevo como los nombra Unigram, con la extensión, el remitente y la descripción, como en la 5.8.7; desde la 6.0.0 UnigramPlus solo decía el nombre hasta la extensión, el tamaño y la fecha. En un mensaje con varios archivos, el archivo elegido con las flechas izquierda y derecha también incluye su extensión, y con los encabezados de los mensajes después del contenido (Alt+[) el remitente de un archivo o una canción compartidos vuelve a decirse después.
+* Ctrl+C en un mensaje vuelve a quedar en manos de Unigram, como de la 5.5.6 a la 5.8.7: Unigram copia el mensaje con su formato, solo la parte seleccionada de su texto o todos los mensajes elegidos en el modo de selección, y lo anuncia él mismo. En un enlace de un mensaje, Ctrl+C sigue copiando el enlace. La 6.0.0 había recuperado la copia propia de UnigramPlus, que solo copiaba el texto sin formato del mensaje enfocado.
+* Se eliminó Ctrl+Shift+C, que copiaba un mensaje desde su menú contextual, porque el Ctrl+C de Unigram ya conserva el formato.
+* Traducciones actualizadas, con las actualizaciones de Kostya Gladkiy posteriores a la 6.1.5; el chino conserva las traducciones de esta bifurcación. En varios idiomas, los estados de los chats en la lista de chats, como silenciado y fijado, ahora coinciden con las palabras de Unigram, para que los ajustes de UnigramPlus puedan omitirlos.
 
 ### Versión 6.1.6beta1
 

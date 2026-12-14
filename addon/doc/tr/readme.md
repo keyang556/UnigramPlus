@@ -110,7 +110,6 @@ Bu eklentiyi çok seviyorsanız ve geliştiriciyi maddi olarak desteklemek ve b�
 |---|---|---|
 | **Space** | UnigramPlus | Play or stop the focused voice or video message, or open media attached to the message |
 | **Ctrl+C** | UnigramPlus | Metin içeriyorsa, iletiyi kopyalayın. Odak bir bağlantı üzerindeyse, bağlantı kopyalanır |
-| **Ctrl+Shift+C** | UnigramPlus | Mesajları biçimlendirmesini koruyarak kopyala |
 | **ALT+Q** | UnigramPlus | Mevcut mesajda "Anlık görünüm" düğmesi varsa, tıklayın |
 | **ALT+Delete** | UnigramPlus | Mesajı veya sohbeti kaldır |
 | **Shift+Delete** | UnigramPlus | Her iki taraf için mesajı veya sohbeti kaldır |
@@ -207,6 +206,13 @@ Bu eklentiyi çok seviyorsanız ve geliştiriciyi maddi olarak desteklemek ve b�
 
 ##Değişiklik listesi:
 
+### Sürüm 6.1.6beta2
+
+* Bir sohbet profilinin Dosyalar sekmesinde dosyalar, 5.8.7'deki gibi yeniden Unigram'ın verdiği adla, dosya uzantısı, gönderen ve açıklamayla birlikte duyurulur; 6.0.0'dan beri UnigramPlus yalnızca uzantıya kadar olan adı, boyutu ve tarihi söylüyordu. Birden çok dosya içeren bir mesajda sol ve sağ ok tuşlarıyla seçilen dosya da uzantısını içerir ve mesaj başlıkları içerikten sonra okunurken (Alt+[) paylaşılan dosyanın veya şarkının göndereni yeniden ondan sonra söylenir.
+* Bir mesajda Ctrl+C, 5.5.6 ile 5.8.7 arasındaki gibi yeniden Unigram'a bırakıldı: Unigram mesajı biçimlendirmesiyle, metninin yalnızca seçili kısmını veya seçim modunda seçilen tüm mesajları kopyalar ve bunu kendisi duyurur. Bir mesajdaki bağlantıda Ctrl+C yine bağlantıyı kopyalar. 6.0.0, UnigramPlus'ın yalnızca odaktaki mesajın düz metnini kopyalayan kendi kopyalama özelliğini geri getirmişti.
+* Bir mesajı bağlam menüsü üzerinden kopyalayan Ctrl+Shift+C kaldırıldı, çünkü Unigram'ın Ctrl+C'si biçimlendirmeyi zaten korur.
+* Çeviriler güncellendi; buna Kostya Gladkiy'nin 6.1.5'ten sonra yaptığı güncellemeler de dahildir. Çince bu çatalın çevirilerini korur. Birkaç dilde sohbet listesindeki sessiz ve sabitlenmiş gibi sohbet durumları artık Unigram'ın kendi sözcükleriyle aynı olduğundan UnigramPlus ayarları bunları atlayabilir.
+
 ### Sürüm 6.1.6beta1
 
 * Kostya Gladkiy'nin UnigramPlus 6.1.5 sürümüne dayanır. Bu çatalın 6.0.1beta1 sürümündeki özellikler korunur; iki sürümün aynı şeyi değiştirdiği yerlerde 6.1.5'in kodu kullanılır, ancak Ctrl+R ve Ctrl+D, 6.0.1beta1'deki gibi Unigram'a bırakılmaya devam eder.
@@ -221,9 +227,9 @@ Bu eklentiyi çok seviyorsanız ve geliştiriciyi maddi olarak desteklemek ve b�
 ### Sürüm 6.0.1beta1
 
 * Kostya Gladkiy'nin UnigramPlus 6.0.0 sürümüne dayanır. Bu çatalın 5.5 ile 5.8.7 arasındaki sürümlerde eklediği özellikler ve ayarları korunur; iki sürümün aynı sorunu düzelttiği yerlerde 6.0.0'ın kodu kullanılır.
-* 6.0.0'dan yeni: UnigramPlus ayarlarındaki "Sohbet listesinde duyur", sohbet listesinde sessize alınmış ve sabitlenmiş sohbetlerin, Premium ve doğrulanmış hesapların ve çevrimiçi durumunun duyurulup duyurulmayacağını seçer; Alt+Yukarı Ok ve Alt+Aşağı Ok geçtikleri sohbeti duyurur; bir kanal mesajının yorumları kapatıldıktan sonra odak o mesaja döner; Boşluk, dosya listelerinde bir dosyayı açar veya indirir; ve Boşnakça çeviri.
+* 6.0.0'dan yeni: UnigramPlus ayarlarındaki "Sohbet listesinde seslendir", sohbet listesinde sessize alınmış ve sabitlenmiş sohbetlerin, Premium ve doğrulanmış hesapların ve çevrimiçi durumunun duyurulup duyurulmayacağını seçer; Alt+Yukarı Ok ve Alt+Aşağı Ok geçtikleri sohbeti duyurur; bir kanal mesajının yorumları kapatıldıktan sonra odak o mesaja döner; Boşluk, dosya listelerinde bir dosyayı açar veya indirir; ve Boşnakça çeviri.
 * Alt+P (ses oynatıcıyı oynat veya duraklat), Alt+E (kapat) ve Alt+End (sohbetin sonuna git) yeniden çalışıyor, Alt+O Diğer seçenekler düğmesine basar, Ctrl+S bir mesajın dosyasını kaydeder ve Ctrl+Shift+C bir mesajı biçimlendirmesiyle kopyalar.
-* 6.0.0'ın kodunda düzeltildi: Ctrl+R ve Ctrl+D, 5.8.7'deki gibi yeniden Unigram'a bırakıldı, çünkü Ctrl+R'si Unigram 13.3'te kayıt başlatmıyordu, Ctrl+D'si ise bir yanıtı veya düzenlemeyi de iptal ediyordu (bunu Escape yapar) ve iki kez basıldığında sesli mesaj kaydı bildirimini değiştiriyordu; Ctrl+Shift+C, Unigram 11.13.2 ve sonrasının yeni bir simgeyle gösterdiği Kopyala komutunu bulur; yalnızca simge gösteren düğmeler yeniden ad alır; ve arayüz dili "Çince (Geleneksel)" olduğunda mesajlar yeniden tanınır. Adında bir durum da olan bir sözcük, örneğin "Sabitlenmiş" geçen sohbet bu sözcüğü korur ve UnigramPlus ayarlarındaki İptal artık "Sohbet listesinde duyur" değişikliklerini de geri alır.
+* 6.0.0'ın kodunda düzeltildi: Ctrl+R ve Ctrl+D, 5.8.7'deki gibi yeniden Unigram'a bırakıldı, çünkü Ctrl+R'si Unigram 13.3'te kayıt başlatmıyordu, Ctrl+D'si ise bir yanıtı veya düzenlemeyi de iptal ediyordu (bunu Escape yapar) ve iki kez basıldığında sesli mesaj kaydı bildirimini değiştiriyordu; Ctrl+Shift+C, Unigram 11.13.2 ve sonrasının yeni bir simgeyle gösterdiği Kopyala komutunu bulur; yalnızca simge gösteren düğmeler yeniden ad alır; ve arayüz dili "Çince (Geleneksel)" olduğunda mesajlar yeniden tanınır. Adında bir durum da olan bir sözcük, örneğin "Sabitlendi" geçen sohbet bu sözcüğü korur ve UnigramPlus ayarlarındaki İptal artık "Sohbet listesinde seslendir" değişikliklerini de geri alır.
 * Telegram Desktop'ta, kuruluysa Telegram Desktop eklentisi kullanılır; değilse Alt+1, Alt+2 ve Alt+D sohbetlere, mesajlara ve mesaj alanına götürür.
 * Bir sohbet klasörünün okunmamış sayısı her zaman duyurulur ve arama düğmeleri kendi durumlarını duyurur, bu yüzden bunlar için olan iki ayar kaldırıldı. Alt+2 artık önce Unigram'ın En alta git düğmesine basmıyor ve Unigram 13.0 ile 13.2 arasında Boşluk artık sesli mesajları oynatmıyor; Unigram 13.3 bunları kendisi oynatır.
 * Çeviriler güncellendi.

@@ -44,8 +44,8 @@ Les sons d'UnigramPlus se trouvent dans le dossier `appModules\media` de l'exten
 | **Ctrl+Alt+Home** | Unigram (non documenté) | Première discussion |
 | **Ctrl+Alt+End** | Unigram (non documenté) | Dernière discussion |
 | **Ctrl+Alt+Up/Down** | UnigramPlus | Aller à l’échange suivant ou précédent contenant des mentions non lues |
-| **ALT+Down Arrow** | UnigramPlus | Aller à la discussion suivante de la liste |
-| **ALT+Up Arrow** | UnigramPlus | Aller à la discussion précédente de la liste |
+| **ALT+Down Arrow** | UnigramPlus | Aller à l'échange suivant dans la liste |
+| **ALT+Up Arrow** | UnigramPlus | Aller à l'échange précédent dans la liste |
 | **ALT+1** | UnigramPlus | Déplacer le focus vers la liste des échanges |
 | **ALT+2** | UnigramPlus | Déplace le focus au dernier message d'un échange ouvert |
 | **ALT+End** | UnigramPlus | Aller à la fin |
@@ -111,7 +111,6 @@ Les sons d'UnigramPlus se trouvent dans le dossier `appModules\media` de l'exten
 |---|---|---|
 | **Space** | UnigramPlus | Play or stop the focused voice or video message, or open media attached to the message |
 | **Ctrl+C** | UnigramPlus | Copier le message s'il contient du texte. Si le focus est sur un lien, ce dernier sera copié |
-| **Ctrl+Shift+C** | UnigramPlus | Copier le message en préservant le formatage |
 | **ALT+Q** | UnigramPlus | Activer le bouton "affichage instantanée" s'il est inclus dans le message courant. |
 | **ALT+Delete** | UnigramPlus | Supprimer un message ou un échange |
 | **Shift+Delete** | UnigramPlus | Supprimer un message ou un échange pour tout le monde |
@@ -153,8 +152,8 @@ Les sons d'UnigramPlus se trouvent dans le dossier `appModules\media` de l'exten
 | **Ctrl+Shift+A** | Unigram (non documenté) | Lire le message vocal ou le morceau précédent dans le lecteur audio |
 | **Ctrl+Shift+D** | Unigram (non documenté) | Lire le message vocal ou le morceau suivant dans le lecteur audio |
 | **NVDA+ALT+R** | UnigramPlus | Convertir le message vocal en texte |
-| **Ctrl+ALT+Right Arrow** | UnigramPlus | Avancer rapidement dans un message vocal |
-| **Ctrl+ALT+Left Arrow** | UnigramPlus | Reculer dans un message vocal |
+| **Ctrl+ALT+Right Arrow** | UnigramPlus | Avance rapidement dans le message vocal |
+| **Ctrl+ALT+Left Arrow** | UnigramPlus | Recule dans le message vocal |
 
 ### Enregistrement de messages
 
@@ -177,7 +176,7 @@ Les sons d'UnigramPlus se trouvent dans le dossier `appModules\media` de l'exten
 | **ALT+Shift+C** | UnigramPlus | Appeler s'il s'agit d'un contact, ou initier un échange vocal s'il s'agit d'un groupe |
 | **ALT+Shift+V** | UnigramPlus | Activer le bouton Appell vidéo |
 | **ALT+Y** | UnigramPlus | Accepter l'appel |
-| **ALT+N** | UnigramPlus | Activer le bouton "refuser l'appel" lors d'un appell entrant, "terminer l'appel" si un appel est en cours ou quitter l'échange vocal s'il est actif |
+| **ALT+N** | UnigramPlus | Activer le bouton "Refuser l'appel" lors d'un appel entrant, le bouton "Terminer l'appel" si un appel est en cours, ou quitter l'échange vocal s'il est actif. |
 | **ALT+A** | UnigramPlus | Activer le bouton "activer/désactiver le micro" |
 | **ALT+V** | UnigramPlus | Activer le bouton "activer/désactiver la caméra |
 
@@ -208,6 +207,13 @@ Les sons d'UnigramPlus se trouvent dans le dossier `appModules\media` de l'exten
 
 ##Liste des changements :
 
+### Version 6.1.6beta2
+
+* Dans l'onglet Fichiers du profil d'une discussion, les fichiers sont de nouveau annoncés comme Unigram les nomme, avec leur extension, leur expéditeur et leur légende, comme dans la 5.8.7 ; depuis la 6.0.0, UnigramPlus ne disait que le nom jusqu'à l'extension, la taille et la date. Dans un message contenant plusieurs fichiers, le fichier choisi avec les flèches gauche et droite inclut aussi son extension, et avec les en-têtes de message après le contenu (Alt+[), l'expéditeur d'un fichier ou d'un morceau partagé est de nouveau annoncé après celui-ci.
+* Ctrl+C sur un message est de nouveau laissé à Unigram, comme de la 5.5.6 à la 5.8.7 : Unigram copie le message avec sa mise en forme, seulement la partie sélectionnée de son texte, ou tous les messages choisis en mode sélection, et l'annonce lui-même. Sur un lien dans un message, Ctrl+C copie toujours le lien. La 6.0.0 avait rétabli la copie propre à UnigramPlus, qui ne copiait que le texte brut du message ayant le focus.
+* Suppression de Ctrl+Shift+C, qui copiait un message via son menu contextuel, car le Ctrl+C d'Unigram conserve déjà la mise en forme.
+* Mise à jour des traductions, y compris les mises à jour faites par Kostya Gladkiy après la 6.1.5 ; le chinois garde les traductions de cette version dérivée. Dans plusieurs langues, les statuts des discussions dans la liste des discussions, comme en sourdine et épinglé, correspondent désormais aux mots d'Unigram, afin que les paramètres d'UnigramPlus puissent les omettre.
+
 ### Version 6.1.6beta1
 
 * Basée sur UnigramPlus 6.1.5 de Kostya Gladkiy. Les fonctionnalités de la 6.0.1beta1 de cette version dérivée sont conservées ; lorsque les deux ont modifié la même chose, le code de la 6.1.5 est utilisé, sauf que Ctrl+R et Ctrl+D restent à Unigram, comme dans la 6.0.1beta1.
@@ -222,9 +228,9 @@ Les sons d'UnigramPlus se trouvent dans le dossier `appModules\media` de l'exten
 ### Version 6.0.1beta1
 
 * Basée sur UnigramPlus 6.0.0 de Kostya Gladkiy. Les fonctionnalités ajoutées par cette version dérivée dans les versions 5.5 à 5.8.7 et leurs paramètres sont conservés ; lorsque les deux ont corrigé le même problème, le code de la 6.0.0 est utilisé.
-* Nouveautés de la 6.0.0 : « Annoncer dans la liste des discussions » dans les paramètres d'UnigramPlus, qui choisit si la liste des discussions annonce les discussions en sourdine et épinglées, les comptes Premium et vérifiés et le statut en ligne ; Alt+Flèche haut et Alt+Flèche bas annoncent la discussion vers laquelle ils basculent ; le focus revient sur le message d'un canal après la fermeture de ses commentaires ; Espace ouvre ou télécharge un fichier dans les listes de fichiers ; et la traduction en bosnien.
+* Nouveautés de la 6.0.0 : « Annoncer dans la liste des échanges » dans les paramètres d'UnigramPlus, qui choisit si la liste des discussions annonce les discussions en sourdine et épinglées, les comptes Premium et vérifiés et le statut en ligne ; Alt+Flèche haut et Alt+Flèche bas annoncent la discussion vers laquelle ils basculent ; le focus revient sur le message d'un canal après la fermeture de ses commentaires ; Espace ouvre ou télécharge un fichier dans les listes de fichiers ; et la traduction en bosnien.
 * Alt+P (lecture ou pause du lecteur audio), Alt+E (le fermer) et Alt+End (aller à la fin de la discussion) fonctionnent à nouveau, Alt+O appuie sur le bouton Plus d'options, Ctrl+S enregistre le fichier d'un message et Ctrl+Shift+C copie un message avec sa mise en forme.
-* Corrigé dans le code de la 6.0.0 : Ctrl+R et Ctrl+D sont de nouveau laissés à Unigram, comme dans la 5.8.7, car son Ctrl+R ne lançait aucun enregistrement dans Unigram 13.3 et son Ctrl+D annulait aussi une réponse ou une modification (ce que fait Échap) et, appuyé deux fois, changeait la notification d'enregistrement des messages vocaux ; Ctrl+Shift+C trouve Copier, qu'Unigram 11.13.2 et versions ultérieures affichent avec une nouvelle icône ; les boutons qui n'affichent qu'une icône ont de nouveau un nom ; et les messages sont de nouveau reconnus avec « Chinois (traditionnel) » comme langue de l'interface. Une discussion dont le nom contient un mot qui est aussi un état, comme « Épinglée », le conserve, et Annuler dans les paramètres d'UnigramPlus annule désormais aussi les changements de « Annoncer dans la liste des discussions ».
+* Corrigé dans le code de la 6.0.0 : Ctrl+R et Ctrl+D sont de nouveau laissés à Unigram, comme dans la 5.8.7, car son Ctrl+R ne lançait aucun enregistrement dans Unigram 13.3 et son Ctrl+D annulait aussi une réponse ou une modification (ce que fait Échap) et, appuyé deux fois, changeait la notification d'enregistrement des messages vocaux ; Ctrl+Shift+C trouve Copier, qu'Unigram 11.13.2 et versions ultérieures affichent avec une nouvelle icône ; les boutons qui n'affichent qu'une icône ont de nouveau un nom ; et les messages sont de nouveau reconnus avec « Chinois (traditionnel) » comme langue de l'interface. Une discussion dont le nom contient un mot qui est aussi un état, comme « Épinglé », le conserve, et Annuler dans les paramètres d'UnigramPlus annule désormais aussi les changements de « Annoncer dans la liste des échanges ».
 * Dans Telegram Desktop, l'extension Telegram Desktop est utilisée lorsqu'elle est installée ; sinon Alt+1, Alt+2 et Alt+D vont aux discussions, aux messages et au champ de message.
 * Le nombre de non lus d'un dossier de discussions est toujours annoncé et les boutons d'appel annoncent leur propre état, les deux paramètres qui les concernaient ont donc disparu. Alt+2 n'appuie plus d'abord sur le bouton Aller en bas d'Unigram, et dans Unigram 13.0 à 13.2, Espace ne lit plus les messages vocaux, qu'Unigram 13.3 lit lui-même.
 * Mise à jour des traductions.
