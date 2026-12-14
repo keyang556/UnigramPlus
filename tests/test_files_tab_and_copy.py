@@ -259,6 +259,16 @@ def test_message_headers_after_the_content_put_the_sender_after_the_file():
 	)
 
 
+def test_a_caption_that_names_the_file_again_stays_whole():
+	"""Greptile on PR #51: the last copy of the name split the caption."""
+	name = "You: report.pdf, Please read report.pdf, 10 KB"
+	cell = [_node_button(), _Node("Title", "report."), _Node("TitleTrim", "pdf"), _Node("Subtitle", "10 KB")]
+
+	assert _focus(_files_tab_row(name, cell=cell), header_after_content=True) == (
+		"report.pdf, Please read report.pdf, 10 KB, You"
+	)
+
+
 def test_only_profile_media_rows_have_their_sender_moved():
 	"""Search and settings lists are ScrollingHosts too."""
 	name = "Alice: jfw_vlc.exe, 132.7 KB"

@@ -1171,12 +1171,6 @@ msgstr "Premotava glasovnu poruku unatrag"
 #~ msgid "Inline results not detected"
 #~ msgstr "Inline rezultati nisu otkriveni"
 
-#~ msgid "Fast forward a voice message"
-#~ msgstr "Premotava glasovnu poruku unaprijed"
-
-#~ msgid "Rewind voice message"
-#~ msgstr "Premotava glasovnu poruku unatrag"
-
 #~ msgid "Premium"
 #~ msgstr "Premium"
 

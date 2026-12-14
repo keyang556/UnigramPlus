@@ -118,7 +118,7 @@
 | **Delete** | Unigram (بدون مستندات) | حذف پیام انتخاب‌شده یا دارای تمرکز |
 | **Ctrl+ALT+C** | UnigramPlus | باز کردن بخش نظرات. |
 | **Enter** | UnigramPlus | پاسخ بده به پیام. |
-| **ALT+F** | UnigramPlus | پیام صوتی را جلو می‌برد |
+| **ALT+F** | UnigramPlus | پیام را هدایت کن. |
 | **Backspace** | UnigramPlus | پیام را ویرایش کن. |
 | **ALT+Shift+R** | UnigramPlus | مارک کن گفتوگو را به حالت خوانده شده. |
 | **Ctrl+Space** | UnigramPlus | حالت را به حالت انتخاب تغییر بده. |

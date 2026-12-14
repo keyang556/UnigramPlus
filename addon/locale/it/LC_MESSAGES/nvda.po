@@ -1171,12 +1171,6 @@ msgstr "Riavvolgimento di un messaggio vocale"
 #~ msgid "Inline results not detected"
 #~ msgstr "Risultati in linea non rilevati"
 
-#~ msgid "Fast forward a voice message"
-#~ msgstr "Avanzamento rapido di un messaggio vocale"
-
-#~ msgid "Rewind voice message"
-#~ msgstr "Riavvolgimento di un messaggio vocale"
-
 #~ msgid "Premium"
 #~ msgstr "Premium"
 

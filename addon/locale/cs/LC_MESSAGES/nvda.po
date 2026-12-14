@@ -1067,9 +1067,6 @@ msgstr "Akce při stisku šipky nahoru v editačním poli zprávy"
 #~ "- Zrušené nahrávání hlasové zprávy je ponecháno Unigramu, který to oznámí sám: UnigramPlus už neříká \"Nahrávka odeslána\" ani nepřehrává zvuk odeslání, když během nahrávání přišla zpráva od někoho jiného.\n"
 #~ "- Aktualizovány překlady."
 
-#~ msgid "Selected"
-#~ msgstr "Vybráno"
-
 #~ msgid "Announce all progress bars except voice message playback progress bar"
 #~ msgstr ""
 #~ "Oznamovat všechny indikátory průběhu kromě indikátoru průběhu přehrávané "

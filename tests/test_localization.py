@@ -387,6 +387,45 @@ def test_every_manual_keeps_the_601beta1_notes():
 		assert entries[CHINESE_TRADITIONAL] in bullets[3], manual
 
 
+def _msgids(path):
+	"""Every msgid of a catalog, active and obsolete (#~), with repeats."""
+	msgids = []
+	current = None
+	for line in path.read_text(encoding="utf-8").splitlines() + [""]:
+		line = line[2:].lstrip() if line.startswith("#~") else line
+		if line.startswith("msgid "):
+			current = [ast.literal_eval(line[6:])]
+		elif line.startswith('"') and current is not None:
+			current.append(ast.literal_eval(line))
+		elif current is not None:
+			msgids.append("".join(current))
+			current = None
+	return msgids
+
+
+def test_no_catalog_defines_a_message_twice():
+	"""GNU msgfmt, which the build runs, rejects an obsolete (#~) entry beside an active one with
+	the same msgid. The 6.1.6beta2 merge took the author's active entries where these catalogs had
+	them only in their history, and the build failed."""
+	for locale_dir in sorted(path for path in LOCALE_DIR.iterdir() if path.is_dir()):
+		msgids = _msgids(locale_dir / "LC_MESSAGES" / "nvda.po")
+		repeated = sorted({msgid for msgid in msgids if msgids.count(msgid) > 1})
+		assert not repeated, (locale_dir.name, repeated)
+
+
+def test_forwarding_a_message_and_fast_forwarding_a_voice_message_are_told_apart():
+	"""The Persian catalog said "forward the message" for Ctrl+ALT+Right Arrow too, and the
+	6.1.6beta2 merge then gave its manual's ALT+F the fast forward wording."""
+	for locale_dir in sorted(path for path in LOCALE_DIR.iterdir() if path.is_dir()):
+		entries = _parse_po(locale_dir / "LC_MESSAGES" / "nvda.po")
+		assert entries["Forward message"] != entries["Fast forward a voice message"], locale_dir.name
+	for manual in _manuals():
+		rows = dict(
+			re.findall(r"^\| \*\*(ALT\+F|Ctrl\+ALT\+Right Arrow)\*\* \| [^|]+ \| (.*?) \|\s*$", manual.read_text(encoding="utf-8"), re.M)
+		)
+		assert rows["ALT+F"] != rows["Ctrl+ALT+Right Arrow"], manual
+
+
 def test_the_italian_selected_state_is_italian_only():
 	"""It is said before selected messages and chats; it used to end in "Виділено"."""
 	entries = _parse_po(LOCALE_DIR / "it" / "LC_MESSAGES" / "nvda.po")

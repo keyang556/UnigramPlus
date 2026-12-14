@@ -107,6 +107,20 @@ def test_profile_header_supports_colons_in_sender_and_split_file_titles():
 	)
 
 
+def test_profile_header_ignores_the_file_name_repeated_in_the_caption():
+	"""Unigram joins sender and summary with ": "; the caption may name the file again."""
+	assert move_profile_header_after_content("You: report.pdf, Please read report.pdf, 10 KB", "report.pdf") == (
+		"report.pdf, Please read report.pdf, 10 KB, You"
+	)
+	assert move_profile_header_after_content("ACME: Support: a.zip, Note: a.zip, 1 MB", "a.zip") == (
+		"a.zip, Note: a.zip, 1 MB, ACME: Support"
+	)
+	# A row without a sender stays as it is, even when its caption repeats the name
+	assert move_profile_header_after_content("report.pdf, Please read report.pdf, 10 KB", "report.pdf") == (
+		"report.pdf, Please read report.pdf, 10 KB"
+	)
+
+
 def test_profile_header_fallback_uses_the_first_sender_separator():
 	assert move_profile_header_after_content("Sender: Photo") == "Photo, Sender"
 	assert move_profile_header_after_content("Not a profile row") == "Not a profile row"

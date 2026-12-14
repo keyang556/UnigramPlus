@@ -664,7 +664,7 @@ msgstr "%url و %key به روی کلیپ برد کپی شد."
 
 #: addon\appModules\unigram.py:1071
 msgid "Fast forward a voice message"
-msgstr "پیام را هدایت کن."
+msgstr "جلو بردن پیام صوتی"
 
 #: addon\appModules\unigram.py:1075
 msgid "Rewind voice message"
