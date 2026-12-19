@@ -244,6 +244,20 @@ def test_settings_saved_by_the_authors_6_1_x_carry_over():
 	assert settings.get("voiceRecordingButtonLabel") == "withElapsedTime"
 
 
+def test_a_saved_none_for_the_record_button_keeps_the_focus_going_back():
+	"""Until 6.1.8beta1 the record button's "none" also put the focus back. The focus has a setting
+	of its own now, and whoever chose "none" keeps both the name Unigram gives the button and the
+	focus going back; everyone else keeps the focus on the button, as before."""
+	settings = _load_settings({"voiceRecordingButtonLabel": "none"})
+	assert settings.get("voiceRecordingButtonLabel") == "none"
+	assert settings.get("keepFocusOnRecordButton") is False
+	assert _load_settings({"voiceRecordingButtonLabel": "labelOnly"}).get("keepFocusOnRecordButton") is True
+	assert _load_settings({}).get("keepFocusOnRecordButton") is True
+	# Once the new setting is saved, it is what counts.
+	saved = {"voiceRecordingButtonLabel": "none", "keepFocusOnRecordButton": True}
+	assert _load_settings(saved).get("keepFocusOnRecordButton") is True
+
+
 def test_telegram_desktop_gets_its_own_add_on_before_the_basic_module():
 	source = TELEGRAM.read_text(encoding="utf-8")
 	addon = source.index("telegram_desktop_addon = _load_telegram_desktop_addon_class()")

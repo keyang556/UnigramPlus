@@ -3820,7 +3820,8 @@ class AppModule(appModuleHandler.AppModule):
         """
         if not is_recording_button(obj):
             return False
-        if conf.get("voiceRecordingButtonLabel") != "none":
+        # Its own setting, apart from how the button is announced (6.1.8beta1)
+        if conf.get("keepFocusOnRecordButton"):
             return False
         moved = getattr(self, "_recordTransitionTime", None)
         recent = moved is not None and (time.monotonic() - moved) <= _RECORD_TRANSITION_FOCUS_WINDOW
@@ -4473,6 +4474,8 @@ class AppModule(appModuleHandler.AppModule):
                 # would otherwise announce its automation id as "Tn voice message". Give it a
                 # clear label; while recording is in progress also read the elapsed time shown
                 # next to it (a pressed toggle means video-note mode, otherwise a voice message) (5.5.7).
+                # "none" leaves the name Unigram gives it, as 6.1.7 does; where the focus goes is
+                # keepFocusOnRecordButton, so any label goes with either (6.1.8beta1).
                 if obj.UIAAutomationId == "btnVoiceMessage" and conf.get("voiceRecordingButtonLabel") != "none":
                     isVideo = State.PRESSED in obj.states
                     withElapsed = conf.get("voiceRecordingButtonLabel") == "withElapsedTime"

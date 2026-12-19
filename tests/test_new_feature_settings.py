@@ -24,6 +24,8 @@ NEW_FEATURE_SETTINGS = {
 	# Alt+[ turns it on; off, the headers come first as in 6.1.5
 	"messageHeaderAtTheEnd": "False",
 	"voiceRecordingButtonLabel": "withElapsedTime",
+	# Apart from how the button is announced (6.1.8beta1); off, the focus goes back as in 6.1.7
+	"keepFocusOnRecordButton": "True",
 	"labelProfileIdentityButton": "True",
 	"announceMessageFieldChat": "True",
 	"suppressMessagesListAnnouncement": "True",
@@ -121,5 +123,20 @@ def test_the_record_button_setting_offers_the_6_1_7_behavior():
 	)
 	keys = {key.value for key in choices.value.keys}
 	assert keys == {"withElapsedTime", "labelOnly", "none"}
-	assert "Like version 6.1.7: put the focus back where it was, but leave Ctrl+R to Unigram" in source
-	assert "Like version 6.1.7: keep the focus in the message field and never announce the button" not in source
+	assert "Like version 6.1.7: the name Unigram gives it" in source
+	for gone in (
+		"Like version 6.1.7: put the focus back where it was, but leave Ctrl+R to Unigram",
+		"Like version 6.1.7: keep the focus in the message field and never announce the button",
+	):
+		assert gone not in source
+
+
+def test_the_record_buttons_focus_and_label_are_separate_settings():
+	"""Any announcement goes with either focus behavior: the focus can go back where it was
+	while the button still says the elapsed time when you move to it (6.1.8beta1)."""
+	source = APP_MODULE.read_text(encoding="utf-8")
+	restore = source[source.index("def _restore_focus_after_record_button"):source.index("def _received_sender_name")]
+	assert 'conf.get("keepFocusOnRecordButton")' in restore
+	assert "voiceRecordingButtonLabel" not in restore
+	label = source[source.index('obj.UIAAutomationId == "btnVoiceMessage" and conf.get("voiceRecordingButtonLabel")'):]
+	assert "keepFocusOnRecordButton" not in label[:label.index("else:")]

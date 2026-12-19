@@ -522,12 +522,13 @@ def _record_button(location_width=40):
 	)
 
 
-def _load_record_focus_restore(setting):
+def _load_record_focus_restore(keep_focus):
+	"""keep_focus is keepFocusOnRecordButton; reading any other setting fails (6.1.8beta1)."""
 	restored = []
 	namespace = {
 		"is_recording_button": is_recording_button,
 		"button_shows_recording": button_shows_recording,
-		"conf": SimpleNamespace(get=lambda key: setting),
+		"conf": SimpleNamespace(get=lambda key: {"keepFocusOnRecordButton": keep_focus}[key]),
 		"speech": SimpleNamespace(cancelSpeech=lambda: restored.append("cancelSpeech")),
 		"time": time,
 		"_RECORD_TRANSITION_FOCUS_WINDOW": 1.5,
@@ -545,7 +546,7 @@ def _field(events):
 
 def test_the_54_option_keeps_the_focus_in_the_message_field():
 	"""5.4 pressed the record button itself and put the focus straight back."""
-	method, events = _load_record_focus_restore("none")
+	method, events = _load_record_focus_restore(False)
 	instance = SimpleNamespace(
 		_focusBeforeRecordButton=_field(events),
 		_recordTransitionTime=time.monotonic(),
@@ -557,7 +558,7 @@ def test_the_54_option_keeps_the_focus_in_the_message_field():
 
 def test_tabbing_to_the_record_button_always_reaches_it():
 	"""Only Unigram's own move is undone; the user navigating there is not."""
-	method, events = _load_record_focus_restore("none")
+	method, events = _load_record_focus_restore(False)
 	for transition_time in (None, time.monotonic() - 5):
 		instance = SimpleNamespace(
 			_focusBeforeRecordButton=_field(events),
@@ -568,20 +569,21 @@ def test_tabbing_to_the_record_button_always_reaches_it():
 		assert events == []
 
 
-def test_the_other_options_let_the_focus_reach_the_record_button():
-	for setting in ("withElapsedTime", "labelOnly"):
-		method, events = _load_record_focus_restore(setting)
+def test_keeping_the_focus_on_the_record_button_leaves_unigrams_move():
+	method, events = _load_record_focus_restore(True)
+	for transition_time, state in ((time.monotonic(), None), (None, VoiceRecordingState())):
 		instance = SimpleNamespace(
 			_focusBeforeRecordButton=_field(events),
-			_recordTransitionTime=time.monotonic(),
+			_recordTransitionTime=transition_time,
+			_voiceRecordingState=state,
 		)
 
-		assert method(instance, _record_button()) is False
+		assert method(instance, _recording_button()) is False
 		assert events == []
 
 
 def test_nothing_is_restored_without_a_remembered_message_field():
-	method, events = _load_record_focus_restore("none")
+	method, events = _load_record_focus_restore(False)
 	instance = SimpleNamespace(_focusBeforeRecordButton=None, _recordTransitionTime=time.monotonic())
 
 	assert method(instance, _record_button()) is False
@@ -597,7 +599,7 @@ def test_unigrams_move_is_undone_even_before_the_start_is_seen():
 	"""Unigram 13.4 moves the focus as soon as Ctrl+R's recording locks
 	(ChatRecordBar.OnRecordingLocked), before the poll or the elapsed time has shown
 	the start, so the focus stayed on the button with this choice (6.1.8beta1)."""
-	method, events = _load_record_focus_restore("none")
+	method, events = _load_record_focus_restore(False)
 	for transition_time in (None, time.monotonic() - 30):
 		events.clear()
 		instance = SimpleNamespace(
@@ -613,7 +615,7 @@ def test_unigrams_move_is_undone_even_before_the_start_is_seen():
 def test_the_focus_goes_back_to_the_message_ctrl_r_was_pressed_on():
 	"""Unigram takes Ctrl+R anywhere in the chat (ChatView.OnPreviewKeyDown), and 6.1.7 puts
 	the focus back where it was, not in the message field."""
-	method, events = _load_record_focus_restore("none")
+	method, events = _load_record_focus_restore(False)
 	message = SimpleNamespace(
 		location=SimpleNamespace(width=500),
 		setFocus=lambda: events.append("backToMessage"),
@@ -629,7 +631,7 @@ def test_the_focus_goes_back_to_the_message_ctrl_r_was_pressed_on():
 
 
 def test_tabbing_to_the_button_during_a_recording_already_seen_reaches_it():
-	method, events = _load_record_focus_restore("none")
+	method, events = _load_record_focus_restore(False)
 	state = VoiceRecordingState()
 	state.shown()
 	instance = SimpleNamespace(
@@ -643,7 +645,7 @@ def test_tabbing_to_the_button_during_a_recording_already_seen_reaches_it():
 
 
 def test_tabbing_to_the_idle_button_reaches_it():
-	method, events = _load_record_focus_restore("none")
+	method, events = _load_record_focus_restore(False)
 	instance = SimpleNamespace(
 		_focusBeforeRecordButton=_field(events),
 		_recordTransitionTime=None,
@@ -676,7 +678,7 @@ def test_ctrl_r_stays_unigrams_while_the_focus_is_put_back():
 
 def test_tabbing_back_to_the_button_right_after_the_focus_is_put_back_reaches_it():
 	"""Only Unigram's one move is undone, also when the start is seen just after it."""
-	method, events = _load_record_focus_restore("none")
+	method, events = _load_record_focus_restore(False)
 	state = VoiceRecordingState()
 	instance = SimpleNamespace(
 		_focusBeforeRecordButton=_field(events),
@@ -704,7 +706,7 @@ def test_tabbing_back_to_the_button_right_after_the_focus_is_put_back_reaches_it
 
 
 def test_other_controls_are_never_bounced():
-	method, events = _load_record_focus_restore("none")
+	method, events = _load_record_focus_restore(False)
 	instance = SimpleNamespace(
 		_focusBeforeRecordButton=_field(events),
 		_recordTransitionTime=time.monotonic(),

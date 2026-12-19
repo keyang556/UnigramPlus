@@ -129,9 +129,13 @@ spec = (
     "play_end_of_chat_sound = boolean(default=True)",
     # Behavior that this fork has and Kostya Gladkiy's UnigramPlus 6.1.7 does not.
     # Each is on by default and can be turned off to get the 6.1.7 behavior back.
-    # How the voice/video record button is announced (5.5.7). "none" puts the focus back where it
-    # was when Unigram moves it to the button, and leaves Ctrl+R to Unigram (6.1.8beta1).
+    # How the voice/video record button is announced (5.5.7): with the elapsed time, without it,
+    # or "none" for the name Unigram gives it, as 6.1.7 does.
     "voiceRecordingButtonLabel = string(default='withElapsedTime')",
+    # Leave the focus on the record button when Unigram moves it there as a recording starts.
+    # Off, it goes back where it was, as 6.1.7 does, and Ctrl+R stays Unigram's. Until 6.1.8beta1
+    # the "none" above did this as well; _migrate_record_focus keeps that for whoever chose it.
+    "keepFocusOnRecordButton = boolean(default=True)",
     # Name the profile identity button after the chat instead of "Identity root" (5.5.6).
     "labelProfileIdentityButton = boolean(default=True)",
     # Suppress the transient "list" announcement before a message (5.6.3).
@@ -166,6 +170,7 @@ class cnf:
         self.path = os.path.join(globalVars.appArgs.configPath, "UnigramPlus.ini")
         self.conf = ConfigObj(self.path, configspec=spec, encoding="utf-8")
         validator = Validator()
+        self._migrate_record_focus()
         # A saved progress level is kept, "none" from UnigramPlus 6.0.0 too: it may have
         # been chosen. The default "upload_download" only applies where none was saved.
         self.conf.validate(validator, copy=True)
@@ -176,6 +181,12 @@ class cnf:
         # was then written as ASCII, failing on any other letter
         self.conf.encoding = "utf-8"
         self.conf.write()
+
+    def _migrate_record_focus(self):
+        """The record button's "none" also put the focus back until 6.1.8beta1, when the focus got
+        a setting of its own. Whoever chose it keeps the focus going back."""
+        if "keepFocusOnRecordButton" not in self.conf and self.conf.get("voiceRecordingButtonLabel") == "none":
+            self.conf["keepFocusOnRecordButton"] = False
 
     def _fix_unknown_choices(self):
         """Maps the saved language and removes the other unknown values. True if any was removed."""

@@ -319,8 +319,8 @@ class UnigramPlusSettings(SettingsPanel):
     listVoiceRecordingButtonLabel = {
         "withElapsedTime": _("Say \"Recording a voice message\" and the elapsed time"),
         "labelOnly": _("Say \"Recording a voice message\" without the elapsed time"),
-        # Only the focus is put back, as 6.1.7 does: Ctrl+R stays Unigram's own (6.1.8beta1)
-        "none": _("Like version 6.1.7: put the focus back where it was, but leave Ctrl+R to Unigram"),
+        # Not renamed, as 6.1.7 does; where the focus goes is keepFocusOnRecordButton (6.1.8beta1)
+        "none": _("Like version 6.1.7: the name Unigram gives it"),
     }
     # Where "Pinned" is said in the chat list (6.1.8beta1). "none" is the author's announce_pinned_chats
     # turned off; the other two are pinnedChatPosition.
@@ -454,6 +454,14 @@ class UnigramPlusSettings(SettingsPanel):
             _("When the focus is on the voice message record button, announce it as:"), wx.Choice,
             choices=list(self.listVoiceRecordingButtonLabel.values()))
         self._select(self.voiceRecordingButtonLabel, self.listVoiceRecordingButtonLabel, conf.get("voiceRecordingButtonLabel"))
+        # Whether the focus stays on the record button when Unigram moves it there, whatever the
+        # button is announced as (6.1.8beta1)
+        self.keepFocusOnRecordButton = newFeaturesHelper.addItem(wx.CheckBox(
+            newFeaturesBox, label=_(
+                "Leave the focus on the voice message record button when Unigram moves it there. "
+                "When unchecked, version 6.1.7 behavior is used and the focus goes back where it was, "
+                "while Ctrl+R stays Unigram's own")))
+        self.keepFocusOnRecordButton.SetValue(conf.get("keepFocusOnRecordButton"))
         # Name the profile identity button after the chat (5.5.6)
         self.labelProfileIdentityButton = newFeaturesHelper.addItem(wx.CheckBox(
             newFeaturesBox, label=_(
@@ -557,6 +565,7 @@ class UnigramPlusSettings(SettingsPanel):
         conf.set("fileTransferProgressInterval", self.fileTransferProgressInterval.GetValue())
         conf.set("play_end_of_chat_sound", self.play_end_of_chat_sound.IsChecked())
         conf.set("voiceRecordingButtonLabel", self.get_key(self.listVoiceRecordingButtonLabel, self.voiceRecordingButtonLabel.GetStringSelection()))
+        conf.set("keepFocusOnRecordButton", self.keepFocusOnRecordButton.GetValue())
         conf.set("labelProfileIdentityButton", self.labelProfileIdentityButton.IsChecked())
         conf.set("announceMessageFieldChat", self.announceMessageFieldChat.IsChecked())
         conf.set("suppressMessagesListAnnouncement", self.suppressMessagesListAnnouncement.IsChecked())
