@@ -674,6 +674,35 @@ def test_ctrl_r_stays_unigrams_while_the_focus_is_put_back():
 	)
 
 
+def test_tabbing_back_to_the_button_right_after_the_focus_is_put_back_reaches_it():
+	"""Only Unigram's one move is undone, also when the start is seen just after it."""
+	method, events = _load_record_focus_restore("none")
+	state = VoiceRecordingState()
+	instance = SimpleNamespace(
+		_focusBeforeRecordButton=_field(events),
+		_recordTransitionTime=None,
+		_voiceRecordingState=state,
+	)
+	assert method(instance, _recording_button()) is True
+	assert instance._recordTransitionTime is None
+
+	# The poll sees the start a moment later.
+	handle = _load_method(
+		"_handleVoiceRecordingTransition",
+		{"State": SimpleNamespace(PRESSED="pressed"), "time": time, "_RECORD_TRANSITION_FOCUS_WINDOW": 1.5},
+	)
+	instance._voiceRecordingButton = None
+	instance._voiceRecordingOutcome = VoiceRecordingOutcome(poll_limit=2)
+	instance._getVoiceRecordingLastMessage = lambda: (("position", 5), object())
+	instance._announceVoiceRecordingTransition = lambda transition: None
+	handle(instance, state.shown())
+	assert instance._recordTransitionTime is None
+
+	events.clear()
+	assert method(instance, _recording_button()) is False
+	assert events == []
+
+
 def test_other_controls_are_never_bounced():
 	method, events = _load_record_focus_restore("none")
 	instance = SimpleNamespace(

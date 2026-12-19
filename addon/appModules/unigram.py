@@ -2021,6 +2021,7 @@ class AppModule(appModuleHandler.AppModule):
         self._endOfChatProbeGeneration = 0
         self._focusBeforeRecordButton = None
         self._recordTransitionTime = None
+        self._recordFocusRestoredTime = None
         self._record_mode_switch = None
         self._mainWindowHandle = None
         self._callWindowHandles = set()
@@ -3629,7 +3630,17 @@ class AppModule(appModuleHandler.AppModule):
         if transition in ("start", "stopped"):
             # Unigram moves the focus to the record button around these moments
             # (Unigram 13.4: as the recording locks, often before the start is seen here).
-            self._recordTransitionTime = time.monotonic()
+            restored = getattr(self, "_recordFocusRestoredTime", None)
+            if (
+                transition == "start"
+                and restored is not None
+                and (time.monotonic() - restored) <= _RECORD_TRANSITION_FOCUS_WINDOW
+            ):
+                # That move was already undone before this start was seen: tabbing to
+                # the button now is the user's (6.1.8beta1).
+                self._recordFocusRestoredTime = None
+            else:
+                self._recordTransitionTime = time.monotonic()
         if transition == "start":
             try:
                 button = self._voiceRecordingButton
@@ -3805,6 +3816,10 @@ class AppModule(appModuleHandler.AppModule):
                 return False
             speech.cancelSpeech()
             previous.setFocus()
+            # One move per transition is Unigram's: tabbing back to the button right
+            # after is the user's and reaches it (6.1.8beta1).
+            self._recordTransitionTime = None
+            self._recordFocusRestoredTime = time.monotonic()
             return True
         except Exception:
             self._focusBeforeRecordButton = None
