@@ -214,6 +214,7 @@ Bu eklentiyi çok seviyorsanız ve geliştiriciyi maddi olarak desteklemek ve b�
 * Sohbet listesinde "Sabitlendi", Unigram 13.2.2 ve sonrasının söylediği yerde, sohbet adından sonra söylenir ve okunmamış mesajları olan sabitlenmiş bir sohbet artık bunu kaybetmez. Yeni "Sohbet listesinde sabitlenmiş sohbetleri duyur" ayarı bunu, 6.1.7'deki gibi sonda söylemeyi ya da hiç söylememeyi seçer; "Sohbet listesinde seslendir" içindeki "Sabitlenmiş sohbet" seçeneğinin yerini alır. Unigram'ın sabitlenmiş demediği sabitlenmiş konular sonda duyurulur.
 * UnigramPlus ayarlarında, 6.1.5 sürümünden sonra eklenen davranışlar grubu artık 6.1.7 sürümünden sonra eklenen davranışlar grubudur; bir öğenin işaretini kaldırmak 6.1.7 davranışını verir.
 * Sesli mesaj kayıt düğmesi için "6.1.7 sürümündeki gibi" seçildiğinde, Unigram odağı düğmeye her taşıdığında odak artık bulunduğu yere geri döner: Unigram 13.4 bunu Ctrl+R bir kayıt başlatır başlatmaz yapar ve odak düğmede kalıyordu. 6.1.7'deki gibi yalnızca odak geri getirilir; Ctrl+R, Unigram'ın kendi kısayolu olarak kalır.
+* Odaktaki mesajda takip ettiğiniz indirmenin ilerlemesi, sohbetteki başka bir dosya önce bittiğinde de duyurulmaya devam eder; eskiden orada dururdu.
 * Çeviriler güncellendi.
 
 ### Sürüm 6.1.6beta2

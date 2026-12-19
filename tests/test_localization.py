@@ -54,6 +54,7 @@ RELEASE_CHANGELOG = (
 - In the chat list, "Pinned" is said where Unigram 13.2.2 and later say it, after the chat name, and a pinned chat with unread messages no longer loses it. The new setting "Announce pinned chats in the chat list" chooses between that, at the end as in 6.1.7, and not at all; it replaces "Pinned chat" in "Announce on chat list". Pinned topics, which Unigram does not call pinned, are announced at the end.
 - In the UnigramPlus settings, the group of behavior added after version 6.1.5 is now the group of behavior added after version 6.1.7, where unchecking an item gives the 6.1.7 behavior.
 - With \"Like version 6.1.7\" chosen for the voice message record button, the focus now goes back where it was each time Unigram moves it to the button: Unigram 13.4 does that as soon as Ctrl+R starts a recording, and the focus stayed on the button. Only the focus is put back, as in 6.1.7; Ctrl+R stays Unigram's own.
+- The progress of the download you follow in the focused message keeps being announced when another file in the chat finishes first; it used to stop there.
 - Updated translations."""
 )
 # 6.1.6beta2: the file extension in the Files tab, and Ctrl+C left to Unigram again.
@@ -340,8 +341,8 @@ def test_every_catalog_translates_the_current_release_changelog():
 		entries = _parse_po(locale_dir / "LC_MESSAGES" / "nvda.po")
 		assert entries.get(RELEASE_CHANGELOG), locale_dir.name
 		lines = entries[RELEASE_CHANGELOG].split("\n")
-		assert len(lines) == 7, locale_dir.name
-		based, new, reply, pinned, group, record, translations = lines
+		assert len(lines) == 8, locale_dir.name
+		based, new, reply, pinned, group, record, download, translations = lines
 		for marker in ("6.1.7", "6.1.6beta2", "Ctrl+R", "Ctrl+D", "Ctrl+C", "Ctrl+Shift+C"):
 			assert marker in based, (locale_dir.name, marker)
 		# "13.4" alone: several languages decline the name, as in "Unigramu 13.4".
@@ -356,6 +357,7 @@ def test_every_catalog_translates_the_current_release_changelog():
 		# It quotes the record button choice as the settings say it, up to the version number.
 		for marker in ("6.1.7", "13.4", "Ctrl+R", entries[LIKE_6_1_7_LABEL].split("6.1.7")[0]):
 			assert marker in record, (locale_dir.name, marker)
+		assert download.startswith("- ") and download != record, locale_dir.name
 		assert translations.startswith("- "), locale_dir.name
 		# The notes of 6.1.6beta2, 6.1.6beta1 and 6.0.1beta1 stay translated in each catalog's history,
 		# as Poedit keeps them once changelog.py moves on, and so do 5.8.7's (the Bosnian catalog is newer).
@@ -388,7 +390,7 @@ def test_every_manual_has_the_618beta1_notes_above_the_older_ones():
 		following = _heading(text, "6.1.7") if language in ("en", "uk") else _heading(text, "6.1.6beta2")
 		assert start < following <= _heading(text, "6.1.6beta2"), manual
 		bullets = text[start:following].split("\n* ")[1:]
-		assert len(bullets) == 7, manual
+		assert len(bullets) == 8, manual
 		if language == "en":
 			expected = RELEASE_CHANGELOG
 		else:

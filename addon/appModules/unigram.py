@@ -1240,11 +1240,37 @@ class File_transfer_progress_tracking:
             try: log.debug("File_transfer_progress_tracking: announcing %d%%" % percentage)
             except: pass
             queueHandler.queueFunction(queueHandler.eventQueue, speech.speakMessage, cls._format_percentage(percentage))
-        if percentage == 100:
+        if percentage == 100 and not cls._following_another(key):
             # A completed transfer is terminal for this polling session. A future
             # transfer starts a new session from its value-change or focus event.
+            # Another file finishing does not end the one still followed (6.1.8beta1).
             cls.stop()
         return True
+
+    @classmethod
+    def _following_another(cls, key):
+        """Whether a transfer other than the one with this key is still followed.
+
+        Any FileButton's value change reaches handle_progress, so a file that
+        finishes elsewhere in the chat must not stop the poll that follows the
+        focused message's file or a focused transfer button, which may raise no
+        value change of its own.
+        """
+        try:
+            focus = api.getFocusObject()
+            if focus is None:
+                return False
+            focus_key = cls._get_key(focus)
+            if focus_key == key:
+                return False
+            watched = cls._watched
+            if watched is not None:
+                button, message = watched
+                if cls._get_key(button) != key and cls._get_key(message) == focus_key:
+                    return True
+            return cls._is_transfer_button(focus) and cls._is_visible(focus)
+        except Exception:
+            return False
 
     @classmethod
     def tick(cls):

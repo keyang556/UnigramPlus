@@ -215,6 +215,7 @@ E lembre-se que todos que leram este post pensaram que alguém definitivamente a
 * Na lista de conversas, "Afixado" é dito onde o Unigram 13.2.2 e posteriores o dizem, depois do nome da conversa, e uma conversa afixada com mensagens por ler já não o perde. A nova definição "Anunciar as conversas afixadas na lista de conversas" escolhe entre isso, no fim como na 6.1.7, ou não anunciar; substitui "Conversa afixada" em "Anunciar na lista de conversas". Os tópicos afixados, que o Unigram não diz afixados, são anunciados no fim.
 * Nas definições do UnigramPlus, o grupo do comportamento acrescentado depois da versão 6.1.5 é agora o do comportamento acrescentado depois da versão 6.1.7, onde desmarcar um item dá o comportamento da 6.1.7.
 * Com "Como na versão 6.1.7" escolhido para o botão de gravar mensagem de voz, o foco volta agora para onde estava sempre que o Unigram o move para o botão: o Unigram 13.4 fá-lo assim que Ctrl+R inicia uma gravação, e o foco ficava no botão. Só o foco é devolvido, como na 6.1.7; Ctrl+R continua a ser do Unigram.
+* O progresso da transferência que acompanha na mensagem com o foco continua a ser anunciado quando outro ficheiro da conversa termina primeiro; antes parava aí.
 * Traduções atualizadas.
 
 ### Versão 6.1.6beta2

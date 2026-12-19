@@ -217,6 +217,7 @@ Y recuerde que todos los que leyeron esta línea pensaron alguien definitivament
 * En la lista de chats, "Fijado" se dice donde lo dicen Unigram 13.2.2 y posteriores, después del nombre del chat, y un chat fijado con mensajes sin leer ya no lo pierde. El nuevo ajuste "Anunciar los chats fijados en la lista de chats" elige entre eso, al final como en la 6.1.7, o no decirlo; sustituye a "Chat fijado" en "Anunciar en la lista de chats". Los temas fijados, que Unigram no llama fijados, se anuncian al final.
 * En los ajustes de UnigramPlus, el grupo del comportamiento añadido después de la versión 6.1.5 es ahora el del comportamiento añadido después de la versión 6.1.7, donde desmarcar un elemento da el comportamiento de la 6.1.7.
 * Con "Como en la versión 6.1.7" elegido para el botón de grabar mensajes de voz, el foco ahora vuelve a donde estaba cada vez que Unigram lo mueve al botón: Unigram 13.4 lo hace en cuanto Ctrl+R empieza una grabación, y el foco se quedaba en el botón. Solo se devuelve el foco, como en 6.1.7; Ctrl+R sigue siendo de Unigram.
+* El progreso de la descarga que sigues en el mensaje con el foco se sigue anunciando cuando otro archivo del chat termina antes; antes se detenía ahí.
 * Traducciones actualizadas.
 
 ### Versión 6.1.6beta2

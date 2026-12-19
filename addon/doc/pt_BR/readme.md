@@ -215,6 +215,7 @@ E lembre-se que todos que leram este post pensaram que alguém definitivamente a
 * Na lista de conversas, "Fixado" é dito onde o Unigram 13.2.2 e posteriores o dizem, depois do nome da conversa, e uma conversa fixada com mensagens não lidas não o perde mais. A nova configuração "Anunciar as conversas fixadas na lista de conversas" escolhe entre isso, no final como na 6.1.7, ou não anunciar; ela substitui "Conversa fixada" em "Anunciar na lista de conversas". Os tópicos fixados, que o Unigram não chama de fixados, são anunciados no final.
 * Nas configurações do UnigramPlus, o grupo do comportamento adicionado depois da versão 6.1.5 agora é o do comportamento adicionado depois da versão 6.1.7, onde desmarcar um item dá o comportamento da 6.1.7.
 * Com "Como na versão 6.1.7" escolhido para o botão de gravar mensagem de voz, o foco agora volta para onde estava sempre que o Unigram o move para o botão: o Unigram 13.4 faz isso assim que Ctrl+R inicia uma gravação, e o foco ficava no botão. Só o foco é devolvido, como na 6.1.7; Ctrl+R continua sendo do Unigram.
+* O progresso do download que você acompanha na mensagem com o foco continua sendo anunciado quando outro arquivo da conversa termina antes; antes ele parava ali.
 * Traduções atualizadas.
 
 ### Versão 6.1.6beta2

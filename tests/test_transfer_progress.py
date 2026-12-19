@@ -385,6 +385,57 @@ def test_tracker_follows_a_watched_button_while_its_message_keeps_the_focus():
 	assert tracker._watched is None
 
 
+def test_another_file_finishing_does_not_stop_the_followed_download():
+	"""Greptile on PR #52: any FileButton reaching 100% stopped the poll, and with it the
+	download of the focused message, which may raise no value change of its own."""
+	settings = {"voicingPerformanceIndicators": "upload_download", "fileTransferProgressInterval": 10}
+	spoken = []
+	message = SimpleNamespace(key="message", transfer=False)
+	focus = {"object": message}
+	button = SimpleNamespace(key="button", transfer=True, value="20%")
+	other = SimpleNamespace(key="other", transfer=True, value="100%")
+	tracker = _load_tracker(settings, spoken, focus)
+
+	tracker.watch(button, message)
+	tracker.tick()
+	# Another file in the chat finishes; its value change reaches the tracker.
+	assert tracker.handle_progress(other, speak_first=True)
+	assert spoken == ["100 percent"]
+	assert tracker.active
+	assert tracker._watched == (button, message)
+	button.value = "40%"
+	tracker.tick()
+	assert spoken == ["100 percent", "40 percent"]
+	button.value = "100%"
+	tracker.tick()
+	assert spoken[-1] == "100 percent"
+	assert not tracker.active
+
+
+def test_another_file_finishing_does_not_stop_a_focused_transfer_button():
+	settings = {"voicingPerformanceIndicators": "upload_download", "fileTransferProgressInterval": 10}
+	spoken = []
+	focused = SimpleNamespace(key="focused", transfer=True, value="30%")
+	tracker = _load_tracker(settings, spoken, {"object": focused})
+
+	tracker.start()
+	tracker.tick()
+	assert tracker.handle_progress(SimpleNamespace(key="other", transfer=True, value="100%"), speak_first=True)
+	assert tracker.active
+	focused.value = "50%"
+	tracker.tick()
+	assert spoken == ["30 percent", "100 percent", "50 percent"]
+
+
+def test_a_finished_file_ends_the_poll_when_nothing_else_is_followed():
+	settings = {"voicingPerformanceIndicators": "upload_download", "fileTransferProgressInterval": 10}
+	tracker = _load_tracker(settings, [], {"object": SimpleNamespace(key="composer", transfer=False)})
+
+	tracker.start()
+	assert tracker.handle_progress(SimpleNamespace(key="file", transfer=True, value="100%"), speak_first=True)
+	assert not tracker.active
+
+
 def test_tracker_stops_watching_once_the_focus_moves_and_never_says_0_percent():
 	settings = {"voicingPerformanceIndicators": "upload_download", "fileTransferProgressInterval": 1}
 	spoken = []

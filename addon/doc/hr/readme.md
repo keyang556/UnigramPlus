@@ -218,6 +218,7 @@ I zapamtite da su svi koji su pročitali ovaj red mislili da će netko sigurno p
 * Na popisu razgovora "Prikvačeno" se izgovara ondje gdje to kaže Unigram 13.2.2 i noviji, poslije naziva razgovora, a prikvačeni razgovor s nepročitanim porukama to više ne gubi. Nova postavka "Najavljuj prikvačene razgovore na popisu razgovora" bira između toga, kraja kao u verziji 6.1.7 i nenajavljivanja; ona zamjenjuje "Prikvačen razgovor" u "Na popisu razgovora najavljuj". Prikvačene teme, koje Unigram ne naziva prikvačenima, najavljuju se na kraju.
 * U postavkama UnigramPlusa grupa ponašanja dodanog nakon verzije 6.1.5 sada je grupa ponašanja dodanog nakon verzije 6.1.7, gdje poništavanje oznake stavke vraća ponašanje verzije 6.1.7.
 * Kad je za gumb za snimanje glasovne poruke odabrano "Kao u verziji 6.1.7", fokus se sada vraća ondje gdje je bio svaki put kad ga Unigram premjesti na gumb: Unigram 13.4 to radi čim Ctrl+R pokrene snimanje, a fokus je ostajao na gumbu. Vraća se samo fokus, kao u 6.1.7; Ctrl+R ostaje Unigramov.
+* Napredak preuzimanja koje pratite u poruci u fokusu i dalje se najavljuje kad neka druga datoteka u razgovoru završi prva; prije bi tada prestao.
 * Ažurirani prijevodi.
 
 ### Verzija 6.1.6beta2

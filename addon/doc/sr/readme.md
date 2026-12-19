@@ -490,6 +490,7 @@ Added Turkish localization
 * U listi ćaskanja "Закачено" se izgovara tamo gde to kaže Unigram 13.2.2 i noviji, posle imena ćaskanja, a zakačeno ćaskanje sa nepročitanim porukama to više ne gubi. Novo podešavanje "Najavljuj zakačena ćaskanja u listi ćaskanja" bira između toga, kraja kao u verziji 6.1.7 i nenajavljivanja; ono zamenjuje "Zakačeno ćaskanje" u "Najavljuj u listi ćaskanja". Zakačene teme, koje Unigram ne naziva zakačenima, najavljuju se na kraju.
 * U podešavanjima UnigramPlusa grupa ponašanja dodatog posle verzije 6.1.5 sada je grupa ponašanja dodatog posle verzije 6.1.7, gde poništavanje oznake stavke vraća ponašanje verzije 6.1.7.
 * Kada je za dugme za snimanje glasovne poruke izabrano "Kao u verziji 6.1.7", fokus se sada vraća tamo gde je bio svaki put kada ga Unigram premesti na dugme: Unigram 13.4 to radi čim Ctrl+R pokrene snimanje, a fokus je ostajao na dugmetu. Vraća se samo fokus, kao u 6.1.7; Ctrl+R ostaje Unigramov.
+* Napredak preuzimanja koje pratite u poruci u fokusu i dalje se najavljuje kada se neka druga datoteka u ćaskanju prva završi; ranije bi tada prestao.
 * Ažurirani prevodi.
 
 ###Verzija 6.1.6beta2
