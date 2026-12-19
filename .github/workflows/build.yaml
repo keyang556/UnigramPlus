@@ -1,9 +1,9 @@
 name: "build Add-on"
 on:
   push:
-    branches: [main, master, '6.0.1', '6.1.6']
+    branches: [main, master, '6.0.1', '6.1.6', '6.1.8']
   pull_request:
-    branches: [main, master, '6.0.1', '6.1.6']
+    branches: [main, master, '6.0.1', '6.1.6', '6.1.8']
   release:
     types: [published]
   workflow_dispatch:
