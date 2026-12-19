@@ -1,4 +1,5 @@
 import ast
+import re
 import time
 from pathlib import Path
 import sys
@@ -11,6 +12,7 @@ sys.path.insert(0, str(ROOT / "addon" / "appModules"))
 from voice_recording import (  # noqa: E402
 	VoiceRecordingOutcome,
 	VoiceRecordingState,
+	button_shows_recording,
 	is_received_message,
 	is_recorded_message,
 	is_recording_button,
@@ -524,6 +526,7 @@ def _load_record_focus_restore(setting):
 	restored = []
 	namespace = {
 		"is_recording_button": is_recording_button,
+		"button_shows_recording": button_shows_recording,
 		"conf": SimpleNamespace(get=lambda key: setting),
 		"speech": SimpleNamespace(cancelSpeech=lambda: restored.append("cancelSpeech")),
 		"time": time,
@@ -583,6 +586,92 @@ def test_nothing_is_restored_without_a_remembered_message_field():
 
 	assert method(instance, _record_button()) is False
 	assert events == []
+
+
+def _recording_button(name=""):
+	"""Unigram 13 clears the button's name for as long as a recording is on."""
+	return SimpleNamespace(UIAAutomationId="btnVoiceMessage", name=name, next=None)
+
+
+def test_unigrams_move_is_undone_even_before_the_start_is_seen():
+	"""Unigram 13.4 moves the focus as soon as Ctrl+R's recording locks
+	(ChatRecordBar.OnRecordingLocked), before the poll or the elapsed time has shown
+	the start, so the focus stayed on the button with this choice (6.1.8beta1)."""
+	method, events = _load_record_focus_restore("none")
+	for transition_time in (None, time.monotonic() - 30):
+		events.clear()
+		instance = SimpleNamespace(
+			_focusBeforeRecordButton=_field(events),
+			_recordTransitionTime=transition_time,
+			_voiceRecordingState=VoiceRecordingState(),
+		)
+
+		assert method(instance, _recording_button()) is True
+		assert events == ["cancelSpeech", "backToField"]
+
+
+def test_the_focus_goes_back_to_the_message_ctrl_r_was_pressed_on():
+	"""Unigram takes Ctrl+R anywhere in the chat (ChatView.OnPreviewKeyDown), and 6.1.7 puts
+	the focus back where it was, not in the message field."""
+	method, events = _load_record_focus_restore("none")
+	message = SimpleNamespace(
+		location=SimpleNamespace(width=500),
+		setFocus=lambda: events.append("backToMessage"),
+	)
+	instance = SimpleNamespace(
+		_focusBeforeRecordButton=message,
+		_recordTransitionTime=None,
+		_voiceRecordingState=VoiceRecordingState(),
+	)
+
+	assert method(instance, _recording_button()) is True
+	assert events == ["cancelSpeech", "backToMessage"]
+
+
+def test_tabbing_to_the_button_during_a_recording_already_seen_reaches_it():
+	method, events = _load_record_focus_restore("none")
+	state = VoiceRecordingState()
+	state.shown()
+	instance = SimpleNamespace(
+		_focusBeforeRecordButton=_field(events),
+		_recordTransitionTime=time.monotonic() - 30,
+		_voiceRecordingState=state,
+	)
+
+	assert method(instance, _recording_button()) is False
+	assert events == []
+
+
+def test_tabbing_to_the_idle_button_reaches_it():
+	method, events = _load_record_focus_restore("none")
+	instance = SimpleNamespace(
+		_focusBeforeRecordButton=_field(events),
+		_recordTransitionTime=None,
+		_voiceRecordingState=VoiceRecordingState(),
+	)
+
+	assert method(instance, _recording_button("Record voice message")) is False
+	assert events == []
+
+
+def test_an_unnamed_or_elapsed_time_record_button_shows_a_recording():
+	assert button_shows_recording(_recording_button()) is True
+	assert button_shows_recording(_recording_button("Record video message")) is False
+	elapsed = SimpleNamespace(UIAAutomationId="ElapsedLabel")
+	named = SimpleNamespace(UIAAutomationId="btnVoiceMessage", name="Record voice message", next=elapsed)
+	assert button_shows_recording(named) is True
+	assert button_shows_recording(SimpleNamespace(UIAAutomationId="ButtonAttach", name="")) is False
+
+
+def test_ctrl_r_stays_unigrams_while_the_focus_is_put_back():
+	"""Only the focus is put back: UnigramPlus does not take Ctrl+R over as 6.1.7 does."""
+	source = (ROOT / "addon" / "appModules" / "unigram.py").read_text(encoding="utf-8")
+	assert not re.search(r'kb:control\+r"', source, re.I)
+	assert "def script_recordingVoiceMessage" not in source
+	# Whatever had the focus before the button is where it goes back, not only the message field.
+	assert re.search(
+		r"if not is_recording_button\(obj\):\s+self\._focusBeforeRecordButton = obj", _method_source("event_gainFocus")
+	)
 
 
 def test_other_controls_are_never_bounced():

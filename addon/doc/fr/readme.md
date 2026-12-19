@@ -214,6 +214,7 @@ Les sons d'UnigramPlus se trouvent dans le dossier `appModules\media` de l'exten
 * Quand vous répondez à un message, le champ d'édition du message annonce la personne à qui va la réponse, par exemple « Réponse à Bob », au lieu du nom de l'échange. Cela fait partie du paramètre qui annonce la discussion ou le sujet auquel le message sera envoyé ; s'il est décoché, seul « Réponse » est annoncé, comme dans la 6.1.7.
 * Dans la liste des échanges, « Épinglé » est dit là où Unigram 13.2.2 et ultérieur le disent, après le nom de l'échange, et un échange épinglé avec des messages non lus ne le perd plus. Le nouveau paramètre « Annoncer les échanges épinglés dans la liste des échanges » choisit entre cela, à la fin comme dans la 6.1.7, ou pas du tout ; il remplace « Échange épinglé » dans « Annoncer dans la liste des échanges ». Les sujets épinglés, qu'Unigram ne dit pas épinglés, sont annoncés à la fin.
 * Dans les paramètres d'UnigramPlus, le groupe des comportements ajoutés après la version 6.1.5 est désormais celui des comportements ajoutés après la version 6.1.7, où décocher un élément donne le comportement de la 6.1.7.
+* Avec « Comme dans la version 6.1.7 » choisi pour le bouton d'enregistrement de message vocal, le focus revient désormais là où il était chaque fois qu'Unigram le déplace sur le bouton : Unigram 13.4 le fait dès que Ctrl+R lance un enregistrement, et le focus restait sur le bouton. Seul le focus est remis, comme dans 6.1.7 ; Ctrl+R reste à Unigram.
 * Mise à jour des traductions.
 
 ### Version 6.1.6beta2

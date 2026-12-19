@@ -319,7 +319,8 @@ class UnigramPlusSettings(SettingsPanel):
     listVoiceRecordingButtonLabel = {
         "withElapsedTime": _("Say \"Recording a voice message\" and the elapsed time"),
         "labelOnly": _("Say \"Recording a voice message\" without the elapsed time"),
-        "none": _("Like version 6.1.7: keep the focus in the message field and never announce the button"),
+        # Only the focus is put back, as 6.1.7 does: Ctrl+R stays Unigram's own (6.1.8beta1)
+        "none": _("Like version 6.1.7: put the focus back where it was, but leave Ctrl+R to Unigram"),
     }
     # Where "Pinned" is said in the chat list (6.1.8beta1). "none" is the author's announce_pinned_chats
     # turned off; the other two are pinnedChatPosition.

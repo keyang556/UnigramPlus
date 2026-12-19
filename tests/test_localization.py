@@ -26,7 +26,8 @@ MESSAGE_FIELD_CHAT_LABEL = (
 # The other settings labels that named 6.1.5 and now name 6.1.7, the author's version this fork
 # builds on, translated everywhere (6.1.8beta1)
 NEW_FEATURES_GROUP_LABEL = "Behavior added after version 6.1.7 (uncheck an item to use the version 6.1.7 behavior)"
-LIKE_6_1_7_LABEL = "Like version 6.1.7: keep the focus in the message field and never announce the button"
+# 6.1.8beta1: only the focus is put back, as in 6.1.7; Ctrl+R stays Unigram's.
+LIKE_6_1_7_LABEL = "Like version 6.1.7: put the focus back where it was, but leave Ctrl+R to Unigram"
 IDENTITY_LABEL = (
 	"In a group or channel profile, announce the chat name and member count instead of "
 	"\"Identity root\" when tabbing past the name. When unchecked, version 6.1.7 behavior is used "
@@ -52,6 +53,7 @@ RELEASE_CHANGELOG = (
 - While you reply to a message, the message edit field announces the person the reply goes to, such as "Reply to Bob", instead of the name of the chat. This comes with the setting that announces the chat or topic a message will be sent to; when it is unchecked, only "Reply" is said, as in 6.1.7.
 - In the chat list, "Pinned" is said where Unigram 13.2.2 and later say it, after the chat name, and a pinned chat with unread messages no longer loses it. The new setting "Announce pinned chats in the chat list" chooses between that, at the end as in 6.1.7, and not at all; it replaces "Pinned chat" in "Announce on chat list". Pinned topics, which Unigram does not call pinned, are announced at the end.
 - In the UnigramPlus settings, the group of behavior added after version 6.1.5 is now the group of behavior added after version 6.1.7, where unchecking an item gives the 6.1.7 behavior.
+- With \"Like version 6.1.7\" chosen for the voice message record button, the focus now goes back where it was each time Unigram moves it to the button: Unigram 13.4 does that as soon as Ctrl+R starts a recording, and the focus stayed on the button. Only the focus is put back, as in 6.1.7; Ctrl+R stays Unigram's own.
 - Updated translations."""
 )
 # 6.1.6beta2: the file extension in the Files tab, and Ctrl+C left to Unigram again.
@@ -338,8 +340,8 @@ def test_every_catalog_translates_the_current_release_changelog():
 		entries = _parse_po(locale_dir / "LC_MESSAGES" / "nvda.po")
 		assert entries.get(RELEASE_CHANGELOG), locale_dir.name
 		lines = entries[RELEASE_CHANGELOG].split("\n")
-		assert len(lines) == 6, locale_dir.name
-		based, new, reply, pinned, group, translations = lines
+		assert len(lines) == 7, locale_dir.name
+		based, new, reply, pinned, group, record, translations = lines
 		for marker in ("6.1.7", "6.1.6beta2", "Ctrl+R", "Ctrl+D", "Ctrl+C", "Ctrl+Shift+C"):
 			assert marker in based, (locale_dir.name, marker)
 		# "13.4" alone: several languages decline the name, as in "Unigramu 13.4".
@@ -351,6 +353,9 @@ def test_every_catalog_translates_the_current_release_changelog():
 		for quoted in ("Pinned", PINNED_CHAT, PINNED_POSITION_LABEL, CHAT_LIST_LABEL):
 			assert entries[quoted].strip().rstrip(":：").strip() in pinned, (locale_dir.name, quoted)
 		assert "6.1.5" in group and "6.1.7" in group, locale_dir.name
+		# It quotes the record button choice as the settings say it, up to the version number.
+		for marker in ("6.1.7", "13.4", "Ctrl+R", entries[LIKE_6_1_7_LABEL].split("6.1.7")[0]):
+			assert marker in record, (locale_dir.name, marker)
 		assert translations.startswith("- "), locale_dir.name
 		# The notes of 6.1.6beta2, 6.1.6beta1 and 6.0.1beta1 stay translated in each catalog's history,
 		# as Poedit keeps them once changelog.py moves on, and so do 5.8.7's (the Bosnian catalog is newer).
@@ -383,7 +388,7 @@ def test_every_manual_has_the_618beta1_notes_above_the_older_ones():
 		following = _heading(text, "6.1.7") if language in ("en", "uk") else _heading(text, "6.1.6beta2")
 		assert start < following <= _heading(text, "6.1.6beta2"), manual
 		bullets = text[start:following].split("\n* ")[1:]
-		assert len(bullets) == 6, manual
+		assert len(bullets) == 7, manual
 		if language == "en":
 			expected = RELEASE_CHANGELOG
 		else:

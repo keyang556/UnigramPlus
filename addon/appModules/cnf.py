@@ -129,7 +129,8 @@ spec = (
     "play_end_of_chat_sound = boolean(default=True)",
     # Behavior that this fork has and Kostya Gladkiy's UnigramPlus 6.1.7 does not.
     # Each is on by default and can be turned off to get the 6.1.7 behavior back.
-    # How the voice/video record button is announced (5.5.7).
+    # How the voice/video record button is announced (5.5.7). "none" puts the focus back where it
+    # was when Unigram moves it to the button, and leaves Ctrl+R to Unigram (6.1.8beta1).
     "voiceRecordingButtonLabel = string(default='withElapsedTime')",
     # Name the profile identity button after the chat instead of "Identity root" (5.5.6).
     "labelProfileIdentityButton = boolean(default=True)",

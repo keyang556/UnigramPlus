@@ -216,6 +216,7 @@ And remember that everyone who read this line thought that someone will definite
 * While you reply to a message, the message edit field announces the person the reply goes to, such as "Reply to Bob", instead of the name of the chat. This comes with the setting that announces the chat or topic a message will be sent to; when it is unchecked, only "Reply" is said, as in 6.1.7.
 * In the chat list, "Pinned" is said where Unigram 13.2.2 and later say it, after the chat name, and a pinned chat with unread messages no longer loses it. The new setting "Announce pinned chats in the chat list" chooses between that, at the end as in 6.1.7, and not at all; it replaces "Pinned chat" in "Announce on chat list". Pinned topics, which Unigram does not call pinned, are announced at the end.
 * In the UnigramPlus settings, the group of behavior added after version 6.1.5 is now the group of behavior added after version 6.1.7, where unchecking an item gives the 6.1.7 behavior.
+* With "Like version 6.1.7" chosen for the voice message record button, the focus now goes back where it was each time Unigram moves it to the button: Unigram 13.4 does that as soon as Ctrl+R starts a recording, and the focus stayed on the button. Only the focus is put back, as in 6.1.7; Ctrl+R stays Unigram's own.
 * Updated translations.
 
 ### Version 6.1.7

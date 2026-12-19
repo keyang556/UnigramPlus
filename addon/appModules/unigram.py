@@ -39,6 +39,7 @@ from .message_header import message_content_anchor, move_message_header_after_co
 from .voice_recording import (  # noqa: E402
     VoiceRecordingOutcome,
     VoiceRecordingState,
+    button_shows_recording,
     is_received_message,
     is_recorded_message,
     is_recording_button,
@@ -3626,7 +3627,8 @@ class AppModule(appModuleHandler.AppModule):
 
     def _handleVoiceRecordingTransition(self, transition):
         if transition in ("start", "stopped"):
-            # Unigram moves the focus to the record button around these moments.
+            # Unigram moves the focus to the record button around these moments
+            # (Unigram 13.4: as the recording locks, often before the start is seen here).
             self._recordTransitionTime = time.monotonic()
         if transition == "start":
             try:
@@ -3769,21 +3771,30 @@ class AppModule(appModuleHandler.AppModule):
 
     # Focus change tracking
     def _restore_focus_after_record_button(self, obj):
-        """Keep the focus in the message field on Ctrl+R, as 5.4 did.
+        """Put the focus back where it was when Unigram moves it to the record button.
 
-        5.4 pressed the record button itself and put the focus straight back, so
-        the recording was announced but the button was not. Unigram now moves the
-        focus there on its own when a recording starts or stops, so only that
-        move is undone. Tabbing to the button reaches it as always, during a
-        recording as well: the user moving there is never overridden.
+        5.4 and the author's 6.1.7 take Ctrl+R over, press the record button
+        themselves and put the focus straight back, so the recording is announced
+        but the button is not. Here Ctrl+R stays Unigram's own (5.8.7), so only the
+        focus is put back: Unigram 13.4 moves it to the button as soon as Ctrl+R's
+        recording locks (ChatRecordBar.OnRecordingLocked), and only that move is
+        undone. Tabbing to the button reaches it as always, during a recording as
+        well: the user moving there is never overridden.
         """
         if not is_recording_button(obj):
             return False
         if conf.get("voiceRecordingButtonLabel") != "none":
             return False
         moved = getattr(self, "_recordTransitionTime", None)
-        if moved is None or (time.monotonic() - moved) > _RECORD_TRANSITION_FOCUS_WINDOW:
-            return False
+        recent = moved is not None and (time.monotonic() - moved) <= _RECORD_TRANSITION_FOCUS_WINDOW
+        if not recent:
+            # Unigram shows the record bar and moves the focus in one go, while the
+            # start is only seen here on the next poll or once the elapsed time moves,
+            # which waits for the microphone. A recording that the button already shows
+            # and that has not been seen yet is the one this focus move belongs to (6.1.8beta1).
+            state = getattr(self, "_voiceRecordingState", None)
+            if state is None or state.active or not button_shows_recording(obj):
+                return False
         previous = getattr(self, "_focusBeforeRecordButton", None)
         if previous is None:
             return False
@@ -4159,8 +4170,10 @@ class AppModule(appModuleHandler.AppModule):
             return
         if self._album_return and self._handle_album_return(obj):
             return
-        if obj.role == Role.EDITABLETEXT and obj.UIAAutomationId == "TextField":
-            # Where recording is started from, and where 5.4 left the focus
+        if not is_recording_button(obj):
+            # Where Ctrl+R was pressed: the message field or a message, since Unigram
+            # takes it anywhere in the chat (ChatView.OnPreviewKeyDown). The focus goes
+            # back there, as 5.4 and 6.1.7 put it back where it was (6.1.8beta1).
             self._focusBeforeRecordButton = obj
         if self._mute_record_mode_switch(obj, "gainFocus"):
             return True

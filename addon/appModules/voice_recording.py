@@ -39,6 +39,24 @@ def recording_button_state(button):
 		return None
 
 
+def button_shows_recording(button):
+	"""Whether the record button itself says that a recording is on.
+
+	Unigram 13 clears the button's name as a recording starts
+	(ChatRecordButton.OnRecordingStarting) and gives it back when the recording
+	stops, so an unnamed record button is recording even before the elapsed-time
+	sibling that recording_button_state looks for can be read.
+	"""
+	if not is_recording_button(button):
+		return False
+	if recording_button_state(button):
+		return True
+	try:
+		return not (button.name or "").strip()
+	except Exception:
+		return False
+
+
 def message_marker(obj):
 	"""Build a stable marker for the last item in Unigram's message list."""
 	if obj is None:

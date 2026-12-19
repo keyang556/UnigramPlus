@@ -215,6 +215,7 @@ Dacă îți place cu adevărat acest add-on și ai dorința și, cel mai importa
 * Când răspundeți la un mesaj, câmpul de editare a mesajului anunță persoana căreia îi este adresat răspunsul, de exemplu "Răspuns către Bob", în locul numelui chat-ului. Aceasta ține de setarea care anunță conversația sau subiectul către care va fi trimis mesajul; când este debifată, se spune doar "Răspuns", ca în 6.1.7.
 * În lista chat-urilor, "Fixat" este spus acolo unde îl spun Unigram 13.2.2 și versiunile ulterioare, după numele chat-ului, iar un chat fixat cu mesaje necitite nu îl mai pierde. Noua setare "Anunță chat-urile fixate în lista chat-urilor" alege între aceasta, la sfârșit ca în 6.1.7, sau deloc; ea înlocuiește "Chat fixat" din "Anunță în lista chat-urilor". Subiectele fixate, pe care Unigram nu le numește fixate, sunt anunțate la sfârșit.
 * În setările UnigramPlus, grupul comportamentului adăugat după versiunea 6.1.5 este acum grupul comportamentului adăugat după versiunea 6.1.7, unde debifarea unui element dă comportamentul versiunii 6.1.7.
+* Cu "Ca în versiunea 6.1.7" ales pentru butonul de înregistrare a mesajului vocal, focalizarea revine acum unde era de fiecare dată când Unigram o mută pe buton: Unigram 13.4 face asta imediat ce Ctrl+R pornește o înregistrare, iar focalizarea rămânea pe buton. Este readusă doar focalizarea, ca în 6.1.7; Ctrl+R rămâne al lui Unigram.
 * Traduceri actualizate.
 
 ### Versiunea 6.1.6beta2

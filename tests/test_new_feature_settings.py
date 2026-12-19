@@ -121,4 +121,5 @@ def test_the_record_button_setting_offers_the_6_1_7_behavior():
 	)
 	keys = {key.value for key in choices.value.keys}
 	assert keys == {"withElapsedTime", "labelOnly", "none"}
-	assert 'Like version 6.1.7: keep the focus in the message field and never announce the button' in source
+	assert "Like version 6.1.7: put the focus back where it was, but leave Ctrl+R to Unigram" in source
+	assert "Like version 6.1.7: keep the focus in the message field and never announce the button" not in source
