@@ -339,11 +339,11 @@ class AppModule(appModuleHandler.AppModule):
 		if element:
 			element.setFocus()
 
-	@script(description=_("Go to chats"), gesture="kb:ALT+1")
+	@script(description=_("Move focus to chat list"), gesture="kb:ALT+1")
 	def script_go_to_list_chats(self, gesture):
 		self._focus_place("chat_list")
 
-	@script(description=_("Go to messages"), gesture="kb:ALT+2")
+	@script(description=_("Move focus to the list of messages"), gesture="kb:ALT+2")
 	def script_go_to_list_messages(self, gesture):
 		self._focus_place("message_list")
 
@@ -412,7 +412,7 @@ class AppModule(appModuleHandler.AppModule):
 		# TRANSLATORS: Message spoken when audio player is closed
 		self._press_keeping_focus(button, lambda: _("The audio player has been closed"))
 
-	@script(description=_("Go to message input field"), gesture="kb:ALT+d")
+	@script(description=_("Move focus to the message edit field"), gesture="kb:ALT+d")
 	def script_go_to_message_input(self, gesture):
 		self._focus_place("message_input")
 
