@@ -209,6 +209,15 @@ Y recuerde que todos los que leyeron esta línea pensaron alguien definitivament
 
 ##Lista de cambios:
 
+### Versión 6.1.8beta1
+
+* Basada en UnigramPlus 6.1.7 de Kostya Gladkiy. Se conservan las funciones de la 6.1.6beta2 de esta bifurcación; donde ambas cambiaron lo mismo, se usa el código de la 6.1.7, salvo que Ctrl+R, Ctrl+D y Ctrl+C siguen en manos de Unigram y Ctrl+Shift+C sigue eliminado, como en la 6.1.6beta2.
+* Novedades de la 6.1.6 y la 6.1.7: Alt+1 y Alt+2 vuelven a funcionar en Unigram 13.4; en un mensaje con varias fotos y vídeos, las flechas vuelven a decir cuál es una foto y cuál un vídeo; la voz empieza antes al moverse rápido por los mensajes; y en Telegram Desktop, cuando su propio complemento no está instalado, Alt+4 lleva a las carpetas de chats, Alt+S cambia la velocidad de un mensaje de voz, Alt+E cierra el reproductor de audio, Intro, Retroceso y Flecha izquierda sobre un mensaje lo responden, lo editan y anuncian el mensaje al que responde, y los mensajes y los chats se anuncian de forma más breve.
+* Al responder a un mensaje, el campo de edición de mensajes anuncia la persona a la que va la respuesta, como "Responder a Bob", en lugar del nombre del chat. Va con el ajuste que anuncia el chat o el tema al que se enviará el mensaje; si se desmarca, solo se dice "Responder", como en la 6.1.7.
+* En la lista de chats, "Fijado" se dice donde lo dicen Unigram 13.2.2 y posteriores, después del nombre del chat, y un chat fijado con mensajes sin leer ya no lo pierde. El nuevo ajuste "Anunciar los chats fijados en la lista de chats" elige entre eso, al final como en la 6.1.7, o no decirlo; sustituye a "Chat fijado" en "Anunciar en la lista de chats". Los temas fijados, que Unigram no llama fijados, se anuncian al final.
+* En los ajustes de UnigramPlus, el grupo del comportamiento añadido después de la versión 6.1.5 es ahora el del comportamiento añadido después de la versión 6.1.7, donde desmarcar un elemento da el comportamiento de la 6.1.7.
+* Traducciones actualizadas.
+
 ### Versión 6.1.6beta2
 
 * En la pestaña Archivos del perfil de un chat, los archivos se anuncian de nuevo como los nombra Unigram, con la extensión, el remitente y la descripción, como en la 5.8.7; desde la 6.0.0 UnigramPlus solo decía el nombre hasta la extensión, el tamaño y la fecha. En un mensaje con varios archivos, el archivo elegido con las flechas izquierda y derecha también incluye su extensión, y con los encabezados de los mensajes después del contenido (Alt+[) el remitente de un archivo o una canción compartidos vuelve a decirse después.

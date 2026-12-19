@@ -6,7 +6,7 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: UnigramPlus 6.1.6beta2\n"
+"Project-Id-Version: UnigramPlus 6.1.8beta1\n"
 "Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
 "POT-Creation-Date: 2026-12-01 12:46+0700\n"
 "PO-Revision-Date: 2026-12-01 12:54+0700\n"
@@ -1115,8 +1115,8 @@ msgid "Say \"Recording a voice message\" without the elapsed time"
 msgstr "Nói \"Đang ghi tin nhắn thoại\" không kèm thời gian đã trôi qua"
 
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:322
-msgid "Like version 6.1.5: keep the focus in the message field and never announce the button"
-msgstr "Giống phiên bản 6.1.5: giữ tiêu điểm ở ô soạn tin nhắn và không bao giờ thông báo nút bấm"
+msgid "Like version 6.1.7: keep the focus in the message field and never announce the button"
+msgstr "Giống phiên bản 6.1.7: giữ tiêu điểm ở ô soạn tin nhắn và không bao giờ thông báo nút bấm"
 
 #. TRANSLATORS: Label for language selection combo box in settings
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:328
@@ -1240,8 +1240,8 @@ msgid "Play a sound while the other side is typing in the open chat"
 msgstr "Phát âm thanh khi phía bên kia đang nhập trong cuộc trò chuyện đang mở"
 
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:427
-msgid "Behavior added after version 6.1.5 (uncheck an item to use the version 6.1.5 behavior)"
-msgstr "Hành vi được thêm vào sau phiên bản 6.1.5 (bỏ chọn một mục để sử dụng hành vi của phiên bản 6.1.5)"
+msgid "Behavior added after version 6.1.7 (uncheck an item to use the version 6.1.7 behavior)"
+msgstr "Hành vi được thêm vào sau phiên bản 6.1.7 (bỏ chọn một mục để sử dụng hành vi của phiên bản 6.1.7)"
 
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:433
 msgid "When the focus is on the voice message record button, announce it as:"
@@ -1257,8 +1257,8 @@ msgstr ""
 "tin nhắn"
 
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:446
-msgid "In a group or channel profile, announce the chat name and member count instead of \"Identity root\" when tabbing past the name. When unchecked, version 6.1.5 behavior is used and the button is announced as \"Identity root\""
-msgstr "Trong hồ sơ nhóm hoặc kênh, thông báo tên cuộc trò chuyện và số lượng thành viên thay vì \"Identity root\" khi dùng Tab để đi qua tên. Khi bỏ chọn, hành vi của phiên bản 6.1.5 được sử dụng và nút này được thông báo là \"Identity root\""
+msgid "In a group or channel profile, announce the chat name and member count instead of \"Identity root\" when tabbing past the name. When unchecked, version 6.1.7 behavior is used and the button is announced as \"Identity root\""
+msgstr "Trong hồ sơ nhóm hoặc kênh, thông báo tên cuộc trò chuyện và số lượng thành viên thay vì \"Identity root\" khi dùng Tab để đi qua tên. Khi bỏ chọn, hành vi của phiên bản 6.1.7 được sử dụng và nút này được thông báo là \"Identity root\""
 
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:453
 msgid ""
@@ -1272,12 +1272,12 @@ msgstr ""
 "thay thế"
 
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:460
-msgid "Announce the chat or topic a message will be sent to in the message edit field. When unchecked, version 6.1.5 behavior is used and the field is announced without it"
-msgstr "Thông báo cuộc trò chuyện hoặc chủ đề mà tin nhắn sẽ được gửi đến trong ô soạn tin nhắn. Khi bỏ chọn, hành vi của phiên bản 6.1.5 được sử dụng và ô được thông báo mà không có thông tin này"
+msgid "Announce the chat or topic a message will be sent to in the message edit field, and the person a reply goes to. When unchecked, version 6.1.7 behavior is used and the field is announced without them"
+msgstr "Thông báo cuộc trò chuyện hoặc chủ đề mà tin nhắn sẽ được gửi đến, và người nhận câu trả lời, trong ô soạn tin nhắn. Khi bỏ chọn, hành vi của phiên bản 6.1.7 được sử dụng và ô được thông báo mà không có các thông tin này"
 
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:466
-msgid "Do not announce \"list\" before a message when moving through a chat with the arrow keys. When unchecked, version 6.1.5 behavior is used and NVDA announces the message list as usual"
-msgstr "Không thông báo \"danh sách\" trước tin nhắn khi di chuyển qua cuộc trò chuyện bằng các phím mũi tên. Khi bỏ chọn, hành vi của phiên bản 6.1.5 được sử dụng và NVDA sẽ thông báo danh sách tin nhắn như bình thường"
+msgid "Do not announce \"list\" before a message when moving through a chat with the arrow keys. When unchecked, version 6.1.7 behavior is used and NVDA announces the message list as usual"
+msgstr "Không thông báo \"danh sách\" trước tin nhắn khi di chuyển qua cuộc trò chuyện bằng các phím mũi tên. Khi bỏ chọn, hành vi của phiên bản 6.1.7 được sử dụng và NVDA sẽ thông báo danh sách tin nhắn như bình thường"
 
 #. Button to open the bundled sounds folder (5.5.4)
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:470
@@ -1308,15 +1308,42 @@ msgstr ""
 
 #: changelog.py:5
 msgid ""
-"- In the Files tab of a chat profile, files are announced again as Unigram names them, with the file extension, the sender and the caption, as in 5.8.7; since 6.0.0 UnigramPlus said only the name up to the extension, the size and the date. In a message with several files, the file chosen with the Left and Right Arrow keys also includes its extension, and with message headers after the content (Alt+[) the sender of a shared file or song is said after it again.\n"
-"- Ctrl+C on a message is left to Unigram again, as in 5.5.6 to 5.8.7: Unigram copies the message with its formatting, only the selected part of its text, or all the messages picked in selection mode, and says so itself. On a link in a message, Ctrl+C still copies the link. 6.0.0 had brought back UnigramPlus's own copy, which copied only the plain text of the focused message.\n"
-"- Removed Ctrl+Shift+C, which copied a message through its context menu, because Unigram's Ctrl+C already keeps the formatting.\n"
-"- Updated translations, including Kostya Gladkiy's updates after 6.1.5; Chinese keeps this fork's translations. In several languages the chat statuses in the chat list, such as muted and pinned, now match Unigram's own words, so that the UnigramPlus settings can leave them out."
+"- Based on Kostya Gladkiy's UnigramPlus 6.1.7. The features of this fork's 6.1.6beta2 are kept; where both changed the same thing, the code of 6.1.7 is used, except that Ctrl+R, Ctrl+D and Ctrl+C stay Unigram's own and Ctrl+Shift+C stays removed, as in 6.1.6beta2.\n"
+"- New from 6.1.6 and 6.1.7: Alt+1 and Alt+2 work again in Unigram 13.4; in a message with several photos and videos, the arrows again say which is a photo and which is a video; speech starts sooner when you move quickly through messages; and in Telegram Desktop, when its own add-on is not installed, Alt+4 moves to the chat folders, Alt+S changes the speed of a voice message, Alt+E closes the audio player, Enter, Backspace and Left Arrow on a message reply to it, edit it and announce the message it replies to, and messages and chats are announced more briefly.\n"
+"- While you reply to a message, the message edit field announces the person the reply goes to, such as \"Reply to Bob\", instead of the name of the chat. This comes with the setting that announces the chat or topic a message will be sent to; when it is unchecked, only \"Reply\" is said, as in 6.1.7.\n"
+"- In the chat list, \"Pinned\" is said where Unigram 13.2.2 and later say it, after the chat name, and a pinned chat with unread messages no longer loses it. The new setting \"Announce pinned chats in the chat list\" chooses between that, at the end as in 6.1.7, and not at all; it replaces \"Pinned chat\" in \"Announce on chat list\". Pinned topics, which Unigram does not call pinned, are announced at the end.\n"
+"- In the UnigramPlus settings, the group of behavior added after version 6.1.5 is now the group of behavior added after version 6.1.7, where unchecking an item gives the 6.1.7 behavior.\n"
+"- Updated translations."
 msgstr ""
-"- Trong thẻ Tệp của hồ sơ cuộc trò chuyện, các tệp lại được thông báo theo tên Unigram đặt, gồm phần mở rộng, người gửi và chú thích, như trong 5.8.7; từ 6.0.0, UnigramPlus chỉ đọc tên đến trước phần mở rộng, kích thước và ngày. Trong tin nhắn có nhiều tệp, tệp được chọn bằng phím mũi tên trái và phải cũng có phần mở rộng, và khi đọc tiêu đề tin nhắn sau nội dung (Alt+[), người gửi của tệp hoặc bài hát được chia sẻ lại được đọc sau nó.\n"
-"- Ctrl+C trên tin nhắn lại được để Unigram xử lý, như từ 5.5.6 đến 5.8.7: Unigram sao chép tin nhắn kèm định dạng, chỉ phần văn bản được chọn, hoặc tất cả tin nhắn được chọn trong chế độ chọn, và tự thông báo. Trên một liên kết trong tin nhắn, Ctrl+C vẫn sao chép liên kết. Bản 6.0.0 đã đưa lại tính năng sao chép riêng của UnigramPlus, chỉ sao chép văn bản thuần của tin nhắn đang có tiêu điểm.\n"
-"- Đã gỡ bỏ Ctrl+Shift+C, phím sao chép tin nhắn qua menu ngữ cảnh của nó, vì Ctrl+C của Unigram đã giữ định dạng.\n"
-"- Đã cập nhật các bản dịch, bao gồm các cập nhật Kostya Gladkiy thực hiện sau 6.1.5; tiếng Trung giữ bản dịch của bản fork này. Ở một số ngôn ngữ, trạng thái của cuộc trò chuyện trong danh sách trò chuyện, như đã tắt tiếng và đã ghim, nay khớp với từ ngữ của chính Unigram, để cài đặt của UnigramPlus có thể bỏ qua chúng."
+"- Dựa trên UnigramPlus 6.1.7 của Kostya Gladkiy. Các tính năng trong phiên bản 6.1.6beta2 của bản fork này được giữ lại; ở những chỗ cả hai cùng thay đổi một thứ, mã của 6.1.7 được dùng, ngoại trừ Ctrl+R, Ctrl+D và Ctrl+C vẫn để Unigram xử lý và Ctrl+Shift+C vẫn bị bỏ, như trong 6.1.6beta2.\n"
+"- Mới từ 6.1.6 và 6.1.7: Alt+1 và Alt+2 lại hoạt động trong Unigram 13.4; trong tin nhắn có nhiều ảnh và video, các phím mũi tên lại cho biết đâu là ảnh, đâu là video; giọng đọc bắt đầu sớm hơn khi di chuyển nhanh qua các tin nhắn; và trong Telegram Desktop, khi chưa cài add-on riêng của nó, Alt+4 chuyển đến các thư mục trò chuyện, Alt+S thay đổi tốc độ của tin nhắn thoại, Alt+E đóng trình phát âm thanh, Enter, Backspace và Mũi tên trái trên một tin nhắn sẽ trả lời, chỉnh sửa và thông báo tin nhắn mà nó trả lời, còn tin nhắn và cuộc trò chuyện được thông báo ngắn gọn hơn.\n"
+"- Khi trả lời một tin nhắn, ô soạn tin nhắn thông báo người nhận câu trả lời, ví dụ \"Trả lời Bob\", thay vì tên cuộc trò chuyện. Điều này đi kèm với cài đặt thông báo cuộc trò chuyện hoặc chủ đề mà tin nhắn sẽ được gửi đến; khi bỏ chọn, chỉ đọc \"Trả lời\", như trong 6.1.7.\n"
+"- Trong danh sách trò chuyện, \"Đã ghim\" được đọc ở chỗ Unigram 13.2.2 trở lên đọc, sau tên cuộc trò chuyện, và cuộc trò chuyện đã ghim có tin nhắn chưa đọc không còn bị mất nó nữa. Cài đặt mới \"Thông báo cuộc trò chuyện đã ghim trong danh sách trò chuyện\" chọn giữa cách đó, ở cuối như trong 6.1.7, hoặc không đọc; nó thay thế \"Cuộc trò chuyện đã ghim\" trong \"Thông báo trong danh sách trò chuyện\". Các chủ đề đã ghim, mà Unigram không gọi là đã ghim, được thông báo ở cuối.\n"
+"- Trong cài đặt UnigramPlus, nhóm hành vi được thêm sau phiên bản 6.1.5 giờ là nhóm hành vi được thêm sau phiên bản 6.1.7, bỏ chọn một mục sẽ dùng hành vi của 6.1.7.\n"
+"- Đã cập nhật các bản dịch."
+
+msgid "Announce pinned chats in the chat list:"
+msgstr "Thông báo cuộc trò chuyện đã ghim trong danh sách trò chuyện:"
+
+msgid "Where Unigram says it, after the chat name"
+msgstr "Ở chỗ Unigram đọc, sau tên cuộc trò chuyện"
+
+msgid "Like version 6.1.7: at the end"
+msgstr "Giống phiên bản 6.1.7: ở cuối"
+
+msgid "Do not announce"
+msgstr "Không thông báo"
+
+#~ msgid ""
+#~ "- In the Files tab of a chat profile, files are announced again as Unigram names them, with the file extension, the sender and the caption, as in 5.8.7; since 6.0.0 UnigramPlus said only the name up to the extension, the size and the date. In a message with several files, the file chosen with the Left and Right Arrow keys also includes its extension, and with message headers after the content (Alt+[) the sender of a shared file or song is said after it again.\n"
+#~ "- Ctrl+C on a message is left to Unigram again, as in 5.5.6 to 5.8.7: Unigram copies the message with its formatting, only the selected part of its text, or all the messages picked in selection mode, and says so itself. On a link in a message, Ctrl+C still copies the link. 6.0.0 had brought back UnigramPlus's own copy, which copied only the plain text of the focused message.\n"
+#~ "- Removed Ctrl+Shift+C, which copied a message through its context menu, because Unigram's Ctrl+C already keeps the formatting.\n"
+#~ "- Updated translations, including Kostya Gladkiy's updates after 6.1.5; Chinese keeps this fork's translations. In several languages the chat statuses in the chat list, such as muted and pinned, now match Unigram's own words, so that the UnigramPlus settings can leave them out."
+#~ msgstr ""
+#~ "- Trong thẻ Tệp của hồ sơ cuộc trò chuyện, các tệp lại được thông báo theo tên Unigram đặt, gồm phần mở rộng, người gửi và chú thích, như trong 5.8.7; từ 6.0.0, UnigramPlus chỉ đọc tên đến trước phần mở rộng, kích thước và ngày. Trong tin nhắn có nhiều tệp, tệp được chọn bằng phím mũi tên trái và phải cũng có phần mở rộng, và khi đọc tiêu đề tin nhắn sau nội dung (Alt+[), người gửi của tệp hoặc bài hát được chia sẻ lại được đọc sau nó.\n"
+#~ "- Ctrl+C trên tin nhắn lại được để Unigram xử lý, như từ 5.5.6 đến 5.8.7: Unigram sao chép tin nhắn kèm định dạng, chỉ phần văn bản được chọn, hoặc tất cả tin nhắn được chọn trong chế độ chọn, và tự thông báo. Trên một liên kết trong tin nhắn, Ctrl+C vẫn sao chép liên kết. Bản 6.0.0 đã đưa lại tính năng sao chép riêng của UnigramPlus, chỉ sao chép văn bản thuần của tin nhắn đang có tiêu điểm.\n"
+#~ "- Đã gỡ bỏ Ctrl+Shift+C, phím sao chép tin nhắn qua menu ngữ cảnh của nó, vì Ctrl+C của Unigram đã giữ định dạng.\n"
+#~ "- Đã cập nhật các bản dịch, bao gồm các cập nhật Kostya Gladkiy thực hiện sau 6.1.5; tiếng Trung giữ bản dịch của bản fork này. Ở một số ngôn ngữ, trạng thái của cuộc trò chuyện trong danh sách trò chuyện, như đã tắt tiếng và đã ghim, nay khớp với từ ngữ của chính Unigram, để cài đặt của UnigramPlus có thể bỏ qua chúng."
 
 #~ msgid ""
 #~ "- Based on Kostya Gladkiy's UnigramPlus 6.1.5. The features of this fork's 6.0.1beta1 are kept; where both changed the same thing, the code of 6.1.5 is used, except that Ctrl+R and Ctrl+D stay Unigram's own, as in 6.0.1beta1.\n"

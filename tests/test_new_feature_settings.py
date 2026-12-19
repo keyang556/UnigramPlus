@@ -1,10 +1,10 @@
-"""Every behavior this fork adds to Kostya Gladkiy's UnigramPlus 6.1.5 is in one group.
+"""Every behavior this fork adds to Kostya Gladkiy's UnigramPlus 6.1.7 is in one group.
 
-The group "Behavior added after version 6.1.5" of the UnigramPlus settings holds each
+The group "Behavior added after version 6.1.7" of the UnigramPlus settings holds each
 of them. Each defaults to this fork's behavior, so an upgrade changes nothing, and
-turning one off gives what 6.1.5 does. What 6.1.5 has as well, such as the typing
-sound, stays among the other settings (6.1.6beta1; until 6.0.1beta1 the group was
-"Behavior added after version 5.4").
+turning one off gives what 6.1.7 does. What 6.1.7 has as well, such as the typing
+sound, stays among the other settings (6.1.8beta1; in 6.1.6beta1 and beta2 the group was
+"Behavior added after version 6.1.5", until 6.0.1beta1 "after version 5.4").
 """
 
 import ast
@@ -27,10 +27,12 @@ NEW_FEATURE_SETTINGS = {
 	"labelProfileIdentityButton": "True",
 	"announceMessageFieldChat": "True",
 	"suppressMessagesListAnnouncement": "True",
+	# Where "Pinned" is said in the chat list (6.1.8beta1); "end" is what 6.1.7 does
+	"pinnedChatPosition": "unigram",
 }
 
-# Settings that UnigramPlus 6.1.5 has too: they are not in the group
-SETTINGS_OF_6_1_5 = ("play_typing_sound",)
+# Settings that UnigramPlus 6.1.7 has too: they are not in the group
+SETTINGS_OF_6_1_7 = ("play_typing_sound",)
 
 # Settings this fork had and 6.1.6beta1 removed: Alt+C no longer reads rich messages,
 # and "Reply"/"Editing" in the message field is always announced, as 6.1.5 does
@@ -76,13 +78,14 @@ def test_every_new_setting_is_shown_and_saved_in_the_settings_panel():
 		assert 'conf.set("%s"' % name in source, "%s is never saved" % name
 
 
-def test_the_new_settings_are_grouped_after_6_1_5():
+def test_the_new_settings_are_grouped_after_6_1_7():
 	source = SETTINGS_PANEL.read_text(encoding="utf-8-sig")
-	assert 'label=_("Behavior added after version 6.1.5 (uncheck an item to use the version 6.1.5 behavior)")' in source
+	assert 'label=_("Behavior added after version 6.1.7 (uncheck an item to use the version 6.1.7 behavior)")' in source
 	assert "version 5.4" not in source
+	assert "version 6.1.5" not in source
 	for name in NEW_FEATURE_SETTINGS:
 		assert re.search(r"self\.%s = newFeaturesHelper\.add" % name, source), "%s is not in the group" % name
-	for name in SETTINGS_OF_6_1_5:
+	for name in SETTINGS_OF_6_1_7:
 		assert re.search(r"self\.%s = settingsSizerHelper\.add" % name, source), "%s should stay outside the group" % name
 
 
@@ -102,7 +105,7 @@ def test_the_rich_message_module_is_not_shipped():
 	assert "rich_message" not in APP_MODULE.read_text(encoding="utf-8")
 
 
-def test_the_record_button_setting_offers_the_6_1_5_behavior():
+def test_the_record_button_setting_offers_the_6_1_7_behavior():
 	source = SETTINGS_PANEL.read_text(encoding="utf-8-sig")
 	tree = ast.parse(source)
 	panel = next(
@@ -118,4 +121,4 @@ def test_the_record_button_setting_offers_the_6_1_5_behavior():
 	)
 	keys = {key.value for key in choices.value.keys}
 	assert keys == {"withElapsedTime", "labelOnly", "none"}
-	assert 'Like version 6.1.5: keep the focus in the message field and never announce the button' in source
+	assert 'Like version 6.1.7: keep the focus in the message field and never announce the button' in source

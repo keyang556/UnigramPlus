@@ -986,15 +986,93 @@ def _without_status_field(name, texts, title=""):
     return name
 
 
-def _message_field_name(chat, state=""):
+# How Unigram titles the composer header of a reply in English, the language it falls back to:
+# Strings.ReplyToQuote "Reply to quote from {0}" and Strings.ReplyTo "Reply to {0}" (MessageReferenceBase)
+_REPLY_TITLE_PREFIXES = ("Reply to quote from ", "Reply to ")
+
+
+def _reply_field_name(title):
+    """Name the message field after the person a reply goes to (6.1.8beta1).
+
+    ``title`` is the title of the composer header, Unigram's "Reply to <sender>"
+    with the sender of the message replied to (GetFromLabel: a user's full name,
+    a chat's title). In English, the language Unigram falls back to, the add-on
+    says it in its own words; in another language Unigram's own title is used.
+    Returns "" when there is no title.
+    """
+    title = (title or "").strip()
+    if not title:
+        return ""
+    for prefix in _REPLY_TITLE_PREFIXES:
+        person = title[len(prefix):].strip() if title.startswith(prefix) else ""
+        if person:
+            # Translators: the name of the message edit field while replying to a message. %s is who wrote the message being replied to.
+            return _("Reply to %s") % person
+    return title
+
+
+def _composer_reply_title(glyph):
+    """The title of the composer header's reply ("Reply to <sender>"), or "".
+
+    The header's MessageReply, "ComposerHeaderReference", is a hyperlink just
+    before the header's glyph; Unigram names it "<title>: <text>", and its
+    "TitleLabel" child holds the title alone, which is used first because a
+    sender's name may hold ": " too.
+    """
+    reference = _relative(glyph, "previous")
+    for step in range(3):
+        if reference is None or _relative(reference, "UIAAutomationId") == "ComposerHeaderReference": break
+        reference = _relative(reference, "previous")
+    if reference is None:
+        return ""
+    try: children = tuple(reference.children or ())
+    except Exception: children = ()
+    title = next((child for child in children if _relative(child, "UIAAutomationId") == "TitleLabel"), None)
+    text = _relative(title, "name") or ""
+    if not text:
+        name = _relative(reference, "name") or ""
+        text = name.split(": ", 1)[0] if ": " in name else ""
+    return text.strip()
+
+
+# Other words for "Pinned" that Unigram may say: its AccDescrChatPinned comes from Telegram's language
+# packs, and the Chinese catalogs keep this fork's wording, which Telegram's may not share
+_PINNED_STATUS_WORDS = ("Pinned", "已置頂", "已釘選", "置頂", "已置顶", "置顶")
+
+
+def _pinned_chat_name(name, title, position, find_pinned_icon, label="Pinned"):
+    """A chat row's name with "Pinned" where the settings put it.
+
+    Since Unigram 13.2.2 (78f91defc) a pinned chat's name says "Pinned" itself,
+    after the title and its statuses (ChatCell: AccDescrChatPinned), also while
+    unread messages hide the pin icon. ``position`` "unigram" keeps it there;
+    "end" puts it at the end of the name, as UnigramPlus 6.1.7 does; "none"
+    leaves it out. A pinned row that Unigram does not call pinned (a forum
+    topic, a Saved Messages topic, Unigram before 13.2.2) is told by its
+    "PinnedIcon" and gets "Pinned" at the end in both positions.
+    ``find_pinned_icon`` is only called then, since it searches the row.
+    """
+    without = _without_status_field(name, (label,) + _PINNED_STATUS_WORDS, title)
+    said_by_unigram = without != name
+    if position == "none":
+        return without
+    if position == "unigram" and said_by_unigram:
+        return name
+    if not (said_by_unigram or find_pinned_icon()):
+        return without
+    without = (without or "").strip(", ")
+    return without + ", " + label if without else label
+
+
+def _message_field_name(chat, state="", reply_title=""):
     """Name the message field after where its message goes, as LINE MR does.
 
     ``state`` is "reply" or "edit" while the composer replies to or edits a
-    message. A reply names the chat with "Reply to"; "Editing" comes first.
+    message. A reply names the person it goes to, from the composer header's
+    ``reply_title``, not the chat (6.1.8beta1); "Editing" comes first.
     """
     if state == "reply":
-        # Translators: the name of the message edit field while replying to a message. %s is the open chat's name, or the topic's name in a forum topic.
-        return _("Reply to %s") % chat if chat else _("Reply")
+        return _reply_field_name(reply_title) or _("Reply")
     parts = [_("Editing")] if state == "edit" else []
     if chat:
         # Translators: the name of the message edit field. %s is the open chat's name, or the topic's name in a forum topic.
@@ -3889,24 +3967,11 @@ class AppModule(appModuleHandler.AppModule):
             # Remove muted text from chat name
             obj.name = _without_status_field(obj.name, (_("Muted"), "Muted"), title)
 
-        # Check for pinned chat - add or remove based on settings
-        if conf.get("announce_pinned_chats", True):
-            # Check if chat has a PinnedIcon element
-            has_pinned_icon = _uia_find_first(obj, "PinnedIcon") is not None
-
-            # Remove pinned text first to avoid duplicates
-            obj.name = _without_status_field(obj.name, (_("Pinned"), "Pinned"), title)
-
-            # Add "Pinned" if the icon is found
-            if has_pinned_icon:
-                obj.name = obj.name.strip(", ")
-                if obj.name:
-                    obj.name += ", " + _("Pinned")
-                else:
-                    obj.name = _("Pinned")
-        else:
-            # Remove pinned text if setting is disabled
-            obj.name = _without_status_field(obj.name, (_("Pinned"), "Pinned"), title)
+        # Pinned chats: where Unigram says it, at the end as in 6.1.7, or not at all (6.1.8beta1).
+        # announce_pinned_chats is the author's own on/off, so his builds read the same file.
+        position = conf.get("pinnedChatPosition") if conf.get("announce_pinned_chats", True) else "none"
+        obj.name = _pinned_chat_name(
+            obj.name, title, position, lambda: _uia_find_first(obj, "PinnedIcon") is not None, _("Pinned"))
 
         # Check for online status - remove if disabled
         if not conf.get("announce_online_status", True):
@@ -4283,6 +4348,7 @@ class AppModule(appModuleHandler.AppModule):
         elif obj.role == Role.EDITABLETEXT:
             try:
                 state = ""
+                reply_title = ""
                 # If this message input field has a composer header attached (reply or edit),
                 # announce "Reply"/"Editing" instead of the usual "type a message" prompt, as
                 # UnigramPlus 6.1.5 does. It always does so; the setting that turned it off (5.5.5)
@@ -4302,6 +4368,9 @@ class AppModule(appModuleHandler.AppModule):
                             glyph = glyph.previous
                         if glyph and glyph.name == "\uea4b": state = "edit"
                         elif glyph and glyph.name == "\uea4a": state = "reply"
+                        if state == "reply" and conf.get("announceMessageFieldChat"):
+                            # A reply names who wrote the message it answers, as the header shows it (6.1.8beta1)
+                            reply_title = _composer_reply_title(glyph)
                 # Say where the message goes, "Message to <chat>", as LINE MR does (5.8.7).
                 chat = ""
                 if obj.UIAAutomationId == "TextField" and conf.get("announceMessageFieldChat"):
@@ -4311,7 +4380,7 @@ class AppModule(appModuleHandler.AppModule):
                     # the field. Unigram 13.3's own editor already gives it as the description.
                     prompt = obj.name
                     if prompt and not obj.description: obj.description = prompt
-                if state or chat: obj.name = _message_field_name(chat, state)
+                if state or chat: obj.name = _message_field_name(chat, state, reply_title)
             except: pass
         elif obj.role == Role.LINK:
             try:

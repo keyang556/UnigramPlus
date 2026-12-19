@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: UnigramPlus 6.1.6beta2\n"
+"Project-Id-Version: UnigramPlus 6.1.8beta1\n"
 "Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
 "POT-Creation-Date: 2026-11-08 13:57+0100\n"
 "PO-Revision-Date: 2026-11-08 14:14+0100\n"
@@ -909,8 +909,8 @@ msgid "Say \"Recording a voice message\" without the elapsed time"
 msgstr "Ogłaszaj „Nagrywanie wiadomości głosowej” bez podawania czasu"
 
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:271
-msgid "Like version 6.1.5: keep the focus in the message field and never announce the button"
-msgstr "Jak w wersji 6.1.5: pozostaw fokus w polu edycji wiadomości i nigdy nie ogłaszaj przycisku"
+msgid "Like version 6.1.7: keep the focus in the message field and never announce the button"
+msgstr "Jak w wersji 6.1.7: pozostaw fokus w polu edycji wiadomości i nigdy nie ogłaszaj przycisku"
 
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:274
 msgid "Do nothing"
@@ -1050,8 +1050,8 @@ msgid "Play a sound while the other side is typing in the open chat"
 msgstr "Odtwarzaj dźwięk, gdy rozmówca pisze w otwartym czacie"
 
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:362
-msgid "Behavior added after version 6.1.5 (uncheck an item to use the version 6.1.5 behavior)"
-msgstr "Funkcje dodane po wersji 6.1.5 (odznacz opcję, aby przywrócić zachowanie z wersji 6.1.5)"
+msgid "Behavior added after version 6.1.7 (uncheck an item to use the version 6.1.7 behavior)"
+msgstr "Funkcje dodane po wersji 6.1.7 (odznacz opcję, aby przywrócić zachowanie z wersji 6.1.7)"
 
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:368
 msgid "When the focus is on the voice message record button, announce it as:"
@@ -1069,8 +1069,8 @@ msgstr ""
 "tekst wiadomości"
 
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:381
-msgid "In a group or channel profile, announce the chat name and member count instead of \"Identity root\" when tabbing past the name. When unchecked, version 6.1.5 behavior is used and the button is announced as \"Identity root\""
-msgstr "W profilu grupy lub kanału po przejściu klawiszem Tab z nazwy do kolejnego elementu ogłaszaj nazwę czatu i liczbę członków zamiast „Identity root”. Po odznaczeniu tej opcji używane jest zachowanie z wersji 6.1.5, a przycisk jest ogłaszany jako „Identity root”"
+msgid "In a group or channel profile, announce the chat name and member count instead of \"Identity root\" when tabbing past the name. When unchecked, version 6.1.7 behavior is used and the button is announced as \"Identity root\""
+msgstr "W profilu grupy lub kanału po przejściu klawiszem Tab z nazwy do kolejnego elementu ogłaszaj nazwę czatu i liczbę członków zamiast „Identity root”. Po odznaczeniu tej opcji używane jest zachowanie z wersji 6.1.7, a przycisk jest ogłaszany jako „Identity root”"
 
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:388
 msgid ""
@@ -1084,8 +1084,8 @@ msgstr ""
 "komunikat pola wiadomości"
 
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:395
-msgid "Do not announce \"list\" before a message when moving through a chat with the arrow keys. When unchecked, version 6.1.5 behavior is used and NVDA announces the message list as usual"
-msgstr "Nie ogłaszaj „lista” przed wiadomością podczas poruszania się po czacie strzałkami. Po odznaczeniu tej opcji używane jest zachowanie z wersji 6.1.5 i NVDA jak zwykle ogłasza listę wiadomości"
+msgid "Do not announce \"list\" before a message when moving through a chat with the arrow keys. When unchecked, version 6.1.7 behavior is used and NVDA announces the message list as usual"
+msgstr "Nie ogłaszaj „lista” przed wiadomością podczas poruszania się po czacie strzałkami. Po odznaczeniu tej opcji używane jest zachowanie z wersji 6.1.7 i NVDA jak zwykle ogłasza listę wiadomości"
 
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:401
 msgid ""
@@ -1173,8 +1173,8 @@ msgid "Reply to %s"
 msgstr "Odpowiedź do %s"
 
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:395
-msgid "Announce the chat or topic a message will be sent to in the message edit field. When unchecked, version 6.1.5 behavior is used and the field is announced without it"
-msgstr "Ogłaszaj w polu edycji wiadomości czat lub temat, do którego zostanie wysłana wiadomość. Po odznaczeniu tej opcji używane jest zachowanie z wersji 6.1.5, a pole jest ogłaszane bez tej informacji"
+msgid "Announce the chat or topic a message will be sent to in the message edit field, and the person a reply goes to. When unchecked, version 6.1.7 behavior is used and the field is announced without them"
+msgstr "Ogłaszaj w polu edycji wiadomości czat lub temat, do którego zostanie wysłana wiadomość, oraz osobę, do której trafi odpowiedź. Po odznaczeniu tej opcji używane jest zachowanie z wersji 6.1.7, a pole jest ogłaszane bez tych informacji"
 
 msgid "Announce on chat list:"
 msgstr "Ogłaszaj na liście czatów:"
@@ -1259,15 +1259,42 @@ msgstr "Przenosi fokus do pola edycji wiadomości"
 
 #: changelog.py:5
 msgid ""
-"- In the Files tab of a chat profile, files are announced again as Unigram names them, with the file extension, the sender and the caption, as in 5.8.7; since 6.0.0 UnigramPlus said only the name up to the extension, the size and the date. In a message with several files, the file chosen with the Left and Right Arrow keys also includes its extension, and with message headers after the content (Alt+[) the sender of a shared file or song is said after it again.\n"
-"- Ctrl+C on a message is left to Unigram again, as in 5.5.6 to 5.8.7: Unigram copies the message with its formatting, only the selected part of its text, or all the messages picked in selection mode, and says so itself. On a link in a message, Ctrl+C still copies the link. 6.0.0 had brought back UnigramPlus's own copy, which copied only the plain text of the focused message.\n"
-"- Removed Ctrl+Shift+C, which copied a message through its context menu, because Unigram's Ctrl+C already keeps the formatting.\n"
-"- Updated translations, including Kostya Gladkiy's updates after 6.1.5; Chinese keeps this fork's translations. In several languages the chat statuses in the chat list, such as muted and pinned, now match Unigram's own words, so that the UnigramPlus settings can leave them out."
+"- Based on Kostya Gladkiy's UnigramPlus 6.1.7. The features of this fork's 6.1.6beta2 are kept; where both changed the same thing, the code of 6.1.7 is used, except that Ctrl+R, Ctrl+D and Ctrl+C stay Unigram's own and Ctrl+Shift+C stays removed, as in 6.1.6beta2.\n"
+"- New from 6.1.6 and 6.1.7: Alt+1 and Alt+2 work again in Unigram 13.4; in a message with several photos and videos, the arrows again say which is a photo and which is a video; speech starts sooner when you move quickly through messages; and in Telegram Desktop, when its own add-on is not installed, Alt+4 moves to the chat folders, Alt+S changes the speed of a voice message, Alt+E closes the audio player, Enter, Backspace and Left Arrow on a message reply to it, edit it and announce the message it replies to, and messages and chats are announced more briefly.\n"
+"- While you reply to a message, the message edit field announces the person the reply goes to, such as \"Reply to Bob\", instead of the name of the chat. This comes with the setting that announces the chat or topic a message will be sent to; when it is unchecked, only \"Reply\" is said, as in 6.1.7.\n"
+"- In the chat list, \"Pinned\" is said where Unigram 13.2.2 and later say it, after the chat name, and a pinned chat with unread messages no longer loses it. The new setting \"Announce pinned chats in the chat list\" chooses between that, at the end as in 6.1.7, and not at all; it replaces \"Pinned chat\" in \"Announce on chat list\". Pinned topics, which Unigram does not call pinned, are announced at the end.\n"
+"- In the UnigramPlus settings, the group of behavior added after version 6.1.5 is now the group of behavior added after version 6.1.7, where unchecking an item gives the 6.1.7 behavior.\n"
+"- Updated translations."
 msgstr ""
-"- Na karcie Pliki w profilu czatu pliki są znowu odczytywane tak, jak nazywa je Unigram, z rozszerzeniem, nadawcą i podpisem, jak w wersji 5.8.7; od wersji 6.0.0 UnigramPlus podawał tylko nazwę do rozszerzenia, rozmiar i datę. W wiadomości z kilkoma plikami plik wybrany strzałkami w lewo i w prawo również zawiera swoje rozszerzenie, a przy nagłówkach wiadomości po treści (Alt+[) nadawca udostępnionego pliku lub utworu jest znowu podawany po nim.\n"
-"- Ctrl+C na wiadomości znowu należy do Unigrama, jak w wersjach od 5.5.6 do 5.8.7: Unigram kopiuje wiadomość z formatowaniem, tylko zaznaczoną część jej tekstu albo wszystkie wiadomości wybrane w trybie zaznaczania i sam to ogłasza. Na linku w wiadomości Ctrl+C nadal kopiuje link. Wersja 6.0.0 przywróciła własne kopiowanie UnigramPlus, które kopiowało tylko zwykły tekst wiadomości z fokusem.\n"
-"- Usunięto Ctrl+Shift+C, które kopiowało wiadomość przez jej menu kontekstowe, ponieważ Ctrl+C w Unigramie już zachowuje formatowanie.\n"
-"- Zaktualizowano tłumaczenia, w tym aktualizacje, które Kostya Gladkiy wprowadził po wersji 6.1.5; chiński zachowuje tłumaczenia tego forka. W kilku językach statusy czatów na liście czatów, takie jak wyciszony i przypięty, odpowiadają teraz słowom samego Unigrama, aby ustawienia UnigramPlus mogły je pomijać."
+"- Oparta na UnigramPlus 6.1.7, którego autorem jest Kostya Gladkiy. Funkcje wersji 6.1.6beta2 tego forka zostały zachowane; tam, gdzie obie wersje zmieniły to samo, używany jest kod wersji 6.1.7, z tym że Ctrl+R, Ctrl+D i Ctrl+C pozostają przy Unigramie, a Ctrl+Shift+C pozostaje usunięty, jak w wersji 6.1.6beta2.\n"
+"- Nowości z wersji 6.1.6 i 6.1.7: Alt+1 i Alt+2 znów działają w Unigramie 13.4; w wiadomości z kilkoma zdjęciami i filmami strzałki znów mówią, co jest zdjęciem, a co filmem; mowa zaczyna się szybciej przy szybkim przechodzeniu po wiadomościach; a w Telegram Desktop, gdy jego własny dodatek nie jest zainstalowany, Alt+4 przenosi do folderów czatów, Alt+S zmienia szybkość wiadomości głosowej, Alt+E zamyka odtwarzacz audio, Enter, Backspace i Strzałka w lewo na wiadomości odpowiadają na nią, edytują ją i ogłaszają wiadomość, na którą ona odpowiada, a wiadomości i czaty są ogłaszane krócej.\n"
+"- Podczas odpowiadania na wiadomość pole edycji wiadomości ogłasza osobę, do której trafi odpowiedź, na przykład „Odpowiedź do Bob”, zamiast nazwy czatu. Należy to do ustawienia, które ogłasza czat lub temat, do którego zostanie wysłana wiadomość; po jego odznaczeniu mówione jest tylko „Odpowiedź”, jak w wersji 6.1.7.\n"
+"- Na liście czatów „Przypięty” jest mówione tam, gdzie mówi to Unigram 13.2.2 i nowszy, po nazwie czatu, a przypięty czat z nieprzeczytanymi wiadomościami już go nie traci. Nowe ustawienie „Ogłaszaj przypięte czaty na liście czatów” pozwala wybrać to, koniec jak w wersji 6.1.7 albo brak ogłaszania; zastępuje ono „Przypięty czat” w „Ogłaszaj na liście czatów”. Przypięte tematy, których Unigram nie nazywa przypiętymi, są ogłaszane na końcu.\n"
+"- W ustawieniach UnigramPlus grupa funkcji dodanych po wersji 6.1.5 jest teraz grupą funkcji dodanych po wersji 6.1.7; odznaczenie opcji przywraca zachowanie z wersji 6.1.7.\n"
+"- Zaktualizowano tłumaczenia."
+
+msgid "Announce pinned chats in the chat list:"
+msgstr "Ogłaszaj przypięte czaty na liście czatów:"
+
+msgid "Where Unigram says it, after the chat name"
+msgstr "Tam, gdzie mówi to Unigram, po nazwie czatu"
+
+msgid "Like version 6.1.7: at the end"
+msgstr "Jak w wersji 6.1.7: na końcu"
+
+msgid "Do not announce"
+msgstr "Nie ogłaszaj"
+
+#~ msgid ""
+#~ "- In the Files tab of a chat profile, files are announced again as Unigram names them, with the file extension, the sender and the caption, as in 5.8.7; since 6.0.0 UnigramPlus said only the name up to the extension, the size and the date. In a message with several files, the file chosen with the Left and Right Arrow keys also includes its extension, and with message headers after the content (Alt+[) the sender of a shared file or song is said after it again.\n"
+#~ "- Ctrl+C on a message is left to Unigram again, as in 5.5.6 to 5.8.7: Unigram copies the message with its formatting, only the selected part of its text, or all the messages picked in selection mode, and says so itself. On a link in a message, Ctrl+C still copies the link. 6.0.0 had brought back UnigramPlus's own copy, which copied only the plain text of the focused message.\n"
+#~ "- Removed Ctrl+Shift+C, which copied a message through its context menu, because Unigram's Ctrl+C already keeps the formatting.\n"
+#~ "- Updated translations, including Kostya Gladkiy's updates after 6.1.5; Chinese keeps this fork's translations. In several languages the chat statuses in the chat list, such as muted and pinned, now match Unigram's own words, so that the UnigramPlus settings can leave them out."
+#~ msgstr ""
+#~ "- Na karcie Pliki w profilu czatu pliki są znowu odczytywane tak, jak nazywa je Unigram, z rozszerzeniem, nadawcą i podpisem, jak w wersji 5.8.7; od wersji 6.0.0 UnigramPlus podawał tylko nazwę do rozszerzenia, rozmiar i datę. W wiadomości z kilkoma plikami plik wybrany strzałkami w lewo i w prawo również zawiera swoje rozszerzenie, a przy nagłówkach wiadomości po treści (Alt+[) nadawca udostępnionego pliku lub utworu jest znowu podawany po nim.\n"
+#~ "- Ctrl+C na wiadomości znowu należy do Unigrama, jak w wersjach od 5.5.6 do 5.8.7: Unigram kopiuje wiadomość z formatowaniem, tylko zaznaczoną część jej tekstu albo wszystkie wiadomości wybrane w trybie zaznaczania i sam to ogłasza. Na linku w wiadomości Ctrl+C nadal kopiuje link. Wersja 6.0.0 przywróciła własne kopiowanie UnigramPlus, które kopiowało tylko zwykły tekst wiadomości z fokusem.\n"
+#~ "- Usunięto Ctrl+Shift+C, które kopiowało wiadomość przez jej menu kontekstowe, ponieważ Ctrl+C w Unigramie już zachowuje formatowanie.\n"
+#~ "- Zaktualizowano tłumaczenia, w tym aktualizacje, które Kostya Gladkiy wprowadził po wersji 6.1.5; chiński zachowuje tłumaczenia tego forka. W kilku językach statusy czatów na liście czatów, takie jak wyciszony i przypięty, odpowiadają teraz słowom samego Unigrama, aby ustawienia UnigramPlus mogły je pomijać."
 
 #~ msgid ""
 #~ "- Based on Kostya Gladkiy's UnigramPlus 6.1.5. The features of this fork's 6.0.1beta1 are kept; where both changed the same thing, the code of 6.1.5 is used, except that Ctrl+R and Ctrl+D stay Unigram's own, as in 6.0.1beta1.\n"

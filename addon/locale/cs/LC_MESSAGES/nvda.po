@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: UnigramPlus 6.1.6beta2\n"
+"Project-Id-Version: UnigramPlus 6.1.8beta1\n"
 "POT-Creation-Date: 2022-06-30 15:13+0300\n"
 "PO-Revision-Date: 2022-06-30 15:13+0300\n"
 "Last-Translator: Petr Řehák\n"
@@ -810,8 +810,8 @@ msgid "Reply to %s"
 msgstr "Odpověď pro %s"
 
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:395
-msgid "Announce the chat or topic a message will be sent to in the message edit field. When unchecked, version 6.1.5 behavior is used and the field is announced without it"
-msgstr "V poli pro úpravu zprávy oznamovat chat nebo téma, kam bude zpráva odeslána. Po zrušení zaškrtnutí se použije chování verze 6.1.5 a pole se oznamuje bez této informace"
+msgid "Announce the chat or topic a message will be sent to in the message edit field, and the person a reply goes to. When unchecked, version 6.1.7 behavior is used and the field is announced without them"
+msgstr "V poli pro úpravu zprávy oznamovat chat nebo téma, kam bude zpráva odeslána, a osobu, které je odpověď určena. Po zrušení zaškrtnutí se použije chování verze 6.1.7 a pole se oznamuje bez těchto informací"
 
 msgid "Announce on chat list:"
 msgstr "Oznamovat v seznamu konverzací:"
@@ -901,27 +901,31 @@ msgstr "Přesunout fokus do pole pro úpravu zprávy"
 
 #: changelog.py:5
 msgid ""
-"- In the Files tab of a chat profile, files are announced again as Unigram names them, with the file extension, the sender and the caption, as in 5.8.7; since 6.0.0 UnigramPlus said only the name up to the extension, the size and the date. In a message with several files, the file chosen with the Left and Right Arrow keys also includes its extension, and with message headers after the content (Alt+[) the sender of a shared file or song is said after it again.\n"
-"- Ctrl+C on a message is left to Unigram again, as in 5.5.6 to 5.8.7: Unigram copies the message with its formatting, only the selected part of its text, or all the messages picked in selection mode, and says so itself. On a link in a message, Ctrl+C still copies the link. 6.0.0 had brought back UnigramPlus's own copy, which copied only the plain text of the focused message.\n"
-"- Removed Ctrl+Shift+C, which copied a message through its context menu, because Unigram's Ctrl+C already keeps the formatting.\n"
-"- Updated translations, including Kostya Gladkiy's updates after 6.1.5; Chinese keeps this fork's translations. In several languages the chat statuses in the chat list, such as muted and pinned, now match Unigram's own words, so that the UnigramPlus settings can leave them out."
+"- Based on Kostya Gladkiy's UnigramPlus 6.1.7. The features of this fork's 6.1.6beta2 are kept; where both changed the same thing, the code of 6.1.7 is used, except that Ctrl+R, Ctrl+D and Ctrl+C stay Unigram's own and Ctrl+Shift+C stays removed, as in 6.1.6beta2.\n"
+"- New from 6.1.6 and 6.1.7: Alt+1 and Alt+2 work again in Unigram 13.4; in a message with several photos and videos, the arrows again say which is a photo and which is a video; speech starts sooner when you move quickly through messages; and in Telegram Desktop, when its own add-on is not installed, Alt+4 moves to the chat folders, Alt+S changes the speed of a voice message, Alt+E closes the audio player, Enter, Backspace and Left Arrow on a message reply to it, edit it and announce the message it replies to, and messages and chats are announced more briefly.\n"
+"- While you reply to a message, the message edit field announces the person the reply goes to, such as \"Reply to Bob\", instead of the name of the chat. This comes with the setting that announces the chat or topic a message will be sent to; when it is unchecked, only \"Reply\" is said, as in 6.1.7.\n"
+"- In the chat list, \"Pinned\" is said where Unigram 13.2.2 and later say it, after the chat name, and a pinned chat with unread messages no longer loses it. The new setting \"Announce pinned chats in the chat list\" chooses between that, at the end as in 6.1.7, and not at all; it replaces \"Pinned chat\" in \"Announce on chat list\". Pinned topics, which Unigram does not call pinned, are announced at the end.\n"
+"- In the UnigramPlus settings, the group of behavior added after version 6.1.5 is now the group of behavior added after version 6.1.7, where unchecking an item gives the 6.1.7 behavior.\n"
+"- Updated translations."
 msgstr ""
-"- Na kartě Soubory v profilu chatu se soubory opět oznamují tak, jak je pojmenuje Unigram, s příponou, odesílatelem a popiskem, jako ve verzi 5.8.7; od verze 6.0.0 UnigramPlus říkal jen název po příponu, velikost a datum. Ve zprávě s více soubory obsahuje i soubor zvolený šipkami vlevo a vpravo svou příponu a se záhlavími zpráv za obsahem (Alt+[) se odesílatel sdíleného souboru nebo skladby opět říká za ním.\n"
-"- Ctrl+C na zprávě je opět ponecháno Unigramu, jako ve verzích 5.5.6 až 5.8.7: Unigram zkopíruje zprávu s jejím formátováním, jen vybranou část jejího textu nebo všechny zprávy vybrané v režimu výběru a sám to oznámí. Na odkazu ve zprávě Ctrl+C dál kopíruje odkaz. Verze 6.0.0 vrátila vlastní kopírování UnigramPlus, které kopírovalo jen prostý text zprávy s fokusem.\n"
-"- Odstraněna zkratka Ctrl+Shift+C, která kopírovala zprávu přes její místní nabídku, protože Ctrl+C v Unigramu už formátování zachovává.\n"
-"- Aktualizovány překlady, včetně aktualizací, které Kostya Gladkiy provedl po verzi 6.1.5; čínština si ponechává překlady této odnože. V několika jazycích nyní stavy chatů v seznamu chatů, například ztlumeno a připnuto, odpovídají vlastním slovům Unigramu, takže je nastavení UnigramPlus mohou vynechat."
+"- Založeno na UnigramPlus 6.1.7, jehož autorem je Kostya Gladkiy. Funkce verze 6.1.6beta2 této odnože zůstávají; kde obě verze změnily totéž, používá se kód verze 6.1.7, kromě toho, že Ctrl+R, Ctrl+D a Ctrl+C zůstávají Unigramu a Ctrl+Shift+C zůstává odstraněna, jako ve verzi 6.1.6beta2.\n"
+"- Nové z verzí 6.1.6 a 6.1.7: Alt+1 a Alt+2 opět fungují v Unigramu 13.4; ve zprávě s několika fotkami a videi šipky opět říkají, co je fotka a co video; při rychlém procházení zpráv začne řeč dříve; a v Telegram Desktop, pokud není nainstalován jeho vlastní doplněk, Alt+4 přesune na složky konverzací, Alt+S změní rychlost hlasové zprávy, Alt+E zavře přehrávač zvuku, Enter, Backspace a šipka vlevo na zprávě na ni odpoví, upraví ji a oznámí zprávu, na kterou odpovídá, a zprávy a konverzace se oznamují stručněji.\n"
+"- Při odpovídání na zprávu oznamuje pole pro úpravu zprávy osobu, které je odpověď určena, například \"Odpověď pro Bob\", místo názvu konverzace. Patří to k nastavení, které oznamuje chat nebo téma, kam bude zpráva odeslána; po zrušení jeho zaškrtnutí zazní jen \"Odpověď\", jako ve verzi 6.1.7.\n"
+"- V seznamu konverzací zaznívá \"Připnuto\" tam, kde to říká Unigram 13.2.2 a novější, za názvem konverzace, a připnutá konverzace s nepřečtenými zprávami o ně už nepřichází. Nové nastavení \"Oznamovat připnuté konverzace v seznamu konverzací\" volí mezi tímto, koncem jako ve verzi 6.1.7 a neoznamováním; nahrazuje \"Připnutá konverzace\" v \"Oznamovat v seznamu konverzací\". Připnutá témata, která Unigram jako připnutá neoznačuje, se oznamují na konci.\n"
+"- V nastavení UnigramPlus je skupina chování přidaného po verzi 6.1.5 nyní skupinou chování přidaného po verzi 6.1.7 a zrušení zaškrtnutí položky vrátí chování verze 6.1.7.\n"
+"- Aktualizovány překlady."
 
-msgid "Behavior added after version 6.1.5 (uncheck an item to use the version 6.1.5 behavior)"
-msgstr "Chování přidané po verzi 6.1.5 (zrušením zaškrtnutí položky použijete chování verze 6.1.5)"
+msgid "Behavior added after version 6.1.7 (uncheck an item to use the version 6.1.7 behavior)"
+msgstr "Chování přidané po verzi 6.1.7 (zrušením zaškrtnutí položky použijete chování verze 6.1.7)"
 
-msgid "Like version 6.1.5: keep the focus in the message field and never announce the button"
-msgstr "Jako ve verzi 6.1.5: ponechat fokus v poli zprávy a tlačítko nikdy neoznamovat"
+msgid "Like version 6.1.7: keep the focus in the message field and never announce the button"
+msgstr "Jako ve verzi 6.1.7: ponechat fokus v poli zprávy a tlačítko nikdy neoznamovat"
 
-msgid "In a group or channel profile, announce the chat name and member count instead of \"Identity root\" when tabbing past the name. When unchecked, version 6.1.5 behavior is used and the button is announced as \"Identity root\""
-msgstr "V profilu skupiny nebo kanálu oznamovat místo \"Identity root\" název chatu a počet členů při přechodu klávesou Tab za název. Po zrušení zaškrtnutí se použije chování verze 6.1.5 a tlačítko se oznamuje jako \"Identity root\""
+msgid "In a group or channel profile, announce the chat name and member count instead of \"Identity root\" when tabbing past the name. When unchecked, version 6.1.7 behavior is used and the button is announced as \"Identity root\""
+msgstr "V profilu skupiny nebo kanálu oznamovat místo \"Identity root\" název chatu a počet členů při přechodu klávesou Tab za název. Po zrušení zaškrtnutí se použije chování verze 6.1.7 a tlačítko se oznamuje jako \"Identity root\""
 
-msgid "Do not announce \"list\" before a message when moving through a chat with the arrow keys. When unchecked, version 6.1.5 behavior is used and NVDA announces the message list as usual"
-msgstr "Neoznamovat \"seznam\" před zprávou při procházení chatu šipkami. Po zrušení zaškrtnutí se použije chování verze 6.1.5 a NVDA oznamuje seznam zpráv jako obvykle"
+msgid "Do not announce \"list\" before a message when moving through a chat with the arrow keys. When unchecked, version 6.1.7 behavior is used and NVDA announces the message list as usual"
+msgstr "Neoznamovat \"seznam\" před zprávou při procházení chatu šipkami. Po zrušení zaškrtnutí se použije chování verze 6.1.7 a NVDA oznamuje seznam zpráv jako obvykle"
 
 #: appModules/data.py:63
 msgid "Go to next reaction"
@@ -1048,6 +1052,50 @@ msgstr "Přemístit fokus na poslední zprávu v konverzaci"
 msgid "Action when pressing the up arrow in the message edit field"
 msgstr "Akce při stisku šipky nahoru v editačním poli zprávy"
 
+msgid "Announce pinned chats in the chat list:"
+msgstr "Oznamovat připnuté konverzace v seznamu konverzací:"
+
+msgid "Where Unigram says it, after the chat name"
+msgstr "Tam, kde to říká Unigram, za názvem konverzace"
+
+msgid "Like version 6.1.7: at the end"
+msgstr "Jako ve verzi 6.1.7: na konci"
+
+msgid "Do not announce"
+msgstr "Neoznamovat"
+
+msgid "Say \"Recording a voice message\" and the elapsed time"
+msgstr "Vyslovovat \"Nahrávání hlasové zprávy\" a uplynulý čas"
+
+msgid "Say \"Recording a voice message\" without the elapsed time"
+msgstr "Vyslovovat \"Nahrávání hlasové zprávy\" bez uplynulého času"
+
+msgid "When the focus is on the voice message record button, announce it as:"
+msgstr "Když je fokus na tlačítku nahrávání hlasové zprávy, oznamovat ho jako:"
+
+msgid "Move focus to the last focused message in a chat"
+msgstr "Přemístit fokus na naposledy aktivní zprávu v konverzaci"
+
+msgid "Unable to open UnigramPlus sounds folder"
+msgstr "Složku se zvuky UnigramPlus nelze otevřít"
+
+msgid "Open UnigramPlus sounds folder"
+msgstr "Otevřít složku se zvuky UnigramPlus"
+
+msgid "UnigramPlus"
+msgstr "UnigramPlus"
+
+#~ msgid ""
+#~ "- In the Files tab of a chat profile, files are announced again as Unigram names them, with the file extension, the sender and the caption, as in 5.8.7; since 6.0.0 UnigramPlus said only the name up to the extension, the size and the date. In a message with several files, the file chosen with the Left and Right Arrow keys also includes its extension, and with message headers after the content (Alt+[) the sender of a shared file or song is said after it again.\n"
+#~ "- Ctrl+C on a message is left to Unigram again, as in 5.5.6 to 5.8.7: Unigram copies the message with its formatting, only the selected part of its text, or all the messages picked in selection mode, and says so itself. On a link in a message, Ctrl+C still copies the link. 6.0.0 had brought back UnigramPlus's own copy, which copied only the plain text of the focused message.\n"
+#~ "- Removed Ctrl+Shift+C, which copied a message through its context menu, because Unigram's Ctrl+C already keeps the formatting.\n"
+#~ "- Updated translations, including Kostya Gladkiy's updates after 6.1.5; Chinese keeps this fork's translations. In several languages the chat statuses in the chat list, such as muted and pinned, now match Unigram's own words, so that the UnigramPlus settings can leave them out."
+#~ msgstr ""
+#~ "- Na kartě Soubory v profilu chatu se soubory opět oznamují tak, jak je pojmenuje Unigram, s příponou, odesílatelem a popiskem, jako ve verzi 5.8.7; od verze 6.0.0 UnigramPlus říkal jen název po příponu, velikost a datum. Ve zprávě s více soubory obsahuje i soubor zvolený šipkami vlevo a vpravo svou příponu a se záhlavími zpráv za obsahem (Alt+[) se odesílatel sdíleného souboru nebo skladby opět říká za ním.\n"
+#~ "- Ctrl+C na zprávě je opět ponecháno Unigramu, jako ve verzích 5.5.6 až 5.8.7: Unigram zkopíruje zprávu s jejím formátováním, jen vybranou část jejího textu nebo všechny zprávy vybrané v režimu výběru a sám to oznámí. Na odkazu ve zprávě Ctrl+C dál kopíruje odkaz. Verze 6.0.0 vrátila vlastní kopírování UnigramPlus, které kopírovalo jen prostý text zprávy s fokusem.\n"
+#~ "- Odstraněna zkratka Ctrl+Shift+C, která kopírovala zprávu přes její místní nabídku, protože Ctrl+C v Unigramu už formátování zachovává.\n"
+#~ "- Aktualizovány překlady, včetně aktualizací, které Kostya Gladkiy provedl po verzi 6.1.5; čínština si ponechává překlady této odnože. V několika jazycích nyní stavy chatů v seznamu chatů, například ztlumeno a připnuto, odpovídají vlastním slovům Unigramu, takže je nastavení UnigramPlus mohou vynechat."
+
 #~ msgid ""
 #~ "- Based on Kostya Gladkiy's UnigramPlus 6.1.5. The features of this fork's 6.0.1beta1 are kept; where both changed the same thing, the code of 6.1.5 is used, except that Ctrl+R and Ctrl+D stay Unigram's own, as in 6.0.1beta1.\n"
 #~ "- New from 6.1.0 to 6.1.5: messages that Unigram shows before naming them, or outside the message list, are recognized, so the message shortcuts such as Alt+W work on them; in a message with several songs or files, Space on the one chosen with the arrows keeps the focus on the message; and the UnigramPlus settings open properly whatever was saved. The typing sound is now that of 6.1.0, which also plays in a chat opened from the chat list with Enter and stops when Unigram is closed.\n"
@@ -1111,7 +1159,6 @@ msgstr "Nahrávání video zprávy"
 
 msgid "When recording a voice or video message, NVDA now announces \"Recording a voice message\" or \"Recording a video message\" along with the elapsed time, instead of \"Tn voice message\"."
 msgstr "Při nahrávání hlasové nebo video zprávy nyní NVDA oznámí \"Nahrávání hlasové zprávy\" nebo \"Nahrávání video zprávy\" spolu s uplynulým časem namísto \"Tn voice message\"."
-
 
 msgid "Microphone on"
 msgstr "Mikrofon zapnut"

@@ -210,6 +210,15 @@ I zapamtite da su svi koji su pročitali ovaj red mislili da će netko sigurno p
 
 ##Popis promjena:
 
+### Verzija 6.1.8beta1
+
+* Temelji se na dodatku UnigramPlus 6.1.7, čiji je autor Kostya Gladkiy. Značajke verzije 6.1.6beta2 ovog ogranka zadržane su; gdje su obje verzije promijenile istu stvar, koristi se kod verzije 6.1.7, osim što Ctrl+R, Ctrl+D i Ctrl+C ostaju prepušteni Unigramu, a Ctrl+Shift+C ostaje uklonjen, kao u verziji 6.1.6beta2.
+* Novo iz verzija 6.1.6 i 6.1.7: Alt+1 i Alt+2 ponovno rade u Unigramu 13.4; u poruci s više fotografija i videozapisa strelice ponovno govore što je fotografija, a što videozapis; govor počinje brže pri brzom kretanju kroz poruke; a u Telegram Desktopu, kada njegov dodatak nije instaliran, Alt+4 premješta na mape razgovora, Alt+S mijenja brzinu glasovne poruke, Alt+E zatvara audioreproduktor, Enter, Backspace i Strelica lijevo na poruci odgovaraju na nju, uređuju je i najavljuju poruku na koju ona odgovara, a poruke i razgovori najavljuju se kraće.
+* Dok odgovarate na poruku, polje za uređivanje poruke najavljuje osobu kojoj ide odgovor, na primjer "Odgovor za Bob", umjesto naziva razgovora. To ide uz postavku koja najavljuje razgovor ili temu kojoj će poruka biti poslana; kad nije označena, kaže se samo "Odgovor", kao u verziji 6.1.7.
+* Na popisu razgovora "Prikvačeno" se izgovara ondje gdje to kaže Unigram 13.2.2 i noviji, poslije naziva razgovora, a prikvačeni razgovor s nepročitanim porukama to više ne gubi. Nova postavka "Najavljuj prikvačene razgovore na popisu razgovora" bira između toga, kraja kao u verziji 6.1.7 i nenajavljivanja; ona zamjenjuje "Prikvačen razgovor" u "Na popisu razgovora najavljuj". Prikvačene teme, koje Unigram ne naziva prikvačenima, najavljuju se na kraju.
+* U postavkama UnigramPlusa grupa ponašanja dodanog nakon verzije 6.1.5 sada je grupa ponašanja dodanog nakon verzije 6.1.7, gdje poništavanje oznake stavke vraća ponašanje verzije 6.1.7.
+* Ažurirani prijevodi.
+
 ### Verzija 6.1.6beta2
 
 * Na kartici Datoteke u profilu razgovora datoteke se ponovno najavljuju onako kako ih Unigram imenuje, s ekstenzijom, pošiljateljem i opisom, kao u verziji 5.8.7; od verzije 6.0.0 UnigramPlus je izgovarao samo naziv do ekstenzije, veličinu i datum. U poruci s više datoteka i datoteka odabrana strelicama lijevo i desno uključuje svoju ekstenziju, a sa zaglavljima poruka nakon sadržaja (Alt+[) pošiljatelj dijeljene datoteke ili pjesme ponovno se izgovara nakon nje.

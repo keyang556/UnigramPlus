@@ -319,7 +319,14 @@ class UnigramPlusSettings(SettingsPanel):
     listVoiceRecordingButtonLabel = {
         "withElapsedTime": _("Say \"Recording a voice message\" and the elapsed time"),
         "labelOnly": _("Say \"Recording a voice message\" without the elapsed time"),
-        "none": _("Like version 6.1.5: keep the focus in the message field and never announce the button"),
+        "none": _("Like version 6.1.7: keep the focus in the message field and never announce the button"),
+    }
+    # Where "Pinned" is said in the chat list (6.1.8beta1). "none" is the author's announce_pinned_chats
+    # turned off; the other two are pinnedChatPosition.
+    listPinnedChats = {
+        "unigram": _("Where Unigram says it, after the chat name"),
+        "end": _("Like version 6.1.7: at the end"),
+        "none": _("Do not announce"),
     }
     
     @staticmethod
@@ -351,7 +358,6 @@ class UnigramPlusSettings(SettingsPanel):
             self, 
             choices=[
                 _("Muted chat"),
-                _("Pinned chat"),
                 _("Premium account"),
                 _("Verified account"),
                 _("Online status")
@@ -420,13 +426,13 @@ class UnigramPlusSettings(SettingsPanel):
         # TRANSLATORS: Checkbox for playing a sound while the other side is typing in the open chat
         self.play_typing_sound = settingsSizerHelper.addItem(wx.CheckBox(self, label=_("Play a sound while the other side is typing in the open chat")))
         self.play_typing_sound.SetValue(conf.get("play_typing_sound"))
-        # Behavior this fork adds to Kostya Gladkiy's UnigramPlus 6.1.5. It is grouped under one
-        # heading so it is easy to find, and each item can be turned off to get 6.1.5 back.
-        # What 6.1.5 has as well, such as the typing sound, stays among the other settings.
+        # Behavior this fork adds to Kostya Gladkiy's UnigramPlus 6.1.7. It is grouped under one
+        # heading so it is easy to find, and each item can be turned off to get 6.1.7 back.
+        # What 6.1.7 has as well, such as the typing sound, stays among the other settings.
         newFeaturesSizer = wx.StaticBoxSizer(
             wx.VERTICAL, self,
-            # TRANSLATORS: Heading of the group of settings this fork adds to UnigramPlus 6.1.5
-            label=_("Behavior added after version 6.1.5 (uncheck an item to use the version 6.1.5 behavior)"))
+            # TRANSLATORS: Heading of the group of settings this fork adds to UnigramPlus 6.1.7
+            label=_("Behavior added after version 6.1.7 (uncheck an item to use the version 6.1.7 behavior)"))
         newFeaturesBox = newFeaturesSizer.GetStaticBox()
         newFeaturesHelper = settingsSizerHelper.addItem(
             gui.guiHelper.BoxSizerHelper(self, sizer=newFeaturesSizer))
@@ -451,21 +457,30 @@ class UnigramPlusSettings(SettingsPanel):
         self.labelProfileIdentityButton = newFeaturesHelper.addItem(wx.CheckBox(
             newFeaturesBox, label=_(
                 "In a group or channel profile, announce the chat name and member count instead of "
-                "\"Identity root\" when tabbing past the name. When unchecked, version 6.1.5 behavior is used "
+                "\"Identity root\" when tabbing past the name. When unchecked, version 6.1.7 behavior is used "
                 "and the button is announced as \"Identity root\"")))
         self.labelProfileIdentityButton.SetValue(conf.get("labelProfileIdentityButton"))
-        # Name the message field after the chat it sends to (5.8.7)
+        # Name the message field after the chat it sends to (5.8.7), and a reply after the
+        # person it goes to (6.1.8beta1)
         self.announceMessageFieldChat = newFeaturesHelper.addItem(wx.CheckBox(
             newFeaturesBox, label=_(
-                "Announce the chat or topic a message will be sent to in the message edit field. "
-                "When unchecked, version 6.1.5 behavior is used and the field is announced without it")))
+                "Announce the chat or topic a message will be sent to in the message edit field, "
+                "and the person a reply goes to. "
+                "When unchecked, version 6.1.7 behavior is used and the field is announced without them")))
         self.announceMessageFieldChat.SetValue(conf.get("announceMessageFieldChat"))
         # Suppress the transient "list" announcement before a message (5.6.3)
         self.suppressMessagesListAnnouncement = newFeaturesHelper.addItem(wx.CheckBox(
             newFeaturesBox, label=_(
                 'Do not announce "list" before a message when moving through a chat with the arrow keys. '
-                'When unchecked, version 6.1.5 behavior is used and NVDA announces the message list as usual')))
+                'When unchecked, version 6.1.7 behavior is used and NVDA announces the message list as usual')))
         self.suppressMessagesListAnnouncement.SetValue(conf.get("suppressMessagesListAnnouncement"))
+        # Where "Pinned" is said in the chat list (6.1.8beta1)
+        self.pinnedChatPosition = newFeaturesHelper.addLabeledControl(
+            _("Announce pinned chats in the chat list:"), wx.Choice,
+            choices=list(self.listPinnedChats.values()))
+        self._select(
+            self.pinnedChatPosition, self.listPinnedChats,
+            conf.get("pinnedChatPosition") if conf.get("announce_pinned_chats", True) else "none")
         # Button to open the bundled sounds folder (5.5.4)
         self.openSoundsFolder = settingsSizerHelper.addItem(wx.Button(self, label=_("Open UnigramPlus sounds folder")))
         self.openSoundsFolder.Bind(wx.EVT_BUTTON, openSoundFolder)
@@ -476,10 +491,10 @@ class UnigramPlusSettings(SettingsPanel):
         self.checkForUpdates = settingsSizerHelper.addItem(wx.Button(self, label=_("Check for &updates")))
         self.checkForUpdates.Bind(wx.EVT_BUTTON, onCheckForUpdates)
     
-    # The settings behind the "Announce on chat list" checklist, in its order
+    # The settings behind the "Announce on chat list" checklist, in its order. Pinned chats have
+    # their own choice among the behavior added after 6.1.7 (6.1.8beta1).
     chatListAnnouncementKeys = (
         "announce_muted_chats",
-        "announce_pinned_chats",
         "announce_premium_accounts",
         "announce_verified_accounts",
         "announce_online_status",
@@ -544,6 +559,10 @@ class UnigramPlusSettings(SettingsPanel):
         conf.set("labelProfileIdentityButton", self.labelProfileIdentityButton.IsChecked())
         conf.set("announceMessageFieldChat", self.announceMessageFieldChat.IsChecked())
         conf.set("suppressMessagesListAnnouncement", self.suppressMessagesListAnnouncement.IsChecked())
+        pinned = self.get_key(self.listPinnedChats, self.pinnedChatPosition.GetStringSelection())
+        # The author's own on/off stays the one that silences it, so his builds read the same file
+        conf.set("announce_pinned_chats", pinned != "none")
+        if pinned in ("unigram", "end"): conf.set("pinnedChatPosition", pinned)
         # Sync the file-transfer progress tracker with the new progress-bar setting
         try:
             from appModules.unigram import File_transfer_progress_tracking

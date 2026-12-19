@@ -482,6 +482,15 @@ Added Turkish localization
 
 
 
+###Verzija 6.1.8beta1
+
+* Zasnovano na dodatku UnigramPlus 6.1.7, čiji je autor Kostya Gladkiy. Funkcije verzije 6.1.6beta2 ovog ogranka su zadržane; gde su obe verzije promenile istu stvar, koristi se kod verzije 6.1.7, osim što Ctrl+R, Ctrl+D i Ctrl+C ostaju prepušteni Unigramu, a Ctrl+Shift+C ostaje uklonjen, kao u verziji 6.1.6beta2.
+* Novo iz verzija 6.1.6 i 6.1.7: Alt+1 i Alt+2 ponovo rade u Unigramu 13.4; u poruci sa više fotografija i video snimaka strelice ponovo govore šta je fotografija, a šta video snimak; govor počinje brže pri brzom kretanju kroz poruke; a u Telegram Desktopu, kada njegov dodatak nije instaliran, Alt+4 premešta na fascikle za ćaskanje, Alt+S menja brzinu glasovne poruke, Alt+E zatvara audio plejer, Enter, Backspace i Strelica levo na poruci odgovaraju na nju, uređuju je i najavljuju poruku na koju ona odgovara, a poruke i ćaskanja se najavljuju kraće.
+* Dok odgovarate na poruku, polje za uređivanje poruke najavljuje osobu kojoj ide odgovor, na primer "Odgovor za Bob", umesto naziva ćaskanja. To ide uz podešavanje koje najavljuje razgovor ili temu kojoj će poruka biti poslata; kada nije označeno, kaže se samo "Odgovori", kao u verziji 6.1.7.
+* U listi ćaskanja "Закачено" se izgovara tamo gde to kaže Unigram 13.2.2 i noviji, posle imena ćaskanja, a zakačeno ćaskanje sa nepročitanim porukama to više ne gubi. Novo podešavanje "Najavljuj zakačena ćaskanja u listi ćaskanja" bira između toga, kraja kao u verziji 6.1.7 i nenajavljivanja; ono zamenjuje "Zakačeno ćaskanje" u "Najavljuj u listi ćaskanja". Zakačene teme, koje Unigram ne naziva zakačenima, najavljuju se na kraju.
+* U podešavanjima UnigramPlusa grupa ponašanja dodatog posle verzije 6.1.5 sada je grupa ponašanja dodatog posle verzije 6.1.7, gde poništavanje oznake stavke vraća ponašanje verzije 6.1.7.
+* Ažurirani prevodi.
+
 ###Verzija 6.1.6beta2
 
 * Na kartici Datoteke u profilu ćaskanja datoteke se ponovo najavljuju onako kako ih Unigram imenuje, sa ekstenzijom, pošiljaocem i opisom, kao u verziji 5.8.7; od verzije 6.0.0 UnigramPlus je izgovarao samo naziv do ekstenzije, veličinu i datum. U poruci sa više datoteka i datoteka izabrana strelicama levo i desno uključuje svoju ekstenziju, a sa zaglavljima poruka posle sadržaja (Alt+[) pošiljalac deljene datoteke ili pesme ponovo se izgovara posle nje.

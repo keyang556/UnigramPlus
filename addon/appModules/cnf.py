@@ -39,7 +39,7 @@ listLanguages = {
 
 # Keys that older versions saved and the list no longer has: Slovak was stored
 # under "sl", which is Slovenian's code, before 5.8.7 and in Kostya Gladkiy's
-# UnigramPlus 6.0.0 to 6.1.5.
+# UnigramPlus 6.0.0 to 6.1.7.
 _RENAMED_LANGUAGES = {
     "sl": "sk",
 }
@@ -62,7 +62,7 @@ def migrateLanguage(saved, default):
     """Map a saved interface language onto the current list.
 
     Portuguese is a single "pt" and Chinese a single "zh" before 5.8.7 and in
-    Kostya Gladkiy's UnigramPlus 6.0.0 to 6.1.5, whose 6.1.1 also turned the
+    Kostya Gladkiy's UnigramPlus 6.0.0 to 6.1.7, whose 6.1.1 also turned the
     pt_BR, pt_PT, zh_CN and zh_TW saved by this fork into "pt" and "zh". So a saved
     "pt" or "zh" becomes the variant NVDA itself uses, else Brazil's and
     Traditional (the phrases "zh" had). Anything else the list does not have falls
@@ -127,22 +127,26 @@ spec = (
     "telegram_desktop_chat_delivery_label = string(default='')",
     "telegram_desktop_chat_muted_label = string(default='')",
     "play_end_of_chat_sound = boolean(default=True)",
-    # Behavior that this fork has and Kostya Gladkiy's UnigramPlus 6.1.5 does not.
-    # Each is on by default and can be turned off to get the 6.1.5 behavior back.
+    # Behavior that this fork has and Kostya Gladkiy's UnigramPlus 6.1.7 does not.
+    # Each is on by default and can be turned off to get the 6.1.7 behavior back.
     # How the voice/video record button is announced (5.5.7).
     "voiceRecordingButtonLabel = string(default='withElapsedTime')",
     # Name the profile identity button after the chat instead of "Identity root" (5.5.6).
     "labelProfileIdentityButton = boolean(default=True)",
     # Suppress the transient "list" announcement before a message (5.6.3).
     "suppressMessagesListAnnouncement = boolean(default=True)",
-    # Name the message field after the chat it sends to, as LINE MR does (5.8.7).
+    # Name the message field after the chat it sends to, as LINE MR does (5.8.7), and a reply
+    # after the person it goes to (6.1.8beta1).
     "announceMessageFieldChat = boolean(default=True)",
+    # Where "Pinned" is said in the chat list: "unigram" where Unigram 13.2.2 and later say it,
+    # "end" at the end, as 6.1.7 does. Not saying it at all is announce_pinned_chats (6.1.8beta1).
+    "pinnedChatPosition = string(default='unigram')",
 )
 
 # The values each choice of the settings panel can have. The panel shows the label of the saved
 # value, so an unknown one stopped the panel halfway, and NVDA showed what it had built over
 # another settings panel. Any other value is replaced with the default from spec.
-# Every value that Kostya Gladkiy's UnigramPlus 6.0.0 to 6.1.5 (the same add-on id) saves is
+# Every value that Kostya Gladkiy's UnigramPlus 6.0.0 to 6.1.7 (the same add-on id) saves is
 # one of these, except the language, which migrateLanguage maps onto listLanguages.
 _CHOICES = {
     "lang": tuple(listLanguages),
@@ -152,6 +156,7 @@ _CHOICES = {
     "saySenderName": ("none", "sent", "received", "all"),
     "action_when_pressing_up_arrow_in_text_field": ("block", "normal", "to_messages", "to_last_focused_message"),
     "voiceRecordingButtonLabel": ("withElapsedTime", "labelOnly", "none"),
+    "pinnedChatPosition": ("unigram", "end"),
 }
 
 

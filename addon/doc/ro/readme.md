@@ -208,6 +208,15 @@ Dacă îți place cu adevărat acest add-on și ai dorința și, cel mai importa
 
 ##Lista de modificări:
 
+### Versiunea 6.1.8beta1
+
+* Bazată pe UnigramPlus 6.1.7 de Kostya Gladkiy. Funcțiile versiunii 6.1.6beta2 a acestei versiuni derivate se păstrează; acolo unde ambele au schimbat același lucru, se folosește codul versiunii 6.1.7, cu excepția faptului că Ctrl+R, Ctrl+D și Ctrl+C rămân pe seama Unigram, iar Ctrl+Shift+C rămâne eliminat, ca în 6.1.6beta2.
+* Nou din 6.1.6 și 6.1.7: Alt+1 și Alt+2 funcționează din nou în Unigram 13.4; într-un mesaj cu mai multe fotografii și videoclipuri, săgețile spun din nou care este fotografie și care videoclip; vorbirea începe mai repede la deplasarea rapidă prin mesaje; iar în Telegram Desktop, când propriul său supliment nu este instalat, Alt+4 duce la folderele de chat, Alt+S schimbă viteza unui mesaj vocal, Alt+E închide playerul audio, Enter, Backspace și Săgeată stânga pe un mesaj îi răspund, îl editează și anunță mesajul la care răspunde, iar mesajele și chat-urile sunt anunțate mai scurt.
+* Când răspundeți la un mesaj, câmpul de editare a mesajului anunță persoana căreia îi este adresat răspunsul, de exemplu "Răspuns către Bob", în locul numelui chat-ului. Aceasta ține de setarea care anunță conversația sau subiectul către care va fi trimis mesajul; când este debifată, se spune doar "Răspuns", ca în 6.1.7.
+* În lista chat-urilor, "Fixat" este spus acolo unde îl spun Unigram 13.2.2 și versiunile ulterioare, după numele chat-ului, iar un chat fixat cu mesaje necitite nu îl mai pierde. Noua setare "Anunță chat-urile fixate în lista chat-urilor" alege între aceasta, la sfârșit ca în 6.1.7, sau deloc; ea înlocuiește "Chat fixat" din "Anunță în lista chat-urilor". Subiectele fixate, pe care Unigram nu le numește fixate, sunt anunțate la sfârșit.
+* În setările UnigramPlus, grupul comportamentului adăugat după versiunea 6.1.5 este acum grupul comportamentului adăugat după versiunea 6.1.7, unde debifarea unui element dă comportamentul versiunii 6.1.7.
+* Traduceri actualizate.
+
 ### Versiunea 6.1.6beta2
 
 * În fila Fișiere din profilul unei conversații, fișierele sunt din nou anunțate așa cum le numește Unigram, cu extensia, expeditorul și descrierea, ca în 5.8.7; de la 6.0.0, UnigramPlus spunea doar numele până la extensie, dimensiunea și data. Într-un mesaj cu mai multe fișiere, fișierul ales cu săgețile stânga și dreapta își include și el extensia, iar cu antetele mesajelor după conținut (Alt+[) expeditorul unui fișier sau al unei melodii partajate este din nou spus după acesta.

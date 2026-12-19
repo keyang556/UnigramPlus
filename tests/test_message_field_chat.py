@@ -48,8 +48,12 @@ def _helpers(namespace=None):
 	nodes += [
 		node for node in _module().body
 		if isinstance(node, ast.FunctionDef)
-		and node.name in ("_relative", "_is_on_screen", "_chat_title_text", "_message_field_name")
+		and node.name in (
+			"_relative", "_is_on_screen", "_chat_title_text", "_message_field_name",
+			"_reply_field_name", "_composer_reply_title",
+		)
 	]
+	nodes.insert(1, _constant("_REPLY_TITLE_PREFIXES"))
 	return _exec(nodes, namespace)
 
 
@@ -127,18 +131,65 @@ def _app(saved=None):
 	return app, namespace["_get_message_field_chat"], saved
 
 
-def test_the_name_says_the_chat_and_a_reply_names_it_too():
+def test_the_name_says_the_chat_and_a_reply_names_the_person_it_goes_to():
 	helpers = _helpers()
 	name = helpers["_message_field_name"]
 
 	assert name("Alice") == "Message to Alice"
+	# 6.1.8beta1: a reply names who wrote the message it answers, not the chat.
 	# zh_TW: "回覆 小明" rather than "回覆, 傳訊息給 小明".
-	assert name("Alice", "reply") == "Reply to Alice"
+	assert name("Team", "reply", "Reply to Bob") == "Reply to Bob"
+	# Without the composer header's title only "Reply", never the chat's name
+	assert name("Team", "reply") == "Reply"
 	assert name("Alice", "edit") == "Editing, Message to Alice"
 	# Without a chat, the composer state alone, as since 5.5.5.
 	assert name("", "reply") == "Reply"
 	assert name("", "edit") == "Editing"
 	assert name("") == ""
+
+
+def test_the_reply_title_is_said_in_the_add_ons_words_when_unigram_is_in_english():
+	"""Unigram titles the header "Reply to {0}" or "Reply to quote from {0}" (MessageReferenceBase)
+	and falls back to English for a string its language pack lacks."""
+	reply = _helpers({"_": lambda text: "回覆 %s" if text == "Reply to %s" else text})["_reply_field_name"]
+
+	assert reply("Reply to Bob") == "回覆 Bob"
+	assert reply("Reply to quote from Bob") == "回覆 Bob"
+	assert reply("  Reply to Team: News  ") == "回覆 Team: News"
+	# Another language: Unigram's own title, which already names the person
+	assert reply("回覆給 小明") == "回覆給 小明"
+	assert reply("Reply to ") == "Reply to"
+	assert reply("") == ""
+	assert reply(None) == ""
+
+
+def _reply_header(title="Reply to Bob", text="See you", with_title_label=True):
+	"""ChatView's composer header while replying: MessageReply, its glyph, the cancel button."""
+	children = [Element("text", "TitleLabel", title), Element("text", "Label", text)] if with_title_label else []
+	reference = Element("link", "ComposerHeaderReference", "%s: %s" % (title, text), children=children)
+	return [reference, Element("text", "", "\uea4a"), Element("button", "ComposerHeaderCancel")]
+
+
+def test_the_reply_title_comes_from_the_composer_headers_title_label():
+	title = _helpers()["_composer_reply_title"]
+	header = _reply_header("Reply to Bob: the builder", "Hi")
+	Element("pane", children=header)
+
+	# The title text alone, though the name has ": " in the sender too
+	assert title(header[1]) == "Reply to Bob: the builder"
+
+	header = _reply_header("Reply to Bob", "Hi", with_title_label=False)
+	Element("pane", children=header)
+	assert title(header[1]) == "Reply to Bob"
+
+	# An upload ring between them is passed over
+	header = _reply_header()
+	header.insert(1, Element("progressBar", "ComposerHeaderUpload"))
+	Element("pane", children=header)
+	assert title(header[2]) == "Reply to Bob"
+
+	assert title(Element("text", "", "\uea4a")) == ""
+	assert title(None) == ""
 
 
 def test_a_secret_chat_title_loses_its_lock_glyph():
@@ -272,22 +323,32 @@ def test_the_old_editors_prompt_is_kept_as_the_description():
 	assert field.description == "Broadcast"
 
 
-def test_a_reply_names_the_chat_and_editing_comes_before_it():
+def test_a_reply_names_the_person_and_editing_comes_before_the_chat():
 	settings = {"announceMessageFieldChat": True}
 
+	field = _chat("Team", "", "Message", _reply_header("Reply to Bob"))[2]
+	field, _looked_up = _focus(field, settings, chat="Team")
+	assert field.name == "Reply to Bob"
+
+	# No title to read: "Reply" alone, not the chat (6.1.8beta1)
 	field, _looked_up = _focus(_composer("\uea4a"), settings)
-	assert field.name == "Reply to Alice"
+	assert field.name == "Reply"
 
 	field, _looked_up = _focus(_composer("\uea4b"), settings)
 	assert field.name == "Editing, Message to Alice"
 
 
-def test_reply_and_editing_are_always_announced_as_in_6_1_5():
-	"""UnigramPlus 6.1.5 names the field "Reply" or "Editing" without a setting, so the
-	setting that turned it off (5.5.5) is gone (6.1.6beta1)."""
+def test_reply_and_editing_are_always_announced_as_in_6_1_7():
+	"""UnigramPlus 6.1.5 to 6.1.7 name the field "Reply" or "Editing" without a setting, so the
+	setting that turned it off (5.5.5) is gone (6.1.6beta1). Turned off, the person a reply
+	goes to is not said either."""
 	field, looked_up = _focus(_composer("\uea4a"), {})
 	assert field.name == "Reply"
 	assert looked_up == []
+
+	field = _chat("Team", "", "Message", _reply_header("Reply to Bob"))[2]
+	field, _looked_up = _focus(field, {})
+	assert field.name == "Reply"
 
 	field, _looked_up = _focus(_composer("\uea4b"), {})
 	assert field.name == "Editing"

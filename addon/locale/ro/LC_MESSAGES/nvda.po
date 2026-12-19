@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: UnigramPlus 6.1.6beta2\n"
+"Project-Id-Version: UnigramPlus 6.1.8beta1\n"
 "Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
 "POT-Creation-Date: 2023-05-08 21:23+0300\n"
 "PO-Revision-Date: 2023-05-08 21:25+0300\n"
@@ -998,8 +998,8 @@ msgid "Reply to %s"
 msgstr "Răspuns către %s"
 
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:395
-msgid "Announce the chat or topic a message will be sent to in the message edit field. When unchecked, version 6.1.5 behavior is used and the field is announced without it"
-msgstr "Anunță în câmpul de editare a mesajului conversația sau subiectul către care va fi trimis mesajul. Când este debifat, se folosește comportamentul versiunii 6.1.5, iar câmpul este anunțat fără această informație"
+msgid "Announce the chat or topic a message will be sent to in the message edit field, and the person a reply goes to. When unchecked, version 6.1.7 behavior is used and the field is announced without them"
+msgstr "Anunță în câmpul de editare a mesajului conversația sau subiectul către care va fi trimis mesajul și persoana căreia îi este adresat un răspuns. Când este debifat, se folosește comportamentul versiunii 6.1.7, iar câmpul este anunțat fără aceste informații"
 
 msgid "Announce on chat list:"
 msgstr "Anunță în lista chat-urilor:"
@@ -1092,27 +1092,31 @@ msgstr "Mută focalizarea pe câmpul de editare a mesajului"
 
 #: changelog.py:5
 msgid ""
-"- In the Files tab of a chat profile, files are announced again as Unigram names them, with the file extension, the sender and the caption, as in 5.8.7; since 6.0.0 UnigramPlus said only the name up to the extension, the size and the date. In a message with several files, the file chosen with the Left and Right Arrow keys also includes its extension, and with message headers after the content (Alt+[) the sender of a shared file or song is said after it again.\n"
-"- Ctrl+C on a message is left to Unigram again, as in 5.5.6 to 5.8.7: Unigram copies the message with its formatting, only the selected part of its text, or all the messages picked in selection mode, and says so itself. On a link in a message, Ctrl+C still copies the link. 6.0.0 had brought back UnigramPlus's own copy, which copied only the plain text of the focused message.\n"
-"- Removed Ctrl+Shift+C, which copied a message through its context menu, because Unigram's Ctrl+C already keeps the formatting.\n"
-"- Updated translations, including Kostya Gladkiy's updates after 6.1.5; Chinese keeps this fork's translations. In several languages the chat statuses in the chat list, such as muted and pinned, now match Unigram's own words, so that the UnigramPlus settings can leave them out."
+"- Based on Kostya Gladkiy's UnigramPlus 6.1.7. The features of this fork's 6.1.6beta2 are kept; where both changed the same thing, the code of 6.1.7 is used, except that Ctrl+R, Ctrl+D and Ctrl+C stay Unigram's own and Ctrl+Shift+C stays removed, as in 6.1.6beta2.\n"
+"- New from 6.1.6 and 6.1.7: Alt+1 and Alt+2 work again in Unigram 13.4; in a message with several photos and videos, the arrows again say which is a photo and which is a video; speech starts sooner when you move quickly through messages; and in Telegram Desktop, when its own add-on is not installed, Alt+4 moves to the chat folders, Alt+S changes the speed of a voice message, Alt+E closes the audio player, Enter, Backspace and Left Arrow on a message reply to it, edit it and announce the message it replies to, and messages and chats are announced more briefly.\n"
+"- While you reply to a message, the message edit field announces the person the reply goes to, such as \"Reply to Bob\", instead of the name of the chat. This comes with the setting that announces the chat or topic a message will be sent to; when it is unchecked, only \"Reply\" is said, as in 6.1.7.\n"
+"- In the chat list, \"Pinned\" is said where Unigram 13.2.2 and later say it, after the chat name, and a pinned chat with unread messages no longer loses it. The new setting \"Announce pinned chats in the chat list\" chooses between that, at the end as in 6.1.7, and not at all; it replaces \"Pinned chat\" in \"Announce on chat list\". Pinned topics, which Unigram does not call pinned, are announced at the end.\n"
+"- In the UnigramPlus settings, the group of behavior added after version 6.1.5 is now the group of behavior added after version 6.1.7, where unchecking an item gives the 6.1.7 behavior.\n"
+"- Updated translations."
 msgstr ""
-"- În fila Fișiere din profilul unei conversații, fișierele sunt din nou anunțate așa cum le numește Unigram, cu extensia, expeditorul și descrierea, ca în 5.8.7; de la 6.0.0, UnigramPlus spunea doar numele până la extensie, dimensiunea și data. Într-un mesaj cu mai multe fișiere, fișierul ales cu săgețile stânga și dreapta își include și el extensia, iar cu antetele mesajelor după conținut (Alt+[) expeditorul unui fișier sau al unei melodii partajate este din nou spus după acesta.\n"
-"- Ctrl+C pe un mesaj este din nou lăsat în seama Unigram, ca de la 5.5.6 la 5.8.7: Unigram copiază mesajul cu formatarea sa, doar partea selectată din text sau toate mesajele alese în modul de selecție și anunță singur acest lucru. Pe un link dintr-un mesaj, Ctrl+C copiază în continuare linkul. Versiunea 6.0.0 readusese copierea proprie a UnigramPlus, care copia doar textul simplu al mesajului focalizat.\n"
-"- A fost eliminat Ctrl+Shift+C, care copia un mesaj prin meniul său contextual, deoarece Ctrl+C din Unigram păstrează deja formatarea.\n"
-"- Traduceri actualizate, inclusiv actualizările făcute de Kostya Gladkiy după 6.1.5; chineza păstrează traducerile acestei versiuni derivate. În mai multe limbi, stările conversațiilor din lista de conversații, precum fără sunet și fixat, corespund acum cuvintelor folosite de Unigram, astfel încât setările UnigramPlus să le poată omite."
+"- Bazată pe UnigramPlus 6.1.7 de Kostya Gladkiy. Funcțiile versiunii 6.1.6beta2 a acestei versiuni derivate se păstrează; acolo unde ambele au schimbat același lucru, se folosește codul versiunii 6.1.7, cu excepția faptului că Ctrl+R, Ctrl+D și Ctrl+C rămân pe seama Unigram, iar Ctrl+Shift+C rămâne eliminat, ca în 6.1.6beta2.\n"
+"- Nou din 6.1.6 și 6.1.7: Alt+1 și Alt+2 funcționează din nou în Unigram 13.4; într-un mesaj cu mai multe fotografii și videoclipuri, săgețile spun din nou care este fotografie și care videoclip; vorbirea începe mai repede la deplasarea rapidă prin mesaje; iar în Telegram Desktop, când propriul său supliment nu este instalat, Alt+4 duce la folderele de chat, Alt+S schimbă viteza unui mesaj vocal, Alt+E închide playerul audio, Enter, Backspace și Săgeată stânga pe un mesaj îi răspund, îl editează și anunță mesajul la care răspunde, iar mesajele și chat-urile sunt anunțate mai scurt.\n"
+"- Când răspundeți la un mesaj, câmpul de editare a mesajului anunță persoana căreia îi este adresat răspunsul, de exemplu \"Răspuns către Bob\", în locul numelui chat-ului. Aceasta ține de setarea care anunță conversația sau subiectul către care va fi trimis mesajul; când este debifată, se spune doar \"Răspuns\", ca în 6.1.7.\n"
+"- În lista chat-urilor, \"Fixat\" este spus acolo unde îl spun Unigram 13.2.2 și versiunile ulterioare, după numele chat-ului, iar un chat fixat cu mesaje necitite nu îl mai pierde. Noua setare \"Anunță chat-urile fixate în lista chat-urilor\" alege între aceasta, la sfârșit ca în 6.1.7, sau deloc; ea înlocuiește \"Chat fixat\" din \"Anunță în lista chat-urilor\". Subiectele fixate, pe care Unigram nu le numește fixate, sunt anunțate la sfârșit.\n"
+"- În setările UnigramPlus, grupul comportamentului adăugat după versiunea 6.1.5 este acum grupul comportamentului adăugat după versiunea 6.1.7, unde debifarea unui element dă comportamentul versiunii 6.1.7.\n"
+"- Traduceri actualizate."
 
-msgid "Behavior added after version 6.1.5 (uncheck an item to use the version 6.1.5 behavior)"
-msgstr "Comportament adăugat după versiunea 6.1.5 (debifați un element pentru a folosi comportamentul versiunii 6.1.5)"
+msgid "Behavior added after version 6.1.7 (uncheck an item to use the version 6.1.7 behavior)"
+msgstr "Comportament adăugat după versiunea 6.1.7 (debifați un element pentru a folosi comportamentul versiunii 6.1.7)"
 
-msgid "Like version 6.1.5: keep the focus in the message field and never announce the button"
-msgstr "Ca în versiunea 6.1.5: păstrează focalizarea în câmpul mesajului și nu anunța niciodată butonul"
+msgid "Like version 6.1.7: keep the focus in the message field and never announce the button"
+msgstr "Ca în versiunea 6.1.7: păstrează focalizarea în câmpul mesajului și nu anunța niciodată butonul"
 
-msgid "In a group or channel profile, announce the chat name and member count instead of \"Identity root\" when tabbing past the name. When unchecked, version 6.1.5 behavior is used and the button is announced as \"Identity root\""
-msgstr "În profilul unui grup sau canal, anunță numele conversației și numărul de membri în loc de \"Identity root\" la trecerea cu Tab de nume. Când este debifat, se folosește comportamentul versiunii 6.1.5, iar butonul este anunțat ca \"Identity root\""
+msgid "In a group or channel profile, announce the chat name and member count instead of \"Identity root\" when tabbing past the name. When unchecked, version 6.1.7 behavior is used and the button is announced as \"Identity root\""
+msgstr "În profilul unui grup sau canal, anunță numele conversației și numărul de membri în loc de \"Identity root\" la trecerea cu Tab de nume. Când este debifat, se folosește comportamentul versiunii 6.1.7, iar butonul este anunțat ca \"Identity root\""
 
-msgid "Do not announce \"list\" before a message when moving through a chat with the arrow keys. When unchecked, version 6.1.5 behavior is used and NVDA announces the message list as usual"
-msgstr "Nu anunța \"listă\" înaintea unui mesaj la deplasarea printr-o conversație cu săgețile. Când este debifat, se folosește comportamentul versiunii 6.1.5, iar NVDA anunță lista de mesaje ca de obicei"
+msgid "Do not announce \"list\" before a message when moving through a chat with the arrow keys. When unchecked, version 6.1.7 behavior is used and NVDA announces the message list as usual"
+msgstr "Nu anunța \"listă\" înaintea unui mesaj la deplasarea printr-o conversație cu săgețile. Când este debifat, se folosește comportamentul versiunii 6.1.7, iar NVDA anunță lista de mesaje ca de obicei"
 
 #: appModules/unigram.py:3234
 msgid "Go to the list with search results"
@@ -1149,6 +1153,47 @@ msgstr "Mută focalizarea la ultimul mesaj dintr-un chat"
 #: GlobalPlugins/UnigramPlus/__init__.py:343
 msgid "Action when pressing the up arrow in the message edit field"
 msgstr "Acțiunea la apăsarea săgeții sus în câmpul de editare a mesajului"
+
+msgid "Announce pinned chats in the chat list:"
+msgstr "Anunță chat-urile fixate în lista chat-urilor:"
+
+msgid "Where Unigram says it, after the chat name"
+msgstr "Acolo unde o spune Unigram, după numele chat-ului"
+
+msgid "Like version 6.1.7: at the end"
+msgstr "Ca în versiunea 6.1.7: la sfârșit"
+
+msgid "Do not announce"
+msgstr "Nu anunța"
+
+msgid "Say \"Recording a voice message\" and the elapsed time"
+msgstr "Spune \"Se înregistrează un mesaj vocal\" și timpul scurs"
+
+msgid "Say \"Recording a voice message\" without the elapsed time"
+msgstr "Spune \"Se înregistrează un mesaj vocal\" fără timpul scurs"
+
+msgid "When the focus is on the voice message record button, announce it as:"
+msgstr "Când focalizarea este pe butonul de înregistrare a mesajului vocal, anunță-l ca:"
+
+msgid "Move focus to the last focused message in a chat"
+msgstr "Mută focalizarea la ultimul mesaj focalizat dintr-un chat"
+
+msgid "Unable to open UnigramPlus sounds folder"
+msgstr "Nu se poate deschide folderul de sunete UnigramPlus"
+
+msgid "Open UnigramPlus sounds folder"
+msgstr "Deschide folderul de sunete UnigramPlus"
+
+#~ msgid ""
+#~ "- In the Files tab of a chat profile, files are announced again as Unigram names them, with the file extension, the sender and the caption, as in 5.8.7; since 6.0.0 UnigramPlus said only the name up to the extension, the size and the date. In a message with several files, the file chosen with the Left and Right Arrow keys also includes its extension, and with message headers after the content (Alt+[) the sender of a shared file or song is said after it again.\n"
+#~ "- Ctrl+C on a message is left to Unigram again, as in 5.5.6 to 5.8.7: Unigram copies the message with its formatting, only the selected part of its text, or all the messages picked in selection mode, and says so itself. On a link in a message, Ctrl+C still copies the link. 6.0.0 had brought back UnigramPlus's own copy, which copied only the plain text of the focused message.\n"
+#~ "- Removed Ctrl+Shift+C, which copied a message through its context menu, because Unigram's Ctrl+C already keeps the formatting.\n"
+#~ "- Updated translations, including Kostya Gladkiy's updates after 6.1.5; Chinese keeps this fork's translations. In several languages the chat statuses in the chat list, such as muted and pinned, now match Unigram's own words, so that the UnigramPlus settings can leave them out."
+#~ msgstr ""
+#~ "- În fila Fișiere din profilul unei conversații, fișierele sunt din nou anunțate așa cum le numește Unigram, cu extensia, expeditorul și descrierea, ca în 5.8.7; de la 6.0.0, UnigramPlus spunea doar numele până la extensie, dimensiunea și data. Într-un mesaj cu mai multe fișiere, fișierul ales cu săgețile stânga și dreapta își include și el extensia, iar cu antetele mesajelor după conținut (Alt+[) expeditorul unui fișier sau al unei melodii partajate este din nou spus după acesta.\n"
+#~ "- Ctrl+C pe un mesaj este din nou lăsat în seama Unigram, ca de la 5.5.6 la 5.8.7: Unigram copiază mesajul cu formatarea sa, doar partea selectată din text sau toate mesajele alese în modul de selecție și anunță singur acest lucru. Pe un link dintr-un mesaj, Ctrl+C copiază în continuare linkul. Versiunea 6.0.0 readusese copierea proprie a UnigramPlus, care copia doar textul simplu al mesajului focalizat.\n"
+#~ "- A fost eliminat Ctrl+Shift+C, care copia un mesaj prin meniul său contextual, deoarece Ctrl+C din Unigram păstrează deja formatarea.\n"
+#~ "- Traduceri actualizate, inclusiv actualizările făcute de Kostya Gladkiy după 6.1.5; chineza păstrează traducerile acestei versiuni derivate. În mai multe limbi, stările conversațiilor din lista de conversații, precum fără sunet și fixat, corespund acum cuvintelor folosite de Unigram, astfel încât setările UnigramPlus să le poată omite."
 
 #~ msgid ""
 #~ "- Based on Kostya Gladkiy's UnigramPlus 6.1.5. The features of this fork's 6.0.1beta1 are kept; where both changed the same thing, the code of 6.1.5 is used, except that Ctrl+R and Ctrl+D stay Unigram's own, as in 6.0.1beta1.\n"
@@ -1252,7 +1297,6 @@ msgstr "Se înregistrează un mesaj video"
 
 msgid "When recording a voice or video message, NVDA now announces \"Recording a voice message\" or \"Recording a video message\" along with the elapsed time, instead of \"Tn voice message\"."
 msgstr "La înregistrarea unui mesaj vocal sau video, NVDA anunță acum \"Se înregistrează un mesaj vocal\" sau \"Se înregistrează un mesaj video\" împreună cu timpul scurs, în loc de \"Tn voice message\"."
-
 
 msgid "Microphone on"
 msgstr "Microfon activat"

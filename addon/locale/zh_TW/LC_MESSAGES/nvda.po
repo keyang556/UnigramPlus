@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: UnigramPlus 6.1.6beta2\n"
+"Project-Id-Version: UnigramPlus 6.1.8beta1\n"
 "Report-Msgid-Bugs-To: nvda-translations@groups.io\n"
 "POT-Creation-Date: 2026-05-24 00:00+0800\n"
 "PO-Revision-Date: 2026-10-23 11:58+0800\n"
@@ -1169,8 +1169,8 @@ msgid "Reply to %s"
 msgstr "回覆 %s"
 
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:395
-msgid "Announce the chat or topic a message will be sent to in the message edit field. When unchecked, version 6.1.5 behavior is used and the field is announced without it"
-msgstr "在訊息輸入欄位讀出訊息將傳送到的聊天室或話題。取消勾選時使用 6.1.5 版的行為，讀出輸入欄位時不包含此資訊"
+msgid "Announce the chat or topic a message will be sent to in the message edit field, and the person a reply goes to. When unchecked, version 6.1.7 behavior is used and the field is announced without them"
+msgstr "在訊息輸入欄位讀出訊息將傳送到的聊天室或話題，以及回覆的對象。取消勾選時使用 6.1.7 版的行為，讀出輸入欄位時不包含這些資訊"
 
 #. Type of notification when recording voice messages
 #: addon\GlobalPlugins\UnigramPlus\__init__.py:228
@@ -1257,27 +1257,63 @@ msgstr "將焦點移到訊息編輯欄位"
 
 #: changelog.py:5
 msgid ""
-"- In the Files tab of a chat profile, files are announced again as Unigram names them, with the file extension, the sender and the caption, as in 5.8.7; since 6.0.0 UnigramPlus said only the name up to the extension, the size and the date. In a message with several files, the file chosen with the Left and Right Arrow keys also includes its extension, and with message headers after the content (Alt+[) the sender of a shared file or song is said after it again.\n"
-"- Ctrl+C on a message is left to Unigram again, as in 5.5.6 to 5.8.7: Unigram copies the message with its formatting, only the selected part of its text, or all the messages picked in selection mode, and says so itself. On a link in a message, Ctrl+C still copies the link. 6.0.0 had brought back UnigramPlus's own copy, which copied only the plain text of the focused message.\n"
-"- Removed Ctrl+Shift+C, which copied a message through its context menu, because Unigram's Ctrl+C already keeps the formatting.\n"
-"- Updated translations, including Kostya Gladkiy's updates after 6.1.5; Chinese keeps this fork's translations. In several languages the chat statuses in the chat list, such as muted and pinned, now match Unigram's own words, so that the UnigramPlus settings can leave them out."
+"- Based on Kostya Gladkiy's UnigramPlus 6.1.7. The features of this fork's 6.1.6beta2 are kept; where both changed the same thing, the code of 6.1.7 is used, except that Ctrl+R, Ctrl+D and Ctrl+C stay Unigram's own and Ctrl+Shift+C stays removed, as in 6.1.6beta2.\n"
+"- New from 6.1.6 and 6.1.7: Alt+1 and Alt+2 work again in Unigram 13.4; in a message with several photos and videos, the arrows again say which is a photo and which is a video; speech starts sooner when you move quickly through messages; and in Telegram Desktop, when its own add-on is not installed, Alt+4 moves to the chat folders, Alt+S changes the speed of a voice message, Alt+E closes the audio player, Enter, Backspace and Left Arrow on a message reply to it, edit it and announce the message it replies to, and messages and chats are announced more briefly.\n"
+"- While you reply to a message, the message edit field announces the person the reply goes to, such as \"Reply to Bob\", instead of the name of the chat. This comes with the setting that announces the chat or topic a message will be sent to; when it is unchecked, only \"Reply\" is said, as in 6.1.7.\n"
+"- In the chat list, \"Pinned\" is said where Unigram 13.2.2 and later say it, after the chat name, and a pinned chat with unread messages no longer loses it. The new setting \"Announce pinned chats in the chat list\" chooses between that, at the end as in 6.1.7, and not at all; it replaces \"Pinned chat\" in \"Announce on chat list\". Pinned topics, which Unigram does not call pinned, are announced at the end.\n"
+"- In the UnigramPlus settings, the group of behavior added after version 6.1.5 is now the group of behavior added after version 6.1.7, where unchecking an item gives the 6.1.7 behavior.\n"
+"- Updated translations."
 msgstr ""
-"- 在聊天個人資料的「檔案」分頁中，檔案又會像 5.8.7 一樣以 Unigram 的名稱讀出，包含附檔名、傳送者與說明文字；從 6.0.0 起 UnigramPlus 只讀出附檔名之前的檔名、大小與日期。在含有多個檔案的訊息中，以左右方向鍵選擇的檔案也會讀出附檔名；在訊息內容之後讀出訊息標頭（Alt+[）時，共享檔案或歌曲的傳送者又會在其後讀出。\n"
-"- 訊息上的 Ctrl+C 又交由 Unigram 處理，與 5.5.6 到 5.8.7 相同：Unigram 會複製帶格式的訊息、只複製已選取的部分文字，或複製選取模式中選取的所有訊息，並自行讀出結果。在訊息中的連結上，Ctrl+C 仍會複製該連結。6.0.0 曾恢復 UnigramPlus 自己的複製功能，只複製焦點所在訊息的純文字。\n"
-"- 移除 Ctrl+Shift+C（透過內容功能表複製訊息），因為 Unigram 的 Ctrl+C 已會保留格式。\n"
-"- 更新翻譯，包含 Kostya Gladkiy 在 6.1.5 之後的翻譯更新；中文仍使用本分支的翻譯。在數種語言中，聊天清單裡的聊天狀態（例如已靜音、已釘選）現在與 Unigram 自己的用詞一致，因此 UnigramPlus 設定能將它們略過。"
+"- 以 Kostya Gladkiy 的 UnigramPlus 6.1.7 為基礎。本分支 6.1.6beta2 的功能都保留；兩者修改同一處的地方採用 6.1.7 的程式碼，但 Ctrl+R、Ctrl+D 與 Ctrl+C 如同 6.1.6beta2 仍交由 Unigram 處理，Ctrl+Shift+C 也仍維持移除。\n"
+"- 來自 6.1.6 與 6.1.7 的新功能：在 Unigram 13.4 中 Alt+1 與 Alt+2 又能使用；在含有多張相片與影片的訊息中，方向鍵又會讀出哪個是相片、哪個是影片；快速瀏覽訊息時會更快開始讀出；在 Telegram Desktop 中，若未安裝它自己的附加元件，Alt+4 會移到聊天資料夾，Alt+S 會變更語音訊息的播放速度，Alt+E 會關閉音訊播放器，在訊息上按 Enter、Backspace 與左方向鍵分別會回覆、編輯該訊息及讀出它所回覆的訊息，訊息與聊天的讀出也更簡潔。\n"
+"- 回覆訊息時，訊息輸入欄位會讀出回覆的對象，例如「回覆 小明」，而不是聊天室名稱。這屬於讀出訊息將傳送到的聊天室或話題的設定；取消勾選時只讀出「回覆」，與 6.1.7 相同。\n"
+"- 在聊天清單中，「已釘選」會在 Unigram 13.2.2 以上版本讀出的位置讀出，即聊天名稱之後，有未讀訊息的已釘選聊天也不會再漏掉它。新的「在聊天清單中讀出已釘選的聊天」設定可選擇這種方式、與 6.1.7 相同在最後讀出，或完全不讀出；它取代了「在聊天清單中讀出」中的「已釘選的聊天」。已釘選的話題因 Unigram 不會讀出「已釘選」，仍在最後讀出。\n"
+"- UnigramPlus 設定中 6.1.5 版之後新增行為的群組，現在改為 6.1.7 版之後新增行為的群組，取消勾選某個項目即使用 6.1.7 版的行為。\n"
+"- 更新翻譯。"
 
-msgid "Behavior added after version 6.1.5 (uncheck an item to use the version 6.1.5 behavior)"
-msgstr "6.1.5 版之後新增的行為（取消勾選某個項目即使用 6.1.5 版的行為）"
+msgid "Behavior added after version 6.1.7 (uncheck an item to use the version 6.1.7 behavior)"
+msgstr "6.1.7 版之後新增的行為（取消勾選某個項目即使用 6.1.7 版的行為）"
 
-msgid "Like version 6.1.5: keep the focus in the message field and never announce the button"
-msgstr "與 6.1.5 版相同：焦點留在訊息輸入欄位，且一律不讀出此按鈕"
+msgid "Like version 6.1.7: keep the focus in the message field and never announce the button"
+msgstr "與 6.1.7 版相同：焦點留在訊息輸入欄位，且一律不讀出此按鈕"
 
-msgid "In a group or channel profile, announce the chat name and member count instead of \"Identity root\" when tabbing past the name. When unchecked, version 6.1.5 behavior is used and the button is announced as \"Identity root\""
-msgstr "在群組或頻道的個人資料中，按 Tab 經過名稱時讀出聊天名稱與成員數，而非「Identity root」。取消勾選時使用 6.1.5 版的行為，此按鈕會讀成「Identity root」"
+msgid "In a group or channel profile, announce the chat name and member count instead of \"Identity root\" when tabbing past the name. When unchecked, version 6.1.7 behavior is used and the button is announced as \"Identity root\""
+msgstr "在群組或頻道的個人資料中，按 Tab 經過名稱時讀出聊天名稱與成員數，而非「Identity root」。取消勾選時使用 6.1.7 版的行為，此按鈕會讀成「Identity root」"
 
-msgid "Do not announce \"list\" before a message when moving through a chat with the arrow keys. When unchecked, version 6.1.5 behavior is used and NVDA announces the message list as usual"
-msgstr "以方向鍵在聊天中移動時，不在訊息前讀出「清單」。取消勾選時使用 6.1.5 版的行為，NVDA 會如常讀出訊息清單"
+msgid "Do not announce \"list\" before a message when moving through a chat with the arrow keys. When unchecked, version 6.1.7 behavior is used and NVDA announces the message list as usual"
+msgstr "以方向鍵在聊天中移動時，不在訊息前讀出「清單」。取消勾選時使用 6.1.7 版的行為，NVDA 會如常讀出訊息清單"
+
+msgid "Announce pinned chats in the chat list:"
+msgstr "在聊天清單中讀出已釘選的聊天："
+
+msgid "Where Unigram says it, after the chat name"
+msgstr "在 Unigram 讀出的位置，即聊天名稱之後"
+
+msgid "Like version 6.1.7: at the end"
+msgstr "與 6.1.7 版相同：在最後讀出"
+
+msgid "Do not announce"
+msgstr "不讀出"
+
+msgid "Say \"Recording a voice message\" and the elapsed time"
+msgstr "讀出「正在錄製語音訊息」與經過時間"
+
+msgid "Say \"Recording a voice message\" without the elapsed time"
+msgstr "只讀出「正在錄製語音訊息」，不含經過時間"
+
+msgid "When the focus is on the voice message record button, announce it as:"
+msgstr "焦點在語音訊息錄製按鈕上時，將它讀成："
+
+#~ msgid ""
+#~ "- In the Files tab of a chat profile, files are announced again as Unigram names them, with the file extension, the sender and the caption, as in 5.8.7; since 6.0.0 UnigramPlus said only the name up to the extension, the size and the date. In a message with several files, the file chosen with the Left and Right Arrow keys also includes its extension, and with message headers after the content (Alt+[) the sender of a shared file or song is said after it again.\n"
+#~ "- Ctrl+C on a message is left to Unigram again, as in 5.5.6 to 5.8.7: Unigram copies the message with its formatting, only the selected part of its text, or all the messages picked in selection mode, and says so itself. On a link in a message, Ctrl+C still copies the link. 6.0.0 had brought back UnigramPlus's own copy, which copied only the plain text of the focused message.\n"
+#~ "- Removed Ctrl+Shift+C, which copied a message through its context menu, because Unigram's Ctrl+C already keeps the formatting.\n"
+#~ "- Updated translations, including Kostya Gladkiy's updates after 6.1.5; Chinese keeps this fork's translations. In several languages the chat statuses in the chat list, such as muted and pinned, now match Unigram's own words, so that the UnigramPlus settings can leave them out."
+#~ msgstr ""
+#~ "- 在聊天個人資料的「檔案」分頁中，檔案又會像 5.8.7 一樣以 Unigram 的名稱讀出，包含附檔名、傳送者與說明文字；從 6.0.0 起 UnigramPlus 只讀出附檔名之前的檔名、大小與日期。在含有多個檔案的訊息中，以左右方向鍵選擇的檔案也會讀出附檔名；在訊息內容之後讀出訊息標頭（Alt+[）時，共享檔案或歌曲的傳送者又會在其後讀出。\n"
+#~ "- 訊息上的 Ctrl+C 又交由 Unigram 處理，與 5.5.6 到 5.8.7 相同：Unigram 會複製帶格式的訊息、只複製已選取的部分文字，或複製選取模式中選取的所有訊息，並自行讀出結果。在訊息中的連結上，Ctrl+C 仍會複製該連結。6.0.0 曾恢復 UnigramPlus 自己的複製功能，只複製焦點所在訊息的純文字。\n"
+#~ "- 移除 Ctrl+Shift+C（透過內容功能表複製訊息），因為 Unigram 的 Ctrl+C 已會保留格式。\n"
+#~ "- 更新翻譯，包含 Kostya Gladkiy 在 6.1.5 之後的翻譯更新；中文仍使用本分支的翻譯。在數種語言中，聊天清單裡的聊天狀態（例如已靜音、已釘選）現在與 Unigram 自己的用詞一致，因此 UnigramPlus 設定能將它們略過。"
 
 #~ msgid ""
 #~ "- Based on Kostya Gladkiy's UnigramPlus 6.1.5. The features of this fork's 6.0.1beta1 are kept; where both changed the same thing, the code of 6.1.5 is used, except that Ctrl+R and Ctrl+D stay Unigram's own, as in 6.0.1beta1.\n"

@@ -206,6 +206,15 @@ Bu eklentiyi çok seviyorsanız ve geliştiriciyi maddi olarak desteklemek ve b�
 
 ##Değişiklik listesi:
 
+### Sürüm 6.1.8beta1
+
+* Kostya Gladkiy'nin UnigramPlus 6.1.7 sürümüne dayanır. Bu çatalın 6.1.6beta2 sürümündeki özellikler korunur; iki sürümün aynı şeyi değiştirdiği yerlerde 6.1.7'nin kodu kullanılır, ancak Ctrl+R, Ctrl+D ve Ctrl+C, 6.1.6beta2'deki gibi Unigram'a bırakılmaya devam eder ve Ctrl+Shift+C kaldırılmış olarak kalır.
+* 6.1.6 ve 6.1.7'deki yenilikler: Alt+1 ve Alt+2, Unigram 13.4'te yeniden çalışır; birden çok fotoğraf ve video içeren bir mesajda oklar yine hangisinin fotoğraf, hangisinin video olduğunu söyler; mesajlar arasında hızla gezinirken konuşma daha erken başlar; ve Telegram Desktop'ta, kendi eklentisi kurulu değilken Alt+4 sohbet klasörlerine gider, Alt+S sesli mesajın hızını değiştirir, Alt+E ses oynatıcıyı kapatır, bir mesajın üzerinde Enter, Backspace ve Sol ok mesajı yanıtlar, düzenler ve yanıtladığı mesajı duyurur, mesajlar ve sohbetler de daha kısa duyurulur.
+* Bir mesajı yanıtlarken mesaj düzenleme alanı, sohbet adı yerine yanıtın gideceği kişiyi duyurur; örneğin "Bob için yanıt". Bu, mesajın gönderileceği sohbeti veya konuyu duyuran ayarla birlikte gelir; işareti kaldırıldığında 6.1.7'deki gibi yalnızca "Yanıt" söylenir.
+* Sohbet listesinde "Sabitlendi", Unigram 13.2.2 ve sonrasının söylediği yerde, sohbet adından sonra söylenir ve okunmamış mesajları olan sabitlenmiş bir sohbet artık bunu kaybetmez. Yeni "Sohbet listesinde sabitlenmiş sohbetleri duyur" ayarı bunu, 6.1.7'deki gibi sonda söylemeyi ya da hiç söylememeyi seçer; "Sohbet listesinde seslendir" içindeki "Sabitlenmiş sohbet" seçeneğinin yerini alır. Unigram'ın sabitlenmiş demediği sabitlenmiş konular sonda duyurulur.
+* UnigramPlus ayarlarında, 6.1.5 sürümünden sonra eklenen davranışlar grubu artık 6.1.7 sürümünden sonra eklenen davranışlar grubudur; bir öğenin işaretini kaldırmak 6.1.7 davranışını verir.
+* Çeviriler güncellendi.
+
 ### Sürüm 6.1.6beta2
 
 * Bir sohbet profilinin Dosyalar sekmesinde dosyalar, 5.8.7'deki gibi yeniden Unigram'ın verdiği adla, dosya uzantısı, gönderen ve açıklamayla birlikte duyurulur; 6.0.0'dan beri UnigramPlus yalnızca uzantıya kadar olan adı, boyutu ve tarihi söylüyordu. Birden çok dosya içeren bir mesajda sol ve sağ ok tuşlarıyla seçilen dosya da uzantısını içerir ve mesaj başlıkları içerikten sonra okunurken (Alt+[) paylaşılan dosyanın veya şarkının göndereni yeniden ondan sonra söylenir.

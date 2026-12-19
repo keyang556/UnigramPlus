@@ -207,6 +207,15 @@ Les sons d'UnigramPlus se trouvent dans le dossier `appModules\media` de l'exten
 
 ##Liste des changements :
 
+### Version 6.1.8beta1
+
+* Basée sur UnigramPlus 6.1.7 de Kostya Gladkiy. Les fonctionnalités de la 6.1.6beta2 de cette version dérivée sont conservées ; lorsque les deux ont modifié la même chose, le code de la 6.1.7 est utilisé, sauf que Ctrl+R, Ctrl+D et Ctrl+C restent à Unigram et que Ctrl+Shift+C reste supprimé, comme dans la 6.1.6beta2.
+* Nouveautés des versions 6.1.6 et 6.1.7 : Alt+1 et Alt+2 fonctionnent de nouveau dans Unigram 13.4 ; dans un message avec plusieurs photos et vidéos, les flèches indiquent de nouveau laquelle est une photo et laquelle une vidéo ; la parole commence plus tôt quand on parcourt rapidement les messages ; et dans Telegram Desktop, quand sa propre extension n'est pas installée, Alt+4 va aux dossiers des échanges, Alt+S change la vitesse d'un message vocal, Alt+E ferme le lecteur audio, Entrée, Retour arrière et Flèche gauche sur un message y répondent, le modifient et annoncent le message auquel il répond, et les messages et les échanges sont annoncés plus brièvement.
+* Quand vous répondez à un message, le champ d'édition du message annonce la personne à qui va la réponse, par exemple « Réponse à Bob », au lieu du nom de l'échange. Cela fait partie du paramètre qui annonce la discussion ou le sujet auquel le message sera envoyé ; s'il est décoché, seul « Réponse » est annoncé, comme dans la 6.1.7.
+* Dans la liste des échanges, « Épinglé » est dit là où Unigram 13.2.2 et ultérieur le disent, après le nom de l'échange, et un échange épinglé avec des messages non lus ne le perd plus. Le nouveau paramètre « Annoncer les échanges épinglés dans la liste des échanges » choisit entre cela, à la fin comme dans la 6.1.7, ou pas du tout ; il remplace « Échange épinglé » dans « Annoncer dans la liste des échanges ». Les sujets épinglés, qu'Unigram ne dit pas épinglés, sont annoncés à la fin.
+* Dans les paramètres d'UnigramPlus, le groupe des comportements ajoutés après la version 6.1.5 est désormais celui des comportements ajoutés après la version 6.1.7, où décocher un élément donne le comportement de la 6.1.7.
+* Mise à jour des traductions.
+
 ### Version 6.1.6beta2
 
 * Dans l'onglet Fichiers du profil d'une discussion, les fichiers sont de nouveau annoncés comme Unigram les nomme, avec leur extension, leur expéditeur et leur légende, comme dans la 5.8.7 ; depuis la 6.0.0, UnigramPlus ne disait que le nom jusqu'à l'extension, la taille et la date. Dans un message contenant plusieurs fichiers, le fichier choisi avec les flèches gauche et droite inclut aussi son extension, et avec les en-têtes de message après le contenu (Alt+[), l'expéditeur d'un fichier ou d'un morceau partagé est de nouveau annoncé après celui-ci.

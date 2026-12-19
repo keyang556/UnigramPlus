@@ -207,6 +207,15 @@ E lembre-se que todos que leram este post pensaram que alguém definitivamente a
 
 ## Lista de alterações:
 
+### Versão 6.1.8beta1
+
+* Baseada no UnigramPlus 6.1.7 de Kostya Gladkiy. Os recursos da 6.1.6beta2 deste fork foram mantidos; onde as duas mudaram a mesma coisa, é usado o código da 6.1.7, exceto que Ctrl+R, Ctrl+D e Ctrl+C continuam a cargo do Unigram e Ctrl+Shift+C continua removido, como na 6.1.6beta2.
+* Novidades da 6.1.6 e da 6.1.7: Alt+1 e Alt+2 voltam a funcionar no Unigram 13.4; em uma mensagem com várias fotos e vídeos, as setas voltam a dizer qual é foto e qual é vídeo; a fala começa mais cedo ao percorrer as mensagens rapidamente; e no Telegram Desktop, quando o seu próprio complemento não está instalado, Alt+4 leva às pastas de conversas, Alt+S muda a velocidade de uma mensagem de voz, Alt+E fecha o reprodutor de áudio, Enter, Backspace e Seta para a esquerda em uma mensagem respondem a ela, a editam e anunciam a mensagem à qual ela responde, e as mensagens e conversas são anunciadas de forma mais breve.
+* Ao responder a uma mensagem, o campo de edição de mensagem anuncia a pessoa a quem vai a resposta, como "Responder a Bob", em vez do nome da conversa. Isso faz parte da configuração que anuncia o chat ou o tópico para o qual a mensagem será enviada; quando desmarcada, só se diz "Responder", como na 6.1.7.
+* Na lista de conversas, "Fixado" é dito onde o Unigram 13.2.2 e posteriores o dizem, depois do nome da conversa, e uma conversa fixada com mensagens não lidas não o perde mais. A nova configuração "Anunciar as conversas fixadas na lista de conversas" escolhe entre isso, no final como na 6.1.7, ou não anunciar; ela substitui "Conversa fixada" em "Anunciar na lista de conversas". Os tópicos fixados, que o Unigram não chama de fixados, são anunciados no final.
+* Nas configurações do UnigramPlus, o grupo do comportamento adicionado depois da versão 6.1.5 agora é o do comportamento adicionado depois da versão 6.1.7, onde desmarcar um item dá o comportamento da 6.1.7.
+* Traduções atualizadas.
+
 ### Versão 6.1.6beta2
 
 * Na aba Arquivos do perfil de uma conversa, os arquivos voltam a ser anunciados como o Unigram os nomeia, com a extensão, o remetente e a legenda, como na 5.8.7; desde a 6.0.0 o UnigramPlus dizia só o nome até a extensão, o tamanho e a data. Em uma mensagem com vários arquivos, o arquivo escolhido com as setas para a esquerda e para a direita também inclui sua extensão e, com os cabeçalhos das mensagens depois do conteúdo (Alt+[), o remetente de um arquivo ou música compartilhado volta a ser dito depois dele.

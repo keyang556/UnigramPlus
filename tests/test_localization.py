@@ -18,24 +18,45 @@ BUTTON_NOT_FOUND = "Button not found"
 MESSAGE_TO = "Message to %s"
 # While replying: zh_TW "回覆 小明" rather than "回覆, 傳訊息給 小明".
 REPLY_TO = "Reply to %s"
+# 6.1.8beta1: it also names the person a reply goes to.
 MESSAGE_FIELD_CHAT_LABEL = (
-	"Announce the chat or topic a message will be sent to in the message edit field. "
-	"When unchecked, version 6.1.5 behavior is used and the field is announced without it"
+	"Announce the chat or topic a message will be sent to in the message edit field, and the person a reply goes to. "
+	"When unchecked, version 6.1.7 behavior is used and the field is announced without them"
 )
-# The other settings labels that named 5.4 and now name 6.1.5, translated everywhere (6.1.6beta1)
-NEW_FEATURES_GROUP_LABEL = "Behavior added after version 6.1.5 (uncheck an item to use the version 6.1.5 behavior)"
-LIKE_6_1_5_LABEL = "Like version 6.1.5: keep the focus in the message field and never announce the button"
+# The other settings labels that named 6.1.5 and now name 6.1.7, the author's version this fork
+# builds on, translated everywhere (6.1.8beta1)
+NEW_FEATURES_GROUP_LABEL = "Behavior added after version 6.1.7 (uncheck an item to use the version 6.1.7 behavior)"
+LIKE_6_1_7_LABEL = "Like version 6.1.7: keep the focus in the message field and never announce the button"
 IDENTITY_LABEL = (
 	"In a group or channel profile, announce the chat name and member count instead of "
-	"\"Identity root\" when tabbing past the name. When unchecked, version 6.1.5 behavior is used "
+	"\"Identity root\" when tabbing past the name. When unchecked, version 6.1.7 behavior is used "
 	"and the button is announced as \"Identity root\""
 )
 SUPPRESS_LIST_LABEL = (
 	'Do not announce "list" before a message when moving through a chat with the arrow keys. '
-	'When unchecked, version 6.1.5 behavior is used and NVDA announces the message list as usual'
+	'When unchecked, version 6.1.7 behavior is used and NVDA announces the message list as usual'
+)
+# Where "Pinned" is said in the chat list, which replaced "Pinned chat" in "Announce on chat list" (6.1.8beta1)
+PINNED_POSITION_LABEL = "Announce pinned chats in the chat list:"
+PINNED_POSITION_CHOICES = (
+	"Where Unigram says it, after the chat name",
+	"Like version 6.1.7: at the end",
+	"Do not announce",
+)
+PINNED_CHAT = "Pinned chat"
+# 6.1.8beta1: the author's UnigramPlus 6.1.7 merged, replies name the person, and pinned chats
+# are announced where Unigram says it.
+RELEASE_CHANGELOG = (
+	"""- Based on Kostya Gladkiy's UnigramPlus 6.1.7. The features of this fork's 6.1.6beta2 are kept; where both changed the same thing, the code of 6.1.7 is used, except that Ctrl+R, Ctrl+D and Ctrl+C stay Unigram's own and Ctrl+Shift+C stays removed, as in 6.1.6beta2.
+- New from 6.1.6 and 6.1.7: Alt+1 and Alt+2 work again in Unigram 13.4; in a message with several photos and videos, the arrows again say which is a photo and which is a video; speech starts sooner when you move quickly through messages; and in Telegram Desktop, when its own add-on is not installed, Alt+4 moves to the chat folders, Alt+S changes the speed of a voice message, Alt+E closes the audio player, Enter, Backspace and Left Arrow on a message reply to it, edit it and announce the message it replies to, and messages and chats are announced more briefly.
+- While you reply to a message, the message edit field announces the person the reply goes to, such as "Reply to Bob", instead of the name of the chat. This comes with the setting that announces the chat or topic a message will be sent to; when it is unchecked, only "Reply" is said, as in 6.1.7.
+- In the chat list, "Pinned" is said where Unigram 13.2.2 and later say it, after the chat name, and a pinned chat with unread messages no longer loses it. The new setting "Announce pinned chats in the chat list" chooses between that, at the end as in 6.1.7, and not at all; it replaces "Pinned chat" in "Announce on chat list". Pinned topics, which Unigram does not call pinned, are announced at the end.
+- In the UnigramPlus settings, the group of behavior added after version 6.1.5 is now the group of behavior added after version 6.1.7, where unchecking an item gives the 6.1.7 behavior.
+- Updated translations."""
 )
 # 6.1.6beta2: the file extension in the Files tab, and Ctrl+C left to Unigram again.
-RELEASE_CHANGELOG = (
+# Kept as an obsolete entry in each catalog.
+BETA2_CHANGELOG = (
 	"""- In the Files tab of a chat profile, files are announced again as Unigram names them, with the file extension, the sender and the caption, as in 5.8.7; since 6.0.0 UnigramPlus said only the name up to the extension, the size and the date. In a message with several files, the file chosen with the Left and Right Arrow keys also includes its extension, and with message headers after the content (Alt+[) the sender of a shared file or song is said after it again.
 - Ctrl+C on a message is left to Unigram again, as in 5.5.6 to 5.8.7: Unigram copies the message with its formatting, only the selected part of its text, or all the messages picked in selection mode, and says so itself. On a link in a message, Ctrl+C still copies the link. 6.0.0 had brought back UnigramPlus's own copy, which copied only the plain text of the focused message.
 - Removed Ctrl+Shift+C, which copied a message through its context menu, because Unigram's Ctrl+C already keeps the formatting.
@@ -160,9 +181,18 @@ REQUIRED_TRANSLATIONS = {
 	REPLY_TO,
 	MESSAGE_FIELD_CHAT_LABEL,
 	NEW_FEATURES_GROUP_LABEL,
-	LIKE_6_1_5_LABEL,
+	LIKE_6_1_7_LABEL,
 	IDENTITY_LABEL,
 	SUPPRESS_LIST_LABEL,
+	PINNED_POSITION_LABEL,
+	*PINNED_POSITION_CHOICES,
+	# Settings that 6.1.6beta2 left untranslated in most catalogs (translated in 6.1.8beta1).
+	'Say "Recording a voice message" and the elapsed time',
+	'Say "Recording a voice message" without the elapsed time',
+	"When the focus is on the voice message record button, announce it as:",
+	"Move focus to the last focused message in a chat",
+	"Open UnigramPlus sounds folder",
+	"Unable to open UnigramPlus sounds folder",
 	# Ctrl+Shift+R says these during a recording; only pl and vi had them before 5.8.7.
 	"Recording a voice message",
 	"Recording a video message",
@@ -183,7 +213,8 @@ REQUIRED_TRANSLATIONS = {
 	# The author's 6.0.0 strings, none of which this fork's catalogs had (6.0.1beta1).
 	CHAT_LIST_LABEL,
 	"Muted chat",
-	"Pinned chat",
+	# "Pinned chat" left that list in 6.1.8beta1 for PINNED_POSITION_LABEL; its catalog entry stays,
+	# since the 6.1.8beta1 notes quote it.
 	"Premium account",
 	"Verified account",
 	"Online status",
@@ -268,16 +299,16 @@ def test_required_strings_are_translated_in_every_locale():
 		)
 
 
-def test_release_version_is_616beta2():
+def test_release_version_is_618beta1():
 	build_vars = (ROOT / "buildVars.py").read_text(encoding="utf-8")
 	pyproject = (ROOT / "pyproject.toml").read_text(encoding="utf-8")
 	lockfile = (ROOT / "uv.lock").read_text(encoding="utf-8")
 
-	assert 'addon_version="6.1.6beta2"' in build_vars
+	assert 'addon_version="6.1.8beta1"' in build_vars
 	assert 'addon_lastTestedNVDAVersion="2026.3.0"' in build_vars
-	assert 'version = "6.1.6beta2"' in pyproject
+	assert 'version = "6.1.8beta1"' in pyproject
 	# uv writes the normalized (PEP 440) version
-	assert 'name = "unigramplus"\nversion = "6.1.6b2"' in lockfile
+	assert 'name = "unigramplus"\nversion = "6.1.8b1"' in lockfile
 
 	# addon/manifest.ini is a gitignored build artifact and may be stale, so the
 	# template is what gets checked: it is what carries addon_version into the build.
@@ -285,11 +316,11 @@ def test_release_version_is_616beta2():
 	assert "version = {addon_version}" in template
 
 
-def test_catalogs_keep_the_616beta2_translation_metadata():
+def test_catalogs_keep_the_618beta1_translation_metadata():
 	for locale_dir in sorted(path for path in LOCALE_DIR.iterdir() if path.is_dir()):
 		catalog_path = locale_dir / "LC_MESSAGES" / "nvda.po"
 		catalog = catalog_path.read_text(encoding="utf-8")
-		assert '"Project-Id-Version: UnigramPlus 6.1.6beta2\\n"' in catalog
+		assert '"Project-Id-Version: UnigramPlus 6.1.8beta1\\n"' in catalog
 
 
 def test_current_release_changelog_comes_from_the_changelog_source():
@@ -298,7 +329,7 @@ def test_current_release_changelog_comes_from_the_changelog_source():
 	exec(compile(changelog, "changelog.py", "exec"), namespace)
 
 	assert namespace["value"] == RELEASE_CHANGELOG
-	for marker in ("Files", "5.8.7", "6.0.0", "Alt+[", "Ctrl+C", "5.5.6", "Ctrl+Shift+C", "6.1.5"):
+	for marker in ("6.1.7", "6.1.6beta2", "Ctrl+Shift+C", "Unigram 13.4", "Alt+4", "Reply to", "13.2.2", PINNED_CHAT, "6.1.5"):
 		assert marker in changelog, marker
 
 
@@ -307,17 +338,32 @@ def test_every_catalog_translates_the_current_release_changelog():
 		entries = _parse_po(locale_dir / "LC_MESSAGES" / "nvda.po")
 		assert entries.get(RELEASE_CHANGELOG), locale_dir.name
 		lines = entries[RELEASE_CHANGELOG].split("\n")
-		assert len(lines) == 4, locale_dir.name
-		files, copy, removed, translations = lines
+		assert len(lines) == 6, locale_dir.name
+		based, new, reply, pinned, group, translations = lines
+		for marker in ("6.1.7", "6.1.6beta2", "Ctrl+R", "Ctrl+D", "Ctrl+C", "Ctrl+Shift+C"):
+			assert marker in based, (locale_dir.name, marker)
+		# "13.4" alone: several languages decline the name, as in "Unigramu 13.4".
+		for marker in ("6.1.6", "6.1.7", "13.4", "Telegram Desktop", "Alt+4", "Alt+S", "Alt+E"):
+			assert marker in new, (locale_dir.name, marker)
+		# The words quoted are the catalog's own: what the field and the settings say.
+		assert entries["Reply"].strip().rstrip(".။").strip() in reply and "6.1.7" in reply, locale_dir.name
+		assert "13.2.2" in pinned and "6.1.7" in pinned, locale_dir.name
+		for quoted in ("Pinned", PINNED_CHAT, PINNED_POSITION_LABEL, CHAT_LIST_LABEL):
+			assert entries[quoted].strip().rstrip(":：").strip() in pinned, (locale_dir.name, quoted)
+		assert "6.1.5" in group and "6.1.7" in group, locale_dir.name
+		assert translations.startswith("- "), locale_dir.name
+		# The notes of 6.1.6beta2, 6.1.6beta1 and 6.0.1beta1 stay translated in each catalog's history,
+		# as Poedit keeps them once changelog.py moves on, and so do 5.8.7's (the Bosnian catalog is newer).
+		history = _parse_po(locale_dir / "LC_MESSAGES" / "nvda.po", obsolete=True)
+		beta2 = history.get(BETA2_CHANGELOG)
+		assert beta2 and len(beta2.split("\n")) == 4, locale_dir.name
+		files, copy, removed, updated = beta2.split("\n")
 		for marker in ("5.8.7", "6.0.0", "Alt+["):
 			assert marker in files, (locale_dir.name, marker)
 		for marker in ("Ctrl+C", "5.5.6", "5.8.7", "6.0.0"):
 			assert marker in copy, (locale_dir.name, marker)
 		assert "Ctrl+Shift+C" in removed and "Ctrl+C" in removed, locale_dir.name
-		assert "6.1.5" in translations, locale_dir.name
-		# The notes of 6.1.6beta1 and 6.0.1beta1 stay translated in each catalog's history, as
-		# Poedit keeps them once changelog.py moves on, and so do 5.8.7's (the Bosnian catalog is newer).
-		history = _parse_po(locale_dir / "LC_MESSAGES" / "nvda.po", obsolete=True)
+		assert "6.1.5" in updated, locale_dir.name
 		beta1 = history.get(BETA1_CHANGELOG)
 		assert beta1, locale_dir.name
 		assert len(beta1.split("\n")) == 8, locale_dir.name
@@ -326,6 +372,24 @@ def test_every_catalog_translates_the_current_release_changelog():
 		assert history.get(RELEASE_601BETA1_CHANGELOG), locale_dir.name
 		if locale_dir.name != "bs":
 			assert history.get(RELEASE_587_CHANGELOG), locale_dir.name
+
+
+def test_every_manual_has_the_618beta1_notes_above_the_older_ones():
+	for manual in _manuals():
+		text = manual.read_text(encoding="utf-8")
+		language = "en" if manual.parent == ROOT else manual.parent.name
+		start = _heading(text, "6.1.8beta1")
+		# The author's 6.1.7 and 6.1.6 notes come next where the manual has them, then 6.1.6beta2's.
+		following = _heading(text, "6.1.7") if language in ("en", "uk") else _heading(text, "6.1.6beta2")
+		assert start < following <= _heading(text, "6.1.6beta2"), manual
+		bullets = text[start:following].split("\n* ")[1:]
+		assert len(bullets) == 6, manual
+		if language == "en":
+			expected = RELEASE_CHANGELOG
+		else:
+			expected = _parse_po(LOCALE_DIR / {"NE": "ne"}.get(language, language) / "LC_MESSAGES" / "nvda.po")[RELEASE_CHANGELOG]
+		# The catalog's changelog says the same, line by line.
+		assert [line[2:] for line in expected.split("\n")] == [bullet.strip() for bullet in bullets], manual
 
 
 def test_every_manual_has_the_616beta2_notes_above_the_616beta1_ones():
@@ -338,10 +402,10 @@ def test_every_manual_has_the_616beta2_notes_above_the_616beta1_ones():
 		bullets = text[start:following].split("\n* ")[1:]
 		assert len(bullets) == 4, manual
 		if language == "en":
-			expected = RELEASE_CHANGELOG
+			expected = BETA2_CHANGELOG
 		else:
-			expected = _parse_po(LOCALE_DIR / {"NE": "ne"}.get(language, language) / "LC_MESSAGES" / "nvda.po")[RELEASE_CHANGELOG]
-		# The catalog's changelog says the same, line by line.
+			expected = _parse_po(LOCALE_DIR / {"NE": "ne"}.get(language, language) / "LC_MESSAGES" / "nvda.po", obsolete=True)[BETA2_CHANGELOG]
+		# The catalog's notes of 6.1.6beta2 say the same, line by line.
 		assert [line[2:] for line in expected.split("\n")] == [bullet.strip() for bullet in bullets], manual
 
 
