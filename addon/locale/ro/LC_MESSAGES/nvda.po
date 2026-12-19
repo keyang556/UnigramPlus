@@ -1,9 +1,9 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: UnigramPlus\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 14:37+0000\n"
+"Project-Id-Version: UnigramPlus 6.1.6beta2\n"
+"Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
+"POT-Creation-Date: 2023-05-08 21:23+0300\n"
 "PO-Revision-Date: 2023-05-08 21:25+0300\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -18,377 +18,385 @@ msgstr ""
 "X-Poedit-SearchPath-1: GlobalPlugins\n"
 "X-Poedit-SourceCharset: UTF-8\n"
 
-#: appModules/telegramDesctop.py:29
-msgid "Go to chats"
-msgstr "Mergi la chat-uri"
+msgid ""
+"- Space plays, opens and downloads the media of a message again in Unigram 13.0 and later, including voice messages.\n"
+"- Space no longer opens stickers or link previews in Unigram 13.0.1 and later.\n"
+"- Right and Left Arrow on a message with several attachments announce each photo, video, file or song again in Unigram 13.0 and later.\n"
+"- Ctrl+Space now also selects chats in the chat list: the first press starts selection mode from the chat's context menu, and each press after that selects or unselects the focused chat.\n"
+"- Alt+Shift+M is a new shortcut that opens Unigram's settings in Unigram 13.1 and later and moves the focus to the top of the settings."
+msgstr ""
+"- Tasta Spațiu redă, deschide și descarcă din nou conținutul media al unui mesaj în Unigram 13.0 și versiunile ulterioare, inclusiv mesajele vocale.\n"
+"- Tasta Spațiu nu mai deschide autocolante sau previzualizări de linkuri în Unigram 13.0.1 și versiunile ulterioare.\n"
+"- Săgețile dreapta și stânga pe un mesaj cu mai multe atașamente anunță din nou fiecare fotografie, videoclip, fișier sau melodie în Unigram 13.0 și versiunile ulterioare.\n"
+"- Ctrl+Space selectează acum și chat-urile din lista de chat-uri: prima apăsare pornește modul de selectare din meniul contextual al chat-ului, iar apoi fiecare apăsare selectează sau deselectează chat-ul aflat în focus.\n"
+"- Noua comandă rapidă Alt+Shift+M deschide setările Unigram în Unigram 13.1 și versiunile ulterioare și mută focusul la începutul setărilor."
 
-#: appModules/telegramDesctop.py:43
-msgid "Go to messages"
-msgstr "Mergi la mesaje"
+msgid ""
+"- Alt+M opens the navigation menu again in Unigram 13.1 and later, where the menu button opens a menu instead of the side pane.\n"
+"- Ctrl+Space selects and unselects messages again in Unigram's selection mode, the way Space does in Unigram 13.1.1. In selection mode, Space and Enter on a message also select or unselect it instead of playing its media or replying to it.\n"
+"- Updated compatibility for NVDA 2026.3.\n"
+"- Updated the Polish and Vietnamese translations."
+msgstr ""
+"- Alt+M deschide din nou meniul de navigare în Unigram 13.1 și versiunile ulterioare, unde butonul meniului deschide un meniu în loc de panoul lateral.\n"
+"- Ctrl+Space selectează și deselectează din nou mesajele în modul de selectare din Unigram, așa cum face tasta Spațiu în Unigram 13.1.1. În modul de selectare, tastele Spațiu și Enter pe un mesaj îl selectează sau îl deselectează și ele, în loc să îi redea conținutul media sau să răspundă la el.\n"
+"- A fost actualizată compatibilitatea cu NVDA 2026.3.\n"
+"- Au fost actualizate traducerile în poloneză și vietnameză."
 
-#: appModules/telegramDesctop.py:58
-msgid "Go to message input field"
-msgstr "Mergi la câmpul de introducere a mesajului"
+msgid ""
+"- When \"Automatically move focus to the chat list when Unigram starts\" is on, the focus now stays in a popup that Unigram shows as it starts, such as a request to join a group, instead of moving to the chat list behind it.\n"
+"- Updated the Vietnamese translation."
+msgstr ""
+"- Când opțiunea „Mută automat focalizarea pe lista de chat-uri la pornirea Unigram” este activată, focalizarea rămâne acum în fereastra pop-up pe care Unigram o afișează la pornire, cum ar fi o cerere de aderare la un grup, în loc să treacă la lista de chat-uri din spatele ei.\n"
+"- A fost actualizată traducerea în vietnameză."
 
-#: appModules/cnf.py:12
+msgid ""
+"- Removed UnigramPlus's own Enter and Space handling in the list of Unigram settings categories: in Unigram 13.0 and later, the categories are buttons that open with these keys themselves. Enter and Space are also no longer intercepted on other tabs, such as the Emoji, GIFs and Stickers tabs.\n"
+"- In Unigram settings, Alt+1 now moves the focus to the open settings category.\n"
+"- Removed code that could no longer run: name replacements for list items from Unigram versions before 9.5, and the quiz explanation window disabled since version 5.2.0.\n"
+"- Updated the Polish and Vietnamese translations."
+msgstr ""
+"- A fost eliminată gestionarea proprie a tastelor Enter și Spațiu de către UnigramPlus în lista categoriilor de setări din Unigram: în Unigram 13.0 și versiunile ulterioare, categoriile sunt butoane care se deschid singure cu aceste taste. Enter și Spațiu nu mai sunt interceptate nici în alte file, cum ar fi filele Emoji, GIF-uri și Stickere.\n"
+"- În setările Unigram, Alt+1 mută acum focalizarea pe categoria de setări deschisă.\n"
+"- A fost eliminat codul care nu mai putea rula: înlocuirile de nume ale elementelor de listă din versiunile Unigram anterioare versiunii 9.5 și fereastra cu explicația testului, dezactivată din versiunea 5.2.0.\n"
+"- Au fost actualizate traducerile în poloneză și vietnameză."
+
+msgid ""
+"- Fixed NVDA errors with the Unigram WinUI 3 beta each time you switched back to Unigram or typed with an input method (IME).\n"
+"- UnigramPlus no longer interferes with focus announcements in Telegram Desktop when the Telegram Desktop add-on is not installed.\n"
+"- Removed the notification when a voice or video message recording is canceled: Unigram 13.0 and later announce it themselves, so it is no longer heard twice.\n"
+"- Updated the Polish and Vietnamese translations."
+msgstr ""
+"- Au fost remediate erorile NVDA din versiunea beta WinUI 3 a Unigram, care apăreau de fiecare dată când reveneați în Unigram sau tastați cu un editor de metode de introducere (IME).\n"
+"- UnigramPlus nu mai interferează cu anunțarea focalizării în Telegram Desktop atunci când add-on-ul Telegram Desktop nu este instalat.\n"
+"- A fost eliminată notificarea la anularea înregistrării unui mesaj vocal sau video: Unigram 13.0 și versiunile ulterioare o anunță singure, așa că nu se mai aude de două ori.\n"
+"- Au fost actualizate traducerile în poloneză și vietnameză."
+
+msgid ""
+"- Removed the call duration workaround: Unigram 12.10 and later announce a call message's duration themselves, so it is no longer announced twice.\n"
+"- Fixed the add-on failing to start on older NVDA versions that do not provide the utils.security module.\n"
+"- Updated the Vietnamese translation."
+msgstr ""
+"- A fost eliminată soluția temporară pentru durata apelurilor: Unigram 12.10 și versiunile ulterioare anunță singure durata unui mesaj de apel, așa că nu mai este anunțată de două ori.\n"
+"- A fost remediată imposibilitatea pornirii add-on-ului pe versiuni mai vechi de NVDA care nu oferă modulul utils.security.\n"
+"- A fost actualizată traducerea în vietnameză."
+
+msgid "- NVDA+Alt+V displays the UnigramPlus version on a new line."
+msgstr "- NVDA+Alt+V afișează acum versiunea UnigramPlus pe un rând nou."
+
+#: addon\appModules\cnf.py:12
 msgid "Arabic"
 msgstr "Arabă"
 
-#: appModules/cnf.py:13
-msgid "Belarus"
-msgstr "Belarusă"
-
-#: appModules/cnf.py:14
+#: addon\appModules\cnf.py:13
 msgid "Czech"
 msgstr "Cehă"
 
-#: appModules/cnf.py:15
+#: addon\appModules\cnf.py:14
 msgid "English"
 msgstr "Engleză"
 
-#: appModules/cnf.py:16
+#: addon\appModules\cnf.py:15
 msgid "French"
 msgstr "Franceză"
 
-#: appModules/cnf.py:17
+#: addon\appModules\cnf.py:16
 msgid "Finnish"
 msgstr "Finlandeză"
 
-#: appModules/cnf.py:18
+#: addon\appModules\cnf.py:17
 msgid "Slovak"
 msgstr "Slovacă"
 
-#: appModules/cnf.py:19
+#: addon\appModules\cnf.py:18
 msgid "Norwegian"
 msgstr "Norvegiană"
 
-#: appModules/cnf.py:20
+#: addon\appModules\cnf.py:19
 msgid "German"
 msgstr "Germană"
 
-#: appModules/cnf.py:21
+#: addon\appModules\cnf.py:20
 msgid "Italian"
 msgstr "Italiană"
 
-#: appModules/cnf.py:22
+#: addon\appModules\cnf.py:21
 msgid "Persian"
 msgstr "Persană"
 
-#: appModules/cnf.py:23
+#: addon\appModules\cnf.py:22
 msgid "Polish"
 msgstr "Poloneză"
 
-#: appModules/cnf.py:24
+#: addon\appModules\cnf.py:23
 msgid "Portuguese"
 msgstr "Portugheză"
 
-#: appModules/cnf.py:25
+#: addon\appModules\cnf.py:24
 msgid "Russian"
 msgstr "Rusă"
 
-#: appModules/cnf.py:26
+#: addon\appModules\cnf.py:25
 msgid "Spanish"
 msgstr "Spaniolă"
 
-#: appModules/cnf.py:27
+#: addon\appModules\cnf.py:26
 msgid "Turkish"
 msgstr "Turcă"
 
-#: appModules/cnf.py:28
+#: addon\appModules\cnf.py:27
 msgid "Ukrainian"
 msgstr "Ucrainiană"
 
-#: appModules/cnf.py:29
+#: addon\appModules\cnf.py:28
 msgid "Croatian"
 msgstr "Croată"
 
-#: appModules/cnf.py:30
+#: addon\appModules\cnf.py:29
 msgid "Serbian"
 msgstr "Sârbă"
 
-#: appModules/cnf.py:31
+#: addon\appModules\cnf.py:30
 msgid "Chinese (Traditional)"
 msgstr "Chineză tradițională"
 
-#: appModules/cnf.py:32
-msgid "Romanian"
-msgstr "Română"
-
-#: appModules/data.py:51
+#: addon\appModules\data.py:44
 msgid "Back"
 msgstr "Înapoi"
 
-#: appModules/data.py:52
+#: addon\appModules\data.py:45
 msgid "Menu"
 msgstr "Meniu"
 
-#: appModules/data.py:53
+#: addon\appModules\data.py:46
 msgid "Attach"
 msgstr "Atașează"
 
-#: appModules/data.py:54
+#: addon\appModules\data.py:47
 msgid "Edit"
 msgstr "Editează"
 
-#: appModules/data.py:55 appModules/unigram.py:534 appModules/unigram.py:547
+#: addon\appModules\data.py:48
 msgid "Photo"
 msgstr "Foto"
 
-#: appModules/data.py:56 appModules/unigram.py:2415
+#: addon\appModules\data.py:49 addon\appModules\unigram.py:1068
 msgid "Image"
 msgstr "Imagine"
 
-#: appModules/data.py:57
+#: addon\appModules\data.py:50
 msgid "Invite link"
 msgstr "Link de invitație"
 
-#: appModules/data.py:58
+#: addon\appModules\data.py:51
 msgid "Choose time"
 msgstr "Selectează ora"
 
-#: appModules/data.py:59
+#: addon\appModules\data.py:52
 msgid "Title field"
 msgstr "Câmpul de titlu"
 
-#: appModules/data.py:63
+#: addon\appModules\data.py:56
 msgid "Go to next reaction"
 msgstr "Mergi la următoarea reacție"
 
-#: appModules/data.py:64
+#: addon\appModules\data.py:57
 msgid "Insert emojis"
 msgstr "Inserează emoji-uri"
 
-#: appModules/data.py:65
+#: addon\appModules\data.py:58
 msgid "Done"
 msgstr "Gaa"
 
-#: appModules/data.py:66
+#: addon\appModules\data.py:59
 msgid "Next"
 msgstr "Următorul"
 
-#: appModules/data.py:67
+#: addon\appModules\data.py:60
 msgid "Merge files"
 msgstr "Combină fișierele"
 
-#: appModules/data.py:68
+#: addon\appModules\data.py:61
 msgid "Search"
 msgstr "Caută"
 
-#: appModules/data.py:69
+#: addon\appModules\data.py:62
 msgid "Delete"
 msgstr "Șterge"
 
-#: appModules/data.py:70
+#: addon\appModules\data.py:63
 msgid "Close"
 msgstr "Închide"
 
-#: appModules/data.py:71 appModules/unigram.py:2115
-msgid "Muted"
-msgstr "Mut"
-
-#: appModules/data.py:144
-msgid "online"
-msgstr "activ"
-
-#: appModules/unigram.py:425 appModules/unigram.py:1737
+#: addon\appModules\unigram.py:37 addon\appModules\unigram.py:647
 msgid "Camera on"
 msgstr "Cameră pornită"
 
-#: appModules/unigram.py:425 appModules/unigram.py:1740
+#: addon\appModules\unigram.py:37 addon\appModules\unigram.py:648
 msgid "Camera off"
 msgstr "Cameră oprită"
 
-#: appModules/unigram.py:444
+#: addon\appModules\unigram.py:54
 msgid "Announce the original message, the message that was replied to"
 msgstr "Anunță mesajul original, cel la care s-a răspuns"
 
-#: appModules/unigram.py:459
-msgid "Show message text in popup window"
-msgstr "Afișează textul mesajului într-o fereastră popup"
-
-#: appModules/unigram.py:466 appModules/unigram.py:1768
-msgid "This message does not contain text"
-msgstr "Acest mesaj nu conține text"
-
-#: appModules/unigram.py:469
-msgid "message text"
-msgstr "text mesaj"
-
-#: appModules/unigram.py:473
-msgid "Open comments"
-msgstr "Deschide comentariile"
-
-#: appModules/unigram.py:487
-msgid "Button to open comments not found"
-msgstr "Butonul pentru deschiderea comentariilor nu a fost găsit"
-
-#: appModules/unigram.py:491
+#: addon\appModules\unigram.py:59
 msgid "Edit message"
 msgstr "Editare mesaj"
 
-#: appModules/unigram.py:503
+#: addon\appModules\unigram.py:63
 msgid "Reply to message"
 msgstr "Răspunde la mesaj"
 
-#: appModules/unigram.py:536 appModules/unigram.py:547
-#: appModules/unigram.py:1922
-msgid "Video"
-msgstr "Video"
+#. message(obj.name)
+#: addon\appModules\unigram.py:118
+msgid "Explanation"
+msgstr "Explicație"
 
-#: appModules/unigram.py:549
-msgid "Media"
-msgstr "Media"
-
-#: appModules/unigram.py:569
-msgid ""
-"Announces the time a message was sent or received, as well as a list of "
-"reactions. Double-clicking toggles the announcement mode for this "
-"information."
-msgstr ""
-"Anunță ora la care a fost trimis sau primit un mesaj, precum și lista "
-"reacțiilor. Apăsarea de două ori comută modul de anunțare a acestor "
-"informații."
-
-#: appModules/unigram.py:579
-msgid "Announcement of message time and reactions is enabled."
-msgstr "Anunțarea orei mesajelor și a reacțiilor este activată."
-
-#: appModules/unigram.py:582
-msgid "Announcement of message time and reactions is disabled."
-msgstr "Anunțarea orei mesajelor și a reacțiilor este dezactivată."
-
-#: appModules/unigram.py:1100
+#. The function of changing the playback speed of a voice message
+#: addon\appModules\unigram.py:322
 msgid "Increase/decrease the playback speed of voice messages"
 msgstr "Mărește sau micșorează viteza de redare a mesajelor vocale"
 
-#: appModules/unigram.py:1112 appModules/unigram.py:1149
-#: appModules/unigram.py:1164 appModules/unigram.py:3078
+#: addon\appModules\unigram.py:330 addon\appModules\unigram.py:342
+#: addon\appModules\unigram.py:352 addon\appModules\unigram.py:1325
 msgid "Nothing is playing right now"
 msgstr "Nimic nu se redă acum"
 
-#: appModules/unigram.py:1136
+#. Audio player close function
+#: addon\appModules\unigram.py:333
 msgid "Close audio player"
 msgstr "Închide playerul audio"
 
-#: appModules/unigram.py:1146
+#: addon\appModules\unigram.py:341
 msgid "The audio player has been closed"
 msgstr "Playerul audio a fost închis"
 
-#: appModules/unigram.py:1153
+#. Voice message pause function
+#: addon\appModules\unigram.py:345
 msgid "Play/pause the voice message currently playing"
 msgstr "Pune pe pauză sau reia mesajul vocal care se redă acum"
 
-#: appModules/unigram.py:1333
+#. Go to chat list
+#: addon\appModules\unigram.py:380
 msgid "Move focus to chat list"
 msgstr "Mută focalizarea pe lista chat-urilor"
 
-#: appModules/unigram.py:1352
+#: addon\appModules\unigram.py:404
 msgid "Chat list not found"
 msgstr "Lista chat-urilor negăsită"
 
-#: appModules/unigram.py:1362
+#: addon\appModules\unigram.py:412
 msgid "Chat list is empty"
 msgstr "Lista chat-urilor este goală"
 
-#: appModules/unigram.py:1366
+#. Go to the last message in the chat
+#: addon\appModules\unigram.py:415
 msgid "Move focus to the last message in an open chat"
 msgstr "Mută focalizarea la ultimul mesaj dintr-un chat deschis"
 
-#: appModules/unigram.py:1382 appModules/unigram.py:1551
-#: appModules/unigram.py:2187 appModules/unigram.py:2201
+#: addon\appModules\unigram.py:428 addon\appModules\unigram.py:531
+#: addon\appModules\unigram.py:982 addon\appModules\unigram.py:995
 msgid "This chat is empty"
 msgstr "Acest chat este gol"
 
-#: appModules/unigram.py:1397 appModules/unigram.py:1535
-#: appModules/unigram.py:1548 appModules/unigram.py:1885
-#: appModules/unigram.py:2182
+#: addon\appModules\unigram.py:442 addon\appModules\unigram.py:522
+#: addon\appModules\unigram.py:530 addon\appModules\unigram.py:763
+#: addon\appModules\unigram.py:978
 msgid "No open chat"
 msgstr "Niciun chat deschis"
 
-#: appModules/unigram.py:1401
+#. Move focus to the list of chat folders
+#: addon\appModules\unigram.py:445
 msgid "Move focus to list of chat folders"
 msgstr "Mută focalizarea la lista de foldere de chat"
 
-#: appModules/unigram.py:1413 appModules/unigram.py:1423
-#: appModules/unigram.py:1426
+#: addon\appModules\unigram.py:451 addon\appModules\unigram.py:459
+#: addon\appModules\unigram.py:460
 msgid "Chat folder list not found"
 msgstr "Folderul cu chat-urile negăsit"
 
-#: appModules/unigram.py:1464
+#: addon\appModules\unigram.py:470
 msgid "Move focus to the list of group threads"
 msgstr "Focalizează-te pe lista cu subiectele grupului"
 
-#: appModules/unigram.py:1472
+#: addon\appModules\unigram.py:474
 msgid "No list with threads was found"
 msgstr "Nu a fost găsită nicio listă cu subiecte"
 
-#: appModules/unigram.py:1495
+#. Move focus to open profile
+#: addon\appModules\unigram.py:495
 msgid "Move focus to open profile"
 msgstr "Mută focalizarea pe profilul deschis"
 
-#: appModules/unigram.py:1503
+#: addon\appModules\unigram.py:499
 msgid "There is no open profile"
 msgstr "Niciun profil deschis"
 
-#: appModules/unigram.py:1507
+#. Announces the profile name and status in an open chat
+#: addon\appModules\unigram.py:502
 msgid "Announce the name and status of an open chat"
 msgstr "Anunță numele și starea unui chat deschis"
 
-#: appModules/unigram.py:1514
+#: addon\appModules\unigram.py:505
 msgid "Chat activity tracking is enabled"
 msgstr "Activitatea chat-ului a fost activată"
 
-#: appModules/unigram.py:1517
+#: addon\appModules\unigram.py:506
 msgid "Chat activity tracking is disabled"
 msgstr "Activitatea chat-ului a fost dezactivată"
 
-#: appModules/unigram.py:1539
+#. Go to "unread messages" label
+#: addon\appModules\unigram.py:525
 msgid "Move focus to 'unread messages' label"
 msgstr "Mută focalizarea pe eticheta \"Mesaje necitite\""
 
-#: appModules/unigram.py:1563
+#: addon\appModules\unigram.py:540
 msgid "There are no unread messages in this chat"
 msgstr "Nu există mesaje necitite în acest chat"
 
-#: appModules/unigram.py:1567
+#. Call if it's a contact, or enter a voice chat if it's a group
+#: addon\appModules\unigram.py:543
 msgid "Call if it's a contact, or enter a voice chat if it's a group"
 msgstr ""
 "Apelează dacă este vorba de un contact sau intră într-un chat vocal dacă "
 "este vorba de un grup"
 
-#: appModules/unigram.py:1576
+#: addon\appModules\unigram.py:548
 msgid "Call unavailable"
 msgstr "Apel indisponibil"
 
-#: appModules/unigram.py:1580
+#. Make a video call if it's a contact
+#: addon\appModules\unigram.py:551
 msgid "Press the video call button"
 msgstr "Apasă butonul de apelare video"
 
-#: appModules/unigram.py:1588
+#: addon\appModules\unigram.py:555
 msgid "Video call not available"
 msgstr "Apel video indisponibil"
 
-#: appModules/unigram.py:1592
+#. Function to open instant view
+#: addon\appModules\unigram.py:558
 msgid "Press \"Instant view\" button, if it is included in the current message"
 msgstr "Apasă butonul \"Instant View\", dacă este inclus în mesajul curent"
 
-#: appModules/unigram.py:1607 appModules/unigram.py:1710
-#: appModules/unigram.py:1744 appModules/unigram.py:1801
-#: appModules/unigram.py:1838 appModules/unigram.py:1850
-#: appModules/unigram.py:3182 appModules/unigram.py:3298
-#: appModules/unigram.py:3315 appModules/unigram.py:3331
+#: addon\appModules\unigram.py:569 addon\appModules\unigram.py:712
+#: addon\appModules\unigram.py:719 addon\appModules\unigram.py:727
+#: addon\appModules\unigram.py:1397
 msgid "Button not found"
 msgstr "Buton negăsit"
 
-#: appModules/unigram.py:1685
+#. Mute/unmute the microphone
+#: addon\appModules\unigram.py:603
 msgid "Press \"Mute/unmute microphone\" button"
 msgstr "Apasă butonul \"Mute/unmute microfon\""
 
-#: appModules/unigram.py:1714
+#. Turn off/on the camera
+#: addon\appModules\unigram.py:629
 msgid "Press \"Enable/disable camera\" button"
 msgstr "Apasă butonul de comutare a camerei"
 
-#: appModules/unigram.py:1749
+#. Copy current message to clipboard
+#: addon\appModules\unigram.py:657
 msgid ""
 "Copy the message if it contains text. If the focus is on a link, the link "
 "will be copied"
@@ -396,25 +404,35 @@ msgstr ""
 "Copiază mesajul dacă acesta conține text. Dacă ești focalizat pe un link, "
 "acesta va fi copiat."
 
-#: appModules/unigram.py:1760
-msgid "Link copied"
-msgstr "Link copiat"
-
-#: appModules/unigram.py:1774
+#: addon\appModules\unigram.py:663
 msgid "Message copied"
 msgstr "Mesaj copiat"
 
-#: appModules/unigram.py:1783
+#: addon\appModules\unigram.py:666
+msgid "Link copied"
+msgstr "Link copiat"
+
+#: addon\appModules\unigram.py:671 addon\appModules\unigram.py:685
+msgid "This message does not contain text"
+msgstr "Acest mesaj nu conține text"
+
+#. Copy message via context menu
+#: addon\appModules\unigram.py:674
 msgid "Copy messages with formatting preserved"
 msgstr "Copiază mesaj cu formatarea păstrată"
 
-#: appModules/unigram.py:1792
-msgid "Press \"More Options\" button in an open chat, voice chat, or call window"
-msgstr ""
-"Натиснути кнопку \"Більше опцій\" у відкритому чаті, голосовому чаті, або у "
-"вікні дзвінка"
+#. Show message text in popup window
+#: addon\appModules\unigram.py:679
+msgid "Show message text in popup window"
+msgstr "Afișează textul mesajului într-o fereastră popup"
 
-#: appModules/unigram.py:1805
+#: addon\appModules\unigram.py:684
+msgid "message text"
+msgstr "text mesaj"
+
+#. Move the focus to the message input field. If the focus is already in this
+#. field, then move it to the last element that had focus before this field
+#: addon\appModules\unigram.py:688
 msgid ""
 "Move the focus to the edit field. If the focus is already in the edit field,"
 " then after pressing the hotkey, it will move to where it was before"
@@ -423,31 +441,53 @@ msgstr ""
 "editare, atunci, după apăsarea acestei scurtături, te vei focaliza în locul "
 "în care erai înainte."
 
-#: appModules/unigram.py:1826
+#: addon\appModules\unigram.py:705
 msgid "Message input field not found"
 msgstr "Câmpul de introducere a mesajului nu a fost găsit"
 
-#: appModules/unigram.py:1830
+#. Press the "Attach media" button
+#: addon\appModules\unigram.py:708
 msgid "Press \"Attach file\" button"
 msgstr "Apasă butonul de atașare"
 
-#: appModules/unigram.py:1842
+#. Press the "New Conversation" button
+#: addon\appModules\unigram.py:715
 msgid "Press \"New conversation\" button"
 msgstr "Apasă butonul de chat nou"
 
-#: appModules/unigram.py:1854
+#. Open navigation menu
+#: addon\appModules\unigram.py:730
 msgid "Open navigation menu"
 msgstr "Deschide meniul de navigare"
 
-#: appModules/unigram.py:1865
+#: addon\appModules\unigram.py:735
 msgid "Navigation menu not available"
 msgstr "Meniu de navigare indisponibil"
 
-#: appModules/unigram.py:1869
+#. Open Unigram settings
+#: addon\appModules\unigram.py:3146
+msgid "Open Unigram settings"
+msgstr "Deschide setările Unigram"
+
+#: addon\appModules\unigram.py:3161
+msgid "Settings not available"
+msgstr "Setări indisponibile"
+
+#. Function to open comments
+#: addon\appModules\unigram.py:738
+msgid "Open comments"
+msgstr "Deschide comentariile"
+
+#: addon\appModules\unigram.py:746
+msgid "Button to open comments not found"
+msgstr "Butonul pentru deschiderea comentariilor nu a fost găsit"
+
+#. Function to open the profile of the current chat
+#: addon\appModules\unigram.py:749
 msgid "Open current chat profile"
 msgstr "Deschide profilul de chat curent"
 
-#: appModules/unigram.py:1904
+#: addon\appModules\unigram.py:779
 msgid ""
 "Recording a voice message will not be available until the edit field is "
 "empty"
@@ -455,235 +495,628 @@ msgstr ""
 "Nu va fi posibilă înregistrarea unui mesaj vocal până când câmpul de editare"
 " nu este gol"
 
-#: appModules/unigram.py:1913
+#: addon\appModules\unigram.py:786
 msgid "Record sent"
 msgstr "Înregistrare trimisă"
 
-#: appModules/unigram.py:1925
+#: addon\appModules\unigram.py:791
+msgid "Video"
+msgstr "Video"
+
+#: addon\appModules\unigram.py:792
 msgid "Audio"
 msgstr "Audio"
 
-#: appModules/unigram.py:1941
+#: addon\appModules\unigram.py:809
 msgid "Voice recording notifications set to text"
 msgstr "Notificări de înregistrare vocală setate pe text"
 
-#: appModules/unigram.py:1945
+#: addon\appModules\unigram.py:812
 msgid "Voice recording notifications set to sounds"
 msgstr "Notificări de înregistrare vocală setate pe sunete"
 
-#: appModules/unigram.py:1949
+#: addon\appModules\unigram.py:815
 msgid "Recording voice messages has standard behavior"
 msgstr "Înregistrarea mesajelor vocale are un comportament standard"
 
-#: appModules/unigram.py:1961
+#: addon\appModules\unigram.py:825
 msgid "Reply canceled"
 msgstr "Răspuns anulat"
 
-#: appModules/unigram.py:1964
+#: addon\appModules\unigram.py:826
 msgid "Edit canceled"
 msgstr "Editare anulată"
 
-#: appModules/unigram.py:2008
+#: addon\appModules\unigram.py:857
 msgid "Answer options"
 msgstr "Opțiuni răspuns"
 
-#: appModules/unigram.py:2031
+#: addon\appModules\unigram.py:895
 msgid "You"
 msgstr "Tu"
 
-#: appModules/unigram.py:2070
+#: addon\appModules\unigram.py:903
+msgid "Not sent"
+msgstr "Netrimis"
+
+#: addon\appModules\unigram.py:928
+msgid "Reactions"
+msgstr "Reacții"
+
+#. Check if a message is selected
+#: addon\appModules\unigram.py:935
 msgid "Selected"
 msgstr "Selectat"
 
-#: appModules/unigram.py:2099 GlobalPlugins/UnigramPlus/__init__.py:324
-msgid "Premium account"
-msgstr "Cont Premium"
-
-#: appModules/unigram.py:2107 GlobalPlugins/UnigramPlus/__init__.py:325
-msgid "Verified account"
-msgstr "Verificat"
-
-#: appModules/unigram.py:2126 appModules/unigram.py:2135
-#: appModules/unigram.py:2137 appModules/unigram.py:2140
-msgid "Pinned"
-msgstr "Fixat"
-
-#: appModules/unigram.py:2162
+#. Change the announce level of progress bars
+#: addon\appModules\unigram.py:963
 msgid "Toggle progress bar announcements"
 msgstr "Comută enunțarea barelor de progres"
 
-#: appModules/unigram.py:2169 GlobalPlugins/UnigramPlus/__init__.py:279
+#: addon\appModules\unigram.py:967
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:170
 msgid "Announce all progress bars"
 msgstr "Citește toate barele de progres"
 
-#: appModules/unigram.py:2173 GlobalPlugins/UnigramPlus/__init__.py:280
+#: addon\appModules\unigram.py:970
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:171
 msgid "Do not announce any progress bars"
 msgstr "Nu citi nicio bară de progres"
 
-#: appModules/unigram.py:2328
-msgid "Repeat"
-msgstr "Repetă"
-
-#: appModules/unigram.py:2425
+#: addon\appModules\unigram.py:1082
 msgid "Editing"
 msgstr "Editare"
 
-#: appModules/unigram.py:2428
+#: addon\appModules\unigram.py:1083
 msgid "Reply"
 msgstr "Răspuns"
 
-#: appModules/unigram.py:2439
+#: addon\appModules\unigram.py:1092
 msgid "Duration"
 msgstr "Durată"
 
-#: appModules/unigram.py:2442
+#: addon\appModules\unigram.py:1093
 msgid "Size"
 msgstr "Mărime"
 
-#: appModules/unigram.py:2456
+#: addon\appModules\unigram.py:1105
 msgid "Enable video"
 msgstr "Activează video"
 
-#: appModules/unigram.py:2459
+#: addon\appModules\unigram.py:1106
 msgid "Disable video"
 msgstr "Dezactivează video"
 
-#: appModules/unigram.py:2681
+#: addon\appModules\unigram.py:1187
 msgid "Delete a message or chat"
 msgstr "Șterge un mesaj sau un chat"
 
-#: appModules/unigram.py:2689
+#: addon\appModules\unigram.py:1190
 msgid "Delete message or chat from both sides"
 msgstr "Șterge mesajul sau chat-ul din ambele părți"
 
-#: appModules/unigram.py:2698
+#: addon\appModules\unigram.py:1208
+msgid "Inline results not found"
+msgstr "Rezultatele în linie nu au fost găsite"
+
+#: addon\appModules\unigram.py:1219
+msgid "Inline results not detected"
+msgstr "Rezultatele în linie nu au fost detectate"
+
+#: addon\appModules\unigram.py:1222
 msgid "Switch to selection mode"
 msgstr "Comută la modul de selectare"
 
-#: appModules/unigram.py:2711
+#: addon\appModules\unigram.py:1225
 msgid "Forward message"
 msgstr "Redirecționează mesaj"
 
-#: appModules/unigram.py:2719
+#: addon\appModules\unigram.py:1228
 msgid "Mark a chat as read"
 msgstr "Marchează un chat ca citit"
 
-#: appModules/unigram.py:2727
-msgid "Saves file"
-msgstr "Salvează fișierul"
+#: addon\appModules\unigram.py:1231
+msgid "Save file as..."
+msgstr "Salvează fișierul ca..."
 
-#: appModules/unigram.py:2830
+#: addon\appModules\unigram.py:1234
 msgid "Pin a message or chat"
 msgstr "Fixează un mesaj sau un chat"
 
-#: appModules/unigram.py:2947
+#: addon\appModules\unigram.py:1260
 msgid "Message deleted on both sides"
 msgstr "Mesaj șters în ambele părți"
 
-#: appModules/unigram.py:2950
+#: addon\appModules\unigram.py:1261
 msgid "Message deleted"
 msgstr "Mesaj șters"
 
-#: appModules/unigram.py:2955
+#: addon\appModules\unigram.py:1264
 msgid "You left the group"
 msgstr "Ai părăsit grupul"
 
-#: appModules/unigram.py:2958
+#: addon\appModules\unigram.py:1265
 msgid "You left the channel"
 msgstr "Ai părăsit canalul"
 
-#: appModules/unigram.py:2961
+#: addon\appModules\unigram.py:1266
 msgid "Bot removed and blocked"
 msgstr "Bot șters și blocat"
 
-#: appModules/unigram.py:2964
+#: addon\appModules\unigram.py:1267
 msgid "Bot removed"
 msgstr "Bot șters"
 
-#: appModules/unigram.py:2967
+#: addon\appModules\unigram.py:1268
 msgid "Chat deleted on both sides"
 msgstr "Chat șters în ambele părți"
 
-#: appModules/unigram.py:2970
+#: addon\appModules\unigram.py:1269
 msgid "Chat deleted"
 msgstr "Chat șters"
 
-#: appModules/unigram.py:3020
+#. Data copy function for broadcasting
+#: addon\appModules\unigram.py:1302
 msgid "Copy data for broadcasting to the clipboard"
 msgstr "Copiază datele pentru difuzare în clipboard"
 
-#: appModules/unigram.py:3027 appModules/unigram.py:3032
-#: appModules/unigram.py:3038
+#: addon\appModules\unigram.py:1306 addon\appModules\unigram.py:1310
 msgid "Broadcast window not found"
 msgstr "Fereastra de difuzare nu a fost găsită"
 
-#: appModules/unigram.py:3043
+#: addon\appModules\unigram.py:1316
 msgid "%url and %key copied to clipboard"
 msgstr "%url și %key copiate în clipboard"
 
-#: appModules/unigram.py:3087
+#: addon\appModules\unigram.py:1332
 msgid "Fast forward a voice message"
 msgstr "Avansarea rapidă a unui mesaj vocal"
 
-#: appModules/unigram.py:3095
+#: addon\appModules\unigram.py:1336
 msgid "Rewind voice message"
 msgstr "Derulare înapoi a mesajului vocal"
 
-#: appModules/unigram.py:3103
-msgid "Rewinds voice message"
-msgstr "Derulează înapoi mesajul vocal"
-
-#: appModules/unigram.py:3111
-msgid "Fast forwards voice message"
-msgstr "Derulează înainte mesajul vocal"
-
-#: appModules/unigram.py:3124
+#: addon\appModules\unigram.py:1359
 msgid "Right answer"
 msgstr "Răspuns corect"
 
-#: appModules/unigram.py:3160
+#. Converting voice messages to text
+#: addon\appModules\unigram.py:1382
 msgid "Convert voice message to text"
 msgstr "Convertește acest mesaj în text"
 
-#: appModules/unigram.py:3170
+#: addon\appModules\unigram.py:1389
 msgid "This voice message is already converted to text"
 msgstr "Acest mesaj vocal este deja convertit în text"
 
-#: appModules/unigram.py:3173
+#: addon\appModules\unigram.py:1390
 msgid "Converting this voice message is already in process"
 msgstr "Convertirea acestui mesaj vocal este deja în progres"
 
-#: appModules/unigram.py:3187
+#: addon\appModules\unigram.py:1400
 msgid "Enable automatic reading of new messages in the current chat"
 msgstr "Activează citirea automată a mesajelor într-un chat"
 
-#: appModules/unigram.py:3193
+#: addon\appModules\unigram.py:1402
 msgid "Automatic reading of messages is enabled"
 msgstr "Citirea automată a mesajelor a fost activată"
 
-#: appModules/unigram.py:3196
+#: addon\appModules\unigram.py:1403
 msgid "Automatic reading of new messages is disabled"
 msgstr "Citirea automată a mesajelor a fost dezactivată"
 
-#: appModules/unigram.py:3200
+#: addon\appModules\unigram.py:1405
 msgid "Show a list of all UnigramPlus shortcuts"
 msgstr "Afișează o listă cu toate comenzile rapide UnigramPlus"
 
-#: appModules/unigram.py:3217
+#: addon\appModules\unigram.py:1419
 msgid "List of shortcuts"
 msgstr "Listă de comenzi rapide"
 
-#: appModules/unigram.py:3222
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:25
+msgid "No updates available"
+msgstr "Nu sunt disponibile actualizări"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:26
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:51
+msgid "UnigramPlus update"
+msgstr "Actualizare UnigramPlus"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:52
+msgid ""
+"A new version of the add-on is available. Do you want to update UnigramPlus "
+"to version %version?"
+msgstr ""
+"Este disponibilă o nouă versiune a acestui add-on. Dorești să actualizezi "
+"UnigramPlus la versiunea %version?"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:62
+msgid "Yes, update"
+msgstr "Da, actualizează"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:63
+msgid "No, not now"
+msgstr "Nu, nu acum"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:78
+msgid "Download in progress"
+msgstr "Descărcare în progres"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:104
+msgid "Changes in this version:"
+msgstr "Modificări în această versiune:"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:105
+msgid "No update information"
+msgstr "Nicio informație referitoare la actualizare"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:130
+msgid "Open UnigramPlus settings window"
+msgstr "Deschide setările UnigramPlus"
+
+#. Call answer
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:135
+msgid "Accept call"
+msgstr "Răspunde la apel"
+
+#. End a call, decline call, or leave a voice chat
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:144
+msgid ""
+"Press \"Decline call\" button  if there is an incoming call, \"End call\" "
+"button if a call is in progress or leave voice chat if it is active."
+msgstr ""
+"Apasă butonul \"Decline call\" (Refuz apel) dacă există un apel primit, "
+"butonul \"End call\" (Terminare apel) dacă un apel qeste în desfășurare sau "
+"părăsește chat-ul vocal dacă acesta este activ."
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:160
+msgid "Before chat name"
+msgstr "Numele înainte"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:161
+msgid "After chat name"
+msgstr "Numele după"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:162
+msgid "Do not speak chat type"
+msgstr "Nu enunța tipul chat-ului"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:165
+msgid "Revert to standard voice message recording behavior"
+msgstr "Revino la comportamentul standard de înregistrare a mesajelor vocale"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:166
+msgid "Text notification"
+msgstr "Notificare text"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:167
+msgid "sound notification"
+msgstr "notificare sunet"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:175
+msgid "Do not say at all"
+msgstr "Nu citi deloc"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:176
+msgid "Only in sent messages"
+msgstr "Doar în mesajele trimise"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:177
+msgid "Only in received messages"
+msgstr "Doar în mesajele primite"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:178
+msgid "In all messages"
+msgstr "În toate mesajele"
+
+#. Selecting an interface language
+#. self.lang = settingsSizerHelper.addLabeledControl(_("Interface language in
+#. Unigram:"), wx.Choice, choices=[listLanguages[item] for item in
+#. listLanguages])
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:184
+msgid "Interface language in Unigram:"
+msgstr "Limba interfeței în Unigram:"
+
+#: addon\appModules\cnf.py:13
+msgid "Belarusian"
+msgstr "Belarusă"
+
+#: addon\appModules\cnf.py:14
+msgid "Burmese"
+msgstr "Birmană"
+
+#: addon\appModules\cnf.py:15
+msgid "Chinese (Simplified)"
+msgstr "Chineză simplificată"
+
+#: addon\appModules\cnf.py:24
+msgid "Nepali"
+msgstr "Nepaleză"
+
+#: addon\appModules\cnf.py:28
+msgid "Portuguese (Brazil)"
+msgstr "Portugheză (Brazilia)"
+
+#: addon\appModules\cnf.py:29
+msgid "Portuguese (Portugal)"
+msgstr "Portugheză (Portugalia)"
+
+#: addon\appModules\cnf.py:30
+msgid "Romanian"
+msgstr "Română"
+
+#: addon\appModules\cnf.py:37
+msgid "Vietnamese"
+msgstr "Vietnameză"
+
+#. Chat type announce mode
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:187
+msgid "Speak the type of chat in the chat list:"
+msgstr "Citește tipul chat-ului în lista chat-urilor:"
+
+#. Message sender announcement
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:190
+msgid "Say the sender's name in:"
+msgstr "Citește numele expeditorului în:"
+
+#. Report not seen before message content
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:193
+msgid "Speak \"Not Seen\" before reading contents of a message"
+msgstr "Citește ”Nevăzut” înainte de conținutul mesajului"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:197
+msgid ""
+"Announce the phrases \"Administrator\" and \"Owner\" on messages in "
+"communities"
+msgstr "Citește frazele ”Admin” și ”Owner” în mesajele din grupuri"
+
+#. Speak active folder name when switching between them
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:201
+msgid "Speak folder names when switching between them"
+msgstr "Citește numele folderelor la comutarea între ele"
+
+#. Delete alert type
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:204
+msgid "Notify about deleting a message and chat with a sound"
+msgstr "Notifică cu privire la ștergerea unui mesaj și chat cu un sunet"
+
+#. Show confirmation window when deleting
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:207
+msgid "Display confirmation dialog when deleting messages and chats"
+msgstr ""
+"Afișează dialogul de confirmare la ștergerea mesajelor și a chat-urilor"
+
+#. Type of notification when a voice message recording starts or is sent.
+#. Unigram 13.0 announces a canceled recording itself.
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:210
+msgid "Notification when a voice message recording starts or is sent:"
+msgstr "Notificare la începerea sau trimiterea înregistrării unui mesaj vocal:"
+
+#. Progress bar announce
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:213
+msgid "Select the progress bar notification level:"
+msgstr "Selectează nivelul de notificare a barei de progres:"
+
+#. Processing messages containing links
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:216
+msgid "Read description of URLs attached to messages"
+msgstr "Citește descrierea link-urilor atașate la mesaje"
+
+#. Announcement of the full description of YouTube links
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:219
+msgid "Read full video description in YouTube URLs"
+msgstr "Citește descrierea completă a videoclipului în link-urile YouTube"
+
+#. Report if the group has replies for you
+#. self.isAnnouncesAnswers = settingsSizerHelper.addItem(wx.CheckBox(self,
+#. label=_("Announce if there is a reply in the group")))
+#. self.isAnnouncesAnswers.SetValue(conf.get("isAnnouncesAnswers"))
+#. Report information about premium and verified accounts
+#. self.report_premium_accounts =
+#. settingsSizerHelper.addItem(wx.CheckBox(self, label=_("Announce premium and
+#. confirmed accounts")))
+#. self.report_premium_accounts.SetValue(conf.get("report premium accounts"))
+#. Report if the message contains a reaction
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:228
+msgid "Announce if the message contains a reaction"
+msgstr "Anunță dacă mesajul conține o reacție"
+
+#. Fix toggle buttons for some users
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:231
+msgid ""
+"Check this box if the voice message recording function or the voice message "
+"playback speed change function does not work properly"
+msgstr ""
+"Bifează această casetă dacă funcția de înregistrare a mesajelor vocale sau "
+"funcția de modificare a vitezei de redare a mesajelor vocale nu funcționează"
+" corect"
+
+#. Checking for Updates on NVDA Startup
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:234
+msgid "Check for UnigramPlus updates on NVDA startup"
+msgstr "Verifică dacă există actualizări UnigramPlus la pornirea NVDA"
+
+#. Button to check for updates
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:237
+msgid "Check for &updates"
+msgstr "Verifică dacă există actualizări"
+
+#. Add-on summary, usually the user visible name of the addon.
+#. Translators: Summary for this add-on
+#. to be shown on installation and add-on information found in Add-ons
+#. Manager.
+#: buildVars.py:23
+msgid "UnigramPlus"
+msgstr "UnigramPlus"
+
+#. Add-on description
+#. Translators: Long description to be shown for this add-on on add-on
+#. information from add-ons manager
+#: buildVars.py:26
+msgid ""
+"This add-on adds a lot of hotkeys for quick navigation through the main "
+"elements of the window, easy interaction with Chat messages, and also adds "
+"many minor improvements that make working in Unigram much easier"
+msgstr ""
+"Acest add-on adaugă o mulțime de scurtături pentru navigarea rapidă prin "
+"elementele principale ale ferestrei, o interacțiune ușoară cu mesajele de "
+"chat și, de asemenea, adaugă multe îmbunătățiri minore care fac utilizarea "
+"Unigram mult mai ușoară"
+
+#: addon/GlobalPlugins/UnigramPlus/__init__.py:252
+msgid "Play a sound while the other side is typing in the open chat"
+msgstr "Redă un sunet în timp ce interlocutorul scrie în chat-ul deschis"
+
+#: addon\appModules\unigram.py:1188
+msgid "Announce progress bars only during upload and download"
+msgstr "Anunță barele de progres doar în timpul încărcării și descărcării"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:180
+msgid "Only announce progress bars during file uploads and downloads"
+msgstr ""
+"Anunță barele de progres doar în timpul încărcărilor și descărcărilor de "
+"fișiere"
+
+#: addon\appModules\unigram.py:62
+msgid "%d percent"
+msgstr "%d la sută"
+
+#: addon/GlobalPlugins/UnigramPlus/__init__.py:250
+msgid "File transfer progress announcement interval (percent):"
+msgstr "Intervalul de anunțare a progresului transferului de fișiere (procent):"
+
+#. Translators: the name of the message edit field. %s is the open chat's name, or the topic's name in a forum topic.
+#: addon\appModules\unigram.py:1057
+#, python-format
+msgid "Message to %s"
+msgstr "Mesaj către %s"
+
+#. Translators: the name of the message edit field while replying to a message. %s is the open chat's name, or the topic's name in a forum topic.
+#: addon\appModules\unigram.py:1053
+#, python-format
+msgid "Reply to %s"
+msgstr "Răspuns către %s"
+
+#: addon\GlobalPlugins\UnigramPlus\__init__.py:395
+msgid "Announce the chat or topic a message will be sent to in the message edit field. When unchecked, version 6.1.5 behavior is used and the field is announced without it"
+msgstr "Anunță în câmpul de editare a mesajului conversația sau subiectul către care va fi trimis mesajul. Când este debifat, se folosește comportamentul versiunii 6.1.5, iar câmpul este anunțat fără această informație"
+
+msgid "Announce on chat list:"
+msgstr "Anunță în lista chat-urilor:"
+
+msgid "Announce the roles such as \"Administrator\" and \"Owner\" on messages in communities"
+msgstr ""
+"Anunță rolurile precum \"Administrator\" și \"Proprietar\" în mesajele din "
+"comunități"
+
+msgid "Announcement of message time and reactions is disabled."
+msgstr "Anunțarea orei mesajelor și a reacțiilor este dezactivată."
+
+msgid "Announcement of message time and reactions is enabled."
+msgstr "Anunțarea orei mesajelor și a reacțiilor este activată."
+
+msgid "Fast forwards voice message"
+msgstr "Derulează înainte mesajul vocal"
+
+msgid "Media"
+msgstr "Media"
+
+msgid "Muted"
+msgstr "Mut"
+
+msgid "Muted chat"
+msgstr "Chat fără sunet"
+
+msgid "Navigate to next chat in the list"
+msgstr "Mergi la următorul chat din listă"
+
+msgid "Navigate to previous chat in the list"
+msgstr "Mergi la chat-ul anterior din listă"
+
+msgid "Online status"
+msgstr "Starea online"
+
+msgid "Pinned"
+msgstr "Fixat"
+
+msgid "Pinned chat"
+msgstr "Chat fixat"
+
+msgid "Premium account"
+msgstr "Cont Premium"
+
+msgid "Press \"Decline call\" button if there is an incoming call, \"End call\" button if a call is in progress or leave voice chat if it is active."
+msgstr ""
+"Apasă butonul \"Respinge apelul\" dacă există un apel primit, butonul "
+"\"Termină apelul\" dacă un apel este în desfășurare sau părăsește chat-ul "
+"vocal dacă acesta este activ."
+
+msgid "Repeat"
+msgstr "Repetă"
+
+msgid "Rewinds voice message"
+msgstr "Derulează înapoi mesajul vocal"
+
+msgid "Saves file"
+msgstr "Salvează fișierul"
+
+msgid "Verified account"
+msgstr "Verificat"
+
+msgid "online"
+msgstr "activ"
+
+msgid "The new version of UnigramPlus is not compatible with this version of NVDA. Please update NVDA first."
+msgstr "Noua versiune UnigramPlus nu este compatibilă cu această versiune de NVDA. Vă rugăm să actualizați mai întâi NVDA."
+
+msgid "Press \"More Options\" button in an open chat, voice chat, or call window"
+msgstr "Apasă butonul \"Mai multe opțiuni\" într-o conversație deschisă, un chat vocal sau o fereastră de apel"
+
+msgid "Set voice message recording notification method as:"
+msgstr "Setează modul de notificare a înregistrării mesajelor vocale:"
+
 msgid "Go to the end"
 msgstr "Mergi la sfârșit"
+
+msgid "Announces the time a message was sent or received, as well as a list of reactions. Double-clicking toggles the announcement mode for this information."
+msgstr ""
+"Anunță ora la care a fost trimis sau primit un mesaj, precum și lista "
+"reacțiilor. Apăsarea de două ori comută modul de anunțare a acestor "
+"informații."
+
+msgid "Move focus to the list of messages"
+msgstr "Mută focalizarea pe lista de mesaje"
+
+msgid "Move focus to the message edit field"
+msgstr "Mută focalizarea pe câmpul de editare a mesajului"
+
+#: changelog.py:5
+msgid ""
+"- In the Files tab of a chat profile, files are announced again as Unigram names them, with the file extension, the sender and the caption, as in 5.8.7; since 6.0.0 UnigramPlus said only the name up to the extension, the size and the date. In a message with several files, the file chosen with the Left and Right Arrow keys also includes its extension, and with message headers after the content (Alt+[) the sender of a shared file or song is said after it again.\n"
+"- Ctrl+C on a message is left to Unigram again, as in 5.5.6 to 5.8.7: Unigram copies the message with its formatting, only the selected part of its text, or all the messages picked in selection mode, and says so itself. On a link in a message, Ctrl+C still copies the link. 6.0.0 had brought back UnigramPlus's own copy, which copied only the plain text of the focused message.\n"
+"- Removed Ctrl+Shift+C, which copied a message through its context menu, because Unigram's Ctrl+C already keeps the formatting.\n"
+"- Updated translations, including Kostya Gladkiy's updates after 6.1.5; Chinese keeps this fork's translations. In several languages the chat statuses in the chat list, such as muted and pinned, now match Unigram's own words, so that the UnigramPlus settings can leave them out."
+msgstr ""
+"- În fila Fișiere din profilul unei conversații, fișierele sunt din nou anunțate așa cum le numește Unigram, cu extensia, expeditorul și descrierea, ca în 5.8.7; de la 6.0.0, UnigramPlus spunea doar numele până la extensie, dimensiunea și data. Într-un mesaj cu mai multe fișiere, fișierul ales cu săgețile stânga și dreapta își include și el extensia, iar cu antetele mesajelor după conținut (Alt+[) expeditorul unui fișier sau al unei melodii partajate este din nou spus după acesta.\n"
+"- Ctrl+C pe un mesaj este din nou lăsat în seama Unigram, ca de la 5.5.6 la 5.8.7: Unigram copiază mesajul cu formatarea sa, doar partea selectată din text sau toate mesajele alese în modul de selecție și anunță singur acest lucru. Pe un link dintr-un mesaj, Ctrl+C copiază în continuare linkul. Versiunea 6.0.0 readusese copierea proprie a UnigramPlus, care copia doar textul simplu al mesajului focalizat.\n"
+"- A fost eliminat Ctrl+Shift+C, care copia un mesaj prin meniul său contextual, deoarece Ctrl+C din Unigram păstrează deja formatarea.\n"
+"- Traduceri actualizate, inclusiv actualizările făcute de Kostya Gladkiy după 6.1.5; chineza păstrează traducerile acestei versiuni derivate. În mai multe limbi, stările conversațiilor din lista de conversații, precum fără sunet și fixat, corespund acum cuvintelor folosite de Unigram, astfel încât setările UnigramPlus să le poată omite."
+
+msgid "Behavior added after version 6.1.5 (uncheck an item to use the version 6.1.5 behavior)"
+msgstr "Comportament adăugat după versiunea 6.1.5 (debifați un element pentru a folosi comportamentul versiunii 6.1.5)"
+
+msgid "Like version 6.1.5: keep the focus in the message field and never announce the button"
+msgstr "Ca în versiunea 6.1.5: păstrează focalizarea în câmpul mesajului și nu anunța niciodată butonul"
+
+msgid "In a group or channel profile, announce the chat name and member count instead of \"Identity root\" when tabbing past the name. When unchecked, version 6.1.5 behavior is used and the button is announced as \"Identity root\""
+msgstr "În profilul unui grup sau canal, anunță numele conversației și numărul de membri în loc de \"Identity root\" la trecerea cu Tab de nume. Când este debifat, se folosește comportamentul versiunii 6.1.5, iar butonul este anunțat ca \"Identity root\""
+
+msgid "Do not announce \"list\" before a message when moving through a chat with the arrow keys. When unchecked, version 6.1.5 behavior is used and NVDA announces the message list as usual"
+msgstr "Nu anunța \"listă\" înaintea unui mesaj la deplasarea printr-o conversație cu săgețile. Când este debifat, se folosește comportamentul versiunii 6.1.5, iar NVDA anunță lista de mesaje ca de obicei"
 
 #: appModules/unigram.py:3234
 msgid "Go to the list with search results"
 msgstr "Mergi la lista cu rezultatele căutării"
-
-#: appModules/unigram.py:3282 appModules/unigram.py:3295
-msgid "No search results"
-msgstr "Niciun rezultat al căutării"
 
 #: appModules/unigram.py:3303
 msgid "Go to the next search result"
@@ -701,117 +1134,6 @@ msgstr "Mergi la rezultatul anterior al căutării"
 msgid "No previous search result"
 msgstr "Niciun rezultat anterior al căutării"
 
-#: appModules/unigram.py:3335
-msgid "Navigate to next chat in the list"
-msgstr "Mergi la următorul chat din listă"
-
-#: appModules/unigram.py:3374
-msgid "Navigate to previous chat in the list"
-msgstr "Mergi la chat-ul anterior din listă"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:50
-msgid "No updates available"
-msgstr "Nu sunt disponibile actualizări"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:50
-#: GlobalPlugins/UnigramPlus/__init__.py:109
-#: GlobalPlugins/UnigramPlus/__init__.py:192
-msgid "UnigramPlus update"
-msgstr "Actualizare UnigramPlus"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:111
-msgid ""
-"A new version of the add-on is available. Do you want to update UnigramPlus "
-"to version %version?"
-msgstr ""
-"Este disponibilă o nouă versiune a acestui add-on. Dorești să actualizezi "
-"UnigramPlus la versiunea %version?"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:114
-msgid "Changes in this version:"
-msgstr "Modificări în această versiune:"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:117
-msgid "No update information"
-msgstr "Nicio informație referitoare la actualizare"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:128
-msgid "Yes, update"
-msgstr "Da, actualizează"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:130
-msgid "No, not now"
-msgstr "Nu, nu acum"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:145
-msgid "Download in progress"
-msgstr "Descărcare în progres"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:191
-msgid ""
-"The new version of UnigramPlus is not compatible with this version of NVDA. "
-"Please update NVDA first."
-msgstr ""
-"Noua versiune UnigramPlus nu este compatibilă cu această versiune de NVDA. "
-"Vă rugăm să actualizați mai întâi NVDA."
-
-#: GlobalPlugins/UnigramPlus/__init__.py:223
-msgid "Open UnigramPlus settings window"
-msgstr "Deschide setările UnigramPlus"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:232
-msgid "Accept call"
-msgstr "Răspunde la apel"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:247
-msgid ""
-"Press \"Decline call\" button if there is an incoming call, \"End call\" "
-"button if a call is in progress or leave voice chat if it is active."
-msgstr ""
-"Apasă butonul \"Respinge apelul\" dacă există un apel primit, butonul "
-"\"Termină apelul\" dacă un apel este în desfășurare sau părăsește chat-ul "
-"vocal dacă acesta este activ."
-
-#: GlobalPlugins/UnigramPlus/__init__.py:269
-msgid "Before chat name"
-msgstr "Numele înainte"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:270
-msgid "After chat name"
-msgstr "Numele după"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:271
-msgid "Do not speak chat type"
-msgstr "Nu enunța tipul chat-ului"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:274
-msgid "Revert to standard voice message recording behavior"
-msgstr "Revino la comportamentul standard de înregistrare a mesajelor vocale"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:275
-msgid "Text notification"
-msgstr "Notificare text"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:276
-msgid "sound notification"
-msgstr "notificare sunet"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:283
-msgid "Do not say at all"
-msgstr "Nu citi deloc"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:284
-msgid "Only in sent messages"
-msgstr "Doar în mesajele trimise"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:285
-msgid "Only in received messages"
-msgstr "Doar în mesajele primite"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:286
-msgid "In all messages"
-msgstr "În toate mesajele"
-
 #: GlobalPlugins/UnigramPlus/__init__.py:289
 msgid "Do nothing"
 msgstr "Nu face nimic"
@@ -824,134 +1146,34 @@ msgstr "Editează ultimul mesaj trimis"
 msgid "Move focus to the last message in a chat"
 msgstr "Mută focalizarea la ultimul mesaj dintr-un chat"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:307
-msgid "Interface language in Unigram:"
-msgstr "Limba interfeței în Unigram:"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:310
-msgid "Speak the type of chat in the chat list:"
-msgstr "Citește tipul chat-ului în lista chat-urilor:"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:314
-msgid "Announce on chat list:"
-msgstr "Anunță în lista chat-urilor:"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:322
-msgid "Muted chat"
-msgstr "Chat fără sunet"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:323
-msgid "Pinned chat"
-msgstr "Chat fixat"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:326
-msgid "Online status"
-msgstr "Starea online"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:339
-msgid "Say the sender's name in:"
-msgstr "Citește numele expeditorului în:"
-
 #: GlobalPlugins/UnigramPlus/__init__.py:343
 msgid "Action when pressing the up arrow in the message edit field"
 msgstr "Acțiunea la apăsarea săgeții sus în câmpul de editare a mesajului"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:346
-msgid "Speak \"Not Seen\" before reading contents of a message"
-msgstr "Citește ”Nevăzut” înainte de conținutul mesajului"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:350
-msgid ""
-"Announce the roles such as \"Administrator\" and \"Owner\" on messages in "
-"communities"
-msgstr ""
-"Anunță rolurile precum \"Administrator\" și \"Proprietar\" în mesajele din "
-"comunități"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:354
-msgid "Speak folder names when switching between them"
-msgstr "Citește numele folderelor la comutarea între ele"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:357
-msgid "Notify about deleting a message and chat with a sound"
-msgstr "Notifică cu privire la ștergerea unui mesaj și chat cu un sunet"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:360
-msgid "Display confirmation dialog when deleting messages and chats"
-msgstr ""
-"Afișează dialogul de confirmare la ștergerea mesajelor și a chat-urilor"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:363
-msgid "Set voice message recording notification method as:"
-msgstr "Setează metoda de notificare a înregistrării mesajelor vocale ca:"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:366
-msgid "Select the progress bar notification level:"
-msgstr "Selectează nivelul de notificare a barei de progres:"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:369
-msgid "Read description of URLs attached to messages"
-msgstr "Citește descrierea link-urilor atașate la mesaje"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:372
-msgid "Read full video description in YouTube URLs"
-msgstr "Citește descrierea completă a videoclipului în link-urile YouTube"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:375
-msgid "Announce if the message contains a reaction"
-msgstr "Anunță dacă mesajul conține o reacție"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:379
-msgid ""
-"Check this box if the voice message recording function or the voice message "
-"playback speed change function does not work properly"
-msgstr ""
-"Bifează această casetă dacă funcția de înregistrare a mesajelor vocale sau "
-"funcția de modificare a vitezei de redare a mesajelor vocale nu funcționează"
-" corect"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:382
-msgid "Play a sound while the other side is typing in the open chat"
-msgstr "Redă un sunet în timp ce interlocutorul scrie în chat-ul deschis"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:385
-msgid "Check for UnigramPlus updates on NVDA startup"
-msgstr "Verifică dacă există actualizări UnigramPlus la pornirea NVDA"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:388
-msgid "Check for &updates"
-msgstr "Verifică dacă există actualizări"
-
-#~ msgid "Explanation"
-#~ msgstr "Explicație"
-
-#~ msgid "Recording canceled"
-#~ msgstr "Înregistrare anulată"
-
-#~ msgid "Not sent"
-#~ msgstr "Netrimis"
-
-#~ msgid "Reactions"
-#~ msgstr "Reacții"
-
-#~ msgid "Inline results not found"
-#~ msgstr "Rezultatele în linie nu au fost găsite"
-
-#~ msgid "Inline results not detected"
-#~ msgstr "Rezultatele în linie nu au fost detectate"
-
-#~ msgid "UnigramPlus"
-#~ msgstr "UnigramPlus"
-
 #~ msgid ""
-#~ "This add-on adds a lot of hotkeys for quick navigation through the main "
-#~ "elements of the window, easy interaction with Chat messages, and also adds "
-#~ "many minor improvements that make working in Unigram much easier"
+#~ "- Based on Kostya Gladkiy's UnigramPlus 6.1.5. The features of this fork's 6.0.1beta1 are kept; where both changed the same thing, the code of 6.1.5 is used, except that Ctrl+R and Ctrl+D stay Unigram's own, as in 6.0.1beta1.\n"
+#~ "- New from 6.1.0 to 6.1.5: messages that Unigram shows before naming them, or outside the message list, are recognized, so the message shortcuts such as Alt+W work on them; in a message with several songs or files, Space on the one chosen with the arrows keeps the focus on the message; and the UnigramPlus settings open properly whatever was saved. The typing sound is now that of 6.1.0, which also plays in a chat opened from the chat list with Enter and stops when Unigram is closed.\n"
+#~ "- In the UnigramPlus settings, the group of behavior added after version 5.4 is now the group of behavior added after version 6.1.5: what this fork adds to 6.1.5, where unchecking an item gives the 6.1.5 behavior. Moving the focus to the chat list at startup, the end-of-chat sound and message headers after the content are in it too; the typing sound, which 6.1.5 also has, stays with the other settings.\n"
+#~ "- \"Reply\" and \"Editing\" are always announced in the message edit field, as in 6.1.5, so their setting is gone.\n"
+#~ "- Alt+C no longer looks for the text of rich messages, which Unigram already reads on the message itself; it shows the message text as in 6.1.5, and its setting is gone.\n"
+#~ "- If UnigramPlus 6.1.1 to 6.1.5 changed a saved Chinese, Portuguese or Slovak in \"Interface language in Unigram\", it is set back: to the Chinese or Portuguese that NVDA uses, else Chinese (Traditional) or Portuguese (Brazil), and to Slovak. Those versions also changed the progress bar notification level and the up arrow action in the message edit field if they were set to choices only this fork has, so check them.\n"
+#~ "- A canceled voice message recording is left to Unigram, which says so itself: UnigramPlus no longer says \"Record sent\" or plays its sound when a message from someone else arrived during the recording.\n"
+#~ "- Updated translations."
 #~ msgstr ""
-#~ "Acest add-on adaugă o mulțime de scurtături pentru navigarea rapidă prin "
-#~ "elementele principale ale ferestrei, o interacțiune ușoară cu mesajele de "
-#~ "chat și, de asemenea, adaugă multe îmbunătățiri minore care fac utilizarea "
-#~ "Unigram mult mai ușoară"
+#~ "- Bazată pe UnigramPlus 6.1.5 de Kostya Gladkiy. Funcțiile versiunii 6.0.1beta1 a acestei versiuni derivate se păstrează; acolo unde ambele au schimbat același lucru, se folosește codul versiunii 6.1.5, cu excepția faptului că Ctrl+R și Ctrl+D rămân pe seama Unigram, ca în 6.0.1beta1.\n"
+#~ "- Nou din 6.1.0 până la 6.1.5: sunt recunoscute mesajele pe care Unigram le afișează înainte de a le da un nume sau în afara listei de mesaje, așa că scurtăturile pentru mesaje precum Alt+W funcționează pe ele; într-un mesaj cu mai multe melodii sau fișiere, Spațiu pe cel ales cu săgețile păstrează focalizarea pe mesaj; iar setările UnigramPlus se deschid corect oricare ar fi valorile salvate. Sunetul de tastare este acum cel din 6.1.0, care se aude și într-o conversație deschisă din lista de conversații cu Enter și se oprește la închiderea Unigram.\n"
+#~ "- În setările UnigramPlus, grupul comportamentului adăugat după versiunea 5.4 este acum grupul comportamentului adăugat după versiunea 6.1.5: ce adaugă această versiune derivată la 6.1.5, unde debifarea unui element dă comportamentul versiunii 6.1.5. Mutarea focalizării pe lista de conversații la pornire, sunetul de la sfârșitul conversației și anteturile mesajelor după conținut sunt acum și ele în el; sunetul de tastare, pe care îl are și 6.1.5, rămâne cu celelalte setări.\n"
+#~ "- \"Răspuns\" și \"Editare\" sunt anunțate întotdeauna în câmpul de editare a mesajului, ca în 6.1.5, așa că setarea lor a fost eliminată.\n"
+#~ "- Alt+C nu mai caută textul mesajelor îmbogățite, pe care Unigram îl citește deja pe mesajul însuși; afișează textul mesajului ca în 6.1.5, iar setarea sa a fost eliminată.\n"
+#~ "- Dacă UnigramPlus 6.1.1 – 6.1.5 a schimbat o chineză, portugheză sau slovacă salvată în \"Limba interfeței în Unigram\", aceasta este readusă: la chineza sau portugheza folosită de NVDA, altfel la Chineză tradițională sau Portugheză (Brazilia), și la slovacă. Acele versiuni au schimbat și nivelul de notificare a barei de progres și acțiunea săgeții sus în câmpul de editare a mesajului dacă erau setate pe opțiuni pe care le are doar această versiune derivată, așa că verificați-le.\n"
+#~ "- Anularea înregistrării unui mesaj vocal este lăsată pe seama Unigram, care o anunță singur: UnigramPlus nu mai spune \"Înregistrare trimisă\" și nu mai redă sunetul trimiterii când în timpul înregistrării a sosit un mesaj de la altcineva.\n"
+#~ "- Traduceri actualizate."
+
+#~ msgid "Premium"
+#~ msgstr "Premium"
+
+#~ msgid "Verified"
+#~ msgstr "Verificat"
 
 #~ msgid "there are replies for you"
 #~ msgstr "există răspunsuri sau mențiuni pentru tine"
@@ -965,23 +1187,18 @@ msgstr "Verifică dacă există actualizări"
 #~ msgid "Announce some progress bars"
 #~ msgstr "Citește doar câteva bare de progres"
 
-#, fuzzy
 #~ msgid "Croata"
 #~ msgstr "Хорватська"
 
-#, fuzzy
 #~ msgid "Italiano"
 #~ msgstr "Італійська"
 
-#, fuzzy
 #~ msgid "Portugués"
 #~ msgstr "Португальська"
 
-#, fuzzy
 #~ msgid "Ucraniano"
 #~ msgstr "Українська"
 
-#, fuzzy
 #~ msgid "&Aceptar"
 #~ msgstr "Відповісти на дзвінок"
 
@@ -1004,3 +1221,201 @@ msgstr "Verifică dacă există actualizări"
 
 #~ msgid "Answer"
 #~ msgstr "Відповідь"
+
+#: addon\appModules\unigram.py:1767
+msgid "Recording a voice message, elapsed time"
+msgstr "Se înregistrează un mesaj vocal, timp scurs"
+
+#: addon\appModules\unigram.py:1767
+msgid "Recording a video message, elapsed time"
+msgstr "Se înregistrează un mesaj video, timp scurs"
+
+#: addon\appModules\unigram.py:1770
+msgid "Record a voice message"
+msgstr "Înregistrează un mesaj vocal"
+
+#: addon\appModules\unigram.py:1770
+msgid "Record a video message"
+msgstr "Înregistrează un mesaj video"
+
+#: addon\appModules\unigram.py:3181
+msgid "Switch between recording voice and video messages"
+msgstr "Comută între înregistrarea mesajelor vocale și a mesajelor video"
+
+#: addon\appModules\unigram.py:3200
+msgid "Recording a voice message"
+msgstr "Se înregistrează un mesaj vocal"
+
+#: addon\appModules\unigram.py:3200
+msgid "Recording a video message"
+msgstr "Se înregistrează un mesaj video"
+
+msgid "When recording a voice or video message, NVDA now announces \"Recording a voice message\" or \"Recording a video message\" along with the elapsed time, instead of \"Tn voice message\"."
+msgstr "La înregistrarea unui mesaj vocal sau video, NVDA anunță acum \"Se înregistrează un mesaj vocal\" sau \"Se înregistrează un mesaj video\" împreună cu timpul scurs, în loc de \"Tn voice message\"."
+
+
+msgid "Microphone on"
+msgstr "Microfon activat"
+
+msgid "Microphone muted"
+msgstr "Microfon dezactivat"
+
+msgid "Microphone button not found"
+msgstr "Butonul microfonului nu a fost găsit"
+
+msgid "Camera button not found"
+msgstr "Butonul camerei nu a fost găsit"
+
+msgid "This release restores compatibility with Unigram 12.7, where several shortcuts and announcements had stopped working."
+msgstr "Această versiune restabilește compatibilitatea cu Unigram 12.7, unde mai multe scurtături și anunțuri încetaseră să funcționeze."
+
+msgid "Poll messages again announce the question and answer options, and the forum topic list again announces the message preview."
+msgstr "Mesajele de tip sondaj anunță din nou întrebarea și opțiunile de răspuns, iar lista de subiecte a forumului anunță din nou previzualizarea mesajului."
+
+msgid "During a one-to-one call, the mute microphone (ALT+A), enable or disable camera (ALT+V) and end call (ALT+N) shortcuts work again, and ALT+End again moves to the latest message."
+msgstr "În timpul unui apel individual, scurtăturile pentru dezactivarea microfonului (ALT+A), activarea sau dezactivarea camerei (ALT+V) și încheierea apelului (ALT+N) funcționează din nou, iar ALT+End revine la cel mai recent mesaj."
+
+msgid "Rich message"
+msgstr "Mesaj îmbogățit"
+
+msgid "Added support for rich messages. Rich messages are now announced when focused and can be opened with Alt+C in a browseable window."
+msgstr "A fost adăugat suportul pentru mesaje îmbogățite. Acestea sunt acum anunțate când primesc focalizarea și pot fi deschise cu Alt+C într-o fereastră navigabilă."
+
+msgid "Links and mixed content in rich messages are preserved, and links can be activated from the browseable window."
+msgstr "Legăturile și conținutul mixt din mesajele îmbogățite sunt păstrate, iar legăturile pot fi activate din fereastra navigabilă."
+
+msgid "Automatically move focus to the chat list when Unigram starts"
+msgstr "Mută automat focalizarea pe lista de chat-uri la pornirea Unigram"
+
+msgid ""
+"- Fixed file-transfer progress tracking so it stops at 100% and no longer creates a new thread on every polling cycle.\n"
+"- When Unigram opens, focus now moves automatically to the chat list.\n"
+"- Added Ctrl+Alt+Up/Down to move through chats with unread mentions."
+msgstr ""
+"- A fost corectată urmărirea progresului transferului de fișiere, astfel încât să se oprească la 100% și să nu mai creeze un fir nou la fiecare ciclu de verificare.\n"
+"- La deschiderea Unigram, focalizarea se mută acum automat pe lista de chat-uri.\n"
+"- A fost adăugat Ctrl+Alt+Up/Down pentru deplasarea prin chat-urile cu mențiuni necitite."
+
+msgid "Move to the next or previous chat with unread mentions"
+msgstr "Mergi la chatul următor sau anterior cu mențiuni necitite"
+
+msgid "No more chats with unread mentions in this direction"
+msgstr "Nu mai există chat-uri cu mențiuni necitite în această direcție"
+
+msgid "- Fixed file-transfer progress tracking so it stops at 100% and no longer creates a new thread on every polling cycle."
+msgstr "- A fost corectată urmărirea progresului transferului de fișiere, astfel încât să se oprească la 100% și să nu mai creeze un fir nou la fiecare ciclu de verificare."
+
+msgid "- When Unigram opens, focus now moves automatically to the chat list."
+msgstr "- La deschiderea Unigram, focalizarea se mută acum automat pe lista de chat-uri."
+
+msgid "- Added Ctrl+Alt+Up/Down to move through chats with unread mentions."
+msgstr "- A fost adăugat Ctrl+Alt+Up/Down pentru deplasarea prin chat-urile cu mențiuni necitite."
+
+msgid "Fixed automatic updates: releases are now retrieved securely from GitHub and the downloaded add-on is validated before installation."
+msgstr "Au fost corectate actualizările automate: versiunile sunt acum preluate în siguranță de pe GitHub, iar suplimentul descărcat este validat înainte de instalare."
+
+msgid "Toggle whether message headers are announced before or after the message content"
+msgstr "Comută anunțarea antetelor mesajelor înainte sau după conținutul mesajului"
+
+msgid "Message headers will be announced after the message content"
+msgstr "Antetele mesajelor vor fi anunțate după conținutul mesajului"
+
+msgid "Message headers will be announced before the message content"
+msgstr "Antetele mesajelor vor fi anunțate înainte de conținutul mesajului"
+
+msgid "No search results"
+msgstr "Niciun rezultat al căutării"
+
+msgid ""
+"- Fixed Ctrl+Alt+Left/Right so they seek the current voice message playback again.\n"
+"- Fixed Alt+I so it moves to Unigram's inline chat search results list.\n"
+"- Added Alt+[ to announce message headers after the content, so file names can be announced before sender names in profile media sections."
+msgstr ""
+"- S-a remediat Ctrl+Alt+Stânga/Dreapta pentru a deplasa din nou poziția de redare a mesajului vocal curent.\n"
+"- S-a remediat Alt+I pentru a muta focalizarea la lista integrată cu rezultatele căutării din conversația Unigram.\n"
+"- S-a adăugat Alt+[ pentru a anunța antetele mesajelor după conținut, astfel încât numele fișierelor să poată fi anunțate înaintea numelor expeditorilor în secțiunile media ale profilului."
+
+msgid "Announce message headers after the message content"
+msgstr "Anunță anteturile mesajelor după conținutul mesajului"
+
+msgid "Play a sound when reaching the end of a chat"
+msgstr "Redă un sunet la atingerea sfârșitului unui chat"
+
+msgid ""
+"- Fixed Enter for replying to messages and Alt+Shift+R for marking chats as read in current Unigram versions.\n"
+"- Removed the web view mode and its setting; Alt+C now always opens message text in the original wx popup window.\n"
+"- Updated all translations and manuals for version 5.6.5."
+msgstr ""
+"- Au fost remediate Enter pentru răspunsul la mesaje și Alt+Shift+R pentru marcarea conversațiilor ca citite în versiunile curente de Unigram.\n"
+"- Modul de vizualizare web și setarea sa au fost eliminate; Alt+C deschide acum întotdeauna textul mesajului în fereastra popup wx originală.\n"
+"- Au fost actualizate toate traducerile și manualele pentru versiunea 5.6.5."
+
+msgid "Open Unigram and UnigramPlus version information in a read-only window"
+msgstr "Deschide informațiile despre versiunile Unigram și UnigramPlus într-o fereastră doar în citire"
+
+msgid "Unigram version: {unigramVersion}.\nUnigramPlus version: {addonVersion}."
+msgstr "Versiunea Unigram: {unigramVersion}.\nVersiunea UnigramPlus: {addonVersion}."
+
+msgid ""
+"- Added NVDA+Shift+V to announce the installed Unigram and UnigramPlus versions.\n"
+"- Removed the temporary Unigram 12.9 inline-button workaround after Unigram 12.9.1 fixed button labels; this avoids UIA stalls in bot lists, message navigation, reactions, and the chat list.\n"
+"- Updated all translations and manuals for version 5.6.6."
+msgstr ""
+"- S-a adăugat NVDA+Shift+V pentru anunțarea versiunilor instalate de Unigram și UnigramPlus.\n"
+"- S-a eliminat soluția temporară pentru butoanele în linie din Unigram 12.9 după ce Unigram 12.9.1 a corectat etichetele butoanelor; astfel se evită blocările UIA în listele boților, la navigarea prin mesaje și reacții și în lista conversațiilor.\n"
+"- Au fost actualizate toate traducerile și manualele pentru versiunea 5.6.6."
+
+msgid ""
+"- Fixed an intermittent issue where NVDA announced \"list\" before a message while navigating with the Up and Down Arrow keys.\n"
+"- Added a setting for the Alt+[ behavior that announces message headers after their content; it is disabled by default.\n"
+"- Added an optional sound notification when reaching the end of a chat."
+msgstr ""
+"- A fost remediată o problemă intermitentă în care NVDA anunța „listă” înaintea unui mesaj la navigarea cu săgețile sus și jos.\n"
+"- A fost adăugată o setare pentru comportamentul Alt+[ care anunță anteturile mesajelor după conținutul lor; este dezactivată implicit.\n"
+"- A fost adăugată o notificare sonoră opțională la atingerea sfârșitului unui chat."
+
+msgid "- Restored folder-switch announcements with a nonzero unread count while retaining the file-transfer progress tracker safeguards."
+msgstr "Au fost restaurate anunțurile la schimbarea dosarelor cu un număr nenul de mesaje necitite, păstrând măsurile de protecție ale urmăritorului progresului transferului de fișiere."
+
+msgid "- Updated the shortcut lists from the current Unigram source and identified built-in shortcuts not yet listed in Unigram's official Shortcuts.md."
+msgstr "Listele de comenzi rapide au fost actualizate din sursa curentă Unigram și au fost identificate comenzile rapide integrate care nu sunt încă enumerate în fișierul Shortcuts.md oficial al Unigram."
+
+#~ msgid ""
+#~ "- Ctrl+Shift+R is a new shortcut that moves the focus to the record button and switches it between voice and video messages.\n"
+#~ "- Removed Alt+P and Alt+E: use Unigram's own Ctrl+Shift+Space to play or pause the audio player in Unigram 13.0 and later, and Ctrl+Shift+W to close it in Unigram 11.14.1 and later.\n"
+#~ "- The \"Attach file\" shortcut is now Alt+Shift+A, because Unigram 13.0 and later use Ctrl+Shift+A to play the previous voice message or song in the audio player.\n"
+#~ "- The \"Interface language in Unigram\" list now has Portuguese (Brazil), Portuguese (Portugal) and Nepali, and a Portuguese choice saved before carries over.\n"
+#~ "- In Unigram 13.0 and later, a message whose file is downloading or uploading again starts with how far it is, such as \"5.0 / 50.0 MB\", or with a percentage for photos and streamed videos.\n"
+#~ "- The progress of a download started with Space is announced while the focus stays on the message, and the file transfer progress interval now counts from the last percentage announced.\n"
+#~ "- In Unigram 13.3 and later, Space on a message goes to Unigram, which plays or opens its media itself and opens the link of a link preview; UnigramPlus still handles Space on albums and round video messages.\n"
+#~ "- The message edit field is now announced with the chat or forum topic the message will be sent to, such as \"Message to Alice\"; this can be turned off in the UnigramPlus settings.\n"
+#~ "- Alt+M (navigation menu), Alt+Shift+M (Unigram settings), Alt+1 in the settings and other shortcuts that look for Unigram's buttons, such as Ctrl+Shift+R and Alt+Shift+A, now also work in Unigram 13.3 and later.\n"
+#~ "- Updated the Polish and Vietnamese translations."
+#~ msgstr ""
+#~ "- Ctrl+Shift+R este o scurtătură nouă care mută focusul pe butonul de înregistrare și îl comută între mesaje vocale și mesaje video.\n"
+#~ "- Au fost eliminate Alt+P și Alt+E: folosiți scurtăturile proprii ale Unigram, Ctrl+Shift+Space pentru a reda sau a pune pe pauză playerul audio în Unigram 13.0 și versiunile ulterioare și Ctrl+Shift+W pentru a-l închide în Unigram 11.14.1 și versiunile ulterioare.\n"
+#~ "- Scurtătura pentru atașarea unui fișier este acum Alt+Shift+A, deoarece Unigram 13.0 și versiunile ulterioare folosesc Ctrl+Shift+A pentru a reda mesajul vocal sau melodia anterioară din playerul audio.\n"
+#~ "- Lista „Limba interfeței în Unigram” include acum Portugheză (Brazilia), Portugheză (Portugalia) și Nepaleză, iar o alegere a limbii portugheze salvată anterior se păstrează.\n"
+#~ "- În Unigram 13.0 și versiunile ulterioare, un mesaj al cărui fișier se descarcă sau se încarcă începe din nou cu progresul, de exemplu „5.0 / 50.0 MB”, sau cu un procent pentru fotografii și videoclipurile redate în flux.\n"
+#~ "- Progresul unei descărcări pornite cu tasta Spațiu este anunțat cât timp focusul rămâne pe mesaj, iar intervalul de anunțare a progresului transferului de fișiere se numără acum de la ultimul procent anunțat.\n"
+#~ "- În Unigram 13.3 și versiunile ulterioare, tasta Spațiu pe un mesaj este lăsată în seama Unigram, care redă sau deschide singur conținutul media și deschide linkul unei previzualizări de link; UnigramPlus se ocupă în continuare de tasta Spațiu în albume și în mesajele video rotunde.\n"
+#~ "- Câmpul de editare a mesajului este acum anunțat împreună cu conversația sau subiectul de forum către care va fi trimis mesajul, de exemplu „Mesaj către Alice”; acest lucru poate fi dezactivat în setările UnigramPlus.\n"
+#~ "- Alt+M (meniul de navigare), Alt+Shift+M (setările Unigram), Alt+1 în setări și alte scurtături care caută butoanele Unigram, cum ar fi Ctrl+Shift+R și Alt+Shift+A, funcționează acum și în Unigram 13.3 și versiunile ulterioare.\n"
+#~ "- Au fost actualizate traducerile în poloneză și vietnameză."
+
+#~ msgid ""
+#~ "- Based on Kostya Gladkiy's UnigramPlus 6.0.0. The features this fork added in versions 5.5 to 5.8.7 and their settings are kept; where both fixed the same problem, the code of 6.0.0 is used.\n"
+#~ "- New from 6.0.0: \"Announce on chat list\" in the UnigramPlus settings, which chooses whether muted and pinned chats, Premium and verified accounts and the online status are announced in the chat list; Alt+Up and Alt+Down Arrow announce the chat they switch to; the focus returns to a channel message after its comments are closed; Space opens or downloads a file in lists of files; and the Bosnian translation.\n"
+#~ "- Alt+P (play or pause the audio player), Alt+E (close it) and Alt+End (go to the end of the chat) work again, Alt+O presses the More options button, Ctrl+S saves the file of a message and Ctrl+Shift+C copies a message with its formatting.\n"
+#~ "- Fixed in the code of 6.0.0: Ctrl+R and Ctrl+D are left to Unigram again, as in 5.8.7, since its Ctrl+R started no recording in Unigram 13.3 and its Ctrl+D also canceled a reply or an edit (Escape does that) and, pressed twice, changed the voice message recording notification; Ctrl+Shift+C finds Copy, which Unigram 11.13.2 and later show with a new icon; buttons that show only an icon are named again; and messages are recognized again with \"Chinese (Traditional)\" as the interface language. A chat whose name contains a word that is also a status, such as \"Pinned\", keeps it, and Cancel in the UnigramPlus settings now also undoes changes in \"Announce on chat list\".\n"
+#~ "- In Telegram Desktop the Telegram Desktop add-on is used when it is installed; otherwise Alt+1, Alt+2 and Alt+D move to the chats, the messages and the message field.\n"
+#~ "- The unread count of a chat folder is always announced and the call buttons announce their own state, so the two settings for them are gone. Alt+2 no longer presses Unigram's Go to bottom button first, and in Unigram 13.0 to 13.2 Space no longer plays voice messages, which Unigram 13.3 plays itself.\n"
+#~ "- Updated translations."
+#~ msgstr ""
+#~ "- Bazată pe UnigramPlus 6.0.0 de Kostya Gladkiy. Funcțiile adăugate de această versiune derivată în versiunile 5.5 – 5.8.7 și setările lor se păstrează; acolo unde ambele au rezolvat aceeași problemă, se folosește codul versiunii 6.0.0.\n"
+#~ "- Nou din 6.0.0: \"Anunță în lista chat-urilor\" în setările UnigramPlus, care alege dacă lista de conversații anunță conversațiile fără sunet și fixate, conturile Premium și verificate și starea online; Alt+săgeată sus și Alt+săgeată jos anunță conversația la care trec; focalizarea revine la mesajul unui canal după închiderea comentariilor lui; Spațiu deschide sau descarcă un fișier în listele de fișiere; și traducerea în bosniacă.\n"
+#~ "- Alt+P (redare sau pauză în playerul audio), Alt+E (închiderea lui) și Alt+End (salt la sfârșitul conversației) funcționează din nou, Alt+O apasă butonul Mai multe opțiuni, Ctrl+S salvează fișierul unui mesaj, iar Ctrl+Shift+C copiază un mesaj cu formatarea lui.\n"
+#~ "- Corectat în codul versiunii 6.0.0: Ctrl+R și Ctrl+D sunt lăsate din nou pe seama Unigram, ca în 5.8.7, deoarece Ctrl+R al ei nu pornea nicio înregistrare în Unigram 13.3, iar Ctrl+D al ei anula și un răspuns sau o editare (lucru pe care îl face Escape) și, apăsat de două ori, comuta notificarea de înregistrare a mesajelor vocale; Ctrl+Shift+C găsește Copiază, pe care Unigram 11.13.2 și versiunile ulterioare îl afișează cu o pictogramă nouă; butoanele care afișează doar o pictogramă au din nou nume; iar mesajele sunt recunoscute din nou cu \"Chineză tradițională\" ca limbă a interfeței. O conversație al cărei nume conține un cuvânt care este și o stare, precum \"Fixat\", îl păstrează, iar Anulare din setările UnigramPlus anulează acum și modificările din \"Anunță în lista chat-urilor\".\n"
+#~ "- În Telegram Desktop se folosește suplimentul Telegram Desktop când este instalat; altfel Alt+1, Alt+2 și Alt+D duc la conversații, la mesaje și la câmpul mesajului.\n"
+#~ "- Numărul de necitite al unui dosar de conversații este anunțat întotdeauna, iar butoanele apelului își anunță singure starea, așa că cele două setări pentru ele au dispărut. Alt+2 nu mai apasă întâi butonul Mergi jos al Unigram, iar în Unigram 13.0 – 13.2 Spațiu nu mai redă mesajele vocale, pe care Unigram 13.3 le redă singur.\n"
+#~ "- Traduceri actualizate."

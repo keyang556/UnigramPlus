@@ -1,9 +1,8 @@
-#
 msgid ""
 msgstr ""
-"Project-Id-Version: UnigramPlus 6.0.0\n"
+"Project-Id-Version: UnigramPlus 6.1.6beta2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 14:37+0000\n"
+"POT-Creation-Date: 2026-01-22 13:37+0100\n"
 "PO-Revision-Date: 2026-01-22 13:42+0100\n"
 "Last-Translator: Tarik Hadžirović <tarik.hadzirovic.official@gmail.com>\n"
 "Language-Team: Tarik Hadžirović <tarik.hadzirovic.official@gmail.com>\n"
@@ -11,236 +10,242 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
 "X-Generator: Poedit 3.7\n"
 "X-Poedit-Basepath: ../../..\n"
+"X-Poedit-SourceCharset: UTF-8\n"
 "X-Poedit-KeywordsList: Translators:;Translators:\n"
 "X-Poedit-SearchPath-0: appModules\n"
 "X-Poedit-SearchPath-1: GlobalPlugins\n"
-"X-Poedit-SourceCharset: UTF-8\n"
 
-#: appModules/telegramDesctop.py:29
-msgid "Go to chats"
-msgstr "Idi na razgovore"
-
-#: appModules/telegramDesctop.py:43
-msgid "Go to messages"
-msgstr "Idi na poruke"
-
-#: appModules/telegramDesctop.py:58
-msgid "Go to message input field"
-msgstr "Idi na polje za unos poruke"
-
-#: appModules/cnf.py:12
+#: appModules\cnf.py:12
 msgid "Arabic"
 msgstr "arapski"
 
-#: appModules/cnf.py:13
+#: appModules\cnf.py:13
 msgid "Belarus"
 msgstr "bjeloruski"
 
-#: appModules/cnf.py:14
+#: appModules\cnf.py:14
 msgid "Czech"
 msgstr "češki"
 
-#: appModules/cnf.py:15
+#: appModules\cnf.py:15
 msgid "English"
 msgstr "engleski"
 
-#: appModules/cnf.py:16
+#: appModules\cnf.py:16
 msgid "French"
 msgstr "francuski"
 
-#: appModules/cnf.py:17
+#: appModules\cnf.py:17
 msgid "Finnish"
 msgstr "finski"
 
-#: appModules/cnf.py:18
+#: appModules\cnf.py:18
 msgid "Slovak"
 msgstr "slovački"
 
-#: appModules/cnf.py:19
+#: appModules\cnf.py:19
 msgid "Norwegian"
 msgstr "norveški"
 
-#: appModules/cnf.py:20
+#: appModules\cnf.py:20
 msgid "German"
 msgstr "njemački"
 
-#: appModules/cnf.py:21
+#: appModules\cnf.py:21
 msgid "Italian"
 msgstr "italijanski"
 
-#: appModules/cnf.py:22
+#: appModules\cnf.py:22
 msgid "Persian"
 msgstr "perzijski"
 
-#: appModules/cnf.py:23
+#: appModules\cnf.py:23
 msgid "Polish"
 msgstr "poljski"
 
-#: appModules/cnf.py:24
+#: appModules\cnf.py:24
 msgid "Portuguese"
 msgstr "portugalski"
 
-#: appModules/cnf.py:25
+#: appModules\cnf.py:25
 msgid "Russian"
 msgstr "ruski"
 
-#: appModules/cnf.py:26
+#: appModules\cnf.py:26
 msgid "Spanish"
 msgstr "španski"
 
-#: appModules/cnf.py:27
+#: appModules\cnf.py:27
 msgid "Turkish"
 msgstr "turski"
 
-#: appModules/cnf.py:28
+#: appModules\cnf.py:28
 msgid "Ukrainian"
 msgstr "ukrajinski"
 
-#: appModules/cnf.py:29
+#: appModules\cnf.py:29
 msgid "Croatian"
 msgstr "hrvatski"
 
-#: appModules/cnf.py:30
+#: appModules\cnf.py:30
 msgid "Serbian"
 msgstr "srpski"
 
-#: appModules/cnf.py:31
+#: appModules\cnf.py:31
 msgid "Chinese (Traditional)"
 msgstr "kineski (tradicionalni)"
 
-#: appModules/cnf.py:32
+#: appModules\cnf.py:32
 msgid "Romanian"
 msgstr "rumunski"
 
-#: appModules/data.py:51
+#: appModules\data.py:45
 msgid "Back"
 msgstr "Natrag"
 
-#: appModules/data.py:52
+#: appModules\data.py:46
 msgid "Menu"
 msgstr "Izbornik"
 
-#: appModules/data.py:53
+#: appModules\data.py:47
 msgid "Attach"
 msgstr "Priloži"
 
-#: appModules/data.py:54
+#: appModules\data.py:48
 msgid "Edit"
 msgstr "Uredi"
 
-#: appModules/data.py:55 appModules/unigram.py:534 appModules/unigram.py:547
+#. TRANSLATORS: Label for photo media type
+#: appModules\data.py:49 appModules\unigram.py:147
 msgid "Photo"
 msgstr "Fotografija"
 
-#: appModules/data.py:56 appModules/unigram.py:2415
+#. TRANSLATORS: Label for image media type
+#: appModules\data.py:50 appModules\unigram.py:1531
 msgid "Image"
 msgstr "Slika"
 
-#: appModules/data.py:57
+#: appModules\data.py:51
 msgid "Invite link"
 msgstr "Veza pozivnice"
 
-#: appModules/data.py:58
+#: appModules\data.py:52
 msgid "Choose time"
 msgstr "Odaberite vrijeme"
 
-#: appModules/data.py:59
+#: appModules\data.py:53
 msgid "Title field"
 msgstr "Naslov"
 
-#: appModules/data.py:63
+#: appModules\data.py:57
 msgid "Go to next reaction"
 msgstr "Idi na sljedeću reakciju"
 
-#: appModules/data.py:64
+#: appModules\data.py:58
 msgid "Insert emojis"
 msgstr "Umetni emotikon"
 
-#: appModules/data.py:65
+#: appModules\data.py:59
 msgid "Done"
 msgstr "Gotovo"
 
-#: appModules/data.py:66
+#: appModules\data.py:60
 msgid "Next"
 msgstr "Dalje"
 
-#: appModules/data.py:67
+#: appModules\data.py:61
 msgid "Merge files"
 msgstr "Spoji datoteke"
 
-#: appModules/data.py:68
+#: appModules\data.py:62
 msgid "Search"
 msgstr "Traži"
 
-#: appModules/data.py:69
+#: appModules\data.py:63
 msgid "Delete"
 msgstr "Izbriši"
 
-#: appModules/data.py:70
+#: appModules\data.py:64
 msgid "Close"
 msgstr "Zatvori"
 
-#: appModules/data.py:71 appModules/unigram.py:2115
+#: appModules\data.py:65 appModules\unigram.py:1225
 msgid "Muted"
 msgstr "Utišano"
 
-#: appModules/data.py:144
+#. TRANSLATORS: Label for online status in chat list
+#: appModules\data.py:92
 msgid "online"
 msgstr "na mreži"
 
-#: appModules/unigram.py:425 appModules/unigram.py:1737
+#. TRANSLATORS: Status message when camera is turned on
+#: appModules\unigram.py:43 appModules\unigram.py:844
 msgid "Camera on"
 msgstr "Kamera je uključena"
 
-#: appModules/unigram.py:425 appModules/unigram.py:1740
+#. TRANSLATORS: Status message when camera is turned off
+#: appModules\unigram.py:43 appModules\unigram.py:847
 msgid "Camera off"
 msgstr "Kamera je isključena"
 
-#: appModules/unigram.py:444
+#. TRANSLATORS: Input help message for announcing the original message that was replied to
+#: appModules\unigram.py:62
 msgid "Announce the original message, the message that was replied to"
 msgstr "Izgovara originalnu poruku, onu na koju se odgovara"
 
-#: appModules/unigram.py:459
+#. TRANSLATORS: Input help message for showing message text in a popup window
+#: appModules\unigram.py:77
 msgid "Show message text in popup window"
 msgstr "Prikazuje tekst poruke u prozoru"
 
-#: appModules/unigram.py:466 appModules/unigram.py:1768
+#. TRANSLATORS: Message spoken when a message doesn't contain text
+#. TRANSLATORS: Message spoken when message doesn't contain text
+#: appModules\unigram.py:85 appModules\unigram.py:880
 msgid "This message does not contain text"
 msgstr "Ova poruka nema tekst"
 
-#: appModules/unigram.py:469
+#. TRANSLATORS: Title for popup window showing message text
+#: appModules\unigram.py:94
 msgid "message text"
 msgstr "tekst poruke"
 
-#: appModules/unigram.py:473
+#. TRANSLATORS: Input help message for opening comments
+#: appModules\unigram.py:98
 msgid "Open comments"
 msgstr "Otvara komentare"
 
-#: appModules/unigram.py:487
+#. TRANSLATORS: Message spoken when button to open comments is not found
+#: appModules\unigram.py:112
 msgid "Button to open comments not found"
 msgstr "Dugme za otvaranje komentara nije pronađeno"
 
-#: appModules/unigram.py:491
+#. TRANSLATORS: Input help message for editing a message
+#: appModules\unigram.py:116
 msgid "Edit message"
 msgstr "Uređuje poruku"
 
-#: appModules/unigram.py:503
+#. TRANSLATORS: Input help message for replying to a message
+#: appModules\unigram.py:124
 msgid "Reply to message"
 msgstr "Odgovara na poruku"
 
-#: appModules/unigram.py:536 appModules/unigram.py:547
-#: appModules/unigram.py:1922
+#. TRANSLATORS: Label for video media type
+#. TRANSLATORS: Status message for video recording
+#: appModules\unigram.py:150 appModules\unigram.py:1041
 msgid "Video"
 msgstr "Video"
 
-#: appModules/unigram.py:549
+#. TRANSLATORS: Generic label for media without specific type
+#: appModules\unigram.py:153
 msgid "Media"
 msgstr "Medija"
 
-#: appModules/unigram.py:569
+#. TRANSLATORS: Input help message for announcing message time and reactions
+#: appModules\unigram.py:159
 msgid ""
 "Announces the time a message was sent or received, as well as a list of "
 "reactions. Double-clicking toggles the announcement mode for this "
@@ -250,146 +255,179 @@ msgstr ""
 "ih ima. Ako se pritisne dvaput, uključuje i isključuje izgovaranje ovih "
 "informacija."
 
-#: appModules/unigram.py:579
+#. TRANSLATORS: Message spoken when announcement of message time and reactions is enabled
+#: appModules\unigram.py:169
 msgid "Announcement of message time and reactions is enabled."
 msgstr "Najavljivanje vremena i reakcija je uključeno."
 
-#: appModules/unigram.py:582
+#. TRANSLATORS: Message spoken when announcement of message time and reactions is disabled
+#: appModules\unigram.py:172
 msgid "Announcement of message time and reactions is disabled."
 msgstr "Najavljivanje vremena i reakcija je isključeno."
 
-#: appModules/unigram.py:1100
+#. TRANSLATORS: Input help message for changing voice message playback speed
+#: appModules\unigram.py:467
 msgid "Increase/decrease the playback speed of voice messages"
 msgstr "Povećava/smanjuje brzinu glasovne poruke"
 
-#: appModules/unigram.py:1112 appModules/unigram.py:1149
-#: appModules/unigram.py:1164 appModules/unigram.py:3078
+#. TRANSLATORS: Message spoken when nothing is playing
+#: appModules\unigram.py:478 appModules\unigram.py:501
+#: appModules\unigram.py:516 appModules\unigram.py:2028
 msgid "Nothing is playing right now"
 msgstr "Ništa se ne reprodukuje"
 
-#: appModules/unigram.py:1136
+#. TRANSLATORS: Input help message for closing audio player
+#: appModules\unigram.py:487
 msgid "Close audio player"
 msgstr "Zatvara reproduktor zvuka"
 
-#: appModules/unigram.py:1146
+#. TRANSLATORS: Message spoken when audio player is closed
+#: appModules\unigram.py:498
 msgid "The audio player has been closed"
 msgstr "Reproduktor zvuka je zatvoren"
 
-#: appModules/unigram.py:1153
+#. TRANSLATORS: Input help message for pausing voice messages
+#: appModules\unigram.py:505
 msgid "Play/pause the voice message currently playing"
 msgstr "Pauzira ili nastavlja reprodukciju glasovne poruke"
 
-#: appModules/unigram.py:1333
+#. TRANSLATORS: Input help message for moving focus to chat list
+#: appModules\unigram.py:538
 msgid "Move focus to chat list"
 msgstr "Premješta fokus na popis razgovora"
 
-#: appModules/unigram.py:1352
+#. TRANSLATORS: Message spoken when chat list is not found
+#: appModules\unigram.py:557
 msgid "Chat list not found"
 msgstr "Popis razgovora nije pronađen"
 
-#: appModules/unigram.py:1362
+#. TRANSLATORS: Message spoken when chat list is empty
+#: appModules\unigram.py:567
 msgid "Chat list is empty"
 msgstr "Popis razgovora je prazan"
 
-#: appModules/unigram.py:1366
+#. TRANSLATORS: Input help message for moving focus to last message
+#: appModules\unigram.py:571
 msgid "Move focus to the last message in an open chat"
 msgstr "Premješta fokus na posljednju poruku u otvorenom razgovoru"
 
-#: appModules/unigram.py:1382 appModules/unigram.py:1551
-#: appModules/unigram.py:2187 appModules/unigram.py:2201
+#. TRANSLATORS: Message spoken when chat is empty
+#: appModules\unigram.py:587 appModules\unigram.py:725
+#: appModules\unigram.py:1306 appModules\unigram.py:1320
 msgid "This chat is empty"
 msgstr "Ovaj razgovor je prazan"
 
-#: appModules/unigram.py:1397 appModules/unigram.py:1535
-#: appModules/unigram.py:1548 appModules/unigram.py:1885
-#: appModules/unigram.py:2182
+#. TRANSLATORS: Message spoken when no open chat is found
+#: appModules\unigram.py:602 appModules\unigram.py:709
+#: appModules\unigram.py:722 appModules\unigram.py:1004
+#: appModules\unigram.py:1301
 msgid "No open chat"
 msgstr "Nema otvorenog razgovora"
 
-#: appModules/unigram.py:1401
+#. TRANSLATORS: Input help message for moving focus to chat folders list
+#: appModules\unigram.py:606
 msgid "Move focus to list of chat folders"
 msgstr "Premješta fokus na popis mapa razgovora"
 
-#: appModules/unigram.py:1413 appModules/unigram.py:1423
-#: appModules/unigram.py:1426
+#. TRANSLATORS: Message spoken when chat folder list is not found
+#: appModules\unigram.py:616 appModules\unigram.py:626
+#: appModules\unigram.py:629
 msgid "Chat folder list not found"
 msgstr "Popis mapa razgovora nije pronađen"
 
-#: appModules/unigram.py:1464
+#. TRANSLATORS: Input help message for moving focus to threads list
+#: appModules\unigram.py:639
 msgid "Move focus to the list of group threads"
 msgstr "Premješta fokus na popis tema grupe"
 
-#: appModules/unigram.py:1472
+#. TRANSLATORS: Message spoken when no list with threads is found
+#: appModules\unigram.py:647
 msgid "No list with threads was found"
 msgstr "Popis tema grupe nije pronađen"
 
-#: appModules/unigram.py:1495
+#. TRANSLATORS: Input help message for moving focus to open profile
+#: appModules\unigram.py:669
 msgid "Move focus to open profile"
 msgstr "Premješta fokus na otvoreni profil"
 
-#: appModules/unigram.py:1503
+#. TRANSLATORS: Message spoken when there is no open profile
+#: appModules\unigram.py:677
 msgid "There is no open profile"
 msgstr "Nema otvorenog profila"
 
-#: appModules/unigram.py:1507
+#. TRANSLATORS: Input help message for announcing profile name and status
+#: appModules\unigram.py:681
 msgid "Announce the name and status of an open chat"
 msgstr "Izgovara naziv i status otvorenog razgovora"
 
-#: appModules/unigram.py:1514
+#. TRANSLATORS: Message spoken when chat activity tracking is enabled
+#: appModules\unigram.py:688
 msgid "Chat activity tracking is enabled"
 msgstr "Praćenje aktivnosti razgovora je uključeno"
 
-#: appModules/unigram.py:1517
+#. TRANSLATORS: Message spoken when chat activity tracking is disabled
+#: appModules\unigram.py:691
 msgid "Chat activity tracking is disabled"
 msgstr "Praćenje aktivnosti razgovora je isključeno"
 
-#: appModules/unigram.py:1539
+#. TRANSLATORS: Input help message for moving focus to unread messages label
+#: appModules\unigram.py:713
 msgid "Move focus to 'unread messages' label"
 msgstr "Premješta fokus na oznaku nepročitanih poruka"
 
-#: appModules/unigram.py:1563
+#. TRANSLATORS: Message spoken when there are no unread messages in chat
+#: appModules\unigram.py:736
 msgid "There are no unread messages in this chat"
 msgstr "Nema nepročitanih poruka u ovom razgovoru"
 
-#: appModules/unigram.py:1567
+#. TRANSLATORS: Input help message for making calls
+#: appModules\unigram.py:740
 msgid "Call if it's a contact, or enter a voice chat if it's a group"
 msgstr ""
 "Upućuje poziv ako je kontakt, ili se pridružuje glasovnom razgovoru ako je "
 "grupa"
 
-#: appModules/unigram.py:1576
+#. TRANSLATORS: Message spoken when call is unavailable
+#: appModules\unigram.py:749
 msgid "Call unavailable"
 msgstr "Poziv nije dostupan"
 
-#: appModules/unigram.py:1580
+#. TRANSLATORS: Input help message for making video calls
+#: appModules\unigram.py:753
 msgid "Press the video call button"
 msgstr "Upućuje videopoziv"
 
-#: appModules/unigram.py:1588
+#. TRANSLATORS: Message spoken when video call is not available
+#: appModules\unigram.py:761
 msgid "Video call not available"
 msgstr "Videopoziv nije dostupan"
 
-#: appModules/unigram.py:1592
+#. TRANSLATORS: Input help message for opening instant view
+#: appModules\unigram.py:765
 msgid "Press \"Instant view\" button, if it is included in the current message"
 msgstr "Pritišće dugme za trenutni prikaz"
 
-#: appModules/unigram.py:1607 appModules/unigram.py:1710
-#: appModules/unigram.py:1744 appModules/unigram.py:1801
-#: appModules/unigram.py:1838 appModules/unigram.py:1850
-#: appModules/unigram.py:3182 appModules/unigram.py:3298
-#: appModules/unigram.py:3315 appModules/unigram.py:3331
+#. TRANSLATORS: Message spoken when button is not found
+#: appModules\unigram.py:780 appModules\unigram.py:921
+#: appModules\unigram.py:958 appModules\unigram.py:970
+#: appModules\unigram.py:2125 appModules\unigram.py:2173
+#: appModules\unigram.py:2187 appModules\unigram.py:2203
+#: appModules\unigram.py:2219
 msgid "Button not found"
 msgstr "Dugme nije pronađeno"
 
-#: appModules/unigram.py:1685
+#. TRANSLATORS: Input help message for muting/unmuting microphone
+#: appModules\unigram.py:793
 msgid "Press \"Mute/unmute microphone\" button"
 msgstr "Uključuje i isključuje mikrofon"
 
-#: appModules/unigram.py:1714
+#. TRANSLATORS: Input help message for enabling/disabling camera
+#: appModules\unigram.py:822
 msgid "Press \"Enable/disable camera\" button"
 msgstr "Uključuje i isključuje kameru"
 
-#: appModules/unigram.py:1749
+#. TRANSLATORS: Input help message for copying messages or links
+#: appModules\unigram.py:858
 msgid ""
 "Copy the message if it contains text. If the focus is on a link, the link "
 "will be copied"
@@ -397,327 +435,399 @@ msgstr ""
 "Kopira poruku, ako sadrži tekst. Ako je fokus na poveznici, ona će biti "
 "kopirana"
 
-#: appModules/unigram.py:1760
+#. TRANSLATORS: Message spoken when link is copied
+#: appModules\unigram.py:869
 msgid "Link copied"
 msgstr "Poveznica je kopirana"
 
-#: appModules/unigram.py:1774
+#. TRANSLATORS: Message spoken when message is copied
+#: appModules\unigram.py:894
 msgid "Message copied"
 msgstr "Poruka je kopirana"
 
-#: appModules/unigram.py:1783
+#. TRANSLATORS: Input help message for copying messages with formatting
+#: appModules\unigram.py:903
 msgid "Copy messages with formatting preserved"
 msgstr "Kopira poruku s očuvanim oblikovanjem"
 
-#: appModules/unigram.py:1792
-msgid "Press \"More Options\" button in an open chat, voice chat, or call window"
+#. TRANSLATORS: Input help message for opening more options
+#: appModules\unigram.py:912
+msgid ""
+"Press \"More Options\" button in an open chat, voice chat, or call window"
 msgstr "Pritišće dugme \"Više opcija\" u otvorenom razgovoru"
 
-#: appModules/unigram.py:1805
+#. TRANSLATORS: Input help message for moving focus to message input field
+#: appModules\unigram.py:925
 msgid ""
-"Move the focus to the edit field. If the focus is already in the edit field,"
-" then after pressing the hotkey, it will move to where it was before"
+"Move the focus to the edit field. If the focus is already in the edit field, "
+"then after pressing the hotkey, it will move to where it was before"
 msgstr ""
 "Premješta fokus na polje za unos poruke. Ako je fokus već tamo, premjestit "
 "će se gdje je bio ranije"
 
-#: appModules/unigram.py:1826
+#. TRANSLATORS: Message spoken when message input field is not found
+#: appModules\unigram.py:946
 msgid "Message input field not found"
 msgstr "Polje za unos poruke nije pronađeno"
 
-#: appModules/unigram.py:1830
+#. TRANSLATORS: Input help message for attaching files
+#: appModules\unigram.py:950
 msgid "Press \"Attach file\" button"
 msgstr "Pritišće dugme \"Priloži\""
 
-#: appModules/unigram.py:1842
+#. TRANSLATORS: Input help message for starting new conversation
+#: appModules\unigram.py:962
 msgid "Press \"New conversation\" button"
 msgstr "Pritišće dugme za novi razgovor"
 
-#: appModules/unigram.py:1854
+#. TRANSLATORS: Input help message for opening navigation menu
+#: appModules\unigram.py:974
 msgid "Open navigation menu"
 msgstr "Otvara navigacijski izbornik"
 
-#: appModules/unigram.py:1865
+#. TRANSLATORS: Message spoken when navigation menu is not available
+#: appModules\unigram.py:984
 msgid "Navigation menu not available"
 msgstr "Navigacijski izbornik nije dostupan"
 
-#: appModules/unigram.py:1869
+#. TRANSLATORS: Input help message for opening current chat profile
+#: appModules\unigram.py:988
 msgid "Open current chat profile"
 msgstr "Otvara profil trenutnog razgovora"
 
-#: appModules/unigram.py:1904
+#. TRANSLATORS: Message spoken when voice message recording is not available
+#: appModules\unigram.py:1023
 msgid ""
-"Recording a voice message will not be available until the edit field is "
-"empty"
+"Recording a voice message will not be available until the edit field is empty"
 msgstr ""
 "Snimanje glasovne poruke neće biti moguće dok polje za unos poruke nije "
 "prazno"
 
-#: appModules/unigram.py:1913
+#. TRANSLATORS: Message spoken when voice message recording is sent
+#: appModules\unigram.py:1032
 msgid "Record sent"
 msgstr "Poruka je poslana"
 
-#: appModules/unigram.py:1925
+#. TRANSLATORS: Status message for audio recording
+#: appModules\unigram.py:1044
 msgid "Audio"
 msgstr "Zvuk"
 
-#: appModules/unigram.py:1941
+#. TRANSLATORS: Message spoken when voice recording notifications are set to text
+#: appModules\unigram.py:1060
 msgid "Voice recording notifications set to text"
 msgstr "Način snimanja glasovnih poruka je postavljen na tekstualnu poruku"
 
-#: appModules/unigram.py:1945
+#. TRANSLATORS: Message spoken when voice recording notifications are set to sounds
+#: appModules\unigram.py:1064
 msgid "Voice recording notifications set to sounds"
 msgstr "Način snimanja glasovnih poruka je postavljen na zvučnu obavijest"
 
-#: appModules/unigram.py:1949
+#. TRANSLATORS: Message spoken when voice message recording has standard behavior
+#: appModules\unigram.py:1068
 msgid "Recording voice messages has standard behavior"
 msgstr "Način snimanja glasovnih poruka je postavljen na zadano ponašanje"
 
-#: appModules/unigram.py:1961
+#. TRANSLATORS: Message spoken when reply is canceled
+#: appModules\unigram.py:1080
 msgid "Reply canceled"
 msgstr "Odgovaranje je otkazano"
 
-#: appModules/unigram.py:1964
+#. TRANSLATORS: Message spoken when edit is canceled
+#: appModules\unigram.py:1083
 msgid "Edit canceled"
 msgstr "Uređivanje je otkazano"
 
-#: appModules/unigram.py:2008
+#. TRANSLATORS: Message spoken when recording is canceled
+#: appModules\unigram.py:1088
+msgid "Recording canceled"
+msgstr "Snimanje je otkazano"
+
+#. TRANSLATORS: Label for answer options in surveys
+#: appModules\unigram.py:1113
 msgid "Answer options"
 msgstr "Opcije odgovaranja"
 
-#: appModules/unigram.py:2031
+#. TRANSLATORS: Label for sender when message is sent by user
+#: appModules\unigram.py:1145
 msgid "You"
 msgstr "Vi"
 
-#: appModules/unigram.py:2070
+#. TRANSLATORS: Label for selected message
+#: appModules\unigram.py:1180
 msgid "Selected"
 msgstr "Odabrano"
 
-#: appModules/unigram.py:2099 GlobalPlugins/UnigramPlus/__init__.py:324
+#: appModules\unigram.py:1209 GlobalPlugins\UnigramPlus\__init__.py:234
 msgid "Premium account"
 msgstr "Premium račun"
 
-#: appModules/unigram.py:2107 GlobalPlugins/UnigramPlus/__init__.py:325
+#: appModules\unigram.py:1217 GlobalPlugins\UnigramPlus\__init__.py:235
 msgid "Verified account"
 msgstr "Potvrđen račun"
 
-#: appModules/unigram.py:2126 appModules/unigram.py:2135
-#: appModules/unigram.py:2137 appModules/unigram.py:2140
+#: appModules\unigram.py:1245 appModules\unigram.py:1254
+#: appModules\unigram.py:1256 appModules\unigram.py:1259
 msgid "Pinned"
 msgstr "Prikvačeno"
 
-#: appModules/unigram.py:2162
+#. TRANSLATORS: Input help message for toggling progress bar announcements
+#: appModules\unigram.py:1281
 msgid "Toggle progress bar announcements"
 msgstr "Uključuje i isključuje najavljivanje vrijednosti traka napretka"
 
-#: appModules/unigram.py:2169 GlobalPlugins/UnigramPlus/__init__.py:279
+#. TRANSLATORS: Message spoken when all progress bars are announced
+#: appModules\unigram.py:1288 GlobalPlugins\UnigramPlus\__init__.py:199
 msgid "Announce all progress bars"
 msgstr "Najavljuj sve trake napretka"
 
-#: appModules/unigram.py:2173 GlobalPlugins/UnigramPlus/__init__.py:280
+#. TRANSLATORS: Message spoken when no progress bars are announced
+#: appModules\unigram.py:1292 GlobalPlugins\UnigramPlus\__init__.py:200
 msgid "Do not announce any progress bars"
 msgstr "Ne najavljuj trake napretka"
 
-#: appModules/unigram.py:2328
+#. TRANSLATORS: Button label for repeat in scheduled messages dialog
+#: appModules\unigram.py:1442
 msgid "Repeat"
 msgstr "Ponovi"
 
-#: appModules/unigram.py:2425
+#. TRANSLATORS: Label for editing mode in message input field
+#: appModules\unigram.py:1544
 msgid "Editing"
 msgstr "Uređivanje"
 
-#: appModules/unigram.py:2428
+#. TRANSLATORS: Label for reply mode in message input field
+#: appModules\unigram.py:1547
 msgid "Reply"
 msgstr "Odgovor"
 
-#: appModules/unigram.py:2439
+#. TRANSLATORS: Label for duration of media file
+#: appModules\unigram.py:1558
 msgid "Duration"
 msgstr "Trajanje"
 
-#: appModules/unigram.py:2442
+#. TRANSLATORS: Label for size of media file
+#: appModules\unigram.py:1561
 msgid "Size"
 msgstr "Veličina"
 
-#: appModules/unigram.py:2456
+#. TRANSLATORS: Button label for enabling video
+#: appModules\unigram.py:1575
 msgid "Enable video"
 msgstr "Uključi kameru"
 
-#: appModules/unigram.py:2459
+#. TRANSLATORS: Button label for disabling video
+#: appModules\unigram.py:1578
 msgid "Disable video"
 msgstr "Isključi kameru"
 
-#: appModules/unigram.py:2681
+#. TRANSLATORS: Input help message for deleting messages or chats
+#: appModules\unigram.py:1741
 msgid "Delete a message or chat"
 msgstr "Briše poruku ili razgovor"
 
-#: appModules/unigram.py:2689
+#. TRANSLATORS: Input help message for deleting messages from both sides
+#: appModules\unigram.py:1749
 msgid "Delete message or chat from both sides"
 msgstr "Briše poruku ili razgovor za obje strane"
 
-#: appModules/unigram.py:2698
+#. TRANSLATORS: Input help message for switching to selection mode
+#: appModules\unigram.py:1757
 msgid "Switch to selection mode"
 msgstr "Prebacuje na način odabira"
 
-#: appModules/unigram.py:2711
+#. TRANSLATORS: Input help message for forwarding messages
+#: appModules\unigram.py:1765
 msgid "Forward message"
 msgstr "Prosljeđuje poruku"
 
-#: appModules/unigram.py:2719
+#. TRANSLATORS: Input help message for marking chats as read
+#: appModules\unigram.py:1773
 msgid "Mark a chat as read"
 msgstr "Označava razgovor kao pročitan"
 
-#: appModules/unigram.py:2727
+#. TRANSLATORS: Input help message for saving files
+#: appModules\unigram.py:1781
 msgid "Saves file"
 msgstr "Sprema datoteku"
 
-#: appModules/unigram.py:2830
+#. TRANSLATORS: Input help message for pinning messages or chats
+#: appModules\unigram.py:1886
 msgid "Pin a message or chat"
 msgstr "Prikvačuje poruku ili razgovor"
 
-#: appModules/unigram.py:2947
+#. TRANSLATORS: Message spoken when message is deleted on both sides
+#: appModules\unigram.py:1927
 msgid "Message deleted on both sides"
 msgstr "Poruka je izbrisana za obje strane"
 
-#: appModules/unigram.py:2950
+#. TRANSLATORS: Message spoken when message is deleted
+#: appModules\unigram.py:1930
 msgid "Message deleted"
 msgstr "Poruka je izbrisana"
 
-#: appModules/unigram.py:2955
+#. TRANSLATORS: Message spoken when user leaves a group
+#: appModules\unigram.py:1935
 msgid "You left the group"
 msgstr "Napustili ste grupu"
 
-#: appModules/unigram.py:2958
+#. TRANSLATORS: Message spoken when user leaves a channel
+#: appModules\unigram.py:1938
 msgid "You left the channel"
 msgstr "Napustili ste kanal"
 
-#: appModules/unigram.py:2961
+#. TRANSLATORS: Message spoken when bot is removed and blocked
+#: appModules\unigram.py:1941
 msgid "Bot removed and blocked"
 msgstr "Bot je uklonjen i blokiran"
 
-#: appModules/unigram.py:2964
+#. TRANSLATORS: Message spoken when bot is removed
+#: appModules\unigram.py:1944
 msgid "Bot removed"
 msgstr "Bot je uklonjen"
 
-#: appModules/unigram.py:2967
+#. TRANSLATORS: Message spoken when chat is deleted on both sides
+#: appModules\unigram.py:1947
 msgid "Chat deleted on both sides"
 msgstr "Razgovor je izbrisan za obje strane"
 
-#: appModules/unigram.py:2970
+#. TRANSLATORS: Message spoken when chat is deleted
+#: appModules\unigram.py:1950
 msgid "Chat deleted"
 msgstr "Razgovor je izbrisan"
 
-#: appModules/unigram.py:3020
+#. TRANSLATORS: Input help message for copying broadcast data
+#: appModules\unigram.py:1984
 msgid "Copy data for broadcasting to the clipboard"
 msgstr "Kopira informacije o emitovanju u međuspremnik"
 
-#: appModules/unigram.py:3027 appModules/unigram.py:3032
-#: appModules/unigram.py:3038
+#. TRANSLATORS: Message spoken when broadcast window is not found
+#: appModules\unigram.py:1991 appModules\unigram.py:1996
 msgid "Broadcast window not found"
 msgstr "Prozor emitovanja nije pronađen"
 
-#: appModules/unigram.py:3043
+#. TRANSLATORS: Message template for copying URL and key to clipboard
+#: appModules\unigram.py:2003
 msgid "%url and %key copied to clipboard"
 msgstr "%url i %key su kopirani u međuspremnik"
 
-#: appModules/unigram.py:3087
+#. TRANSLATORS: Input help message for fast forwarding voice messages
+#: appModules\unigram.py:2042
 msgid "Fast forward a voice message"
 msgstr "Premotava glasovnu poruku unaprijed"
 
-#: appModules/unigram.py:3095
+#. TRANSLATORS: Input help message for rewinding voice messages
+#: appModules\unigram.py:2050
 msgid "Rewind voice message"
 msgstr "Premotava glasovnu poruku unatrag"
 
-#: appModules/unigram.py:3103
+#. TRANSLATORS: Input help message for rewinding voice messages
+#: appModules\unigram.py:2058
 msgid "Rewinds voice message"
 msgstr "Premotava glasovnu poruku unatrag"
 
-#: appModules/unigram.py:3111
+#. TRANSLATORS: Input help message for fast forwarding voice messages
+#: appModules\unigram.py:2066
 msgid "Fast forwards voice message"
 msgstr "Premotava glasovnu poruku unaprijed"
 
-#: appModules/unigram.py:3124
+#. TRANSLATORS: Label for correct answer in surveys
+#: appModules\unigram.py:2079 appModules\unigram.py:2080
 msgid "Right answer"
 msgstr "Tačan odgovor"
 
-#: appModules/unigram.py:3160
+#. TRANSLATORS: Input help message for converting voice messages to text
+#: appModules\unigram.py:2103
 msgid "Convert voice message to text"
 msgstr "Pretvara glasovnu poruku u tekst"
 
-#: appModules/unigram.py:3170
+#. TRANSLATORS: Message spoken when voice message is already converted to text
+#: appModules\unigram.py:2113
 msgid "This voice message is already converted to text"
 msgstr "Ova glasovna poruka je već pretvorena u tekst"
 
-#: appModules/unigram.py:3173
+#. TRANSLATORS: Message spoken when voice message conversion is in process
+#: appModules\unigram.py:2116
 msgid "Converting this voice message is already in process"
 msgstr "Pretvaranje ove glasovne poruke je već u toku"
 
-#: appModules/unigram.py:3187
+#. TRANSLATORS: Input help message for toggling automatic message reading
+#: appModules\unigram.py:2130
 msgid "Enable automatic reading of new messages in the current chat"
 msgstr "Uključuje i isključuje automatsko čitanje dolaznih poruka"
 
-#: appModules/unigram.py:3193
+#. TRANSLATORS: Message spoken when automatic reading of messages is enabled
+#: appModules\unigram.py:2136
 msgid "Automatic reading of messages is enabled"
 msgstr "Automatsko čitanje dolaznih poruka je uključeno"
 
-#: appModules/unigram.py:3196
+#. TRANSLATORS: Message spoken when automatic reading of new messages is disabled
+#: appModules\unigram.py:2139
 msgid "Automatic reading of new messages is disabled"
 msgstr "Automatsko čitanje dolaznih poruka je isključeno"
 
-#: appModules/unigram.py:3200
+#. TRANSLATORS: Input help message for showing help with shortcuts
+#: appModules\unigram.py:2143
 msgid "Show a list of all UnigramPlus shortcuts"
 msgstr "Prikazuje popis svih UnigramPlus prečica"
 
-#: appModules/unigram.py:3217
+#. TRANSLATORS: Title for shortcuts list window
+#: appModules\unigram.py:2160
 msgid "List of shortcuts"
 msgstr "Popis prečica"
 
-#: appModules/unigram.py:3222
+#. TRANSLATORS: Input help message for going to the end of chat
+#: appModules\unigram.py:2165
 msgid "Go to the end"
 msgstr "Prelazi na kraj"
 
-#: appModules/unigram.py:3234
+#. TRANSLATORS: Input help message for going to search results list
+#: appModules\unigram.py:2177
 msgid "Go to the list with search results"
 msgstr "Prelazi na popis rezultata pretrage"
 
-#: appModules/unigram.py:3282 appModules/unigram.py:3295
-msgid "No search results"
-msgstr "Nema rezultata pretrage"
-
-#: appModules/unigram.py:3303
+#. TRANSLATORS: Input help message for going to next search result
+#: appModules\unigram.py:2191
 msgid "Go to the next search result"
 msgstr "Prelazi na sljedeći rezultat pretrage"
 
-#: appModules/unigram.py:3312
+#. TRANSLATORS: Message spoken when there is no next search result
+#: appModules\unigram.py:2200
 msgid "No next search result"
 msgstr "Nema sljedećeg rezultata pretrage"
 
-#: appModules/unigram.py:3319
+#. TRANSLATORS: Input help message for going to previous search result
+#: appModules\unigram.py:2207
 msgid "Go to the previous search result"
 msgstr "Prelazi na prethodni rezultat pretrage"
 
-#: appModules/unigram.py:3328
+#. TRANSLATORS: Message spoken when there is no previous search result
+#: appModules\unigram.py:2216
 msgid "No previous search result"
 msgstr "Nema prethodnog rezultata pretrage"
 
-#: appModules/unigram.py:3335
+#. TRANSLATORS: Input help message for navigating to next chat
+#: appModules\unigram.py:2223
 msgid "Navigate to next chat in the list"
 msgstr "Otvara sljedeći razgovor u popisu"
 
-#: appModules/unigram.py:3374
+#. TRANSLATORS: Input help message for navigating to previous chat
+#: appModules\unigram.py:2248
 msgid "Navigate to previous chat in the list"
 msgstr "Otvara prethodni razgovor u popisu"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:50
+#: GlobalPlugins\UnigramPlus\__init__.py:29
 msgid "No updates available"
 msgstr "Nema dostupnih ažuriranja"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:50
-#: GlobalPlugins/UnigramPlus/__init__.py:109
-#: GlobalPlugins/UnigramPlus/__init__.py:192
+#. TRANSLATORS: Title for update dialog
+#: GlobalPlugins\UnigramPlus\__init__.py:30
+#: GlobalPlugins\UnigramPlus\__init__.py:57
 msgid "UnigramPlus update"
 msgstr "UnigramPlus ažuriranje"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:111
+#. TRANSLATORS: Text in update dialog asking if user wants to update
+#: GlobalPlugins\UnigramPlus\__init__.py:59
 msgid ""
 "A new version of the add-on is available. Do you want to update UnigramPlus "
 "to version %version?"
@@ -725,43 +835,43 @@ msgstr ""
 "Dostupna je nova verzija UnigramPlus dodatka. Želite li ga ažurirati na "
 "verziju %version?"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:114
-msgid "Changes in this version:"
-msgstr "Promjene u ovoj verziji:"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:117
-msgid "No update information"
-msgstr "Nema informacija o ažuriranju"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:128
+#. TRANSLATORS: Button label for confirming update
+#: GlobalPlugins\UnigramPlus\__init__.py:70
 msgid "Yes, update"
 msgstr "Da, ažuriraj"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:130
+#. TRANSLATORS: Button label for declining update
+#: GlobalPlugins\UnigramPlus\__init__.py:72
 msgid "No, not now"
 msgstr "Ne sada"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:145
+#. TRANSLATORS: Download progress message
+#: GlobalPlugins\UnigramPlus\__init__.py:88
 msgid "Download in progress"
 msgstr "Preuzimanje je u toku"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:191
-msgid ""
-"The new version of UnigramPlus is not compatible with this version of NVDA. "
-"Please update NVDA first."
-msgstr ""
-"Nova verzija UnigramPlusa nije kompatibilna s ovom verzijom NVDA. Prvo "
-"ažurirajte NVDA."
+#. TRANSLATORS: Label for changes section in update dialog
+#: GlobalPlugins\UnigramPlus\__init__.py:116
+msgid "Changes in this version:"
+msgstr "Promjene u ovoj verziji:"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:223
+#. TRANSLATORS: Message when no update information is available
+#: GlobalPlugins\UnigramPlus\__init__.py:119
+msgid "No update information"
+msgstr "Nema informacija o ažuriranju"
+
+#. TRANSLATORS: Input help message for opening settings window
+#: GlobalPlugins\UnigramPlus\__init__.py:146
 msgid "Open UnigramPlus settings window"
 msgstr "Otvara postavke UnigramPlus dodatka"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:232
+#. TRANSLATORS: Input help message for accepting calls
+#: GlobalPlugins\UnigramPlus\__init__.py:155
 msgid "Accept call"
 msgstr "Prihvata poziv"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:247
+#. TRANSLATORS: Input help message for declining/ending calls
+#: GlobalPlugins\UnigramPlus\__init__.py:170
 msgid ""
 "Press \"Decline call\" button if there is an incoming call, \"End call\" "
 "button if a call is in progress or leave voice chat if it is active."
@@ -769,163 +879,321 @@ msgstr ""
 "Odbija poziv ako postoji dolazni poziv, završava poziv ako je aktivan, ili "
 "napušta glasovni razgovor ako je u toku"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:269
+#: GlobalPlugins\UnigramPlus\__init__.py:189
 msgid "Before chat name"
 msgstr "Prije naziva razgovora"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:270
+#: GlobalPlugins\UnigramPlus\__init__.py:190
 msgid "After chat name"
 msgstr "Poslije naziva razgovora"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:271
+#: GlobalPlugins\UnigramPlus\__init__.py:191
 msgid "Do not speak chat type"
 msgstr "Nikad"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:274
+#: GlobalPlugins\UnigramPlus\__init__.py:194
 msgid "Revert to standard voice message recording behavior"
 msgstr "Zadano ponašanje"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:275
+#: GlobalPlugins\UnigramPlus\__init__.py:195
 msgid "Text notification"
 msgstr "Tekstualna obavijest"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:276
+#: GlobalPlugins\UnigramPlus\__init__.py:196
 msgid "sound notification"
 msgstr "Zvučna obavijest"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:283
+#: GlobalPlugins\UnigramPlus\__init__.py:203
 msgid "Do not say at all"
 msgstr "Nikad"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:284
+#: GlobalPlugins\UnigramPlus\__init__.py:204
 msgid "Only in sent messages"
 msgstr "U poslanim porukama"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:285
+#: GlobalPlugins\UnigramPlus\__init__.py:205
 msgid "Only in received messages"
 msgstr "U primljenim porukama"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:286
+#: GlobalPlugins\UnigramPlus\__init__.py:206
 msgid "In all messages"
 msgstr "U svim porukama"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:289
+#: GlobalPlugins\UnigramPlus\__init__.py:209
 msgid "Do nothing"
 msgstr "Ništa"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:290
+#: GlobalPlugins\UnigramPlus\__init__.py:210
 msgid "Activate editing of last sent message"
 msgstr "Aktivirati uređivanje posljednje poruke"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:291
+#: GlobalPlugins\UnigramPlus\__init__.py:211
 msgid "Move focus to the last message in a chat"
 msgstr "Premjestiti fokus na posljednju poruku"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:307
+#. TRANSLATORS: Label for language selection combo box in settings
+#: GlobalPlugins\UnigramPlus\__init__.py:217
 msgid "Interface language in Unigram:"
 msgstr "Jezik Unigrama:"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:310
+#. TRANSLATORS: Label for chat type announcement combo box in settings
+#: GlobalPlugins\UnigramPlus\__init__.py:220
 msgid "Speak the type of chat in the chat list:"
 msgstr "Izgovaraj vrstu razgovora na popisu razgovora:"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:314
+#. TRANSLATORS: Label for the list of chat list announcements in settings
+#: GlobalPlugins\UnigramPlus\__init__.py:224
 msgid "Announce on chat list:"
 msgstr "Na popisu razgovora najavljivat će se oznake za:"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:322
+#: GlobalPlugins\UnigramPlus\__init__.py:232
 msgid "Muted chat"
 msgstr "Utišane razgovore"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:323
+#: GlobalPlugins\UnigramPlus\__init__.py:233
 msgid "Pinned chat"
 msgstr "Prikvačene razgovore"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:326
+#: GlobalPlugins\UnigramPlus\__init__.py:236
 msgid "Online status"
 msgstr "Status na mreži"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:339
+#. TRANSLATORS: Label for message sender announcement combo box in settings
+#: GlobalPlugins\UnigramPlus\__init__.py:249
 msgid "Say the sender's name in:"
 msgstr "Izgovaraj pošiljatelja:"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:343
+#: GlobalPlugins\UnigramPlus\__init__.py:253
 msgid "Action when pressing the up arrow in the message edit field"
 msgstr ""
 "Šta će se dogoditi kada se pritisne strelica gore u polju za unos poruke"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:346
+#. TRANSLATORS: Checkbox for announcing "Not seen" before message content
+#: GlobalPlugins\UnigramPlus\__init__.py:256
 msgid "Speak \"Not Seen\" before reading contents of a message"
 msgstr "Izgovaraj \"Nije viđeno\" prije čitanja sadržaja poruke"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:350
+#: GlobalPlugins\UnigramPlus\__init__.py:260
 msgid ""
 "Announce the roles such as \"Administrator\" and \"Owner\" on messages in "
 "communities"
-msgstr "Izgovaraj uloge u zajednicama, kao što su \"Administrator\" i \"Vlasnik\""
+msgstr ""
+"Izgovaraj uloge u zajednicama, kao što su \"Administrator\" i \"Vlasnik\""
 
-#: GlobalPlugins/UnigramPlus/__init__.py:354
+#. TRANSLATORS: Checkbox for announcing folder names when switching
+#: GlobalPlugins\UnigramPlus\__init__.py:264
 msgid "Speak folder names when switching between them"
 msgstr "Izgovaraj nazive mapa razgovora prilikom kretanja između njih"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:357
+#. TRANSLATORS: Checkbox for sound notification when deleting
+#: GlobalPlugins\UnigramPlus\__init__.py:267
 msgid "Notify about deleting a message and chat with a sound"
 msgstr "Obavijesti o brisanju poruke i razgovora zvukom"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:360
+#. TRANSLATORS: Checkbox for confirmation dialog when deleting
+#: GlobalPlugins\UnigramPlus\__init__.py:270
 msgid "Display confirmation dialog when deleting messages and chats"
 msgstr "Prikaži dijalog potvrde prilikom brisanja poruka i razgovora"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:363
-msgid "Set voice message recording notification method as:"
-msgstr "Način snimanja glasovne poruke:"
+#. TRANSLATORS: Unigram announces recording cancellation itself.
+#: GlobalPlugins\UnigramPlus\__init__.py:273
+msgid "Notification when a voice message recording starts or is sent:"
+msgstr "Obavijest kada snimanje glasovne poruke počne ili kada se poruka pošalje:"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:366
+#. TRANSLATORS: Label for progress bar announcement combo box
+#: GlobalPlugins\UnigramPlus\__init__.py:276
 msgid "Select the progress bar notification level:"
 msgstr "Trake napretka:"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:369
+#. TRANSLATORS: Checkbox for reading URL descriptions
+#: GlobalPlugins\UnigramPlus\__init__.py:279
 msgid "Read description of URLs attached to messages"
 msgstr "Čitaj opise URL-ova"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:372
+#. TRANSLATORS: Checkbox for reading full YouTube descriptions
+#: GlobalPlugins\UnigramPlus\__init__.py:282
 msgid "Read full video description in YouTube URLs"
 msgstr "Čitaj puni opis YouTube videa u URL-ovima"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:375
+#. TRANSLATORS: Checkbox for announcing message reactions
+#: GlobalPlugins\UnigramPlus\__init__.py:285
 msgid "Announce if the message contains a reaction"
 msgstr "Najavi ako poruka ima reakciju"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:379
+#. TRANSLATORS: Checkbox for fixing toggle button issues
+#: GlobalPlugins\UnigramPlus\__init__.py:289
 msgid ""
 "Check this box if the voice message recording function or the voice message "
 "playback speed change function does not work properly"
 msgstr ""
-"Potvrdite ovu opciju ako funkcije snimanja glasovne poruke i promjene brzine"
-" reprodukcije ne rade"
+"Potvrdite ovu opciju ako funkcije snimanja glasovne poruke i promjene brzine "
+"reprodukcije ne rade"
+
+#. TRANSLATORS: Checkbox for automatic update checking
+#: GlobalPlugins\UnigramPlus\__init__.py:292
+msgid "Check for UnigramPlus updates on NVDA startup"
+msgstr "Provjeravaj ažuriranja prilikom NVDA pokretanja"
+
+#. TRANSLATORS: Button to manually check for updates
+#: GlobalPlugins\UnigramPlus\__init__.py:295
+msgid "Check for &updates"
+msgstr "Provjeri ima li ažuriranja"
+
+msgid "Behavior added after version 6.1.5 (uncheck an item to use the version 6.1.5 behavior)"
+msgstr "Ponašanje dodano nakon verzije 6.1.5 (poništite oznaku stavke da biste koristili ponašanje verzije 6.1.5)"
+
+msgid "Like version 6.1.5: keep the focus in the message field and never announce the button"
+msgstr "Kao u verziji 6.1.5: zadrži fokus u polju za poruku i nikad ne najavljuj dugme"
+
+msgid "In a group or channel profile, announce the chat name and member count instead of \"Identity root\" when tabbing past the name. When unchecked, version 6.1.5 behavior is used and the button is announced as \"Identity root\""
+msgstr "U profilu grupe ili kanala najavi naziv razgovora i broj članova umjesto \"Identity root\" pri prelasku tipkom Tab preko naziva. Kad nije označeno, koristi se ponašanje verzije 6.1.5 i dugme se najavljuje kao \"Identity root\""
+
+msgid "Do not announce \"list\" before a message when moving through a chat with the arrow keys. When unchecked, version 6.1.5 behavior is used and NVDA announces the message list as usual"
+msgstr "Ne najavljuj \"lista\" prije poruke pri kretanju kroz razgovor strelicama. Kad nije označeno, koristi se ponašanje verzije 6.1.5 i NVDA najavljuje listu poruka kao i obično"
+
+#, fuzzy
+#~| msgid "Rewind voice message forward"
+#~ msgid "Rewind voice message with Alt+Control+left arrow"
+#~ msgstr "Перемотати голосове повідомлення вперед"
+
+#, fuzzy
+#~| msgid "Rewind voice message forward"
+#~ msgid "Rewind voice message with Alt+Control+right arrow"
+#~ msgstr "Перемотати голосове повідомлення вперед"
+
+msgid "The new version of UnigramPlus is not compatible with this version of NVDA. Please update NVDA first."
+msgstr ""
+"Nova verzija UnigramPlusa nije kompatibilna s ovom verzijom NVDA. Prvo "
+"ažurirajte NVDA."
+
+msgid "Move focus to the list of messages"
+msgstr "Premješta fokus na popis poruka"
+
+msgid "Move focus to the message edit field"
+msgstr "Premješta fokus na polje za uređivanje poruke"
+
+#: changelog.py:5
+msgid ""
+"- In the Files tab of a chat profile, files are announced again as Unigram names them, with the file extension, the sender and the caption, as in 5.8.7; since 6.0.0 UnigramPlus said only the name up to the extension, the size and the date. In a message with several files, the file chosen with the Left and Right Arrow keys also includes its extension, and with message headers after the content (Alt+[) the sender of a shared file or song is said after it again.\n"
+"- Ctrl+C on a message is left to Unigram again, as in 5.5.6 to 5.8.7: Unigram copies the message with its formatting, only the selected part of its text, or all the messages picked in selection mode, and says so itself. On a link in a message, Ctrl+C still copies the link. 6.0.0 had brought back UnigramPlus's own copy, which copied only the plain text of the focused message.\n"
+"- Removed Ctrl+Shift+C, which copied a message through its context menu, because Unigram's Ctrl+C already keeps the formatting.\n"
+"- Updated translations, including Kostya Gladkiy's updates after 6.1.5; Chinese keeps this fork's translations. In several languages the chat statuses in the chat list, such as muted and pinned, now match Unigram's own words, so that the UnigramPlus settings can leave them out."
+msgstr ""
+"- Na kartici Datoteke u profilu razgovora datoteke se ponovo najavljuju onako kako ih Unigram imenuje, s ekstenzijom, pošiljaocem i opisom, kao u verziji 5.8.7; od verzije 6.0.0 UnigramPlus je izgovarao samo naziv do ekstenzije, veličinu i datum. U poruci s više datoteka i datoteka odabrana strelicama lijevo i desno uključuje svoju ekstenziju, a sa zaglavljima poruka nakon sadržaja (Alt+[) pošiljalac dijeljene datoteke ili pjesme ponovo se izgovara nakon nje.\n"
+"- Ctrl+C na poruci ponovo je prepušten Unigramu, kao od verzije 5.5.6 do 5.8.7: Unigram kopira poruku s njenim oblikovanjem, samo označeni dio njenog teksta ili sve poruke odabrane u načinu odabira i sam to najavljuje. Na linku u poruci Ctrl+C i dalje kopira link. Verzija 6.0.0 vratila je vlastito kopiranje dodatka UnigramPlus, koje je kopiralo samo običan tekst poruke u fokusu.\n"
+"- Uklonjen je Ctrl+Shift+C, koji je kopirao poruku kroz njen kontekstni meni, jer Unigramov Ctrl+C već zadržava oblikovanje.\n"
+"- Ažurirani prijevodi, uključujući ažuriranja koja je Kostya Gladkiy napravio nakon verzije 6.1.5; kineski zadržava prijevode ovog ogranka. U nekoliko jezika statusi razgovora na listi razgovora, kao što su utišano i zakačeno, sada odgovaraju Unigramovim riječima, tako da ih postavke dodatka UnigramPlus mogu izostaviti."
+
+msgid "Announce message headers after the message content"
+msgstr "Izgovaraj zaglavlja poruka nakon sadržaja poruke"
+
+msgid "Announce the chat or topic a message will be sent to in the message edit field. When unchecked, version 6.1.5 behavior is used and the field is announced without it"
+msgstr "U polju za uređivanje poruke najavi razgovor ili temu kojoj će poruka biti poslana. Kad nije označeno, koristi se ponašanje verzije 6.1.5 i polje se najavljuje bez te informacije"
+
+msgid "Automatically move focus to the chat list when Unigram starts"
+msgstr "Automatski premjesti fokus na popis razgovora pri pokretanju Unigrama"
+
+msgid "Belarusian"
+msgstr "bjeloruski"
+
+msgid "Burmese"
+msgstr "burmanski"
+
+msgid "Chinese (Simplified)"
+msgstr "kineski (pojednostavljeni)"
+
+msgid "File transfer progress announcement interval (percent):"
+msgstr "Interval najave napretka prijenosa datoteka (postotak):"
+
+msgid "Message headers will be announced after the message content"
+msgstr "Zaglavlja poruka izgovarat će se nakon sadržaja poruke"
+
+msgid "Message headers will be announced before the message content"
+msgstr "Zaglavlja poruka izgovarat će se prije sadržaja poruke"
+
+msgid "Message to %s"
+msgstr "Poruka za %s"
+
+msgid "Move to the next or previous chat with unread mentions"
+msgstr "Premješta se na sljedeći ili prethodni razgovor s nepročitanim spominjanjima"
+
+msgid "Nepali"
+msgstr "nepalski"
+
+msgid "No more chats with unread mentions in this direction"
+msgstr "Nema više razgovora s nepročitanim spominjanjima u ovom smjeru"
+
+msgid "No search results"
+msgstr "Nema rezultata pretrage"
+
+msgid "Open Unigram and UnigramPlus version information in a read-only window"
+msgstr "Otvori podatke o verziji programa Unigram i dodatka UnigramPlus u prozoru samo za čitanje"
+
+msgid "Open Unigram settings"
+msgstr "Otvara postavke Unigrama"
+
+msgid "Play a sound when reaching the end of a chat"
+msgstr "Reproduciraj zvuk pri dosezanju kraja razgovora"
+
+msgid "Portuguese (Brazil)"
+msgstr "portugalski (Brazil)"
+
+msgid "Portuguese (Portugal)"
+msgstr "portugalski (Portugal)"
+
+msgid "Recording a video message"
+msgstr "Snimanje videoporuke"
+
+msgid "Recording a voice message"
+msgstr "Snimanje glasovne poruke"
+
+msgid "Reply to %s"
+msgstr "Odgovor za %s"
+
+msgid "Rich message"
+msgstr "Obogaćena poruka"
+
+msgid "Settings not available"
+msgstr "Postavke nisu dostupne"
+
+msgid "Switch between recording voice and video messages"
+msgstr "Prebacuje između snimanja glasovnih poruka i videoporuka"
+
+msgid "Toggle whether message headers are announced before or after the message content"
+msgstr "Prebaci izgovaranje zaglavlja poruka između položaja prije i nakon sadržaja poruke"
+
+msgid ""
+"Unigram version: {unigramVersion}.\n"
+"UnigramPlus version: {addonVersion}."
+msgstr ""
+"Verzija programa Unigram: {unigramVersion}.\n"
+"Verzija dodatka UnigramPlus: {addonVersion}."
+
+msgid "Vietnamese"
+msgstr "vijetnamski"
 
 #: GlobalPlugins/UnigramPlus/__init__.py:382
 msgid "Play a sound while the other side is typing in the open chat"
 msgstr "Reprodukuj zvuk dok druga strana kuca u otvorenom razgovoru"
 
-#: GlobalPlugins/UnigramPlus/__init__.py:385
-msgid "Check for UnigramPlus updates on NVDA startup"
-msgstr "Provjeravaj ažuriranja prilikom NVDA pokretanja"
-
-#: GlobalPlugins/UnigramPlus/__init__.py:388
-msgid "Check for &updates"
-msgstr "Provjeri ima li ažuriranja"
-
-#~ msgid "Recording canceled"
-#~ msgstr "Snimanje je otkazano"
-
-#, fuzzy
-#~ msgid "Rewind voice message with Alt+Control+left arrow"
-#~ msgstr "Перемотати голосове повідомлення вперед"
-
-#, fuzzy
-#~ msgid "Rewind voice message with Alt+Control+right arrow"
-#~ msgstr "Перемотати голосове повідомлення вперед"
+#~ msgid ""
+#~ "- Based on Kostya Gladkiy's UnigramPlus 6.1.5. The features of this fork's 6.0.1beta1 are kept; where both changed the same thing, the code of 6.1.5 is used, except that Ctrl+R and Ctrl+D stay Unigram's own, as in 6.0.1beta1.\n"
+#~ "- New from 6.1.0 to 6.1.5: messages that Unigram shows before naming them, or outside the message list, are recognized, so the message shortcuts such as Alt+W work on them; in a message with several songs or files, Space on the one chosen with the arrows keeps the focus on the message; and the UnigramPlus settings open properly whatever was saved. The typing sound is now that of 6.1.0, which also plays in a chat opened from the chat list with Enter and stops when Unigram is closed.\n"
+#~ "- In the UnigramPlus settings, the group of behavior added after version 5.4 is now the group of behavior added after version 6.1.5: what this fork adds to 6.1.5, where unchecking an item gives the 6.1.5 behavior. Moving the focus to the chat list at startup, the end-of-chat sound and message headers after the content are in it too; the typing sound, which 6.1.5 also has, stays with the other settings.\n"
+#~ "- \"Reply\" and \"Editing\" are always announced in the message edit field, as in 6.1.5, so their setting is gone.\n"
+#~ "- Alt+C no longer looks for the text of rich messages, which Unigram already reads on the message itself; it shows the message text as in 6.1.5, and its setting is gone.\n"
+#~ "- If UnigramPlus 6.1.1 to 6.1.5 changed a saved Chinese, Portuguese or Slovak in \"Interface language in Unigram\", it is set back: to the Chinese or Portuguese that NVDA uses, else Chinese (Traditional) or Portuguese (Brazil), and to Slovak. Those versions also changed the progress bar notification level and the up arrow action in the message edit field if they were set to choices only this fork has, so check them.\n"
+#~ "- A canceled voice message recording is left to Unigram, which says so itself: UnigramPlus no longer says \"Record sent\" or plays its sound when a message from someone else arrived during the recording.\n"
+#~ "- Updated translations."
+#~ msgstr ""
+#~ "- Zasnovano na dodatku UnigramPlus 6.1.5, čiji je autor Kostya Gladkiy. Funkcije verzije 6.0.1beta1 ovog ogranka su zadržane; gdje su obje verzije promijenile istu stvar, koristi se kod verzije 6.1.5, osim što Ctrl+R i Ctrl+D ostaju prepušteni Unigramu, kao u verziji 6.0.1beta1.\n"
+#~ "- Novo iz verzija od 6.1.0 do 6.1.5: prepoznaju se poruke koje Unigram prikaže prije nego što ih imenuje ili izvan popisa poruka, pa na njima rade prečice za poruke kao što je Alt+W; u poruci s više pjesama ili datoteka razmaknica na stavci odabranoj strelicama ostavlja fokus na poruci; a postavke UnigramPlusa ispravno se otvaraju bez obzira na to šta je sačuvano. Zvuk kucanja je sada onaj iz verzije 6.1.0, koji se reproducira i u razgovoru otvorenom s popisa razgovora tipkom Enter i prestaje kada se Unigram zatvori.\n"
+#~ "- U postavkama UnigramPlusa grupa ponašanja dodanog nakon verzije 5.4 sada je grupa ponašanja dodanog nakon verzije 6.1.5: ono što ovaj ogranak dodaje verziji 6.1.5, gdje poništavanje oznake stavke vraća ponašanje verzije 6.1.5. U njoj su sada i premještanje fokusa na popis razgovora pri pokretanju, zvuk na kraju razgovora i zaglavlja poruka nakon sadržaja; zvuk kucanja, koji ima i verzija 6.1.5, ostaje uz ostale postavke.\n"
+#~ "- \"Odgovor\" i \"Uređivanje\" uvijek se najavljuju u polju za uređivanje poruke, kao u verziji 6.1.5, pa je njihova postavka uklonjena.\n"
+#~ "- Alt+C više ne traži tekst obogaćenih poruka, koji Unigram već čita na samoj poruci; prikazuje tekst poruke kao u verziji 6.1.5, a njegova postavka je uklonjena.\n"
+#~ "- Ako je UnigramPlus od 6.1.1 do 6.1.5 promijenio sačuvani kineski, portugalski ili slovački u postavci \"Jezik Unigrama\", on se vraća: na kineski ili portugalski koji koristi NVDA, inače na tradicionalni kineski ili portugalski (Brazil), i na slovački. Te verzije su promijenile i razinu obavještenja traka napretka i radnju strelice gore u polju za unos poruke ako su bile postavljene na izbore koje ima samo ovaj ogranak, pa ih provjerite.\n"
+#~ "- Otkazano snimanje glasovne poruke prepušteno je Unigramu, koji to sam najavljuje: UnigramPlus više ne kaže \"Poruka je poslana\" niti reproducira zvuk slanja kada tokom snimanja stigne poruka od nekog drugog.\n"
+#~ "- Ažurirani prijevodi."
 
 #~ msgid "Premium accounts"
 #~ msgstr "Premium račun"
@@ -934,15 +1202,15 @@ msgstr "Provjeri ima li ažuriranja"
 #~ msgstr "Potvrđen račun"
 
 #~ msgid ""
-#~ "The display of message sending or receiving time and the list of installed "
-#~ "emojis is enabled."
+#~ "The display of message sending or receiving time and the list of "
+#~ "installed emojis is enabled."
 #~ msgstr ""
 #~ "Ввідображення часу надсилання або отримання повідомлення та переліку "
 #~ "встановлених емодзі увімкнено."
 
 #~ msgid ""
-#~ "The display of message sending or receiving time and the list of installed "
-#~ "emojis is  disabled."
+#~ "The display of message sending or receiving time and the list of "
+#~ "installed emojis is  disabled."
 #~ msgstr ""
 #~ "Відображення часу надсилання або отримання повідомлення та переліку "
 #~ "встановлених емодзі вимкнено."
@@ -975,26 +1243,32 @@ msgstr "Provjeri ima li ažuriranja"
 #~ msgstr "Озвучувати деякі індикатори виконання"
 
 #, fuzzy
+#~| msgid "Croatian"
 #~ msgid "Croata"
 #~ msgstr "Хорватська"
 
 #, fuzzy
+#~| msgid "Italian"
 #~ msgid "Italiano"
 #~ msgstr "Італійська"
 
 #, fuzzy
+#~| msgid "Portuguese"
 #~ msgid "Portugués"
 #~ msgstr "Португальська"
 
 #, fuzzy
+#~| msgid "Ukrainian"
 #~ msgid "Ucraniano"
 #~ msgstr "Українська"
 
 #, fuzzy
+#~| msgid "Accept call"
 #~ msgid "&Aceptar"
 #~ msgstr "Відповісти на дзвінок"
 
-#~ msgid "Announce all progress bars except voice message playback progress bar"
+#~ msgid ""
+#~ "Announce all progress bars except voice message playback progress bar"
 #~ msgstr ""
 #~ "Озвучувати усі індикатори виконання, крім прогресу відтворення голосових "
 #~ "повідомлень"
@@ -1010,3 +1284,20 @@ msgstr "Provjeri ima li ažuriranja"
 
 #~ msgid "Answer"
 #~ msgstr "Відповідь"
+
+#~ msgid ""
+#~ "- Based on Kostya Gladkiy's UnigramPlus 6.0.0. The features this fork added in versions 5.5 to 5.8.7 and their settings are kept; where both fixed the same problem, the code of 6.0.0 is used.\n"
+#~ "- New from 6.0.0: \"Announce on chat list\" in the UnigramPlus settings, which chooses whether muted and pinned chats, Premium and verified accounts and the online status are announced in the chat list; Alt+Up and Alt+Down Arrow announce the chat they switch to; the focus returns to a channel message after its comments are closed; Space opens or downloads a file in lists of files; and the Bosnian translation.\n"
+#~ "- Alt+P (play or pause the audio player), Alt+E (close it) and Alt+End (go to the end of the chat) work again, Alt+O presses the More options button, Ctrl+S saves the file of a message and Ctrl+Shift+C copies a message with its formatting.\n"
+#~ "- Fixed in the code of 6.0.0: Ctrl+R and Ctrl+D are left to Unigram again, as in 5.8.7, since its Ctrl+R started no recording in Unigram 13.3 and its Ctrl+D also canceled a reply or an edit (Escape does that) and, pressed twice, changed the voice message recording notification; Ctrl+Shift+C finds Copy, which Unigram 11.13.2 and later show with a new icon; buttons that show only an icon are named again; and messages are recognized again with \"Chinese (Traditional)\" as the interface language. A chat whose name contains a word that is also a status, such as \"Pinned\", keeps it, and Cancel in the UnigramPlus settings now also undoes changes in \"Announce on chat list\".\n"
+#~ "- In Telegram Desktop the Telegram Desktop add-on is used when it is installed; otherwise Alt+1, Alt+2 and Alt+D move to the chats, the messages and the message field.\n"
+#~ "- The unread count of a chat folder is always announced and the call buttons announce their own state, so the two settings for them are gone. Alt+2 no longer presses Unigram's Go to bottom button first, and in Unigram 13.0 to 13.2 Space no longer plays voice messages, which Unigram 13.3 plays itself.\n"
+#~ "- Updated translations."
+#~ msgstr ""
+#~ "- Zasnovano na dodatku UnigramPlus 6.0.0, čiji je autor Kostya Gladkiy. Funkcije koje je ovaj ogranak dodao u verzijama od 5.5 do 5.8.7 i njihove postavke su zadržane; gdje su obje verzije ispravile isti problem, koristi se kod verzije 6.0.0.\n"
+#~ "- Novo iz verzije 6.0.0: \"Na popisu razgovora najavljivat će se oznake za\" u postavkama UnigramPlusa, gdje se bira da li će se na popisu razgovora najavljivati utišani i zakačeni razgovori, Premium i potvrđeni računi te status na mreži; Alt+strelica gore i Alt+strelica dolje najavljuju razgovor na koji prebacuju; fokus se vraća na poruku kanala nakon zatvaranja njenih komentara; razmaknica otvara ili preuzima datoteku na popisima datoteka; te bosanski prijevod.\n"
+#~ "- Alt+P (reprodukcija ili pauza reproduktora zvuka), Alt+E (zatvaranje) i Alt+End (odlazak na kraj razgovora) ponovo rade, Alt+O pritišće dugme Više opcija, Ctrl+S sprema datoteku poruke, a Ctrl+Shift+C kopira poruku s oblikovanjem.\n"
+#~ "- Ispravljeno u kodu verzije 6.0.0: Ctrl+R i Ctrl+D ponovo su prepušteni Unigramu, kao u verziji 5.8.7, jer njen Ctrl+R u Unigramu 13.3 nije pokretao snimanje, a njen Ctrl+D je poništavao i odgovor ili uređivanje (to radi Escape) i dvostrukim pritiskom mijenjao obavijest pri snimanju glasovne poruke; Ctrl+Shift+C pronalazi naredbu Kopiraj, koju Unigram 11.13.2 i noviji prikazuju s novom ikonom; dugmad koja prikazuju samo ikonu ponovo imaju naziv; a poruke se ponovo prepoznaju uz \"kineski (tradicionalni)\" kao jezik interfejsa. Razgovor čiji naziv sadrži riječ koja je i oznaka stanja, poput \"Prikvačeno\", zadržava tu riječ, a Otkaži u postavkama UnigramPlusa sada poništava i promjene u \"Na popisu razgovora najavljivat će se oznake za\".\n"
+#~ "- U Telegram Desktopu koristi se dodatak Telegram Desktop kada je instaliran; inače Alt+1, Alt+2 i Alt+D premještaju na razgovore, poruke i polje za poruku.\n"
+#~ "- Broj nepročitanih u folderu razgovora uvijek se najavljuje, a dugmad poziva najavljuju vlastito stanje, pa su dvije postavke za njih uklonjene. Alt+2 više ne pritišće prvo Unigramovo dugme Idi na dno, a u Unigramu od 13.0 do 13.2 razmaknica više ne reproducira glasovne poruke, koje Unigram 13.3 reproducira sam.\n"
+#~ "- Ažurirani prijevodi."

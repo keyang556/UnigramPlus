@@ -45,7 +45,7 @@ I zapamtite da su svi koji su pročitali ovaj red mislili da će neko sigurno po
 * ALT+Q: Press \"Instant view\" button, if it is included in the current message;
 * ALT+M: Open navigation menu;
 * control+R: Start/stop voice message recording;
-* control+D: If pressed once, cancels the recording of a voice message. If pressed twice, changes the notification type when starting, sending, or canceling a voice message recording;
+* control+D: Cancel the recording of a voice message (Unigram's own shortcut);
 * ALT+U: Toggle progress bar announcements;
 * ALT+shift+P: Open current chat profile;
 * delete: Delete a message or chat;
