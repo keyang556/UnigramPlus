@@ -99,19 +99,21 @@ def test_all_readmes_have_complete_integrated_shortcut_tables():
 		assert text.count("<!-- shortcut-table-end -->") == 1, readme
 		assert text.count("|---|---|---|") == 9, readme
 		assert text.count("| Unigram |") == 44, readme
-		# 6.0.1beta1 adds the author's ALT+Up/Down Arrow, ALT+End, Ctrl+Shift+C, ALT+P, ALT+E and ALT+O;
+		# 6.0.1beta1 adds the author's ALT+Up/Down Arrow, ALT+End, Ctrl+Shift+C, ALT+P and ALT+O (and ALT+E, removed again in 6.1.8beta2);
 		# 6.1.6beta2 removes Ctrl+Shift+C again, since Unigram's Ctrl+C keeps the formatting.
-		assert text.count("| UnigramPlus |") == 59, readme
+		assert text.count("| UnigramPlus |") == 58, readme
 		assert "**Ctrl+Shift+C**" not in shortcut_table, readme
 		assert "| **ALT+Shift+M** | UnigramPlus |" in shortcut_table, readme
 		# Ctrl+Shift+R is new in 5.8.7, and Ctrl+Shift+A went to Unigram's previous
-		# track, so attaching a file is ALT+Shift+A. ALT+P and ALT+E, removed in 5.8.7,
-		# are back with the author's 6.0.0, beside Unigram's own Ctrl+Shift+Space and W.
+		# track, so attaching a file is ALT+Shift+A. ALT+P, removed in 5.8.7, is
+		# back with the author's 6.0.0, beside Unigram's own Ctrl+Shift+Space. ALT+E was too until
+		# 6.1.8beta2: Unigram's own Ctrl+Shift+W closes the audio player.
 		assert "| **Ctrl+Shift+R** | UnigramPlus |" in shortcut_table, readme
 		assert "| **ALT+Shift+A** | UnigramPlus |" in shortcut_table, readme
 		assert "| **Ctrl+Shift+A** | UnigramPlus |" not in shortcut_table, readme
-		for back in ("ALT+P", "ALT+E", "ALT+End", "ALT+O", "Ctrl+S", "ALT+Down Arrow", "ALT+Up Arrow"):
+		for back in ("ALT+P", "ALT+End", "ALT+O", "Ctrl+S", "ALT+Down Arrow", "ALT+Up Arrow"):
 			assert shortcut_table.count("| **%s** | UnigramPlus |" % back) == 1, (readme, back)
+		assert "**ALT+E**" not in shortcut_table, readme
 		undocumented_shortcuts = [
 			line
 			for line in shortcut_table.splitlines()
@@ -174,7 +176,18 @@ def test_alt_h_lists_the_shortcuts_of_the_tables():
 	shortcuts = extractShortcutText(text)
 
 	assert "ALT+P - UnigramPlus - Play/pause the voice message currently playing" in shortcuts
-	assert "ALT+E - UnigramPlus - Close audio player" in shortcuts
+	assert "ALT+E - " not in shortcuts
 	assert "Ctrl+Shift+Space - Unigram (undocumented) - Play/pause the voice message currently playing" in shortcuts
 	assert "Ctrl+Shift+W - Unigram (undocumented) - Close audio player" in shortcuts
 	assert "Ctrl+Shift+R - UnigramPlus - Switch between recording voice and video messages" in shortcuts
+
+
+def test_unigram_leaves_closing_the_audio_player_to_unigram():
+	"""Unigram's own Ctrl+Shift+W does it; Telegram Desktop has none, so ALT+E stays there."""
+	modules = Path(__file__).parents[1] / "addon" / "appModules"
+	unigram = (modules / "unigram.py").read_text(encoding="utf-8")
+
+	assert "kb:alt+e\"" not in unigram.lower()
+	assert "script_closingVoiceMessage" not in unigram
+	assert "icons_in_audio_player" not in unigram + (modules / "data.py").read_text(encoding="utf-8")
+	assert 'gesture="kb:ALT+E"' in (modules / "telegramDesctop.py").read_text(encoding="utf-8")

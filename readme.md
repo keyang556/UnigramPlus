@@ -150,7 +150,6 @@ And remember that everyone who read this line thought that someone will definite
 | **ALT+P** | UnigramPlus | Play/pause the voice message currently playing |
 | **ALT+S** | UnigramPlus | Increase/decrease the playback speed of voice messages |
 | **Ctrl+Shift+W** | Unigram (undocumented) | Close audio player |
-| **ALT+E** | UnigramPlus | Close audio player |
 | **Ctrl+Shift+A** | Unigram (undocumented) | Play the previous voice message or song in the audio player |
 | **Ctrl+Shift+D** | Unigram (undocumented) | Play the next voice message or song in the audio player |
 | **NVDA+ALT+R** | UnigramPlus | Convert voice message to text |
@@ -208,6 +207,10 @@ And remember that everyone who read this line thought that someone will definite
 <!-- shortcut-table-end -->
 
 ## List of changes:
+
+### Version 6.1.8beta2
+
+* Removed Alt+E in Unigram again, as in 5.8.7: use Unigram's own Ctrl+Shift+W to close the audio player in Unigram 11.14.1 and later. Since Unigram 13.3.1, Alt+E no longer found the close button of the player while a chat was open. In Telegram Desktop, Alt+E still closes the audio player.
 
 ### Version 6.1.8beta1
 

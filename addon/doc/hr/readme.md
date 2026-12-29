@@ -151,7 +151,6 @@ I zapamtite da su svi koji su pročitali ovaj red mislili da će netko sigurno p
 | **ALT+P** | UnigramPlus | Reproducira/pauzira glasovnu poruku koja se trenutno reproducira |
 | **ALT+S** | UnigramPlus | Povećava/smanjuje reprodukciju glasovnih poruka |
 | **Ctrl+Shift+W** | Unigram (nedokumentirano) | Zatvara reproduktor zvuka |
-| **ALT+E** | UnigramPlus | Zatvara reproduktor zvuka |
 | **Ctrl+Shift+A** | Unigram (nedokumentirano) | Reproducira prethodnu glasovnu poruku ili pjesmu u reproduktoru zvuka |
 | **Ctrl+Shift+D** | Unigram (nedokumentirano) | Reproducira sljedeću glasovnu poruku ili pjesmu u reproduktoru zvuka |
 | **NVDA+ALT+R** | UnigramPlus | Pretvara glasovnu poruku u tekst |
@@ -209,6 +208,10 @@ I zapamtite da su svi koji su pročitali ovaj red mislili da će netko sigurno p
 <!-- shortcut-table-end -->
 
 ##Popis promjena:
+
+### Verzija 6.1.8beta2
+
+* Alt+E je ponovno uklonjen u Unigramu, kao u verziji 5.8.7: koristite Unigramov prečac Ctrl+Shift+W za zatvaranje reproduktora zvuka u Unigramu 11.14.1 i novijima. Od Unigrama 13.3.1 Alt+E više nije pronalazio gumb za zatvaranje reproduktora dok je razgovor otvoren. U Telegram Desktopu Alt+E i dalje zatvara reproduktor zvuka.
 
 ### Verzija 6.1.8beta1
 

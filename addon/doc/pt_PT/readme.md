@@ -148,7 +148,6 @@ E lembre-se que todos que leram este post pensaram que alguém definitivamente a
 | **ALT+P** | UnigramPlus | Reproduzir/pausar a mensagem de voz que está actualmente a tocar |
 | **ALT+S** | UnigramPlus | Aumentar/diminuir a velocidade de reprodução de mensagens de voz |
 | **Ctrl+Shift+W** | Unigram (não documentado) | Fechar o leitor de áudio |
-| **ALT+E** | UnigramPlus | Fechar o leitor de áudio |
 | **Ctrl+Shift+A** | Unigram (não documentado) | Reproduzir a mensagem de voz ou a música anterior no leitor de áudio |
 | **Ctrl+Shift+D** | Unigram (não documentado) | Reproduzir a mensagem de voz ou a música seguinte no leitor de áudio |
 | **NVDA+ALT+R** | UnigramPlus | Convert voice message to text |
@@ -206,6 +205,10 @@ E lembre-se que todos que leram este post pensaram que alguém definitivamente a
 <!-- shortcut-table-end -->
 
 ## Lista de alterações:
+
+### Versão 6.1.8beta2
+
+* Alt+E foi novamente removido no Unigram, como na 5.8.7: utilize o atalho do próprio Unigram, Ctrl+Shift+W, para fechar o leitor de áudio no Unigram 11.14.1 e posteriores. Desde o Unigram 13.3.1, Alt+E já não encontrava o botão de fechar do leitor com uma conversa aberta. No Telegram Desktop, Alt+E continua a fechar o leitor de áudio.
 
 ### Versão 6.1.8beta1
 

@@ -153,7 +153,6 @@ I zapamtite da su svi koji su pročitali ovaj red mislili da će neko sigurno po
 | **ALT+P** | UnigramPlus | Pusti/pauziraj glasovnu poruku koja se trenutno reprodukuje |
 | **ALT+S** | UnigramPlus | Povećavanje i smanjivanje brzine reprodukcije glasovne poruke |
 | **Ctrl+Shift+W** | Unigram (nedokumentovano) | Zatvori audio plejer |
-| **ALT+E** | UnigramPlus | Zatvori audio plejer |
 | **Ctrl+Shift+A** | Unigram (nedokumentovano) | Pusti prethodnu glasovnu poruku ili pesmu u audio plejeru |
 | **Ctrl+Shift+D** | Unigram (nedokumentovano) | Pusti sledeću glasovnu poruku ili pesmu u audio plejeru |
 | **NVDA+ALT+R** | UnigramPlus | Pretvori glasovnu poruku u tekst |
@@ -481,6 +480,10 @@ This update adds a combination that press "Instant View" button in the message, 
 Added Turkish localization
 
 
+
+###Verzija 6.1.8beta2
+
+* Prečica Alt+E je ponovo uklonjena u Unigramu, kao u verziji 5.8.7: koristite Unigram prečicu Ctrl+Shift+W za zatvaranje audio plejera u Unigramu 11.14.1 i novijim. Od Unigrama 13.3.1 Alt+E više nije pronalazio dugme za zatvaranje plejera dok je ćaskanje otvoreno. U Telegram Desktopu Alt+E i dalje zatvara audio plejer.
 
 ###Verzija 6.1.8beta1
 

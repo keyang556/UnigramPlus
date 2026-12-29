@@ -148,7 +148,6 @@ UnigramPlus sound files are stored in the add-on's `appModules\media` folder. Op
 | **ALT+P** | UnigramPlus | हाल चलिरहेको आवाज सन्देश बजाउँनुहोस/रोक्नुहोस |
 | **ALT+S** | UnigramPlus | आवाज शन्देशहरूको बज्ने गति बढाउनुहोस्/घटाउनुहोस् |
 | **Ctrl+Shift+W** | Unigram (कागजातमा उल्लेख नभएको) | अडियो प्लेयर बन्द गर्नुहोस् |
-| **ALT+E** | UnigramPlus | अडियो प्लेयर बन्द गर्नुहोस् |
 | **Ctrl+Shift+A** | Unigram (कागजातमा उल्लेख नभएको) | अडियो प्लेयरमा अघिल्लो आवाज सन्देश वा गीत बजाउनुहोस् |
 | **Ctrl+Shift+D** | Unigram (कागजातमा उल्लेख नभएको) | अडियो प्लेयरमा अर्को आवाज सन्देश वा गीत बजाउनुहोस् |
 | **NVDA+ALT+R** | UnigramPlus | आवाज सन्देशलाई लेख्य रुपमा रूपान्तरण गर्नुहोस् |
@@ -427,6 +426,10 @@ UnigramPlus sound files are stored in the add-on's `appModules\media` folder. Op
 ###संस्करण १.१.७
 
 टर्की स्थानीयकरण थपियो।
+
+### Version 6.1.8beta2
+
+* 5.8.7 मा जस्तै Unigram मा Alt+E फेरि हटाइयो: Unigram 11.14.1 र पछिका संस्करणहरूमा अडियो प्लेयर बन्द गर्न Unigram को आफ्नै Ctrl+Shift+W प्रयोग गर्नुहोस्। Unigram 13.3.1 देखि च्याट खुला हुँदा Alt+E ले प्लेयरको बन्द गर्ने बटन भेट्टाउँदैनथ्यो। Telegram Desktop मा Alt+E ले अझै पनि अडियो प्लेयर बन्द गर्छ।
 
 ### Version 6.1.8beta1
 

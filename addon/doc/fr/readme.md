@@ -148,7 +148,6 @@ Les sons d'UnigramPlus se trouvent dans le dossier `appModules\media` de l'exten
 | **ALT+P** | UnigramPlus | Jouer / mettre en pause le message en cours de lecture |
 | **ALT+S** | UnigramPlus | Accélérer et ralentir la vistesse de lecture |
 | **Ctrl+Shift+W** | Unigram (non documenté) | Fermer le lecteur audio |
-| **ALT+E** | UnigramPlus | Fermer le lecteur audio |
 | **Ctrl+Shift+A** | Unigram (non documenté) | Lire le message vocal ou le morceau précédent dans le lecteur audio |
 | **Ctrl+Shift+D** | Unigram (non documenté) | Lire le message vocal ou le morceau suivant dans le lecteur audio |
 | **NVDA+ALT+R** | UnigramPlus | Convertir le message vocal en texte |
@@ -206,6 +205,10 @@ Les sons d'UnigramPlus se trouvent dans le dossier `appModules\media` de l'exten
 <!-- shortcut-table-end -->
 
 ##Liste des changements :
+
+### Version 6.1.8beta2
+
+* Alt+E est de nouveau supprimé dans Unigram, comme dans la 5.8.7 : utilisez le raccourci d'Unigram, Ctrl+Shift+W, pour fermer le lecteur audio dans Unigram 11.14.1 et versions ultérieures. Depuis Unigram 13.3.1, Alt+E ne trouvait plus le bouton de fermeture du lecteur quand une discussion était ouverte. Dans Telegram Desktop, Alt+E ferme toujours le lecteur audio.
 
 ### Version 6.1.8beta1
 

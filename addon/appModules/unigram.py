@@ -2630,38 +2630,6 @@ class AppModule(appModuleHandler.AppModule):
         targetButton.setFocus()
         targetButton.doAction()
 
-    def get_audio_player_close_button(self):
-        """The close button of the audio player (from PR #20).
-        Current Unigram has no ShuffleButton to anchor on, and the close button has no
-        automation id and a localized name, so it is found by its icon among the controls
-        next to the player's PlaybackButton. Without a PlaybackButton no player is open."""
-        for playback_button in find_all_descendants_by_automation_id(_get_ui_root(), "PlaybackButton"):
-            try: siblings = playback_button.parent.children
-            except Exception: continue
-            for item in siblings:
-                try:
-                    if item.role == Role.BUTTON and not item.UIAAutomationId and item.firstChild and item.firstChild.name == icons_in_audio_player["close"]:
-                        return item
-                except Exception: pass
-        return False
-
-    @script(
-        # TRANSLATORS: Input help message for closing audio player
-        description=_("Close audio player"),
-        gesture="kb:ALT+E"
-    )
-    def script_closingVoiceMessage(self, gesture, isMessage = True):
-        targetButton = self.get_audio_player_close_button()
-        if targetButton:
-            lastFocus = api.getFocusObject()
-            targetButton.doAction()
-            lastFocus.setFocus()
-            # TRANSLATORS: Message spoken when audio player is closed
-            message(_("The audio player has been closed"))
-        else: 
-            # TRANSLATORS: Message spoken when nothing is playing
-            message(_("Nothing is playing right now"))
-
     @script(
         # TRANSLATORS: Input help message for pausing voice messages
         description=_("Play/pause the voice message currently playing"),

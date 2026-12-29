@@ -147,7 +147,6 @@ Bu eklentiyi çok seviyorsanız ve geliştiriciyi maddi olarak desteklemek ve b�
 | **ALT+P** | UnigramPlus | Şu anda çalınan sesli mesajı Oynat / Duraklat |
 | **ALT+S** | UnigramPlus | Sesli mesaj çalma hızını hızlandırın/yavaşlatın |
 | **Ctrl+Shift+W** | Unigram (belgelenmemiş) | Ses oynatıcıyı kapat |
-| **ALT+E** | UnigramPlus | Ses oynatıcıyı kapat |
 | **Ctrl+Shift+A** | Unigram (belgelenmemiş) | Ses oynatıcıda önceki sesli mesajı veya şarkıyı çal |
 | **Ctrl+Shift+D** | Unigram (belgelenmemiş) | Ses oynatıcıda sonraki sesli mesajı veya şarkıyı çal |
 | **NVDA+ALT+R** | UnigramPlus | Sesli mesajı metne dönüştür |
@@ -205,6 +204,10 @@ Bu eklentiyi çok seviyorsanız ve geliştiriciyi maddi olarak desteklemek ve b�
 <!-- shortcut-table-end -->
 
 ##Değişiklik listesi:
+
+### Sürüm 6.1.8beta2
+
+* Alt+E, 5.8.7'de olduğu gibi Unigram'da yeniden kaldırıldı: Unigram 11.14.1 ve sonrasında ses oynatıcıyı kapatmak için Unigram'ın kendi Ctrl+Shift+W kısayolunu kullanın. Unigram 13.3.1'den itibaren Alt+E, bir sohbet açıkken oynatıcının kapatma düğmesini artık bulamıyordu. Telegram Desktop'ta Alt+E ses oynatıcıyı kapatmaya devam eder.
 
 ### Sürüm 6.1.8beta1
 

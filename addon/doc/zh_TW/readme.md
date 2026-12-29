@@ -143,7 +143,6 @@ UnigramPlus 的音效檔案位於附加元件的 `appModules\media` 資料夾。
 | **ALT+P** | UnigramPlus | 播放或暫停目前播放中的語音訊息 |
 | **ALT+S** | UnigramPlus | 提高或降低語音訊息播放速度 |
 | **Ctrl+Shift+W** | Unigram（官方說明未列出） | 關閉音訊播放器 |
-| **ALT+E** | UnigramPlus | 關閉音訊播放器 |
 | **Ctrl+Shift+A** | Unigram（官方說明未列出） | 播放音訊播放器中的上一則語音訊息或歌曲 |
 | **Ctrl+Shift+D** | Unigram（官方說明未列出） | 播放音訊播放器中的下一則語音訊息或歌曲 |
 | **NVDA+ALT+R** | UnigramPlus | 將語音訊息轉換為文字 |
@@ -201,6 +200,10 @@ UnigramPlus 的音效檔案位於附加元件的 `appModules\media` 資料夾。
 <!-- shortcut-table-end -->
 
 ## 版本變更
+
+### 版本 6.1.8beta2
+
+* 再次移除 Unigram 中的 Alt+E，與 5.8.7 相同：在 Unigram 11.14.1 以上版本中，請改用 Unigram 內建的 Ctrl+Shift+W 關閉音訊播放器。自 Unigram 13.3.1 起，開啟聊天時 Alt+E 已找不到播放器的關閉按鈕。在 Telegram Desktop 中，Alt+E 仍可關閉音訊播放器。
 
 ### 版本 6.1.8beta1
 

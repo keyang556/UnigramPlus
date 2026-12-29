@@ -150,7 +150,6 @@ Y recuerde que todos los que leyeron esta línea pensaron alguien definitivament
 | **ALT+P** | UnigramPlus | Reproducir/pausar El mensaje de voz actualmente en reproducción |
 | **ALT+S** | UnigramPlus | Aumentar/disminuir la velocidad de reproducción de mensajes de voz |
 | **Ctrl+Shift+W** | Unigram (sin documentar) | Cerrar reproductor de audio |
-| **ALT+E** | UnigramPlus | Cerrar reproductor de audio |
 | **Ctrl+Shift+A** | Unigram (sin documentar) | Reproducir el mensaje de voz o la canción anterior en el reproductor de audio |
 | **Ctrl+Shift+D** | Unigram (sin documentar) | Reproducir el mensaje de voz o la canción siguiente en el reproductor de audio |
 | **NVDA+ALT+R** | UnigramPlus | Convertir mensaje de voz a texto |
@@ -208,6 +207,10 @@ Y recuerde que todos los que leyeron esta línea pensaron alguien definitivament
 <!-- shortcut-table-end -->
 
 ##Lista de cambios:
+
+### Versión 6.1.8beta2
+
+* Se eliminó de nuevo Alt+E en Unigram, como en la 5.8.7: usa el atajo propio de Unigram, Ctrl+Shift+W, para cerrar el reproductor de audio en Unigram 11.14.1 y posteriores. Desde Unigram 13.3.1, Alt+E ya no encontraba el botón de cerrar del reproductor con un chat abierto. En Telegram Desktop, Alt+E sigue cerrando el reproductor de audio.
 
 ### Versión 6.1.8beta1
 
