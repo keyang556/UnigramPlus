@@ -50,9 +50,14 @@ PINNED_POSITION_CHOICES = (
 	"Do not announce",
 )
 PINNED_CHAT = "Pinned chat"
+# 6.1.8beta2: ALT+E left to Unigram's own Ctrl+Shift+W again.
+RELEASE_CHANGELOG = (
+	"""- Removed Alt+E in Unigram again, as in 5.8.7: use Unigram's own Ctrl+Shift+W to close the audio player in Unigram 11.14.1 and later. Since Unigram 13.3.1, Alt+E no longer found the close button of the player while a chat was open. In Telegram Desktop, Alt+E still closes the audio player."""
+)
+# Kept as an obsolete entry in each catalog.
 # 6.1.8beta1: the author's UnigramPlus 6.1.7 merged, replies name the person, and pinned chats
 # are announced where Unigram says it.
-RELEASE_CHANGELOG = (
+RELEASE_618BETA1_CHANGELOG = (
 	"""- Based on Kostya Gladkiy's UnigramPlus 6.1.7. The features of this fork's 6.1.6beta2 are kept; where both changed the same thing, the code of 6.1.7 is used, except that Ctrl+R, Ctrl+D and Ctrl+C stay Unigram's own and Ctrl+Shift+C stays removed, as in 6.1.6beta2.
 - New from 6.1.6 and 6.1.7: Alt+1 and Alt+2 work again in Unigram 13.4; in a message with several photos and videos, the arrows again say which is a photo and which is a video; speech starts sooner when you move quickly through messages; and in Telegram Desktop, when its own add-on is not installed, Alt+4 moves to the chat folders, Alt+S changes the speed of a voice message, Alt+E closes the audio player, Enter, Backspace and Left Arrow on a message reply to it, edit it and announce the message it replies to, and messages and chats are announced more briefly.
 - While you reply to a message, the message edit field announces the person the reply goes to, such as "Reply to Bob", instead of the name of the chat. This comes with the setting that announces the chat or topic a message will be sent to; when it is unchecked, only "Reply" is said, as in 6.1.7.
@@ -308,16 +313,16 @@ def test_required_strings_are_translated_in_every_locale():
 		)
 
 
-def test_release_version_is_618beta1():
+def test_release_version_is_618beta2():
 	build_vars = (ROOT / "buildVars.py").read_text(encoding="utf-8")
 	pyproject = (ROOT / "pyproject.toml").read_text(encoding="utf-8")
 	lockfile = (ROOT / "uv.lock").read_text(encoding="utf-8")
 
-	assert 'addon_version="6.1.8beta1"' in build_vars
+	assert 'addon_version="6.1.8beta2"' in build_vars
 	assert 'addon_lastTestedNVDAVersion="2026.3.0"' in build_vars
-	assert 'version = "6.1.8beta1"' in pyproject
+	assert 'version = "6.1.8beta2"' in pyproject
 	# uv writes the normalized (PEP 440) version
-	assert 'name = "unigramplus"\nversion = "6.1.8b1"' in lockfile
+	assert 'name = "unigramplus"\nversion = "6.1.8b2"' in lockfile
 
 	# addon/manifest.ini is a gitignored build artifact and may be stale, so the
 	# template is what gets checked: it is what carries addon_version into the build.
@@ -325,11 +330,11 @@ def test_release_version_is_618beta1():
 	assert "version = {addon_version}" in template
 
 
-def test_catalogs_keep_the_618beta1_translation_metadata():
+def test_catalogs_keep_the_618beta2_translation_metadata():
 	for locale_dir in sorted(path for path in LOCALE_DIR.iterdir() if path.is_dir()):
 		catalog_path = locale_dir / "LC_MESSAGES" / "nvda.po"
 		catalog = catalog_path.read_text(encoding="utf-8")
-		assert '"Project-Id-Version: UnigramPlus 6.1.8beta1\\n"' in catalog
+		assert '"Project-Id-Version: UnigramPlus 6.1.8beta2\\n"' in catalog
 
 
 def test_current_release_changelog_comes_from_the_changelog_source():
@@ -338,15 +343,25 @@ def test_current_release_changelog_comes_from_the_changelog_source():
 	exec(compile(changelog, "changelog.py", "exec"), namespace)
 
 	assert namespace["value"] == RELEASE_CHANGELOG
-	for marker in ("6.1.7", "6.1.6beta2", "Ctrl+Shift+C", "Unigram 13.4", "Alt+4", "Reply to", "13.2.2", PINNED_CHAT, "6.1.5"):
+	for marker in ("5.8.7", "Alt+E", "Ctrl+Shift+W", "11.14.1", "13.3.1", "Telegram Desktop"):
 		assert marker in changelog, marker
 
 
 def test_every_catalog_translates_the_current_release_changelog():
 	for locale_dir in sorted(path for path in LOCALE_DIR.iterdir() if path.is_dir()):
+		translated = _parse_po(locale_dir / "LC_MESSAGES" / "nvda.po").get(RELEASE_CHANGELOG)
+		assert translated and translated != RELEASE_CHANGELOG, locale_dir.name
+		assert translated.startswith("- ") and "\n" not in translated, locale_dir.name
+		for marker in ("5.8.7", "Alt+E", "Ctrl+Shift+W", "11.14.1", "13.3.1", "Telegram Desktop"):
+			assert marker in translated, (locale_dir.name, marker)
+
+
+def test_every_catalog_keeps_the_older_changelogs():
+	for locale_dir in sorted(path for path in LOCALE_DIR.iterdir() if path.is_dir()):
 		entries = _parse_po(locale_dir / "LC_MESSAGES" / "nvda.po")
-		assert entries.get(RELEASE_CHANGELOG), locale_dir.name
-		lines = entries[RELEASE_CHANGELOG].split("\n")
+		history = _parse_po(locale_dir / "LC_MESSAGES" / "nvda.po", obsolete=True)
+		assert history.get(RELEASE_618BETA1_CHANGELOG), locale_dir.name
+		lines = history[RELEASE_618BETA1_CHANGELOG].split("\n")
 		assert len(lines) == 8, locale_dir.name
 		based, new, reply, pinned, group, record, download, translations = lines
 		for marker in ("6.1.7", "6.1.6beta2", "Ctrl+R", "Ctrl+D", "Ctrl+C", "Ctrl+Shift+C"):
@@ -368,7 +383,6 @@ def test_every_catalog_translates_the_current_release_changelog():
 		assert translations.startswith("- "), locale_dir.name
 		# The notes of 6.1.6beta2, 6.1.6beta1 and 6.0.1beta1 stay translated in each catalog's history,
 		# as Poedit keeps them once changelog.py moves on, and so do 5.8.7's (the Bosnian catalog is newer).
-		history = _parse_po(locale_dir / "LC_MESSAGES" / "nvda.po", obsolete=True)
 		beta2 = history.get(BETA2_CHANGELOG)
 		assert beta2 and len(beta2.split("\n")) == 4, locale_dir.name
 		files, copy, removed, updated = beta2.split("\n")
@@ -388,6 +402,21 @@ def test_every_catalog_translates_the_current_release_changelog():
 			assert history.get(RELEASE_587_CHANGELOG), locale_dir.name
 
 
+def test_every_manual_has_the_618beta2_notes_above_the_618beta1_ones():
+	for manual in _manuals():
+		text = manual.read_text(encoding="utf-8")
+		language = "en" if manual.parent == ROOT else manual.parent.name
+		start = _heading(text, "6.1.8beta2")
+		following = _heading(text, "6.1.8beta1")
+		assert start < following, manual
+		bullets = text[start:following].split("\n* ")[1:]
+		if language == "en":
+			expected = RELEASE_CHANGELOG
+		else:
+			expected = _parse_po(LOCALE_DIR / {"NE": "ne"}.get(language, language) / "LC_MESSAGES" / "nvda.po")[RELEASE_CHANGELOG]
+		assert [line[2:] for line in expected.split("\n")] == [bullet.strip() for bullet in bullets], manual
+
+
 def test_every_manual_has_the_618beta1_notes_above_the_older_ones():
 	for manual in _manuals():
 		text = manual.read_text(encoding="utf-8")
@@ -399,9 +428,9 @@ def test_every_manual_has_the_618beta1_notes_above_the_older_ones():
 		bullets = text[start:following].split("\n* ")[1:]
 		assert len(bullets) == 8, manual
 		if language == "en":
-			expected = RELEASE_CHANGELOG
+			expected = RELEASE_618BETA1_CHANGELOG
 		else:
-			expected = _parse_po(LOCALE_DIR / {"NE": "ne"}.get(language, language) / "LC_MESSAGES" / "nvda.po")[RELEASE_CHANGELOG]
+			expected = _parse_po(LOCALE_DIR / {"NE": "ne"}.get(language, language) / "LC_MESSAGES" / "nvda.po", obsolete=True)[RELEASE_618BETA1_CHANGELOG]
 		# The catalog's changelog says the same, line by line.
 		assert [line[2:] for line in expected.split("\n")] == [bullet.strip() for bullet in bullets], manual
 

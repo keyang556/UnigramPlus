@@ -35,12 +35,6 @@ keywordsInMessages["pt_BR"] = keywordsInMessages["pt_PT"] = keywordsInMessages["
 # English phrases, as they did in 5.8.7, until a translator adds the real ones.
 keywordsInMessages.update({language: keywordsInMessages["en"] for language in ("my", "ne", "vi")})
 
-# Icons on the audio player header. Current Unigram gives its close button no
-# automation id and a localized name, so its glyph is what identifies it (from PR #20).
-icons_in_audio_player = {
-    "close": "\ue711",
-}
-
 icons_from_context_menu = {
     "attach": "\ue840",
     "unpin": "\ue77a",

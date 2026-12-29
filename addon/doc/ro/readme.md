@@ -149,7 +149,6 @@ Dacă îți place cu adevărat acest add-on și ai dorința și, cel mai importa
 | **ALT+P** | UnigramPlus | Pune pe pauză sau reia mesajul vocal care se redă acum |
 | **ALT+S** | UnigramPlus | Mărește sau micșorează viteza de redare a mesajelor vocale |
 | **Ctrl+Shift+W** | Unigram (nedocumentat) | Închide playerul audio |
-| **ALT+E** | UnigramPlus | Închide playerul audio |
 | **Ctrl+Shift+A** | Unigram (nedocumentat) | Redă mesajul vocal sau melodia anterioară din playerul audio |
 | **Ctrl+Shift+D** | Unigram (nedocumentat) | Redă mesajul vocal sau melodia următoare din playerul audio |
 | **NVDA+ALT+R** | UnigramPlus | Convertește acest mesaj în text |
@@ -207,6 +206,10 @@ Dacă îți place cu adevărat acest add-on și ai dorința și, cel mai importa
 <!-- shortcut-table-end -->
 
 ##Lista de modificări:
+
+### Versiunea 6.1.8beta2
+
+* Alt+E a fost eliminat din nou în Unigram, ca în 5.8.7: folosiți scurtătura proprie a Unigram, Ctrl+Shift+W, pentru a închide playerul audio în Unigram 11.14.1 și versiunile ulterioare. Începând cu Unigram 13.3.1, Alt+E nu mai găsea butonul de închidere al playerului când era deschisă o conversație. În Telegram Desktop, Alt+E închide în continuare playerul audio.
 
 ### Versiunea 6.1.8beta1
 

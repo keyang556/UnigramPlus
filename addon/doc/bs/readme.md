@@ -34,7 +34,7 @@ I zapamtite da su svi koji su pročitali ovaj red mislili da će neko sigurno po
 * space: Play/stop the focused voice or video message, or open a media file attached to the current message;
 * ALT+P: Play/pause the voice message currently playing;
 * ALT+S: Increase/decrease the playback speed of voice messages;
-* ALT+E: Close audio player;
+* Ctrl+Shift+W: Close audio player (Unigram's own shortcut);
 * control+C: Copy the message if it contains text. If the focus is on a link, the link will be copied.
 * ALT+shift+C: Call if it's a contact, or enter a voice chat if it's a group;
 * ALT+shift+V: Press the video call button;
